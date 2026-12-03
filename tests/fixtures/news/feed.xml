@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<rss version="2.0"><channel><title>t</title>
+<item><title>Malicious npm package steals tokens</title><link>https://www.example.com/a/?utm_source=x&amp;id=1</link>
+<description>&lt;p&gt;A malicious npm package targets GitHub tokens. See CVE-2026-1111.&lt;/p&gt;</description>
+<pubDate>Thu, 03 Dec 2026 10:00:00 +0000</pubDate></item>
+<item><title>Old story</title><link>https://example.com/old</link><pubDate>Mon, 01 Jan 2024 10:00:00 +0000</pubDate></item>
+<item><title>Cooking tips</title><link>https://example.com/cook</link><description>recipes</description><pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate></item>
+</channel></rss>

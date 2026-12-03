@@ -58,6 +58,7 @@ New reports and active campaign alerts (defensive indicators only) are published
 - Atom: `https://raw.githubusercontent.com/sos-pact/sos-pact/main/feed.xml`
 - JSON Feed: `https://raw.githubusercontent.com/sos-pact/sos-pact/main/feed.json`
 - Page: [helicopter.dev/sos](https://helicopter.dev/sos)
+- Live security news, refreshed every 15 minutes by a GitHub Action: `news/news.json` (JSON), `news/news.xml` (Atom), `news/today.md` (24-hour digest), and the page at [helicopter.dev/sos](https://helicopter.dev/sos). Run `python3 scripts/news.py` to refresh it yourself.
 
 Maintainers regenerate the feed with `python3 scripts/build_feed.py`, and render the weekly digest with `python3 scripts/digest.py --out DIR`.
 

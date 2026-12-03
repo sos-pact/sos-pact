@@ -1,0 +1,1 @@
+{"vulnerabilities":[{"cveID":"CVE-2026-2222","vendorProject":"Acme","product":"Gateway","vulnerabilityName":"Acme Gateway RCE","dateAdded":"2026-12-03","shortDescription":"Acme Gateway allows remote code execution."},{"cveID":"CVE-2020-0001","vendorProject":"Old","product":"Thing","vulnerabilityName":"Old","dateAdded":"2020-01-01","shortDescription":"old"}]}
