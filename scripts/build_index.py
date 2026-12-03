@@ -57,6 +57,10 @@ def entry(d: dict) -> dict:
         "tags": list(d.get("tags") or []),
         "url": f"{URL_BASE}/{rid.split('-')[1]}/{rid}.yaml",
     }
+    if d.get("alert"):
+        al = d["alert"]
+        e["alert"] = {"active": al["active"], "until": _s(al["until"]),
+                      "indicators": json.loads(json.dumps(al["indicators"], default=str))}
     if d.get("detect"):
         e["detect"] = _detect(d["detect"])
     return e

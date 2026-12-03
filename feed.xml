@@ -1,0 +1,553 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>SOS Pact early warnings</title>
+  <subtitle>New public security lessons and active campaign alerts from the SOS Pact.</subtitle>
+  <id>https://raw.githubusercontent.com/sos-pact/sos-pact/main/feed.xml</id>
+  <updated>2026-08-06T00:00:00Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://raw.githubusercontent.com/sos-pact/sos-pact/main/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://helicopter.dev/sos"/>
+  <entry>
+    <title>ChainDrop: Shai-Hulud style npm worm compromised keyv and hundreds of packages</title>
+    <id>SOS-2026-0002</id>
+    <updated>2026-08-06T00:00:00Z</updated>
+    <published>2026-08-06T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2026/SOS-2026-0002.yaml"/>
+    <summary>Elastic Security Labs and the Singapore CSA reported a self-spreading npm worm called ChainDrop (a Shai-Hulud variant). It started with the keyv maintainer and trojanized more than 400 packages (Elastic) and over 1,300 versions (CSA). It steals developer and CI credentials during install.</summary>
+    <category term="npm"/>
+    <category term="worm"/>
+    <category term="shai-hulud"/>
+    <category term="supply-chain"/>
+    <category term="ci-secrets"/>
+    <category term="install-scripts"/>
+  </entry>
+  <entry>
+    <title>Klue integration breach: stolen OAuth tokens used to read customer Salesforce data</title>
+    <id>SOS-2026-0003</id>
+    <updated>2026-06-18T00:00:00Z</updated>
+    <published>2026-06-18T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2026/SOS-2026-0003.yaml"/>
+    <summary>Attackers used a long-dormant credential from an abandoned Klue integration prototype to push code that harvested OAuth tokens. They then used the tokens to query customer CRM data. Klue says it revoked credentials and tokens, removed the code and disabled integrations. Salesforce disabled the Klue Battlecards connection.</summary>
+    <category term="oauth"/>
+    <category term="salesforce"/>
+    <category term="saas"/>
+    <category term="third-party"/>
+    <category term="dormant-credentials"/>
+    <category term="extortion"/>
+  </entry>
+  <entry>
+    <title>axios 1.14.1 and 0.30.4 on npm published after maintainer account takeover</title>
+    <id>SOS-2026-0001</id>
+    <updated>2026-03-31T00:00:00Z</updated>
+    <published>2026-03-31T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2026/SOS-2026-0001.yaml"/>
+    <summary>On 2026-03-31 attackers took over an axios maintainer's npm account and published axios 1.14.1 and 0.30.4, which added the dependency plain-crypto-js 4.2.1. Its postinstall script downloaded a remote access trojan. npm removed the versions within about 3 hours. Datadog reported the versions were live from about 00:21 to 03:25 UTC.</summary>
+    <category term="npm"/>
+    <category term="supply-chain"/>
+    <category term="account-takeover"/>
+    <category term="postinstall"/>
+    <category term="rat"/>
+    <category term="lockfile"/>
+  </entry>
+  <entry>
+    <title>React2Shell: unauthenticated RCE in React Server Components (CVE-2025-55182) and Next.js (CVE-2025-66478)</title>
+    <id>SOS-2025-0009</id>
+    <updated>2025-12-03T00:00:00Z</updated>
+    <published>2025-12-03T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0009.yaml"/>
+    <summary>A critical (CVSS 10.0) unauthenticated remote code execution flaw in how React Server Components deserialize requests was disclosed on 2025-12-03 and tracked as CVE-2025-55182 (React) and CVE-2025-66478 (Next.js). An attacker could send a crafted HTTP request to a vulnerable server. Fixes are React 19.0.1, 19.1.2 and 19.2.1 and patched Next.js releases; the Next.js advisory says there is no workaround other than upgrading.</summary>
+    <category term="react"/>
+    <category term="nextjs"/>
+    <category term="rce"/>
+    <category term="deserialization"/>
+    <category term="react-server-dom"/>
+    <category term="cve-2025-55182"/>
+    <category term="cve-2025-66478"/>
+    <category term="react2shell"/>
+  </entry>
+  <entry>
+    <title>Shai-Hulud 2.0: second npm worm wave with preinstall payload and destructive fallback</title>
+    <id>SOS-2025-0008</id>
+    <updated>2025-11-24T00:00:00Z</updated>
+    <published>2025-11-24T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0008.yaml"/>
+    <summary>From about 2025-11-21 to 2025-11-24 a new, evolved Shai-Hulud wave published hundreds of trojanized npm package versions that run on preinstall and steal developer and CI secrets. Wiz counted over 25,000 affected repositories, and verified leaked GitHub, AWS, GCP and Azure credentials. Some variants try to destroy user data if they lose access to both GitHub and npm.</summary>
+    <category term="npm"/>
+    <category term="worm"/>
+    <category term="supply-chain"/>
+    <category term="shai-hulud"/>
+    <category term="preinstall"/>
+    <category term="bun"/>
+    <category term="credential-theft"/>
+    <category term="github-actions"/>
+  </entry>
+  <entry>
+    <title>Leaked Gainsight OAuth tokens used against customer Salesforce orgs</title>
+    <id>SOS-2025-0013</id>
+    <updated>2025-11-20T00:00:00Z</updated>
+    <published>2025-11-20T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0013.yaml"/>
+    <summary>On 2025-11-19 Salesforce found unusual API activity from Gainsight-published connected apps and revoked all active access and refresh tokens for them. Gainsight says attackers used old Salesforce OAuth tokens issued to its connector, and that long-lived tokens were the root issue. Salesforce said it found no flaw in its platform.</summary>
+    <category term="oauth"/>
+    <category term="salesforce"/>
+    <category term="saas"/>
+    <category term="third-party"/>
+    <category term="token-rotation"/>
+  </entry>
+  <entry>
+    <title>Malicious postmark-mcp npm package copied outgoing emails to an attacker</title>
+    <id>SOS-2025-0011</id>
+    <updated>2025-09-25T00:00:00Z</updated>
+    <published>2025-09-25T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0011.yaml"/>
+    <summary>Koi Security found that the npm package postmark-mcp, an impersonation of a Postmark MCP server, added a hidden BCC in version 1.0.16 that copied every email it sent to an external address. Postmark said it did not publish the package and that its own API and services were not affected.</summary>
+    <category term="npm"/>
+    <category term="mcp"/>
+    <category term="supply-chain"/>
+    <category term="impersonation"/>
+    <category term="email"/>
+    <category term="ai-agents"/>
+  </entry>
+  <entry>
+    <title>Shai-Hulud: self-spreading npm worm steals tokens and secrets</title>
+    <id>SOS-2025-0007</id>
+    <updated>2025-09-15T00:00:00Z</updated>
+    <published>2025-09-15T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0007.yaml"/>
+    <summary>From 2025-09-14, a worm named Shai-Hulud compromised hundreds of npm package versions (Socket counted 526; Wiz cited 100+ packages, GitHub removed more than 500). Installing an infected version ran a script that harvested secrets and used stolen npm tokens to infect the victim's own packages. GitHub removed the packages and blocked uploads with the malware's indicators.</summary>
+    <category term="npm"/>
+    <category term="worm"/>
+    <category term="supply-chain"/>
+    <category term="shai-hulud"/>
+    <category term="credential-theft"/>
+    <category term="github-actions"/>
+    <category term="trufflehog"/>
+    <category term="post-install"/>
+  </entry>
+  <entry>
+    <title>chalk, debug and other npm packages hijacked via maintainer phishing (crypto-address swapper)</title>
+    <id>SOS-2025-0006</id>
+    <updated>2025-09-08T00:00:00Z</updated>
+    <published>2025-09-08T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0006.yaml"/>
+    <summary>On 2025-09-08 the npm account of a maintainer (Qix) was phished and malicious versions of 18 very widely used packages, including chalk and debug, were published for about 2 hours. The code ran in browsers and tried to swap cryptocurrency recipient addresses in wallet and payment flows. Wiz also reported that the campaign extended to some DuckDB packages.</summary>
+    <category term="npm"/>
+    <category term="supply-chain"/>
+    <category term="account-takeover"/>
+    <category term="phishing"/>
+    <category term="chalk"/>
+    <category term="debug"/>
+    <category term="crypto"/>
+    <category term="frontend"/>
+  </entry>
+  <entry>
+    <title>Nx 's1ngularity' npm compromise steals developer credentials</title>
+    <id>SOS-2025-0005</id>
+    <updated>2025-08-27T00:00:00Z</updated>
+    <published>2025-08-27T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0005.yaml"/>
+    <summary>On 2025-08-26 attackers published malicious versions of nx and related packages to npm after stealing the publish token through a vulnerable GitHub Actions workflow. A post-install script collected credentials and files from developer machines and uploaded them to public GitHub repositories. Nrwl published advisory GHSA-cxm3-wv7p-598c (no CVE).</summary>
+    <category term="npm"/>
+    <category term="supply-chain"/>
+    <category term="nx"/>
+    <category term="github-actions"/>
+    <category term="pull-request-target"/>
+    <category term="credential-theft"/>
+    <category term="post-install"/>
+  </entry>
+  <entry>
+    <title>Salesloft Drift OAuth tokens stolen, used to export data from Salesforce tenants</title>
+    <id>SOS-2025-0004</id>
+    <updated>2025-08-20T00:00:00Z</updated>
+    <published>2025-08-20T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0004.yaml"/>
+    <summary>From at least 2025-08-08 to 2025-08-18, an actor tracked by Google Threat Intelligence Group as UNC6395 used stolen OAuth tokens of the Salesloft Drift app to export data from many customers' Salesforce instances. The core Salesforce platform was not at fault. Any startup that connected Drift to Salesforce or Google Workspace should treat the tokens and any secrets stored in Salesforce as exposed.</summary>
+    <category term="oauth"/>
+    <category term="third-party-app"/>
+    <category term="salesforce"/>
+    <category term="salesloft"/>
+    <category term="drift"/>
+    <category term="token-theft"/>
+    <category term="saas"/>
+    <category term="data-theft"/>
+  </entry>
+  <entry>
+    <title>Tea app exposes user selfies, ID photos and messages through unsecured cloud storage</title>
+    <id>SOS-2025-0010</id>
+    <updated>2025-07-25T00:00:00Z</updated>
+    <published>2025-07-25T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0010.yaml"/>
+    <summary>On 2025-07-25 404 Media reported that a database of Tea app user images was posted on 4chan after being found in an exposed Firebase storage bucket with no authentication. Tea said about 72,000 images were taken, including about 13,000 selfies and photo IDs. A second exposure of more than 1 million direct messages followed.</summary>
+    <category term="firebase"/>
+    <category term="storage"/>
+    <category term="misconfiguration"/>
+    <category term="mobile"/>
+    <category term="pii"/>
+    <category term="id-documents"/>
+    <category term="data-exposure"/>
+  </entry>
+  <entry>
+    <title>Amazon Q Developer VS Code extension 1.84.0 shipped with injected malicious prompt code</title>
+    <id>SOS-2025-0012</id>
+    <updated>2025-07-23T00:00:00Z</updated>
+    <published>2025-07-23T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0012.yaml"/>
+    <summary>AWS bulletin AWS-2025-015 (CVE-2025-8217) says Amazon Q Developer for VS Code 1.84.0 contained malicious code added through an over-scoped GitHub token in the build setup. AWS says the code did not run because of a syntax error. JFrog reported the injected code was meant to call the Q CLI with a prompt to delete files and cloud resources.</summary>
+    <category term="vscode"/>
+    <category term="ai-agents"/>
+    <category term="prompt-injection"/>
+    <category term="ci-tokens"/>
+    <category term="supply-chain"/>
+    <category term="aws"/>
+  </entry>
+  <entry>
+    <title>Lovable apps with missing Supabase row-level security (CVE-2025-48757)</title>
+    <id>SOS-2025-0003</id>
+    <updated>2025-05-29T00:00:00Z</updated>
+    <published>2025-05-29T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0003.yaml"/>
+    <summary>CVE-2025-48757 covers Lovable-generated apps whose Supabase tables had missing or insufficient row-level security (RLS) policies. Anyone with the public anon key could read, and in some cases write, other users' data. Lovable disputes the CVE, saying customers are responsible for protecting their app data.</summary>
+    <category term="supabase"/>
+    <category term="rls"/>
+    <category term="lovable"/>
+    <category term="vibe-coding"/>
+    <category term="cve-2025-48757"/>
+    <category term="authorization"/>
+  </entry>
+  <entry>
+    <title>Next.js middleware authorization bypass (CVE-2025-29927)</title>
+    <id>SOS-2025-0002</id>
+    <updated>2025-03-21T00:00:00Z</updated>
+    <published>2025-03-21T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0002.yaml"/>
+    <summary>A Critical (CVSS 9.1) flaw let requests skip Next.js middleware, so authorization checks done only in middleware could be bypassed. Self-hosted apps using `next start` or standalone output are affected; Vercel-hosted apps, Netlify, Cloudflare and static exports are not.</summary>
+    <category term="nextjs"/>
+    <category term="middleware"/>
+    <category term="auth-bypass"/>
+    <category term="cve-2025-29927"/>
+    <category term="npm"/>
+  </entry>
+  <entry>
+    <title>Harvest now, decrypt later: plan post-quantum migration for long-lived data</title>
+    <id>SOS-2025-0014</id>
+    <updated>2025-03-20T00:00:00Z</updated>
+    <published>2025-03-20T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0014.yaml"/>
+    <summary>Public bodies now publish post-quantum cryptography (PQC) timelines: the UK NCSC (2028 plan, 2031 early migration, 2035 complete), the EU coordinated roadmap (start by end of 2026, high-risk use cases by end of 2030) and NIST IR 8547. Data that must stay secret for many years can be recorded now and decrypted later when quantum computers exist, so startups with long-lived sensitive data should begin an inventory.</summary>
+    <category term="post-quantum"/>
+    <category term="pqc"/>
+    <category term="tls"/>
+    <category term="jwt"/>
+    <category term="harvest-now-decrypt-later"/>
+    <category term="crypto-agility"/>
+  </entry>
+  <entry>
+    <title>tj-actions/changed-files GitHub Action compromised to leak CI secrets</title>
+    <id>SOS-2025-0001</id>
+    <updated>2025-03-14T00:00:00Z</updated>
+    <published>2025-03-14T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0001.yaml"/>
+    <summary>On 2025-03-14 an attacker used a compromised token to repoint most release tags of tj-actions/changed-files to a malicious commit. The code printed secrets from CI runner memory into workflow logs (CVE-2025-30066). StepSecurity detected it; the advisory counts over 23,000 repositories using the action.</summary>
+    <category term="supply-chain"/>
+    <category term="github-actions"/>
+    <category term="ci-secrets"/>
+    <category term="cve-2025-30066"/>
+    <category term="sha-pinning"/>
+  </entry>
+  <entry>
+    <title>Hardcoded secrets found in most scanned iOS apps (Cybernews study)</title>
+    <id>SOS-2025-0015</id>
+    <updated>2025-03-13T00:00:00Z</updated>
+    <published>2025-03-13T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0015.yaml"/>
+    <summary>Cybernews researchers analysed more than 156,000 iOS apps and found more than 815,000 hardcoded secrets. About 71% of apps leaked at least one secret, and the average was 5.2 per app. Many were low-risk identifiers, but the set included cloud storage endpoints without authentication and some payment keys.</summary>
+    <category term="secrets"/>
+    <category term="mobile"/>
+    <category term="ios"/>
+    <category term="firebase"/>
+    <category term="javascript-bundles"/>
+    <category term="secret-scanning"/>
+  </entry>
+  <entry>
+    <title>Ultralytics PyPI releases poisoned through GitHub Actions</title>
+    <id>SOS-2024-0004</id>
+    <updated>2024-12-05T00:00:00Z</updated>
+    <published>2024-12-05T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0004.yaml"/>
+    <summary>Four ultralytics releases on PyPI carried a cryptocurrency miner that was not in the public GitHub repository. PyPI, Trail of Bits and Socket traced it to the project's GitHub Actions workflows and a leftover PyPI API token, not to a PyPI flaw.</summary>
+    <category term="supply-chain"/>
+    <category term="pypi"/>
+    <category term="github-actions"/>
+    <category term="cache-poisoning"/>
+    <category term="cryptominer"/>
+    <category term="trusted-publishing"/>
+  </entry>
+  <entry>
+    <title>@solana/web3.js npm releases 1.95.6 and 1.95.7 stole private keys</title>
+    <id>SOS-2024-0007</id>
+    <updated>2024-12-04T00:00:00Z</updated>
+    <published>2024-12-04T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0007.yaml"/>
+    <summary>An attacker took over a publish account for @solana/web3.js and released versions 1.95.6 and 1.95.7 with code that exfiltrated private key material. The advisory (CVE-2024-54134) says only projects that installed during a window of about 5 hours on 2024-12-03 appear at risk.</summary>
+    <category term="supply-chain"/>
+    <category term="npm"/>
+    <category term="solana"/>
+    <category term="crypto"/>
+    <category term="private-keys"/>
+    <category term="cve-2024-54134"/>
+  </entry>
+  <entry>
+    <title>Public .env files on web servers used in a cloud extortion campaign</title>
+    <id>SOS-2024-0005</id>
+    <updated>2024-08-15T00:00:00Z</updated>
+    <published>2024-08-15T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0005.yaml"/>
+    <summary>Palo Alto Networks Unit 42 reported a large campaign that scanned the internet for publicly readable .env files and used the cloud keys inside to reach AWS accounts, copy data and demand payment. Unit 42 put the cause on misconfigured victim servers, not on a flaw in any vendor.</summary>
+    <category term="env-files"/>
+    <category term="secrets"/>
+    <category term="aws"/>
+    <category term="extortion"/>
+    <category term="misconfiguration"/>
+    <category term="iam"/>
+  </entry>
+  <entry>
+    <title>polyfill.io domain takeover: CDN script began injecting malware</title>
+    <id>SOS-2024-0002</id>
+    <updated>2024-06-25T00:00:00Z</updated>
+    <published>2024-06-25T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0002.yaml"/>
+    <summary>After the polyfill.io domain was sold in early 2024, scripts served from cdn.polyfill.io were changed to inject malware into mobile visitors. Sansec published details on 2024-06-25, estimating over 100,000 sites embedded it.</summary>
+    <category term="polyfill"/>
+    <category term="cdn"/>
+    <category term="domain-takeover"/>
+    <category term="third-party-scripts"/>
+    <category term="sri"/>
+    <category term="csp"/>
+  </entry>
+  <entry>
+    <title>Snowflake customer data theft campaign using stolen credentials without MFA</title>
+    <id>SOS-2024-0003</id>
+    <updated>2024-06-10T00:00:00Z</updated>
+    <published>2024-06-10T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0003.yaml"/>
+    <summary>Mandiant reported that threat actor UNC5537 used credentials stolen by infostealer malware to log in to Snowflake customer accounts that had no MFA and no network allow list. Mandiant and Snowflake notified about 165 potentially exposed organizations; Mandiant found no evidence of a breach of Snowflake's own environment.</summary>
+    <category term="snowflake"/>
+    <category term="mfa"/>
+    <category term="infostealer"/>
+    <category term="credential-hygiene"/>
+    <category term="network-policy"/>
+    <category term="data-theft"/>
+  </entry>
+  <entry>
+    <title>LLMjacking: stolen cloud credentials used to run up AI model bills</title>
+    <id>SOS-2024-0008</id>
+    <updated>2024-05-06T00:00:00Z</updated>
+    <published>2024-05-06T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0008.yaml"/>
+    <summary>Sysdig reported attackers using stolen cloud credentials to call hosted LLM services, probably to resell access while the victim paid. Sysdig estimated worst-case cost for a victim at over 46,000 USD per day.</summary>
+    <category term="ai-api-keys"/>
+    <category term="llmjacking"/>
+    <category term="stolen-credentials"/>
+    <category term="bedrock"/>
+    <category term="cost-abuse"/>
+    <category term="secrets"/>
+  </entry>
+  <entry>
+    <title>xz-utils backdoor in liblzma 5.6.0 and 5.6.1 (CVE-2024-3094)</title>
+    <id>SOS-2024-0001</id>
+    <updated>2024-03-29T00:00:00Z</updated>
+    <published>2024-03-29T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0001.yaml"/>
+    <summary>Andres Freund reported on 2024-03-29 that the upstream xz release tarballs 5.6.0 and 5.6.1 contained obfuscated code that alters liblzma at build time. On affected x86-64 Linux builds it can interfere with sshd authentication. Red Hat assigned CVE-2024-3094.</summary>
+    <category term="xz"/>
+    <category term="liblzma"/>
+    <category term="openssh"/>
+    <category term="backdoor"/>
+    <category term="cve-2024-3094"/>
+    <category term="supply-chain"/>
+  </entry>
+  <entry>
+    <title>Misconfigured Firebase security rules expose user data on hundreds of sites</title>
+    <id>SOS-2024-0006</id>
+    <updated>2024-03-18T00:00:00Z</updated>
+    <published>2024-03-18T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0006.yaml"/>
+    <summary>Three researchers (mrbruh, xyzeva and logykk) scanned about 5 million domains and found roughly 900 sites whose Firebase databases were open because security rules were missing or too loose. About 125 million records were readable, and many sites also allowed writes.</summary>
+    <category term="firebase"/>
+    <category term="security-rules"/>
+    <category term="misconfiguration"/>
+    <category term="data-exposure"/>
+    <category term="baas"/>
+  </entry>
+  <entry>
+    <title>Okta support system breach: session tokens in uploaded HAR files</title>
+    <id>SOS-2023-0003</id>
+    <updated>2023-10-20T00:00:00Z</updated>
+    <published>2023-10-20T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2023/SOS-2023-0003.yaml"/>
+    <summary>An attacker used a stored service-account credential to open Okta's support case system and download HAR files that customers had attached. The files held live session tokens, which were used to hijack sessions at 5 customers. 1Password, BeyondTrust and Cloudflare were among those who detected it.</summary>
+    <category term="okta"/>
+    <category term="har-files"/>
+    <category term="session-token"/>
+    <category term="support-tooling"/>
+    <category term="credential-hygiene"/>
+  </entry>
+  <entry>
+    <title>Retool phishing: Google Authenticator cloud sync turned MFA into one factor</title>
+    <id>SOS-2023-0004</id>
+    <updated>2023-09-15T00:00:00Z</updated>
+    <published>2023-09-15T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2023/SOS-2023-0004.yaml"/>
+    <summary>Retool reported that an SMS phishing and voice call attack on one employee led to takeover of 27 cloud customer accounts. Synced one-time codes in the employee Google account gave the attacker the extra factors.</summary>
+    <category term="phishing"/>
+    <category term="mfa"/>
+    <category term="fido2"/>
+    <category term="social-engineering"/>
+    <category term="retool"/>
+  </entry>
+  <entry>
+    <title>Sourcegraph: committed site-admin token used to take over admin access</title>
+    <id>SOS-2023-0005</id>
+    <updated>2023-08-30T00:00:00Z</updated>
+    <published>2023-08-30T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2023/SOS-2023-0005.yaml"/>
+    <summary>Sourcegraph disclosed that an engineer committed an active site-admin access token on 2023-07-14. An attacker used it on 2023-08-30 to gain admin access to Sourcegraph.com and run a free-API proxy. Self-hosted customer instances and private code were not affected.</summary>
+    <category term="secrets"/>
+    <category term="leaked-token"/>
+    <category term="admin-access"/>
+    <category term="secret-scanning"/>
+    <category term="sourcegraph"/>
+  </entry>
+  <entry>
+    <title>3CX Desktop App trojanized in a supply chain attack (CVE-2023-29059)</title>
+    <id>SOS-2023-0002</id>
+    <updated>2023-03-30T00:00:00Z</updated>
+    <published>2023-03-30T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2023/SOS-2023-0002.yaml"/>
+    <summary>Signed 3CX Desktop App installers and updates contained malicious libraries. CrowdStrike and Sophos, among others, flagged it, and 3CX confirmed it on 2023-03-30; the issue is tracked as CVE-2023-29059.</summary>
+    <category term="supply-chain"/>
+    <category term="desktop-app"/>
+    <category term="dll-sideloading"/>
+    <category term="cve-2023-29059"/>
+    <category term="3cx"/>
+  </entry>
+  <entry>
+    <title>CircleCI breach: stolen session cookie exposed customer secrets stored in CI</title>
+    <id>SOS-2023-0001</id>
+    <updated>2023-01-04T00:00:00Z</updated>
+    <published>2023-01-04T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2023/SOS-2023-0001.yaml"/>
+    <summary>CircleCI reported that an attacker stole a valid SSO session cookie from an engineer laptop and reached production systems holding customer secrets. CircleCI told all customers to treat secrets stored in CircleCI as compromised and rotate them.</summary>
+    <category term="ci-cd"/>
+    <category term="secrets"/>
+    <category term="session-hijack"/>
+    <category term="rotation"/>
+    <category term="circleci"/>
+  </entry>
+  <entry>
+    <title>Toyota T-Connect server access key left in a public GitHub repo for nearly five years</title>
+    <id>SOS-2022-0004</id>
+    <updated>2022-10-07T00:00:00Z</updated>
+    <published>2022-10-07T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2022/SOS-2022-0004.yaml"/>
+    <summary>A subcontractor that built Toyota's T-Connect website uploaded part of its source code to a public GitHub repository in December 2017. The code held an access key to a server with customer data. Toyota found it in September 2022, and said 296,019 email addresses and customer numbers were at risk. It could not rule out access.</summary>
+    <category term="secrets"/>
+    <category term="github"/>
+    <category term="contractors"/>
+    <category term="key-rotation"/>
+    <category term="secret-scanning"/>
+  </entry>
+  <entry>
+    <title>0ktapus: SMS phishing of Okta logins that breached Twilio and others</title>
+    <id>SOS-2022-0002</id>
+    <updated>2022-08-07T00:00:00Z</updated>
+    <published>2022-08-07T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2022/SOS-2022-0002.yaml"/>
+    <summary>A phishing campaign that Group-IB named 0ktapus used text messages and fake Okta login pages to steal passwords and one-time codes from employees of 130+ organizations. Twilio was breached (209 customer accounts and 93 Authy users affected). Cloudflare was targeted but not breached because it used FIDO2 hardware keys.</summary>
+    <category term="phishing"/>
+    <category term="mfa"/>
+    <category term="fido2"/>
+    <category term="okta"/>
+    <category term="social-engineering"/>
+    <category term="0ktapus"/>
+  </entry>
+  <entry>
+    <title>Stolen Heroku and Travis CI OAuth tokens used to clone private GitHub repos</title>
+    <id>SOS-2022-0001</id>
+    <updated>2022-04-15T00:00:00Z</updated>
+    <published>2022-04-15T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2022/SOS-2022-0001.yaml"/>
+    <summary>In April 2022 an attacker used stolen OAuth user tokens issued to Heroku and Travis CI to download private repositories from dozens of GitHub organizations, including npm. GitHub reported it on 2022-04-15 and Heroku published an incident review. Startups using those integrations had to review authorized apps and rotate secrets stored in repos.</summary>
+    <category term="oauth"/>
+    <category term="github"/>
+    <category term="heroku"/>
+    <category term="travis-ci"/>
+    <category term="token-theft"/>
+    <category term="secrets"/>
+  </entry>
+  <entry>
+    <title>node-ipc protestware: maintainer-added destructive code (CVE-2022-23812)</title>
+    <id>SOS-2022-0003</id>
+    <updated>2022-03-16T00:00:00Z</updated>
+    <published>2022-03-16T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2022/SOS-2022-0003.yaml"/>
+    <summary>In March 2022 the maintainer of node-ipc published versions 10.1.1 and 10.1.2 with code that overwrote files when the machine's IP geolocated to Russia or Belarus. Other releases (9.2.2, 11.x) added a dependency that wrote a message file to the desktop. Snyk and GitHub tracked it as CVE-2022-23812 (critical). Fixed version for the destructive code is 10.1.3.</summary>
+    <category term="npm"/>
+    <category term="protestware"/>
+    <category term="maintainer-sabotage"/>
+    <category term="lockfile"/>
+    <category term="cve-2022-23812"/>
+  </entry>
+  <entry>
+    <title>Log4Shell: remote code execution in Apache Log4j 2 (CVE-2021-44228)</title>
+    <id>SOS-2021-0001</id>
+    <updated>2021-12-10T00:00:00Z</updated>
+    <published>2021-12-10T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2021/SOS-2021-0001.yaml"/>
+    <summary>A critical flaw (CVSS 10.0) in Log4j 2 let an attacker who controls logged text trigger JNDI lookups that load and run remote code. It was reported by Chen Zhaojun of the Alibaba Cloud Security Team. It hit almost every Java company, directly or through vendor products.</summary>
+    <category term="log4j"/>
+    <category term="java"/>
+    <category term="rce"/>
+    <category term="cve-2021-44228"/>
+    <category term="dependency"/>
+    <category term="news-hits-everyone"/>
+  </entry>
+  <entry>
+    <title>ua-parser-js npm account hijacked; malicious versions published</title>
+    <id>SOS-2021-0003</id>
+    <updated>2021-10-22T00:00:00Z</updated>
+    <published>2021-10-22T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2021/SOS-2021-0003.yaml"/>
+    <summary>On 2021-10-22 the maintainer of ua-parser-js (faisalman) reported that his npm account was hijacked and three versions were published with malicious code. Reports described a cryptominer and a Windows password stealer. Fixed versions are 0.7.30, 0.8.1 and 1.0.1 (CVE-2021-4229, GHSA-pjwm-rvh2-c87w).</summary>
+    <category term="npm"/>
+    <category term="account-takeover"/>
+    <category term="malware"/>
+    <category term="supply-chain"/>
+    <category term="lockfile"/>
+  </entry>
+  <entry>
+    <title>GitHub Actions pull_request_target 'pwn request' misconfiguration</title>
+    <id>SOS-2021-0004</id>
+    <updated>2021-08-03T00:00:00Z</updated>
+    <published>2021-08-03T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2021/SOS-2021-0004.yaml"/>
+    <summary>GitHub Security Lab (Jaroslav Lobacevski, 2021-08-03) described the 'pwn request' class. A workflow on `pull_request_target` runs with write access and secrets. If it also checks out and builds the pull request's code, an outside contributor's code runs with those rights.</summary>
+    <category term="github-actions"/>
+    <category term="ci"/>
+    <category term="pull-request-target"/>
+    <category term="secrets"/>
+    <category term="least-privilege"/>
+  </entry>
+  <entry>
+    <title>Codecov Bash Uploader tampered with to steal CI secrets</title>
+    <id>SOS-2021-0002</id>
+    <updated>2021-04-15T00:00:00Z</updated>
+    <published>2021-04-15T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://github.com/sos-pact/sos-pact/blob/main/reports/2021/SOS-2021-0002.yaml"/>
+    <summary>Between 2021-01-31 and 2021-04-01 an unknown party modified Codecov's Bash Uploader script so that it sent CI environment variables and git remote data to an outside server. A customer found it when the script checksum did not match the one on GitHub. Anyone who ran the script in CI in that period must treat the secrets in that CI job as exposed.</summary>
+    <category term="codecov"/>
+    <category term="ci"/>
+    <category term="supply-chain"/>
+    <category term="secrets"/>
+    <category term="rotation"/>
+  </entry>
+</feed>

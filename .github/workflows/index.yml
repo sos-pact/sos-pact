@@ -17,4 +17,6 @@ jobs:
       - run: python3 scripts/validate.py
       - name: index.json must be up to date
         run: python3 scripts/build_index.py --check
+      - name: feed.xml and feed.json must be up to date
+        run: python3 scripts/build_feed.py --check
       - run: python3 -m pytest -q tests

@@ -146,6 +146,42 @@ properties:
   status:
     type: string
     enum: [draft, published, withdrawn]
+  alert:
+    description: >-
+      Optional campaign alert. Defensive indicators only: package names and versions to avoid,
+      domains to block, token types to rotate. No exploit steps, no secrets. The feed marks the
+      entry with the category "alert" while active is true and until is not past.
+    type: object
+    additionalProperties: false
+    required: [active, until, indicators]
+    properties:
+      active: {type: boolean}
+      until: {type: string, format: date}
+      indicators:
+        type: array
+        minItems: 1
+        items:
+          oneOf:
+            - type: object
+              additionalProperties: false
+              required: [type, ecosystem, name]
+              properties:
+                type: {const: package}
+                ecosystem: {type: string, minLength: 1}
+                name: {type: string, minLength: 1}
+                versions: {type: array, items: {type: string}}
+            - type: object
+              additionalProperties: false
+              required: [type, value]
+              properties:
+                type: {const: domain}
+                value: {type: string}
+            - type: object
+              additionalProperties: false
+              required: [type, value]
+              properties:
+                type: {const: token-type}
+                value: {type: string}
   detect:
     description: >-
       Optional machine signals for `sos.py check`. applies_if_any: if the repo matches none of

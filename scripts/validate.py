@@ -31,8 +31,81 @@ TOP_KEYS = {
     "what_happened", "how_to_check", "fix", "sources", "helicopter_check", "tags",
     "reviewed_by", "status",
 }
-OPTIONAL_KEYS = {"detect"}
+OPTIONAL_KEYS = {"detect", "alert"}
 NESTED_QUANT = re.compile(r"\((?:[^()\\]|\\.)*[+*](?:[^()\\]|\\.)*\)[+*{]")
+
+
+ALERT_PKG_RE = re.compile(r"^[A-Za-z0-9@][A-Za-z0-9._/:@+-]{0,127}$")
+ALERT_VER_RE = re.compile(r"^[A-Za-z0-9.*<>=!~^, +-]{1,80}$")
+ALERT_DOMAIN_RE = re.compile(r"^(?=.{4,253}$)(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,24}$")
+ALERT_TOKEN_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9 ._-]{1,59}$")
+ALERT_EXPLOIT_RE = re.compile(r"\b(exploit\w*|payloads?|poc|shellcode|reverse shell|curl|wget|bash|powershell|step \d)\b", re.I)
+
+
+def check_alert(al, errs):
+    """Campaign alert: defensive indicators only (names to avoid, domains to block, token types to rotate)."""
+    if not isinstance(al, dict):
+        errs.append("alert: must be a mapping")
+        return
+    for k in al.keys() - {"active", "until", "indicators"}:
+        errs.append(f"alert.{k}: unknown field")
+    if not isinstance(al.get("active"), bool):
+        errs.append("alert.active: required, true or false")
+    if as_date(al.get("until")) is None:
+        errs.append("alert.until: required, format YYYY-MM-DD")
+    ind = al.get("indicators")
+    if not isinstance(ind, list) or not ind:
+        errs.append("alert.indicators: a non-empty list")
+        return
+    for i, x in enumerate(ind):
+        n = f"alert.indicators[{i}]"
+        if not isinstance(x, dict):
+            errs.append(f"{n}: must be a mapping")
+            continue
+        t = x.get("type")
+        if t == "package":
+            for k in x.keys() - {"type", "ecosystem", "name", "versions"}:
+                errs.append(f"{n}.{k}: unknown field")
+            if not is_str(x.get("ecosystem")):
+                errs.append(f"{n}.ecosystem: required")
+            if not (is_str(x.get("name")) and ALERT_PKG_RE.match(x["name"])):
+                errs.append(f"{n}.name: a package name only")
+            v = x.get("versions", [])
+            if not isinstance(v, list) or not all(isinstance(a, (str, int, float)) and ALERT_VER_RE.match(str(a)) for a in v):
+                errs.append(f"{n}.versions: a list of version numbers or ranges")
+        elif t == "domain":
+            for k in x.keys() - {"type", "value"}:
+                errs.append(f"{n}.{k}: unknown field")
+            if not (is_str(x.get("value")) and ALERT_DOMAIN_RE.match(x["value"])):
+                errs.append(f"{n}.value: a bare lowercase domain name (no scheme, path or port)")
+        elif t == "token-type":
+            for k in x.keys() - {"type", "value"}:
+                errs.append(f"{n}.{k}: unknown field")
+            if not (is_str(x.get("value")) and ALERT_TOKEN_RE.match(x["value"])):
+                errs.append(f"{n}.value: the name of a token type, such as 'npm publish token'")
+        else:
+            errs.append(f"{n}.type: must be package, domain or token-type")
+    for path, text in _alert_strings(al):
+        if ALERT_EXPLOIT_RE.search(text):
+            errs.append(f"alert{path}: looks like an exploit step. Alerts hold defensive indicators only")
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from sos_report import scan  # type: ignore
+        for e in scan(al)[0]:
+            errs.append(f"alert redaction: {e}")
+    except ImportError:  # pragma: no cover
+        pass
+
+
+def _alert_strings(v, path=""):
+    if isinstance(v, str):
+        yield path, v
+    elif isinstance(v, dict):
+        for k, x in v.items():
+            yield from _alert_strings(x, f"{path}.{k}")
+    elif isinstance(v, list):
+        for i, x in enumerate(v):
+            yield from _alert_strings(x, f"{path}[{i}]")
 
 
 def check_signal(sig, name, errs):
@@ -240,6 +313,8 @@ def check_report(d, path: Path) -> tuple[list[str], str | None]:
                 errs.append(f"tags[{i}]: lowercase letters, digits and '-' only")
     if "detect" in d:
         check_detect(d["detect"], errs)
+    if "alert" in d:
+        check_alert(d["alert"], errs)
     if "reviewed_by" in d and d["reviewed_by"] is not None and not is_str(d["reviewed_by"]):
         errs.append("reviewed_by: a GitHub handle or null")
     if d.get("status") == "published" and not is_str(d.get("reviewed_by")):

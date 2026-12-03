@@ -51,6 +51,16 @@ Opt in by pasting the snippet into your AGENTS.md. Your coding agent then runs `
 
 helicopter.dev is a commercial product. The reports stay free and open forever, whether or not helicopter.dev succeeds.
 
+## Follow
+
+New reports and active campaign alerts (defensive indicators only) are published as a feed. Add either URL to your feed reader:
+
+- Atom: `https://raw.githubusercontent.com/sos-pact/sos-pact/main/feed.xml`
+- JSON Feed: `https://raw.githubusercontent.com/sos-pact/sos-pact/main/feed.json`
+- Page: [helicopter.dev/sos](https://helicopter.dev/sos)
+
+Maintainers regenerate the feed with `python3 scripts/build_feed.py`, and render the weekly digest with `python3 scripts/digest.py --out DIR`.
+
 ## Links
 
 - [PACT.md](PACT.md): the pledge
