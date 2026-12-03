@@ -1,0 +1,49 @@
+name: "SOS check"
+description: "Check this repository against every SOS Pact report. Runs locally on the runner. No tokens needed."
+branding:
+  icon: shield
+  color: blue
+inputs:
+  index:
+    description: "index.json file path or URL"
+    required: false
+    default: "https://raw.githubusercontent.com/sos-pact/sos-pact/main/index.json"
+  fail-on:
+    description: "affected = fail the job when a report is AFFECTED. never = always pass."
+    required: false
+    default: "affected"
+outputs:
+  affected:
+    description: "Number of AFFECTED reports"
+    value: ${{ steps.sos.outputs.affected }}
+  check-by-hand:
+    description: "Number of CHECK BY HAND reports"
+    value: ${{ steps.sos.outputs.check-by-hand }}
+  not-affected:
+    description: "Number of NOT AFFECTED reports"
+    value: ${{ steps.sos.outputs.not-affected }}
+runs:
+  using: composite
+  steps:
+    - id: sos
+      shell: bash
+      env:
+        SOS_INDEX: ${{ inputs.index }}
+        SOS_FAIL_ON: ${{ inputs.fail-on }}
+        SOS_ACTION_PATH: ${{ github.action_path }}
+      run: |
+        set +e
+        out="${RUNNER_TEMP:-/tmp}/sos-check.json"
+        python3 "$SOS_ACTION_PATH/scripts/sos.py" check "$GITHUB_WORKSPACE" --json --index "$SOS_INDEX" > "$out"
+        code=$?
+        if [ "$code" -ge 2 ]; then
+          echo "::error::sos check failed to run (exit $code)"
+          exit "$code"
+        fi
+        python3 "$SOS_ACTION_PATH/scripts/sos_action_summary.py" "$out" >> "$GITHUB_STEP_SUMMARY"
+        python3 "$SOS_ACTION_PATH/scripts/sos_action_summary.py" "$out" --outputs >> "$GITHUB_OUTPUT"
+        if [ "$code" -eq 1 ] && [ "$SOS_FAIL_ON" != "never" ]; then
+          echo "::error::SOS check: at least one report is AFFECTED. See the job summary."
+          exit 1
+        fi
+        exit 0
