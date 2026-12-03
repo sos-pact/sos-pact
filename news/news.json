@@ -1,7 +1,73 @@
 {
- "generated": "2026-12-03T12:35:36.449069+00:00",
- "count": 108,
+ "generated": "2026-12-03T14:07:53.103751+00:00",
+ "count": 115,
  "items": [
+  {
+   "id": "2c325b0bd384",
+   "title": "Foxconn confirms cyberattack as extortion crew demands $15M",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238",
+   "source": "rss:theregister-security",
+   "published": "2026-12-03T14:01:00+00:00",
+   "category": "breach",
+   "score": 33.0,
+   "cves": [],
+   "summary": "Apple supplier insists it's business as usual as WhiteArmor claims to have swiped 55 GB of sensitive data"
+  },
+  {
+   "id": "b8c02e931668",
+   "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
+   "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
+   "source": "rss:securityweek",
+   "published": "2026-12-03T13:51:00+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption. The post Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography appeared first on SecurityWeek ."
+  },
+  {
+   "id": "b0a67223f62e",
+   "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+   "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+   "source": "rss:bleepingcomputer",
+   "published": "2026-12-03T13:30:00+00:00",
+   "category": "other",
+   "score": 36.0,
+   "cves": [],
+   "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]"
+  },
+  {
+   "id": "14190e41f5a1",
+   "title": "UK to ban ransomware payments for public sector, critical infrastructure orgs",
+   "url": "https://www.helpnetsecurity.com/2026/12/03/uk-ransomware-payments-ban/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-03T13:15:06+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "UK hospitals, councils, schools, power stations, transport hubs and other public sector organizations and critical national infrastructure (CNI) providers will be barred from paying ransomware demands, the UK government announced today. The professed goal of this measure is to “undercut the..."
+  },
+  {
+   "id": "ff0d65ddcf3f",
+   "title": "pCloud Pass breach reached deeper than first disclosed",
+   "url": "https://www.helpnetsecurity.com/2026/12/03/pcloud-pass-breach-encrypted-vault-data/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-03T12:42:58+00:00",
+   "category": "breach",
+   "score": 33.0,
+   "cves": [],
+   "summary": "Encrypted copies of users’ vault data were exposed in last week’s cyberattack on pCloud Pass, the Swiss-based cloud storage service has confirmed. pCloud disclosed the new details in an email to customers, which follows the company’s initial disclosure on November 27. At that time the company..."
+  },
+  {
+   "id": "e3a15fa83a76",
+   "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+   "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+   "source": "rss:thehackernews",
+   "published": "2026-12-03T12:34:55+00:00",
+   "category": "vulnerability",
+   "score": 28.0,
+   "cves": [],
+   "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is..."
+  },
   {
    "id": "37ca4c55d9bd",
    "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
@@ -122,6 +188,17 @@
    "score": 28.0,
    "cves": [],
    "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]"
+  },
+  {
+   "id": "ea7ec3fc8699",
+   "title": "qilin claims J-CAST Inc (JP)",
+   "url": "https://www.ransomware.live/id/Si1DQVNUIEluY0BxaWxpbg==",
+   "source": "ransomware.live",
+   "published": "2026-12-03T10:05:26.180288+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "N/A"
   },
   {
    "id": "1b1a8f82bac2",
@@ -253,7 +330,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-03T08:07:53+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Aikido Security has raised $370 million in Series C funding at a $4 billion valuation. The pre-emptive round was led by existing investor PSG Equity, quadrupling Aikido’s valuation since its DST Global-led Series B earlier this year. Participation came from new institutional investors including a..."
   },
@@ -264,7 +341,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-03T07:29:53+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "Cycode has announced its Offensive Security module, headlined by Cycode Red, its new agentic pentesting capability. Built within the Cycode Complete Platform that provides enterprises a path towards a zero-defect model through find, prioritize, prove, and fix, Cycode’s Offensive Security adds an..."
   },
@@ -275,7 +352,7 @@
    "source": "ransomware.live",
    "published": "2026-12-03T07:21:50.728450+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Hurry up and find us, the Indonesian immigration and Samsung, or I'll start selling your data on the dark web. I mean what I say."
   },
@@ -286,7 +363,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-03T07:03:36+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have privately disclosed discoveries that affect the security of some cryptographic..."
   },
@@ -297,7 +374,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-03T06:44:42+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 53.0,
    "cves": [
     "CVE-2026-136858"
    ],
@@ -1121,7 +1198,7 @@
    "source": "rss:securityweek",
    "published": "2026-12-02T14:00:00+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Only 30% of routine pay increases topped 5%, while broader AI responsibilities were linked to a greater chance of a double-digit raise. The post 2026 CISO Salary Report: Company Size Matters More Than AI appeared first on SecurityWeek ."
   },
@@ -1132,7 +1209,7 @@
    "source": "rss:securityweek",
    "published": "2026-12-02T13:59:24+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "Use-after-free was the most common type of bug, and the update patched 101 of them, including 14 rated ‘critical’. The post Chrome 158 Update Patches 229 Vulnerabilities appeared first on SecurityWeek ."
   },
@@ -1143,7 +1220,7 @@
    "source": "ransomware.live",
    "published": "2026-12-02T13:48:36.215963+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -1154,7 +1231,7 @@
    "source": "ransomware.live",
    "published": "2026-12-02T13:47:28.514457+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -1165,7 +1242,7 @@
    "source": "ransomware.live",
    "published": "2026-12-02T13:31:12.460906+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "GRANZOTTO team is composed of designers, engineers, and technicians who design and install the mechanical components and software necessary to automate industrial plants, providing consultat ion at every stage of the project and training. A comprehensive, customized service for which w e have..."
   },
@@ -1176,7 +1253,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-02T13:30:23+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [
     "CVE-2026-124827"
    ],
@@ -1189,7 +1266,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-02T13:05:42+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]"
   },
@@ -1200,7 +1277,7 @@
    "source": "ransomware.live",
    "published": "2026-12-02T12:57:19.297692+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Julander, Brown & Bollard focuses on high-stakes business, technology, employment and real esta te litigation. They handle a wide variety of disputes ranging from contract disagreements, comm ercial and residential real estate disputes, employment litigation, and trade secret misappropr iation..."
   }
