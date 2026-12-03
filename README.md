@@ -23,7 +23,7 @@ Pick the path that matches your case. Full rules are in [DISCLOSURE.md](DISCLOSU
 **Path 2: PRIVATE.** Use this when you found a hole in someone else's product or open-source project, or when your own issue is not fixed yet. Do **not** open an issue or a pull request. Report it privately:
 
 - GitHub private vulnerability reporting on this repository (Security tab, "Report a vulnerability"), once the repository is public.
-- Email `security@helicopter.dev` (TODO-confirm: address and mailbox not yet confirmed).
+- Email `security@helicopter.dev`.
 
 We work with the vendor. The report becomes public after the fix, or after 90 days, whichever comes first. If the hole is being actively exploited, it can be public earlier, and the vendor is told first.
 

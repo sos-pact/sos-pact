@@ -2,4 +2,4 @@ blank_issues_enabled: false
 contact_links:
   - name: Report a hole in someone else's software, or an unfixed issue (PRIVATE)
     url: https://github.com/sos-pact/sos-pact/security/advisories/new
-    about: "Do not open a public issue. Use GitHub private vulnerability reporting, or email security@helicopter.dev (TODO-confirm). See DISCLOSURE.md."
+    about: "Do not open a public issue. Use GitHub private vulnerability reporting, or email security@helicopter.dev. See DISCLOSURE.md."

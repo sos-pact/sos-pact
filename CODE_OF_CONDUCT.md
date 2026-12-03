@@ -6,4 +6,4 @@ In short: be respectful, assume good faith, accept feedback, and do not harass a
 
 ## Reporting a problem
 
-Email `conduct@helicopter.dev` (TODO-confirm: address not yet confirmed). Maintainers handle reports in private and follow the enforcement guidelines of the Covenant.
+Email `support@helicopter.dev`. Maintainers handle reports in private and follow the enforcement guidelines of the Covenant.

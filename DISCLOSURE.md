@@ -28,7 +28,7 @@ Coding agents that opted in (see [agents/README.md](agents/README.md)) send thei
 
 Use it when you found a hole in someone else's product or open-source project, or when your own hole is not fixed yet.
 
-1. Report privately. Use GitHub private vulnerability reporting on this repository (once it is public; `python3 scripts/sos_report.py submit FILE` does this through `gh`), or email `security@helicopter.dev` (TODO-confirm: address not yet confirmed). Do not open an issue or pull request.
+1. Report privately. Use GitHub private vulnerability reporting on this repository (once it is public; `python3 scripts/sos_report.py submit FILE` does this through `gh`), or email `security@helicopter.dev`. Do not open an issue or pull request.
 2. Include: what is affected, version, how you found it, and a minimal proof that is safe to share with the vendor. Do not send customer data or secrets.
 3. We confirm receipt within 5 working days.
 4. We contact the vendor or project (through its security contact or its own private channel), share your report and agree a timeline. You can join the thread if you want.
@@ -59,7 +59,7 @@ Everything listed in Path 1, plus: anything the vendor asks us to hold back that
 
 ## Disputes and takedown requests
 
-- Anyone named in a report (a vendor, a company, a person) can ask for a correction or takedown. Email `security@helicopter.dev` (TODO-confirm) or open a private security advisory on this repository.
+- Anyone named in a report (a vendor, a company, a person) can ask for a correction or takedown. Email `security@helicopter.dev` or open a private security advisory on this repository.
 - We acknowledge within 5 working days.
 - A report is **hidden within 2 working days** (status `withdrawn`) if the request says it contains a secret, personal data, customer data or an unpatched issue. We then check it, and restore it only if it is clean.
 - For factual disputes, we ask for evidence, correct the report if it is wrong, and add the other party's short response if they ask. We do not remove a correct report only because it is unflattering.
