@@ -48,3 +48,8 @@ tags:
 - supply-chain
 reviewed_by: pending-human-review
 status: published
+
+# Optional machine signals for scripts/sos.py check (schema detect block).
+detect:
+  applies_if_any:
+    - {file: "**/{Dockerfile,Dockerfile.*,*.Dockerfile}", contains: "(?im)^\\s*FROM\\s+\\S*(:(sid|testing|unstable|rawhide|edge|tumbleweed)\\b|archlinux)"}

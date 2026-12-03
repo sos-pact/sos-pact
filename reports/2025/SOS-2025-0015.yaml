@@ -26,3 +26,11 @@ helicopter_check: null
 tags: [secrets, mobile, ios, firebase, javascript-bundles, secret-scanning]
 reviewed_by: "pending-human-review"
 status: published
+
+# Optional machine signals for scripts/sos.py check (schema detect block).
+detect:
+  applies_if_any:
+    - {file: "**/*.xcodeproj/project.pbxproj"}
+    - {file: "**/Info.plist"}
+    - {file: "Podfile"}
+    - {file: "**/*.xcworkspace/contents.xcworkspacedata"}

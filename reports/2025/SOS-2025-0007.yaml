@@ -31,3 +31,14 @@ helicopter_check: null
 tags: [npm, worm, supply-chain, shai-hulud, credential-theft, github-actions, trufflehog, post-install]
 reviewed_by: "pending-human-review"
 status: published
+
+# Optional machine signals for scripts/sos.py check (schema detect block).
+detect:
+  applies_if_any:
+    - {file: "package-lock.json"}
+    - {file: "npm-shrinkwrap.json"}
+    - {file: "yarn.lock"}
+    - {file: "pnpm-lock.yaml"}
+    - {file: "package.json"}
+  affected_if_any:
+    - {file: "**/shai-hulud*.{yml,yaml}"}

@@ -62,3 +62,14 @@ tags:
 - install-scripts
 reviewed_by: pending-human-review
 status: published
+
+# Optional machine signals for scripts/sos.py check (schema detect block).
+detect:
+  applies_if_any:
+    - {file: "package-lock.json"}
+    - {file: "npm-shrinkwrap.json"}
+    - {file: "yarn.lock"}
+    - {file: "pnpm-lock.yaml"}
+    - {file: "package.json"}
+  affected_if_any:
+    - {file: "**/{Math_Symbol.js,math_init.js}"}

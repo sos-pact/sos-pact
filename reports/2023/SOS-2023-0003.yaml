@@ -23,3 +23,16 @@ helicopter_check: null
 tags: [okta, har-files, session-token, support-tooling, credential-hygiene]
 reviewed_by: "pending-human-review"
 status: published
+
+# Optional machine signals for scripts/sos.py check (schema detect block).
+detect:
+  applies_if_any:
+    - {package: {ecosystem: "npm", name: "@okta/okta-auth-js"}}
+    - {package: {ecosystem: "npm", name: "@okta/okta-sdk-nodejs"}}
+    - {package: {ecosystem: "npm", name: "@okta/okta-react"}}
+    - {package: {ecosystem: "npm", name: "@okta/okta-vue"}}
+    - {package: {ecosystem: "npm", name: "@okta/okta-angular"}}
+    - {package: {ecosystem: "npm", name: "okta-jwt-verifier"}}
+    - {package: {ecosystem: "PyPI", name: "okta"}}
+    - {package: {ecosystem: "PyPI", name: "okta-jwt-verifier"}}
+    - {file: "**/*.tf", contains: "(?i)\\bokta\\b"}

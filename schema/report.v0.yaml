@@ -146,9 +146,61 @@ properties:
   status:
     type: string
     enum: [draft, published, withdrawn]
+  detect:
+    description: >-
+      Optional machine signals for `sos.py check`. applies_if_any: if the repo matches none of
+      the signals, the report is NOT AFFECTED ("no <signals> in this repo"); if some match, it is
+      CHECK BY HAND with the matching evidence. affected_if_any: a match is AFFECTED with evidence.
+      Without a detect block (and without a package to match) the report is listed under
+      "General lessons". Use only signals that the report itself supports.
+    type: object
+    additionalProperties: false
+    properties:
+      applies_if_any: {type: array, minItems: 1, items: {$ref: "#/$defs/signal"}}
+      affected_if_any: {type: array, minItems: 1, items: {$ref: "#/$defs/signal"}}
+    anyOf:
+      - required: [applies_if_any]
+      - required: [affected_if_any]
+$defs:
+  signal:
+    description: >-
+      Exactly one of: {file: GLOB, contains: REGEX (optional)}, {package: {ecosystem, name, ranges (optional)}}
+      (presence at any version unless ranges are given), {workflow_uses: "owner/repo"},
+      {dockerfile_from: IMAGE}. GLOB: `**` crosses folders, `*` and `?` do not, `{a,b}` allowed,
+      a pattern without "/" matches the file name in any folder. Scanning skips .git, node_modules,
+      vendor, dist, build and similar folders, files above 1 MB and binary files, and stops after
+      20000 files; a scan that hits a limit never gives NOT AFFECTED.
+    type: object
+    minProperties: 1
+    oneOf:
+      - required: [file]
+        additionalProperties: false
+        properties:
+          file: {type: string, minLength: 1}
+          contains: {type: string, minLength: 1, maxLength: 200}
+      - required: [package]
+        additionalProperties: false
+        properties:
+          package:
+            type: object
+            additionalProperties: false
+            required: [ecosystem, name]
+            properties:
+              ecosystem: {type: string, minLength: 1}
+              name: {type: string, minLength: 1}
+              ranges: {type: array, items: {type: string, minLength: 1}}
+      - required: [workflow_uses]
+        additionalProperties: false
+        properties:
+          workflow_uses: {type: string, pattern: "^[^/\\s]+/[^/\\s]+$"}
+      - required: [dockerfile_from]
+        additionalProperties: false
+        properties:
+          dockerfile_from: {type: string, minLength: 1}
 # Rules checked by scripts/validate.py beyond the schema above:
 #   - ids are unique across reports/
 #   - the file is reports/YYYY/<id>.yaml and YYYY matches the id
 #   - status published needs reviewed_by and dates.public
 #   - disclosure own-incident-fixed or coordinated-after-fix needs dates.fixed
 #   - disclosure public-source needs at least one source
+#   - detect signals have exactly one kind each; `contains` compiles as a regex and has no nested quantifiers

@@ -32,3 +32,10 @@ helicopter_check: null
 tags: [codecov, ci, supply-chain, secrets, rotation]
 reviewed_by: "pending-human-review"
 status: published
+
+# Optional machine signals for scripts/sos.py check (schema detect block).
+detect:
+  applies_if_any:
+    - {workflow_uses: "codecov/codecov-action"}
+    - {file: "{.github/workflows/*.yml,.github/workflows/*.yaml,.circleci/config.yml,.travis.yml,.gitlab-ci.yml,bitrise.yml,azure-pipelines.yml,Jenkinsfile}", contains: "codecov"}
+    - {file: "**/*.sh", contains: "codecov\\.io/bash"}

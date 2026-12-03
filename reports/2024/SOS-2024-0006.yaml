@@ -28,3 +28,19 @@ helicopter_check: null
 tags: [firebase, security-rules, misconfiguration, data-exposure, baas]
 reviewed_by: "pending-human-review"
 status: published
+
+# Optional machine signals for scripts/sos.py check (schema detect block).
+detect:
+  applies_if_any:
+    - {file: "firebase.json"}
+    - {file: ".firebaserc"}
+    - {file: "firestore.rules"}
+    - {file: "database.rules.json"}
+    - {file: "storage.rules"}
+    - {file: "google-services.json"}
+    - {file: "GoogleService-Info.plist"}
+    - {package: {ecosystem: "npm", name: "firebase"}}
+    - {package: {ecosystem: "npm", name: "firebase-admin"}}
+    - {package: {ecosystem: "npm", name: "@firebase/app"}}
+    - {package: {ecosystem: "PyPI", name: "firebase-admin"}}
+    - {package: {ecosystem: "PyPI", name: "pyrebase4"}}

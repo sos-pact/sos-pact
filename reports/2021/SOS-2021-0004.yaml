@@ -43,3 +43,8 @@ tags:
 - least-privilege
 reviewed_by: pending-human-review
 status: published
+
+# Optional machine signals for scripts/sos.py check (schema detect block).
+detect:
+  applies_if_any:
+    - {file: ".github/workflows/*.{yml,yaml}", contains: "pull_request_target"}

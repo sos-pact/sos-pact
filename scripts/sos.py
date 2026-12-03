@@ -10,6 +10,13 @@ downloaded. With --osv, package names and versions (nothing else) are sent to
 https://api.osv.dev/v1/querybatch. Exit code 1 if anything is AFFECTED, else 0.
 An unknown version-range form or an unreadable version is never NOT AFFECTED:
 it becomes CHECK BY HAND.
+
+Reports may carry a `detect:` block (schema v0, optional): `applies_if_any` signals
+(no match -> NOT AFFECTED, match -> CHECK BY HAND with the evidence) and
+`affected_if_any` signals (match -> AFFECTED). Signals are `file` (glob, optional
+`contains` regex), `package`, `workflow_uses` and `dockerfile_from`. Reports without a
+`detect:` block and without anything to match by machine are listed once under
+"General lessons" and never change the exit code.
 """
 from __future__ import annotations
 
@@ -25,6 +32,12 @@ PACT_REPO = "sos-pact/sos-pact"
 DEFAULT_INDEX = f"https://raw.githubusercontent.com/{PACT_REPO}/main/index.json"
 OSV_URL = "https://api.osv.dev/v1/querybatch"
 SKIP_DIRS = {".git", "node_modules", ".venv", "venv", "__pycache__", ".tox", ".mypy_cache", ".next", ".pnpm-store"}
+
+DETECT_SKIP_DIRS = SKIP_DIRS | {"vendor", "dist", "build"}
+MAX_SCAN_FILES = 20000          # files listed per run; beyond this the scan is "truncated"
+MAX_FILE_BYTES = 1_000_000      # files above 1 MB are never read
+MAX_READ_BYTES = 300_000_000    # total bytes read per run for `contains` signals
+MAX_EVIDENCE = 5                # evidence entries per signal
 
 # ---------------------------------------------------------------- versions
 
@@ -401,11 +414,16 @@ def _partial_probe(item, ranges):
     return None
 
 
-def evaluate(report, inv):
-    """-> (verdict, details). verdict in AFFECTED / CHECK / NOT_AFFECTED."""
+def evaluate(report, inv, declared=None):
+    """-> (verdict, details). verdict in AFFECTED / CHECK / NOT_AFFECTED.
+
+    details["general"] is True when nothing in the report can be matched by machine."""
+    declared = declared or {}
     pkgs = (report.get("affected") or {}).get("packages") or []
     if not pkgs:
-        return "CHECK", {"reason": "No package or version to match by machine (incident, lesson or misconfiguration). Follow the steps."}
+        return "CHECK", {"general": True,
+                         "reason": "No package or version to match by machine (incident, lesson or misconfiguration). Follow the steps."}
+    matchable = False
     grouped = {}
     for p in pkgs:
         grouped.setdefault((p["ecosystem"], p["name"]), []).append(p.get("ranges") or [])
@@ -418,9 +436,13 @@ def evaluate(report, inv):
         if not _PLAIN_NAME.match(name):
             check_reasons.append(f"'{name}' is a description, not an exact package name")
             continue
+        matchable = True
         ranges = None if any(not r for r in range_lists) else [x for r in range_lists for x in r]
         want = norm_name(eco, name)
         hits = [i for i in inv if i.eco == eco and norm_name(eco, i.name) == want]
+        if not hits and (eco, norm_name(eco, name)) in declared:
+            check_reasons.append(f"{name} is declared in {declared[(eco, norm_name(eco, name))]} but no pinned version was found")
+            continue
         if not hits:
             where = "any workflow" if eco == "actions" else "any Dockerfile" if eco == "docker" else "any lockfile"
             ok_reasons.append(f"{name} not in {where}")
@@ -443,8 +465,251 @@ def evaluate(report, inv):
     if evidence:
         return "AFFECTED", {"evidence": evidence}
     if check_reasons:
-        return "CHECK", {"reason": "; ".join(check_reasons)}
+        return "CHECK", {"reason": "; ".join(check_reasons), "general": not matchable}
     return "NOT_AFFECTED", {"reason": "; ".join(ok_reasons)}
+
+
+# ---------------------------------------------------------------- detect signals
+
+def _expand_braces(pat):
+    m = re.search(r"\{([^{}]*)\}", pat)
+    if not m:
+        return [pat]
+    out = []
+    for alt in m.group(1).split(","):
+        out += _expand_braces(pat[:m.start()] + alt + pat[m.end():])
+    return out
+
+
+def _glob_one(pat):
+    i, out = 0, ""
+    while i < len(pat):
+        if pat.startswith("**/", i):
+            out += "(?:.*/)?"
+            i += 3
+        elif pat.startswith("**", i):
+            out += ".*"
+            i += 2
+        elif pat[i] == "*":
+            out += "[^/]*"
+            i += 1
+        elif pat[i] == "?":
+            out += "[^/]"
+            i += 1
+        else:
+            out += re.escape(pat[i])
+            i += 1
+    return re.compile(out)
+
+
+_GLOB_CACHE = {}
+
+
+def glob_matcher(pat):
+    """Glob -> function(rel_path). `**` crosses folders, `*` and `?` do not, `{a,b}` is allowed.
+    A pattern without "/" matches the file name in any folder (like .gitignore)."""
+    if pat not in _GLOB_CACHE:
+        res = [_glob_one(x) for x in _expand_braces(pat)]
+        base_only = "/" not in pat
+        _GLOB_CACHE[pat] = lambda rel: any(r.fullmatch(rel.rsplit("/", 1)[-1] if base_only else rel) for r in res)
+    return _GLOB_CACHE[pat]
+
+
+class Scan:
+    """Lazy, capped view of a repo's files for detect signals. Never leaves the machine."""
+
+    def __init__(self, root):
+        self.root = Path(root)
+        self.files = []
+        self.truncated = False
+        self._cache, self._cache_bytes, self._read_bytes = {}, 0, 0
+        for dirpath, dirnames, filenames in os.walk(self.root):
+            dirnames[:] = sorted(d for d in dirnames if d not in DETECT_SKIP_DIRS)
+            for fn in sorted(filenames):
+                if len(self.files) >= MAX_SCAN_FILES:
+                    self.truncated = True
+                    return
+                p = Path(dirpath) / fn
+                if p.is_symlink():
+                    continue
+                self.files.append(p.relative_to(self.root).as_posix())
+
+    def find(self, pattern):
+        m = glob_matcher(pattern)
+        return [f for f in self.files if m(f)]
+
+    def text(self, rel):
+        """File text, or None when it is too big, binary, unreadable or the read budget is spent."""
+        if rel in self._cache:
+            return self._cache[rel]
+        p = self.root / rel
+        try:
+            size = p.stat().st_size
+            if size > MAX_FILE_BYTES:
+                return None
+            if self._read_bytes + size > MAX_READ_BYTES:
+                self.truncated = True
+                return None
+            data = p.read_bytes()
+        except OSError:
+            return None
+        self._read_bytes += len(data)
+        txt = None if b"\0" in data[:8192] else data.decode("utf-8", errors="replace")
+        if txt is not None and self._cache_bytes + len(txt) < 64_000_000:
+            self._cache[rel] = txt
+            self._cache_bytes += len(txt)
+        return txt
+
+
+def declared_names(scan):
+    """Packages named (without a pinned version) in manifests -> {(eco, name): file}."""
+    out = {}
+    for rel in scan.files:
+        base = rel.rsplit("/", 1)[-1]
+        low = base.lower()
+        if base == "package.json":
+            try:
+                d = json.loads(scan.text(rel) or "")
+            except ValueError:
+                continue
+            for sec in ("dependencies", "devDependencies", "peerDependencies", "optionalDependencies"):
+                v = d.get(sec) if isinstance(d, dict) else None
+                for n in (v if isinstance(v, dict) else {}):
+                    out.setdefault(("npm", norm_name("npm", n)), rel)
+        elif re.match(r"^requirements.*\.txt$", low):
+            for line in (scan.text(rel) or "").splitlines():
+                m = re.match(r"^\s*([A-Za-z0-9][A-Za-z0-9._-]*)", line)
+                if m and not line.lstrip().startswith("-"):
+                    out.setdefault(("pypi", norm_name("pypi", m.group(1))), rel)
+        elif base in ("pyproject.toml", "Pipfile", "setup.py", "setup.cfg", "environment.yml"):
+            for t in set(re.findall(r"[A-Za-z0-9][A-Za-z0-9._-]*", scan.text(rel) or "")):
+                out.setdefault(("pypi", norm_name("pypi", t)), rel)
+        elif base == "Gemfile":
+            for m in re.finditer(r"""^\s*gem\s+['"]([^'"]+)['"]""", scan.text(rel) or "", re.M):
+                out.setdefault(("rubygems", m.group(1)), rel)
+    return out
+
+
+SIGNAL_KEYS = ("file", "package", "workflow_uses", "dockerfile_from")
+
+
+def recognised(sigs):
+    return [x for x in (sigs or []) if isinstance(x, dict) and any(k in x for k in SIGNAL_KEYS)]
+
+
+def describe(sig):
+    if "file" in sig:
+        return f"file {sig['file']}" + (f" containing /{sig['contains']}/" if sig.get("contains") else "")
+    if "package" in sig:
+        p = sig["package"] or {}
+        return f"package {p.get('ecosystem', '?')} {p.get('name', '?')}" + (f" {' | '.join(p['ranges'])}" if p.get("ranges") else "")
+    if "workflow_uses" in sig:
+        return f"workflow using {sig['workflow_uses']}"
+    return f"Dockerfile FROM {sig.get('dockerfile_from')}"
+
+
+def describe_all(sigs, limit=6):
+    d = [describe(x) for x in sigs]
+    return ", ".join(d[:limit]) + (f" and {len(d) - limit} more" if len(d) > limit else "")
+
+
+class Ctx:
+    def __init__(self, root):
+        self.inv = inventory(root)
+        self.scan = Scan(root)
+        self.declared = declared_names(self.scan)
+
+
+def match_signal(sig, ctx, strict=False):
+    """-> list of evidence dicts (empty = no match)."""
+    d = describe(sig)
+    out = []
+    if "file" in sig:
+        rx = None
+        if sig.get("contains"):
+            try:
+                rx = re.compile(sig["contains"], re.M)
+            except re.error:
+                return []
+        for rel in ctx.scan.find(str(sig["file"])):
+            if rx is None:
+                out.append({"signal": d, "file": rel})
+            else:
+                txt = ctx.scan.text(rel)
+                m = rx.search(txt) if txt else None
+                if m:
+                    out.append({"signal": d, "file": rel, "detail": m.group(0)[:80]})
+            if len(out) >= MAX_EVIDENCE:
+                break
+    elif "package" in sig:
+        p = sig["package"] or {}
+        eco = ECO_ALIASES.get(str(p.get("ecosystem", "")).strip().lower())
+        name = str(p.get("name", ""))
+        if eco and name:
+            want, ranges = norm_name(eco, name), p.get("ranges") or []
+            for i in ctx.inv:
+                if i.eco == eco and norm_name(eco, i.name) == want:
+                    if ranges:
+                        r = in_range(i.version, ranges)
+                        if r is False or (strict and r is not True):
+                            continue
+                    out.append({"signal": d, "file": i.file, "package": i.name, "version": i.version,
+                                "range": " | ".join(ranges) or "any version"})
+            if not ranges and not out and (eco, want) in ctx.declared:
+                out.append({"signal": d, "file": ctx.declared[(eco, want)], "package": name, "version": None, "range": "any version"})
+    elif "workflow_uses" in sig:
+        want = str(sig["workflow_uses"]).lower()
+        for i in ctx.inv:
+            if i.eco == "actions" and i.name == want:
+                out.append({"signal": d, "file": i.file})
+    elif "dockerfile_from" in sig:
+        want = str(sig["dockerfile_from"]).lower()
+        for i in ctx.inv:
+            if i.eco == "docker" and (i.name == want or i.name.endswith("/" + want)):
+                out.append({"signal": d, "file": i.file, "detail": f"{i.name}:{i.version or 'latest'}"})
+    return out[:MAX_EVIDENCE]
+
+
+def match_any(sigs, ctx, strict=False):
+    ev = []
+    for s in sigs:
+        ev += match_signal(s, ctx, strict)
+    return ev
+
+
+def short_evidence(ev, limit=8):
+    parts = []
+    for e in ev:
+        t = e["file"] + (f" ({e['detail']})" if e.get("detail") else "")
+        if e.get("package"):
+            t = f"{e['package']} in {e['file']}"
+        if t not in parts:
+            parts.append(t)
+    return "; ".join(parts[:limit]) + (f" and {len(parts) - limit} more" if len(parts) > limit else "")
+
+
+def decide(report, ctx):
+    """-> (verdict, details). verdict in AFFECTED / CHECK / NOT_AFFECTED / GENERAL."""
+    verdict, det = evaluate(report, ctx.inv, ctx.declared)
+    if verdict == "AFFECTED":
+        return verdict, det
+    detect = report.get("detect") or {}
+    aff, app = recognised(detect.get("affected_if_any")), recognised(detect.get("applies_if_any"))
+    if not aff and not app:
+        return ("GENERAL", det) if verdict == "CHECK" and det.get("general") else (verdict, det)
+    ev = match_any(aff, ctx, strict=True)
+    if ev:
+        return "AFFECTED", {"evidence": ev}
+    if not app:
+        return ("GENERAL", det) if verdict == "CHECK" and det.get("general") else (verdict, det)
+    ev = match_any(app, ctx)
+    if not ev:
+        if ctx.scan.truncated:
+            return "CHECK", {"reason": f"scan limit reached before finding {describe_all(app)}; check by hand", "evidence": []}
+        return "NOT_AFFECTED", {"reason": f"no {describe_all(app)} in this repo"}
+    if verdict == "NOT_AFFECTED":
+        return verdict, det
+    return "CHECK", {"reason": f"found {short_evidence(ev)}", "evidence": ev}
 
 
 # ---------------------------------------------------------------- OSV
@@ -481,36 +746,47 @@ def load_index(src):
 
 
 def run_check(root, index, osv=False):
-    inv = inventory(root)
-    res = {"affected": [], "check_by_hand": [], "not_affected": []}
+    ctx = Ctx(root)
+    inv = ctx.inv
+    res = {"affected": [], "check_by_hand": [], "general_lessons": [], "not_affected": []}
     for r in index["reports"]:
-        verdict, det = evaluate(r, inv)
+        verdict, det = decide(r, ctx)
         base = {"id": r["id"], "title": r["title"], "url": r["url"]}
         if verdict == "AFFECTED":
             res["affected"].append({**base, "evidence": det["evidence"], "fix": r["fix"]})
         elif verdict == "CHECK":
-            res["check_by_hand"].append({**base, "reason": det["reason"], "how_to_check": r["how_to_check"], "fix": r["fix"]})
+            res["check_by_hand"].append({**base, "reason": det["reason"], "evidence": det.get("evidence", []),
+                                         "how_to_check": r["how_to_check"], "fix": r["fix"]})
+        elif verdict == "GENERAL":
+            res["general_lessons"].append({**base, "how_to_check": r["how_to_check"], "fix": r["fix"]})
         else:
             res["not_affected"].append({**base, "reason": det["reason"]})
     res["osv"] = osv_check(inv) if osv else None
     res["inventory"] = {e: sum(1 for i in inv if i.eco == e) for e in sorted({i.eco for i in inv})}
+    res["scan_truncated"] = ctx.scan.truncated
     return res
 
 
 def render(res, verbose=False, osv=False):
     a, c, n = res["affected"], res["check_by_hand"], res["not_affected"]
+    g = res.get("general_lessons", [])
     o = res["osv"] or []
     L = ["# SOS check", ""]
     inv = ", ".join(f"{v} {k}" for k, v in res["inventory"].items()) or "nothing found"
     L += [f"Inventory (read locally, nothing uploaded): {inv}.", ""]
-    L += [f"AFFECTED: {len(a) + (1 if o else 0)} | CHECK BY HAND: {len(c)} | NOT AFFECTED: {len(n)}", ""]
+    L += [f"AFFECTED: {len(a) + (1 if o else 0)} | CHECK BY HAND: {len(c)} | GENERAL LESSONS: {len(g)} | NOT AFFECTED: {len(n)}", ""]
+    if res.get("scan_truncated"):
+        L += ["Note: the repo is larger than the scan limits; some files were not read. Nothing was marked NOT AFFECTED on that basis.", ""]
     L += ["## AFFECTED", ""]
     if not a and not o:
         L += ["None.", ""]
     for x in a:
         L += [f"### {x['id']}: {x['title']}", x["url"], ""]
         for e in x["evidence"]:
-            L.append(f"- Evidence: `{e['file']}`: {e['package']} {e['version']} matches {e['range']}")
+            if e.get("package") and e.get("version"):
+                L.append(f"- Evidence: `{e['file']}`: {e['package']} {e['version']} matches {e['range']}")
+            else:
+                L.append(f"- Evidence: `{e['file']}`: {e['signal']}" + (f" ({e['detail']})" if e.get("detail") else ""))
         L += ["", "Fix:"] + [f"{i}. {s}" for i, s in enumerate(x["fix"], 1)] + [""]
     if o:
         L += ["### OSV: known vulnerabilities (via api.osv.dev)", ""]
@@ -523,6 +799,14 @@ def render(res, verbose=False, osv=False):
     for x in c:
         L += [f"### {x['id']}: {x['title']}", x["url"], f"Why: {x['reason']}", "", "Steps:"]
         L += [f"{i}. {s}" for i, s in enumerate(x["how_to_check"], 1)] + [""]
+    L += ["## General lessons (read once)", "", "Nothing in this repo can confirm or rule these out. They never change the exit code.", ""]
+    if not g:
+        L += ["None.", ""]
+    for x in g:
+        L.append(f"- {x['id']}: {x['title']} ({x['url']})")
+        if verbose:
+            L += [f"  {i}. {st}" for i, st in enumerate(x["how_to_check"], 1)]
+    L += [""] if g else []
     L += ["## NOT AFFECTED", ""]
     if verbose:
         L += [f"- {x['id']}: {x['reason']}" for x in n] or ["None."]
@@ -570,7 +854,8 @@ def main(argv=None):
         return 2
     if args.json:
         res["summary"] = {"affected": len(res["affected"]) + (1 if res["osv"] else 0),
-                          "check_by_hand": len(res["check_by_hand"]), "not_affected": len(res["not_affected"])}
+                          "check_by_hand": len(res["check_by_hand"]),
+                          "general_lessons": len(res["general_lessons"]), "not_affected": len(res["not_affected"])}
         print(json.dumps(res, indent=2, ensure_ascii=False))
     else:
         sys.stdout.write(render(res, args.verbose, args.osv))

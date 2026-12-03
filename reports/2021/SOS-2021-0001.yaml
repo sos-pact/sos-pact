@@ -49,3 +49,12 @@ tags:
 - news-hits-everyone
 reviewed_by: pending-human-review
 status: published
+
+# Optional machine signals for scripts/sos.py check (schema detect block).
+detect:
+  applies_if_any:
+    - {file: "pom.xml", contains: "log4j-core|starter-log4j2"}
+    - {file: "**/build.gradle", contains: "log4j-core|starter-log4j2"}
+    - {file: "**/build.gradle.kts", contains: "log4j-core|starter-log4j2"}
+    - {file: "gradle.lockfile", contains: "log4j-core"}
+    - {file: "build.sbt", contains: "log4j-core"}

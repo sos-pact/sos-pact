@@ -40,3 +40,16 @@ tags:
 - data-theft
 reviewed_by: pending-human-review
 status: published
+
+# Optional machine signals for scripts/sos.py check (schema detect block).
+detect:
+  applies_if_any:
+    - {package: {ecosystem: "npm", name: "snowflake-sdk"}}
+    - {package: {ecosystem: "PyPI", name: "snowflake-connector-python"}}
+    - {package: {ecosystem: "PyPI", name: "snowflake-sqlalchemy"}}
+    - {package: {ecosystem: "PyPI", name: "snowflake-snowpark-python"}}
+    - {package: {ecosystem: "PyPI", name: "snowflake-cli"}}
+    - {package: {ecosystem: "PyPI", name: "snowflake-cli-labs"}}
+    - {package: {ecosystem: "Go", name: "github.com/snowflakedb/gosnowflake"}}
+    - {file: "snowflake.yml"}
+    - {file: "**/*.{py,js,ts,yml,yaml,toml,tf,env,json}", contains: "snowflakecomputing\\.com"}

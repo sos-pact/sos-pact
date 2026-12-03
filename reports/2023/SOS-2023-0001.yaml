@@ -24,3 +24,9 @@ helicopter_check: null
 tags: [ci-cd, secrets, session-hijack, rotation, circleci]
 reviewed_by: "pending-human-review"
 status: published
+
+# Optional machine signals for scripts/sos.py check (schema detect block).
+detect:
+  applies_if_any:
+    - {file: ".circleci/config.yml"}
+    - {file: ".circleci/*.{yml,yaml}"}

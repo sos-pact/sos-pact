@@ -31,6 +31,68 @@ TOP_KEYS = {
     "what_happened", "how_to_check", "fix", "sources", "helicopter_check", "tags",
     "reviewed_by", "status",
 }
+OPTIONAL_KEYS = {"detect"}
+NESTED_QUANT = re.compile(r"\((?:[^()\\]|\\.)*[+*](?:[^()\\]|\\.)*\)[+*{]")
+
+
+def check_signal(sig, name, errs):
+    if not isinstance(sig, dict):
+        errs.append(f"{name}: must be a mapping")
+        return
+    kinds = [k for k in ("file", "package", "workflow_uses", "dockerfile_from") if k in sig]
+    if len(kinds) != 1:
+        errs.append(f"{name}: needs exactly one of file, package, workflow_uses, dockerfile_from")
+        return
+    kind = kinds[0]
+    allowed = {kind} | ({"contains"} if kind == "file" else set())
+    for k in sig.keys() - allowed:
+        errs.append(f"{name}.{k}: unknown field for a {kind} signal")
+    if kind == "package":
+        p = sig["package"]
+        if not isinstance(p, dict):
+            errs.append(f"{name}.package: must be a mapping")
+            return
+        for k in p.keys() - {"ecosystem", "name", "ranges"}:
+            errs.append(f"{name}.package.{k}: unknown field")
+        for k in ("ecosystem", "name"):
+            if not is_str(p.get(k)):
+                errs.append(f"{name}.package.{k}: required")
+        if "ranges" in p:
+            str_list(p["ranges"], f"{name}.package.ranges", errs)
+        return
+    if not is_str(sig[kind]):
+        errs.append(f"{name}.{kind}: must be a non-empty string")
+    elif kind == "workflow_uses" and not re.match(r"^[^/\s]+/[^/\s]+$", sig[kind]):
+        errs.append(f"{name}.workflow_uses: must look like owner/repo")
+    if kind == "file" and "contains" in sig:
+        c = sig["contains"]
+        if not is_str(c) or len(c) > 200:
+            errs.append(f"{name}.contains: a regex of at most 200 characters")
+        else:
+            try:
+                re.compile(c)
+            except re.error as e:
+                errs.append(f"{name}.contains: invalid regex ({e})")
+            else:
+                if NESTED_QUANT.search(c):
+                    errs.append(f"{name}.contains: nested quantifier such as (a+)+ is not allowed (slow regex)")
+
+
+def check_detect(det, errs):
+    if not isinstance(det, dict):
+        errs.append("detect: must be a mapping")
+        return
+    for k in det.keys() - {"applies_if_any", "affected_if_any"}:
+        errs.append(f"detect.{k}: unknown field")
+    if not ({"applies_if_any", "affected_if_any"} & det.keys()):
+        errs.append("detect: needs applies_if_any or affected_if_any")
+    for k in ("applies_if_any", "affected_if_any"):
+        if k in det:
+            if not isinstance(det[k], list) or not det[k]:
+                errs.append(f"detect.{k}: must be a non-empty list")
+                continue
+            for i, sg in enumerate(det[k]):
+                check_signal(sg, f"detect.{k}[{i}]", errs)
 
 
 def is_str(v, min_len=1):
@@ -67,7 +129,7 @@ def check_report(d, path: Path) -> tuple[list[str], str | None]:
         return ["top level must be a mapping"], None
     for k in sorted(TOP_KEYS - d.keys()):
         errs.append(f"missing required field: {k}")
-    for k in sorted(d.keys() - TOP_KEYS):
+    for k in sorted(d.keys() - TOP_KEYS - OPTIONAL_KEYS):
         errs.append(f"unknown field: {k}")
 
     rid = d.get("id")
@@ -176,6 +238,8 @@ def check_report(d, path: Path) -> tuple[list[str], str | None]:
         for i, t in enumerate(str_list(d["tags"], "tags", errs)):
             if isinstance(t, str) and not TAG_RE.match(t):
                 errs.append(f"tags[{i}]: lowercase letters, digits and '-' only")
+    if "detect" in d:
+        check_detect(d["detect"], errs)
     if "reviewed_by" in d and d["reviewed_by"] is not None and not is_str(d["reviewed_by"]):
         errs.append("reviewed_by: a GitHub handle or null")
     if d.get("status") == "published" and not is_str(d.get("reviewed_by")):

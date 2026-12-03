@@ -54,7 +54,31 @@
         "dependency",
         "news-hits-everyone"
       ],
-      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2021/SOS-2021-0001.yaml"
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2021/SOS-2021-0001.yaml",
+      "detect": {
+        "applies_if_any": [
+          {
+            "file": "pom.xml",
+            "contains": "log4j-core|starter-log4j2"
+          },
+          {
+            "file": "**/build.gradle",
+            "contains": "log4j-core|starter-log4j2"
+          },
+          {
+            "file": "**/build.gradle.kts",
+            "contains": "log4j-core|starter-log4j2"
+          },
+          {
+            "file": "gradle.lockfile",
+            "contains": "log4j-core"
+          },
+          {
+            "file": "build.sbt",
+            "contains": "log4j-core"
+          }
+        ]
+      }
     },
     {
       "id": "SOS-2021-0002",
@@ -108,7 +132,22 @@
         "secrets",
         "rotation"
       ],
-      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2021/SOS-2021-0002.yaml"
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2021/SOS-2021-0002.yaml",
+      "detect": {
+        "applies_if_any": [
+          {
+            "workflow_uses": "codecov/codecov-action"
+          },
+          {
+            "file": "{.github/workflows/*.yml,.github/workflows/*.yaml,.circleci/config.yml,.travis.yml,.gitlab-ci.yml,bitrise.yml,azure-pipelines.yml,Jenkinsfile}",
+            "contains": "codecov"
+          },
+          {
+            "file": "**/*.sh",
+            "contains": "codecov\\.io/bash"
+          }
+        ]
+      }
     },
     {
       "id": "SOS-2021-0003",
@@ -201,7 +240,15 @@
         "secrets",
         "least-privilege"
       ],
-      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2021/SOS-2021-0004.yaml"
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2021/SOS-2021-0004.yaml",
+      "detect": {
+        "applies_if_any": [
+          {
+            "file": ".github/workflows/*.{yml,yaml}",
+            "contains": "pull_request_target"
+          }
+        ]
+      }
     },
     {
       "id": "SOS-2022-0001",
@@ -244,7 +291,24 @@
         "token-theft",
         "secrets"
       ],
-      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2022/SOS-2022-0001.yaml"
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2022/SOS-2022-0001.yaml",
+      "detect": {
+        "applies_if_any": [
+          {
+            "file": ".travis.yml"
+          },
+          {
+            "file": "Procfile"
+          },
+          {
+            "file": "heroku.yml"
+          },
+          {
+            "file": ".github/workflows/*.{yml,yaml}",
+            "contains": "(?i)heroku"
+          }
+        ]
+      }
     },
     {
       "id": "SOS-2022-0002",
@@ -432,7 +496,17 @@
         "rotation",
         "circleci"
       ],
-      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2023/SOS-2023-0001.yaml"
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2023/SOS-2023-0001.yaml",
+      "detect": {
+        "applies_if_any": [
+          {
+            "file": ".circleci/config.yml"
+          },
+          {
+            "file": ".circleci/*.{yml,yaml}"
+          }
+        ]
+      }
     },
     {
       "id": "SOS-2023-0002",
@@ -506,7 +580,63 @@
         "support-tooling",
         "credential-hygiene"
       ],
-      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2023/SOS-2023-0003.yaml"
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2023/SOS-2023-0003.yaml",
+      "detect": {
+        "applies_if_any": [
+          {
+            "package": {
+              "ecosystem": "npm",
+              "name": "@okta/okta-auth-js"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "npm",
+              "name": "@okta/okta-sdk-nodejs"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "npm",
+              "name": "@okta/okta-react"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "npm",
+              "name": "@okta/okta-vue"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "npm",
+              "name": "@okta/okta-angular"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "npm",
+              "name": "okta-jwt-verifier"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "PyPI",
+              "name": "okta"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "PyPI",
+              "name": "okta-jwt-verifier"
+            }
+          },
+          {
+            "file": "**/*.tf",
+            "contains": "(?i)\\bokta\\b"
+          }
+        ]
+      }
     },
     {
       "id": "SOS-2023-0004",
@@ -636,7 +766,15 @@
         "cve-2024-3094",
         "supply-chain"
       ],
-      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0001.yaml"
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0001.yaml",
+      "detect": {
+        "applies_if_any": [
+          {
+            "file": "**/{Dockerfile,Dockerfile.*,*.Dockerfile}",
+            "contains": "(?im)^\\s*FROM\\s+\\S*(:(sid|testing|unstable|rawhide|edge|tumbleweed)\\b|archlinux)"
+          }
+        ]
+      }
     },
     {
       "id": "SOS-2024-0002",
@@ -675,7 +813,15 @@
         "sri",
         "csp"
       ],
-      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0002.yaml"
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0002.yaml",
+      "detect": {
+        "applies_if_any": [
+          {
+            "file": "**/*.{html,htm,js,jsx,ts,tsx,vue,php,twig,erb,hbs,ejs,njk,liquid,json,yml,yaml}",
+            "contains": "polyfill\\.io"
+          }
+        ]
+      }
     },
     {
       "id": "SOS-2024-0003",
@@ -714,7 +860,60 @@
         "network-policy",
         "data-theft"
       ],
-      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0003.yaml"
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0003.yaml",
+      "detect": {
+        "applies_if_any": [
+          {
+            "package": {
+              "ecosystem": "npm",
+              "name": "snowflake-sdk"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "PyPI",
+              "name": "snowflake-connector-python"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "PyPI",
+              "name": "snowflake-sqlalchemy"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "PyPI",
+              "name": "snowflake-snowpark-python"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "PyPI",
+              "name": "snowflake-cli"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "PyPI",
+              "name": "snowflake-cli-labs"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "Go",
+              "name": "github.com/snowflakedb/gosnowflake"
+            }
+          },
+          {
+            "file": "snowflake.yml"
+          },
+          {
+            "file": "**/*.{py,js,ts,yml,yaml,toml,tf,env,json}",
+            "contains": "snowflakecomputing\\.com"
+          }
+        ]
+      }
     },
     {
       "id": "SOS-2024-0004",
@@ -810,7 +1009,30 @@
         "misconfiguration",
         "iam"
       ],
-      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0005.yaml"
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0005.yaml",
+      "detect": {
+        "applies_if_any": [
+          {
+            "file": ".env"
+          },
+          {
+            "file": ".env.{local,production,prod,staging,development,bak,backup,old}"
+          },
+          {
+            "file": "**/*.conf",
+            "contains": "DocumentRoot|\\broot\\s+/"
+          },
+          {
+            "file": "**/.htaccess"
+          },
+          {
+            "file": "**/nginx.conf"
+          },
+          {
+            "file": "**/httpd.conf"
+          }
+        ]
+      }
     },
     {
       "id": "SOS-2024-0006",
@@ -851,7 +1073,62 @@
         "data-exposure",
         "baas"
       ],
-      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0006.yaml"
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0006.yaml",
+      "detect": {
+        "applies_if_any": [
+          {
+            "file": "firebase.json"
+          },
+          {
+            "file": ".firebaserc"
+          },
+          {
+            "file": "firestore.rules"
+          },
+          {
+            "file": "database.rules.json"
+          },
+          {
+            "file": "storage.rules"
+          },
+          {
+            "file": "google-services.json"
+          },
+          {
+            "file": "GoogleService-Info.plist"
+          },
+          {
+            "package": {
+              "ecosystem": "npm",
+              "name": "firebase"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "npm",
+              "name": "firebase-admin"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "npm",
+              "name": "@firebase/app"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "PyPI",
+              "name": "firebase-admin"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "PyPI",
+              "name": "pyrebase4"
+            }
+          }
+        ]
+      }
     },
     {
       "id": "SOS-2024-0007",
@@ -951,7 +1228,85 @@
         "cost-abuse",
         "secrets"
       ],
-      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0008.yaml"
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0008.yaml",
+      "detect": {
+        "applies_if_any": [
+          {
+            "package": {
+              "ecosystem": "npm",
+              "name": "openai"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "npm",
+              "name": "@anthropic-ai/sdk"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "npm",
+              "name": "@mistralai/mistralai"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "npm",
+              "name": "@aws-sdk/client-bedrock-runtime"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "npm",
+              "name": "@google-cloud/vertexai"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "npm",
+              "name": "elevenlabs"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "PyPI",
+              "name": "openai"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "PyPI",
+              "name": "anthropic"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "PyPI",
+              "name": "mistralai"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "PyPI",
+              "name": "elevenlabs"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "PyPI",
+              "name": "google-cloud-aiplatform"
+            }
+          },
+          {
+            "file": "**/*.{js,jsx,ts,tsx,mjs,cjs,py,rb,go,java,kt,php,swift,cs,yml,yaml,toml,tf,json,env,html}",
+            "contains": "OPENAI_API_KEY|ANTHROPIC_API_KEY|AZURE_OPENAI|MISTRAL_API_KEY|ELEVENLABS_API_KEY|OPENROUTER_API_KEY|AI21_API_KEY|bedrock-runtime"
+          },
+          {
+            "file": ".env*",
+            "contains": "OPENAI_API_KEY|ANTHROPIC_API_KEY|AZURE_OPENAI|MISTRAL_API_KEY|ELEVENLABS_API_KEY|OPENROUTER_API_KEY|AI21_API_KEY"
+          }
+        ]
+      }
     },
     {
       "id": "SOS-2025-0001",
@@ -1109,7 +1464,26 @@
         "cve-2025-48757",
         "authorization"
       ],
-      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0003.yaml"
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0003.yaml",
+      "detect": {
+        "applies_if_any": [
+          {
+            "file": "supabase/**"
+          },
+          {
+            "package": {
+              "ecosystem": "npm",
+              "name": "@supabase/supabase-js"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "PyPI",
+              "name": "supabase"
+            }
+          }
+        ]
+      }
     },
     {
       "id": "SOS-2025-0004",
@@ -1155,7 +1529,42 @@
         "saas",
         "data-theft"
       ],
-      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0004.yaml"
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0004.yaml",
+      "detect": {
+        "applies_if_any": [
+          {
+            "file": "sfdx-project.json"
+          },
+          {
+            "package": {
+              "ecosystem": "npm",
+              "name": "jsforce"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "npm",
+              "name": "@salesforce/core"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "PyPI",
+              "name": "simple-salesforce"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "RubyGems",
+              "name": "restforce"
+            }
+          },
+          {
+            "file": "**/*.{js,jsx,ts,tsx,mjs,cjs,py,rb,go,java,kt,php,cs,yml,yaml,toml,tf,env}",
+            "contains": "(?i)salesforce|salesloft"
+          }
+        ]
+      }
     },
     {
       "id": "SOS-2025-0005",
@@ -1482,7 +1891,31 @@
         "trufflehog",
         "post-install"
       ],
-      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0007.yaml"
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0007.yaml",
+      "detect": {
+        "applies_if_any": [
+          {
+            "file": "package-lock.json"
+          },
+          {
+            "file": "npm-shrinkwrap.json"
+          },
+          {
+            "file": "yarn.lock"
+          },
+          {
+            "file": "pnpm-lock.yaml"
+          },
+          {
+            "file": "package.json"
+          }
+        ],
+        "affected_if_any": [
+          {
+            "file": "**/shai-hulud*.{yml,yaml}"
+          }
+        ]
+      }
     },
     {
       "id": "SOS-2025-0008",
@@ -1537,7 +1970,34 @@
         "credential-theft",
         "github-actions"
       ],
-      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0008.yaml"
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0008.yaml",
+      "detect": {
+        "applies_if_any": [
+          {
+            "file": "package-lock.json"
+          },
+          {
+            "file": "npm-shrinkwrap.json"
+          },
+          {
+            "file": "yarn.lock"
+          },
+          {
+            "file": "pnpm-lock.yaml"
+          },
+          {
+            "file": "package.json"
+          }
+        ],
+        "affected_if_any": [
+          {
+            "file": "**/{bun_environment.js,setup_bun.js}"
+          },
+          {
+            "file": ".github/workflows/discussion.yaml"
+          }
+        ]
+      }
     },
     {
       "id": "SOS-2025-0009",
@@ -1652,7 +2112,62 @@
         "id-documents",
         "data-exposure"
       ],
-      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0010.yaml"
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0010.yaml",
+      "detect": {
+        "applies_if_any": [
+          {
+            "file": "firebase.json"
+          },
+          {
+            "file": ".firebaserc"
+          },
+          {
+            "file": "firestore.rules"
+          },
+          {
+            "file": "database.rules.json"
+          },
+          {
+            "file": "storage.rules"
+          },
+          {
+            "file": "google-services.json"
+          },
+          {
+            "file": "GoogleService-Info.plist"
+          },
+          {
+            "package": {
+              "ecosystem": "npm",
+              "name": "firebase"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "npm",
+              "name": "firebase-admin"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "npm",
+              "name": "@firebase/app"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "PyPI",
+              "name": "firebase-admin"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "PyPI",
+              "name": "pyrebase4"
+            }
+          }
+        ]
+      }
     },
     {
       "id": "SOS-2025-0011",
@@ -1784,7 +2299,42 @@
         "third-party",
         "token-rotation"
       ],
-      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0013.yaml"
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0013.yaml",
+      "detect": {
+        "applies_if_any": [
+          {
+            "file": "sfdx-project.json"
+          },
+          {
+            "package": {
+              "ecosystem": "npm",
+              "name": "jsforce"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "npm",
+              "name": "@salesforce/core"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "PyPI",
+              "name": "simple-salesforce"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "RubyGems",
+              "name": "restforce"
+            }
+          },
+          {
+            "file": "**/*.{js,jsx,ts,tsx,mjs,cjs,py,rb,go,java,kt,php,cs,yml,yaml,toml,tf,env}",
+            "contains": "(?i)salesforce|gainsight"
+          }
+        ]
+      }
     },
     {
       "id": "SOS-2025-0014",
@@ -1867,7 +2417,23 @@
         "javascript-bundles",
         "secret-scanning"
       ],
-      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0015.yaml"
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0015.yaml",
+      "detect": {
+        "applies_if_any": [
+          {
+            "file": "**/*.xcodeproj/project.pbxproj"
+          },
+          {
+            "file": "**/Info.plist"
+          },
+          {
+            "file": "Podfile"
+          },
+          {
+            "file": "**/*.xcworkspace/contents.xcworkspacedata"
+          }
+        ]
+      }
     },
     {
       "id": "SOS-2026-0001",
@@ -2002,7 +2568,31 @@
         "ci-secrets",
         "install-scripts"
       ],
-      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2026/SOS-2026-0002.yaml"
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2026/SOS-2026-0002.yaml",
+      "detect": {
+        "applies_if_any": [
+          {
+            "file": "package-lock.json"
+          },
+          {
+            "file": "npm-shrinkwrap.json"
+          },
+          {
+            "file": "yarn.lock"
+          },
+          {
+            "file": "pnpm-lock.yaml"
+          },
+          {
+            "file": "package.json"
+          }
+        ],
+        "affected_if_any": [
+          {
+            "file": "**/{Math_Symbol.js,math_init.js}"
+          }
+        ]
+      }
     },
     {
       "id": "SOS-2026-0003",
@@ -2045,7 +2635,42 @@
         "dormant-credentials",
         "extortion"
       ],
-      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2026/SOS-2026-0003.yaml"
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2026/SOS-2026-0003.yaml",
+      "detect": {
+        "applies_if_any": [
+          {
+            "file": "sfdx-project.json"
+          },
+          {
+            "package": {
+              "ecosystem": "npm",
+              "name": "jsforce"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "npm",
+              "name": "@salesforce/core"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "PyPI",
+              "name": "simple-salesforce"
+            }
+          },
+          {
+            "package": {
+              "ecosystem": "RubyGems",
+              "name": "restforce"
+            }
+          },
+          {
+            "file": "**/*.{js,jsx,ts,tsx,mjs,cjs,py,rb,go,java,kt,php,cs,yml,yaml,toml,tf,env}",
+            "contains": "(?i)salesforce|klue"
+          }
+        ]
+      }
     }
   ]
 }

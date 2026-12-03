@@ -45,3 +45,10 @@ tags:
 - authorization
 reviewed_by: pending-human-review
 status: published
+
+# Optional machine signals for scripts/sos.py check (schema detect block).
+detect:
+  applies_if_any:
+    - {file: "supabase/**"}
+    - {package: {ecosystem: "npm", name: "@supabase/supabase-js"}}
+    - {package: {ecosystem: "PyPI", name: "supabase"}}

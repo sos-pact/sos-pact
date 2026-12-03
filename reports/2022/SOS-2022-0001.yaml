@@ -30,3 +30,11 @@ helicopter_check: null
 tags: [oauth, github, heroku, travis-ci, token-theft, secrets]
 reviewed_by: "pending-human-review"
 status: published
+
+# Optional machine signals for scripts/sos.py check (schema detect block).
+detect:
+  applies_if_any:
+    - {file: ".travis.yml"}
+    - {file: "Procfile"}
+    - {file: "heroku.yml"}
+    - {file: ".github/workflows/*.{yml,yaml}", contains: "(?i)heroku"}

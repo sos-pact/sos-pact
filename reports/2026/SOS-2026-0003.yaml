@@ -27,3 +27,13 @@ helicopter_check: null
 tags: [oauth, salesforce, saas, third-party, dormant-credentials, extortion]
 reviewed_by: "pending-human-review"
 status: published
+
+# Optional machine signals for scripts/sos.py check (schema detect block).
+detect:
+  applies_if_any:
+    - {file: "sfdx-project.json"}
+    - {package: {ecosystem: "npm", name: "jsforce"}}
+    - {package: {ecosystem: "npm", name: "@salesforce/core"}}
+    - {package: {ecosystem: "PyPI", name: "simple-salesforce"}}
+    - {package: {ecosystem: "RubyGems", name: "restforce"}}
+    - {file: "**/*.{js,jsx,ts,tsx,mjs,cjs,py,rb,go,java,kt,php,cs,yml,yaml,toml,tf,env}", contains: "(?i)salesforce|klue"}

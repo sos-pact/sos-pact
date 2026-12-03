@@ -29,3 +29,20 @@ helicopter_check: null
 tags: [ai-api-keys, llmjacking, stolen-credentials, bedrock, cost-abuse, secrets]
 reviewed_by: "pending-human-review"
 status: published
+
+# Optional machine signals for scripts/sos.py check (schema detect block).
+detect:
+  applies_if_any:
+    - {package: {ecosystem: "npm", name: "openai"}}
+    - {package: {ecosystem: "npm", name: "@anthropic-ai/sdk"}}
+    - {package: {ecosystem: "npm", name: "@mistralai/mistralai"}}
+    - {package: {ecosystem: "npm", name: "@aws-sdk/client-bedrock-runtime"}}
+    - {package: {ecosystem: "npm", name: "@google-cloud/vertexai"}}
+    - {package: {ecosystem: "npm", name: "elevenlabs"}}
+    - {package: {ecosystem: "PyPI", name: "openai"}}
+    - {package: {ecosystem: "PyPI", name: "anthropic"}}
+    - {package: {ecosystem: "PyPI", name: "mistralai"}}
+    - {package: {ecosystem: "PyPI", name: "elevenlabs"}}
+    - {package: {ecosystem: "PyPI", name: "google-cloud-aiplatform"}}
+    - {file: "**/*.{js,jsx,ts,tsx,mjs,cjs,py,rb,go,java,kt,php,swift,cs,yml,yaml,toml,tf,json,env,html}", contains: "OPENAI_API_KEY|ANTHROPIC_API_KEY|AZURE_OPENAI|MISTRAL_API_KEY|ELEVENLABS_API_KEY|OPENROUTER_API_KEY|AI21_API_KEY|bedrock-runtime"}
+    - {file: ".env*", contains: "OPENAI_API_KEY|ANTHROPIC_API_KEY|AZURE_OPENAI|MISTRAL_API_KEY|ELEVENLABS_API_KEY|OPENROUTER_API_KEY|AI21_API_KEY"}

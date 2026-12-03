@@ -41,3 +41,8 @@ tags:
 - csp
 reviewed_by: pending-human-review
 status: published
+
+# Optional machine signals for scripts/sos.py check (schema detect block).
+detect:
+  applies_if_any:
+    - {file: "**/*.{html,htm,js,jsx,ts,tsx,vue,php,twig,erb,hbs,ejs,njk,liquid,json,yml,yaml}", contains: "polyfill\\.io"}

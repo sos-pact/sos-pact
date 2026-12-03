@@ -28,10 +28,18 @@ def _s(v):
     return v.isoformat() if isinstance(v, date) else v
 
 
+def _detect(det) -> dict:
+    out = {}
+    for k in ("applies_if_any", "affected_if_any"):
+        if det.get(k):
+            out[k] = [json.loads(json.dumps(x, default=str)) for x in det[k]]
+    return out
+
+
 def entry(d: dict) -> dict:
     a = d.get("affected") or {}
     rid = d["id"]
-    return {
+    e = {
         "id": rid,
         "title": d["title"],
         "kind": d["kind"],
@@ -49,6 +57,9 @@ def entry(d: dict) -> dict:
         "tags": list(d.get("tags") or []),
         "url": f"{URL_BASE}/{rid.split('-')[1]}/{rid}.yaml",
     }
+    if d.get("detect"):
+        e["detect"] = _detect(d["detect"])
+    return e
 
 
 def build(root: Path = ROOT) -> str:

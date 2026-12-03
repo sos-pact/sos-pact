@@ -28,3 +28,13 @@ helicopter_check: null
 tags: [env-files, secrets, aws, extortion, misconfiguration, iam]
 reviewed_by: "pending-human-review"
 status: published
+
+# Optional machine signals for scripts/sos.py check (schema detect block).
+detect:
+  applies_if_any:
+    - {file: ".env"}
+    - {file: ".env.{local,production,prod,staging,development,bak,backup,old}"}
+    - {file: "**/*.conf", contains: "DocumentRoot|\\broot\\s+/"}
+    - {file: "**/.htaccess"}
+    - {file: "**/nginx.conf"}
+    - {file: "**/httpd.conf"}
