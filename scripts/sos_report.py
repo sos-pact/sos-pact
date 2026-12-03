@@ -456,7 +456,8 @@ def cmd_submit(a) -> int:
     r = subprocess.run(cmd, input=json.dumps(payload), capture_output=True, text=True)
     if r.returncode != 0:
         return _fallback(payload, f"GitHub refused the report ({(r.stderr or '').strip()[:200]}). "
-                                  "The repository needs Private vulnerability reporting enabled")
+                                  "GitHub does not let maintainers of the pact repository report to it; "
+                                  "everyone else can")
     try:
         resp = json.loads(r.stdout or "{}")
     except ValueError:
