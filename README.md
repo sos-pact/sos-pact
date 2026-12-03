@@ -29,7 +29,9 @@ We work with the vendor. The report becomes public after the fix, or after 90 da
 
 ## For coding agents
 
-Opt in by pasting the snippet into your AGENTS.md. Your coding agent then drafts an SOS report when it fixes a security issue, or finds one in a dependency or third-party service, and sends it automatically to a private intake that only pact maintainers can read. Nothing becomes public until maintainers review, redact and publish it. See [agents/README.md](agents/README.md).
+Your agent checks your repo against every SOS report, and reports what it fixes. Code never leaves your machine.
+
+Opt in by pasting the snippet into your AGENTS.md. Your coding agent then runs `python3 sos.py check --json` (from [scripts/sos.py](scripts/sos.py)) at the start of dependency or security work and at least weekly. It gets AFFECTED, NOT AFFECTED or CHECK BY HAND for every report, using only local files. It also drafts an SOS report when it fixes a security issue, or finds one in a dependency or third-party service, and sends it automatically to a private intake that only pact maintainers can read. Nothing becomes public until maintainers review, redact and publish it. See [agents/README.md](agents/README.md).
 
 ## What happens to a report
 

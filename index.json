@@ -1,0 +1,2051 @@
+{
+  "version": 0,
+  "repo": "sos-pact/sos-pact",
+  "count": 39,
+  "reports": [
+    {
+      "id": "SOS-2021-0001",
+      "title": "Log4Shell: remote code execution in Apache Log4j 2 (CVE-2021-44228)",
+      "kind": "vulnerability",
+      "dates": {
+        "public": "2021-12-10"
+      },
+      "affected": {
+        "stacks": [
+          "java",
+          "jvm",
+          "spring",
+          "elasticsearch",
+          "kafka"
+        ],
+        "packages": [
+          {
+            "ecosystem": "Maven",
+            "name": "org.apache.logging.log4j:log4j-core",
+            "ranges": [
+              ">=2.0-beta9 <2.3.1, >=2.4 <2.12.2, >=2.13.0 <2.15.0"
+            ]
+          }
+        ],
+        "services": [
+          "any Java service or vendor appliance that bundles Log4j 2"
+        ]
+      },
+      "how_to_check": [
+        "List Log4j versions in every Java build: `mvn dependency:tree | grep log4j`, `gradle dependencies | grep log4j`.",
+        "Search deployed artifacts and containers for bundled copies, including fat JARs: `find / -name 'log4j-core*.jar' 2>/dev/null`.",
+        "Treat any log4j-core below 2.16.0 as vulnerable.",
+        "Ask each vendor and SaaS product you self-host (search, messaging, build tools) whether it bundles Log4j 2 and which version.",
+        "Check logs and egress monitoring for unexpected outbound LDAP/RMI connections from application servers."
+      ],
+      "fix": [
+        "Upgrade log4j-core to 2.16.0 or later (or the newest release for your Java version, as listed on logging.apache.org).",
+        "Rebuild and redeploy every service and image, not only the source repository.",
+        "Apply vendor patches for products that bundle Log4j.",
+        "Block outbound traffic from servers to the internet by default, so a lookup cannot reach an attacker host.",
+        "If a host was exposed before patching, review it for compromise and rotate secrets that were available to the application.",
+        "Add a dependency scanner (SCA) to CI so the next library flaw is found within hours."
+      ],
+      "tags": [
+        "log4j",
+        "java",
+        "rce",
+        "cve-2021-44228",
+        "dependency",
+        "news-hits-everyone"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2021/SOS-2021-0001.yaml"
+    },
+    {
+      "id": "SOS-2021-0002",
+      "title": "Codecov Bash Uploader tampered with to steal CI secrets",
+      "kind": "supply-chain",
+      "dates": {
+        "public": "2021-04-15"
+      },
+      "affected": {
+        "stacks": [
+          "ci",
+          "github-actions",
+          "circleci",
+          "bitrise",
+          "bash"
+        ],
+        "packages": [
+          {
+            "ecosystem": "other",
+            "name": "Codecov Bash Uploader (codecov.io/bash)",
+            "ranges": []
+          },
+          {
+            "ecosystem": "GitHub Actions",
+            "name": "codecov/codecov-action",
+            "ranges": []
+          }
+        ],
+        "services": [
+          "Codecov",
+          "CircleCI Codecov Orb",
+          "Bitrise Codecov Step"
+        ]
+      },
+      "how_to_check": [
+        "Search CI configs for `codecov.io/bash`, `codecov/codecov-action`, the Codecov CircleCI Orb and the Bitrise Codecov Step.",
+        "Find CI runs between 2021-01-31 and 2021-04-01 that used the Bash Uploader.",
+        "List which environment variables and tokens those jobs could read (`env` output in a job, CI secret settings).",
+        "If you keep a local copy of the script, compare its SHA checksum with the value published by Codecov."
+      ],
+      "fix": [
+        "Rotate every credential, token and key that was available to an affected CI job, then review how those credentials were used.",
+        "Replace the Bash Uploader with Codecov's current signed uploader, and verify the checksum or signature in CI.",
+        "Pin third-party actions and orbs to a full commit SHA and avoid piping downloaded scripts into a shell without verification.",
+        "Give CI jobs only the secrets they need, and prefer short-lived credentials."
+      ],
+      "tags": [
+        "codecov",
+        "ci",
+        "supply-chain",
+        "secrets",
+        "rotation"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2021/SOS-2021-0002.yaml"
+    },
+    {
+      "id": "SOS-2021-0003",
+      "title": "ua-parser-js npm account hijacked; malicious versions published",
+      "kind": "supply-chain",
+      "dates": {
+        "public": "2021-10-22"
+      },
+      "affected": {
+        "stacks": [
+          "node",
+          "javascript",
+          "browser",
+          "ci"
+        ],
+        "packages": [
+          {
+            "ecosystem": "npm",
+            "name": "ua-parser-js",
+            "ranges": [
+              "0.7.29, 0.8.0, 1.0.0"
+            ]
+          }
+        ],
+        "services": [
+          "npm registry"
+        ]
+      },
+      "how_to_check": [
+        "Run `npm ls ua-parser-js` and search lockfiles (package-lock.json, yarn.lock, pnpm-lock.yaml) for the three bad versions.",
+        "Check CI logs and developer machines for installs of those versions on or after 2021-10-22.",
+        "Look for unexpected processes and outbound traffic on machines that installed them."
+      ],
+      "fix": [
+        "Upgrade to 0.7.30, 0.8.1, 1.0.1 or later, and commit the updated lockfile.",
+        "If a bad version ran anywhere, rebuild that machine or runner, then rotate secrets and keys from a different, clean computer.",
+        "Use `npm ci` with lockfiles and avoid blind `^` upgrades in production builds.",
+        "Enable 2FA for your own npm publishing accounts and consider `npm install --ignore-scripts` in CI where possible."
+      ],
+      "tags": [
+        "npm",
+        "account-takeover",
+        "malware",
+        "supply-chain",
+        "lockfile"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2021/SOS-2021-0003.yaml"
+    },
+    {
+      "id": "SOS-2021-0004",
+      "title": "GitHub Actions pull_request_target 'pwn request' misconfiguration",
+      "kind": "misconfiguration",
+      "dates": {
+        "public": "2021-08-03"
+      },
+      "affected": {
+        "stacks": [
+          "github-actions",
+          "ci"
+        ],
+        "packages": [
+          {
+            "ecosystem": "GitHub Actions",
+            "name": "any workflow using the pull_request_target trigger",
+            "ranges": []
+          }
+        ],
+        "services": [
+          "GitHub Actions"
+        ]
+      },
+      "how_to_check": [
+        "Search all repos for `pull_request_target`: `grep -rn 'pull_request_target' .github/workflows`.",
+        "For each hit, look for `actions/checkout` with `ref` set to the PR head (`github.event.pull_request.head.*`), followed by build, test, `npm install` or script steps.",
+        "Check which secrets and which `permissions:` those workflows can use.",
+        "Check non-default branches for old copies of the same workflows."
+      ],
+      "fix": [
+        "Use `pull_request` unless the workflow truly needs secrets or write access.",
+        "Never run code from the PR in a privileged workflow. Split into an unprivileged `pull_request` workflow plus a privileged `workflow_run` workflow, and treat passed artifacts as untrusted data.",
+        "Set default `GITHUB_TOKEN` permissions to read-only and grant extra permissions per job.",
+        "Set `persist-credentials: false` on `actions/checkout` when write access is not needed.",
+        "Do not place PR titles or branch names directly into inline scripts; pass them through environment variables.",
+        "Pin actions to full commit SHAs. If a workflow may have run attacker code, rotate the secrets it could read."
+      ],
+      "tags": [
+        "github-actions",
+        "ci",
+        "pull-request-target",
+        "secrets",
+        "least-privilege"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2021/SOS-2021-0004.yaml"
+    },
+    {
+      "id": "SOS-2022-0001",
+      "title": "Stolen Heroku and Travis CI OAuth tokens used to clone private GitHub repos",
+      "kind": "incident",
+      "dates": {
+        "public": "2022-04-15"
+      },
+      "affected": {
+        "stacks": [
+          "github",
+          "heroku",
+          "ci"
+        ],
+        "packages": [],
+        "services": [
+          "GitHub OAuth apps",
+          "Heroku Dashboard GitHub integration",
+          "Travis CI"
+        ]
+      },
+      "how_to_check": [
+        "In GitHub, review authorized OAuth apps for each user and your organization (Settings, Applications) and look for Heroku and Travis CI.",
+        "Search the organization audit log for unexpected repository clones or listings and for API access from unfamiliar IPs in April 2022.",
+        "Check whether you received a GitHub or Heroku notification email about this incident.",
+        "List the secrets that exist inside private repos and in Heroku Review App and CI config variables."
+      ],
+      "fix": [
+        "Remove OAuth apps and integrations you no longer need, and restrict third-party app access for the organization.",
+        "Reconnect only needed integrations after the vendor has re-issued tokens.",
+        "Rotate secrets found in private repositories and in affected Heroku config variables.",
+        "Keep secrets out of source control; use a secrets manager and scan repos for committed keys.",
+        "Enable MFA and unique passwords for Heroku and GitHub accounts."
+      ],
+      "tags": [
+        "oauth",
+        "github",
+        "heroku",
+        "travis-ci",
+        "token-theft",
+        "secrets"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2022/SOS-2022-0001.yaml"
+    },
+    {
+      "id": "SOS-2022-0002",
+      "title": "0ktapus: SMS phishing of Okta logins that breached Twilio and others",
+      "kind": "incident",
+      "dates": {
+        "public": "2022-08-07"
+      },
+      "affected": {
+        "stacks": [
+          "sso",
+          "okta",
+          "mfa",
+          "saas"
+        ],
+        "packages": [],
+        "services": [
+          "Okta",
+          "Twilio",
+          "Cloudflare",
+          "Mailchimp",
+          "Klaviyo"
+        ]
+      },
+      "how_to_check": [
+        "List which accounts use SMS or app-based one-time codes instead of phishing-resistant MFA (passkeys, FIDO2 keys).",
+        "Review whether admin and SSO accounts for your IdP, cloud, source host and email require hardware keys or passkeys.",
+        "Search identity provider logs for logins from unknown VPNs, residential proxies and new devices.",
+        "Check DNS and brand monitoring for lookalike domains of your company or IdP (for example with your company name plus 'okta' or 'sso')."
+      ],
+      "fix": [
+        "Require FIDO2 hardware keys or passkeys for all staff, starting with admins and engineers, and remove SMS and TOTP fallbacks where you can.",
+        "Block or isolate newly registered domains and report lookalike domains to the registrar and host.",
+        "Give staff an easy, blameless way to report suspicious texts quickly; reset credentials and end sessions on any report.",
+        "Centralise logs and session control so a compromised user's sessions can be ended fast.",
+        "Tell customers and staff that you never ask for passwords or codes by text."
+      ],
+      "tags": [
+        "phishing",
+        "mfa",
+        "fido2",
+        "okta",
+        "social-engineering",
+        "0ktapus"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2022/SOS-2022-0002.yaml"
+    },
+    {
+      "id": "SOS-2022-0003",
+      "title": "node-ipc protestware: maintainer-added destructive code (CVE-2022-23812)",
+      "kind": "supply-chain",
+      "dates": {
+        "public": "2022-03-16"
+      },
+      "affected": {
+        "stacks": [
+          "node",
+          "javascript",
+          "vue-cli",
+          "electron"
+        ],
+        "packages": [
+          {
+            "ecosystem": "npm",
+            "name": "node-ipc",
+            "ranges": [
+              ">=10.1.1 <10.1.3"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "peacenotwar",
+            "ranges": []
+          },
+          {
+            "ecosystem": "npm",
+            "name": "@vue/cli",
+            "ranges": [
+              "<4.5.16, >=5.0.0 <5.0.3"
+            ]
+          }
+        ],
+        "services": [
+          "npm registry"
+        ]
+      },
+      "how_to_check": [
+        "Run `npm ls node-ipc peacenotwar` in every project, including transitive use through `@vue/cli`.",
+        "Search lockfiles for node-ipc 10.1.1, 10.1.2, 9.2.2 and 11.x and for peacenotwar.",
+        "Check CI logs and developer machines for installs in March 2022; look for unexpected files on desktops or overwritten files."
+      ],
+      "fix": [
+        "Upgrade `@vue/cli` to 4.5.16 or 5.0.3 or later if used.",
+        "Remove node-ipc if you can; otherwise pin it to a known good version (Snyk suggests 9.2.1 or 10.1.0) with npm `overrides`, and commit the lockfile.",
+        "Restore any overwritten files from backups or version control.",
+        "Pin dependencies with lockfiles, use `npm ci`, and review changes to critical dependencies before upgrading.",
+        "Consider delaying adoption of brand-new package releases with a cool-down period."
+      ],
+      "tags": [
+        "npm",
+        "protestware",
+        "maintainer-sabotage",
+        "lockfile",
+        "cve-2022-23812"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2022/SOS-2022-0003.yaml"
+    },
+    {
+      "id": "SOS-2022-0004",
+      "title": "Toyota T-Connect server access key left in a public GitHub repo for nearly five years",
+      "kind": "lesson",
+      "dates": {
+        "public": "2022-10-07"
+      },
+      "affected": {
+        "stacks": [
+          "git",
+          "github",
+          "secrets"
+        ],
+        "packages": [],
+        "services": [
+          "GitHub",
+          "Toyota T-Connect"
+        ]
+      },
+      "how_to_check": [
+        "Run a secrets scanner over all repos and full git history (for example gitleaks or trufflehog).",
+        "Search GitHub for your company name, domains and internal hostnames to find public repos from staff or contractors.",
+        "Ask contractors where your code and keys are stored, and whether any of it is in public repos.",
+        "List old keys and access tokens and check when each was last rotated."
+      ],
+      "fix": [
+        "Rotate any key that was ever committed, even if the repo is now private; deleting the file does not remove it from history.",
+        "Turn on GitHub secret scanning and push protection for the organization.",
+        "Store keys in a secrets manager and load them at runtime; do not hardcode them.",
+        "Give contractors company-owned repos and short-lived, least-privilege credentials; remove access when the work ends.",
+        "Restrict the data server by network and scope so one key does not reach all customer data; log access to it.",
+        "Check logs for the exposure period and tell affected customers if data may have been read."
+      ],
+      "tags": [
+        "secrets",
+        "github",
+        "contractors",
+        "key-rotation",
+        "secret-scanning"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2022/SOS-2022-0004.yaml"
+    },
+    {
+      "id": "SOS-2023-0001",
+      "title": "CircleCI breach: stolen session cookie exposed customer secrets stored in CI",
+      "kind": "incident",
+      "dates": {
+        "public": "2023-01-04"
+      },
+      "affected": {
+        "stacks": [
+          "CI/CD",
+          "GitHub",
+          "Bitbucket",
+          "AWS"
+        ],
+        "packages": [],
+        "services": [
+          "CircleCI cloud"
+        ]
+      },
+      "how_to_check": [
+        "List every secret stored in CircleCI: project environment variables, contexts, SSH keys, runner tokens, API tokens.",
+        "Check whether each was created or last changed before 2023-01-05; if so, treat it as exposed.",
+        "Review audit logs of the systems those secrets reach (cloud, registries, GitHub) from 2022-12-16 to the date you rotated.",
+        "Look for AWS emails titled \"[Action Required] CircleCI Security Alert to Rotate Access Keys\"."
+      ],
+      "fix": [
+        "Rotate each secret at its source (AWS, GitHub, registry, etc.), then store the new value in CircleCI. Deleting it from CircleCI alone is not enough.",
+        "Replace project SSH keys and API tokens; rotate runner tokens.",
+        "Prefer short-lived credentials (OIDC) over long-lived keys in CI.",
+        "Restrict CI secrets with contexts and least-privilege scopes, and alert on unusual use of cloud keys."
+      ],
+      "tags": [
+        "ci-cd",
+        "secrets",
+        "session-hijack",
+        "rotation",
+        "circleci"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2023/SOS-2023-0001.yaml"
+    },
+    {
+      "id": "SOS-2023-0002",
+      "title": "3CX Desktop App trojanized in a supply chain attack (CVE-2023-29059)",
+      "kind": "supply-chain",
+      "dates": {
+        "public": "2023-03-30"
+      },
+      "affected": {
+        "stacks": [
+          "Windows",
+          "macOS",
+          "VoIP"
+        ],
+        "packages": [],
+        "services": [
+          "3CX Desktop App (Electron Windows and macOS clients)"
+        ]
+      },
+      "how_to_check": [
+        "Search endpoint inventory (MDM, EDR, software list) for 3CXDesktopApp, especially versions 18.12.407, 18.12.416 (Windows) and 18.11.1213, 18.12.402, 18.12.407, 18.12.416 (macOS).",
+        "Search EDR and DNS logs from March 2023 for the indicator domains in the CrowdStrike post.",
+        "Check for unexpected ffmpeg.dll or d3dcompiler_47.dll in the 3CX install folder."
+      ],
+      "fix": [
+        "Uninstall the affected desktop app; use the browser PWA client or a fixed version from 3CX.",
+        "If a host ran an affected build, reset passwords and sessions for accounts used in its browsers and re-image if EDR shows second-stage activity.",
+        "Add a review step (allow-list or staged rollout) for auto-updating third-party desktop software."
+      ],
+      "tags": [
+        "supply-chain",
+        "desktop-app",
+        "dll-sideloading",
+        "cve-2023-29059",
+        "3cx"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2023/SOS-2023-0002.yaml"
+    },
+    {
+      "id": "SOS-2023-0003",
+      "title": "Okta support system breach: session tokens in uploaded HAR files",
+      "kind": "incident",
+      "dates": {
+        "public": "2023-10-20"
+      },
+      "affected": {
+        "stacks": [
+          "identity",
+          "support tooling"
+        ],
+        "packages": [],
+        "services": [
+          "Okta customer support case system"
+        ]
+      },
+      "how_to_check": [
+        "Search your Okta support cases and other vendor tickets for attached HAR files or browser traces, and note upload dates.",
+        "Review Okta System Log for admin or API actions from unexpected IPs or networks since late September 2023.",
+        "Ask your Okta security contact whether your org was in the list of customers with accessed files."
+      ],
+      "fix": [
+        "Before uploading a HAR file to any vendor, remove cookies, Authorization headers and tokens (sanitize it).",
+        "Revoke sessions and API tokens (SSWS) that may have been in a shared file.",
+        "Enable admin session binding to network or IP, step-up MFA for admin actions, and an allowlisted network zone for API tokens.",
+        "Block personal Google profiles in managed Chrome and never store service-account passwords in browser profiles."
+      ],
+      "tags": [
+        "okta",
+        "har-files",
+        "session-token",
+        "support-tooling",
+        "credential-hygiene"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2023/SOS-2023-0003.yaml"
+    },
+    {
+      "id": "SOS-2023-0004",
+      "title": "Retool phishing: Google Authenticator cloud sync turned MFA into one factor",
+      "kind": "incident",
+      "dates": {
+        "public": "2023-09-15"
+      },
+      "affected": {
+        "stacks": [
+          "identity",
+          "MFA"
+        ],
+        "packages": [],
+        "services": [
+          "Retool cloud",
+          "Okta",
+          "Google Workspace",
+          "Google Authenticator"
+        ]
+      },
+      "how_to_check": [
+        "Check whether staff use authenticator apps with cloud sync (for example Google Authenticator synced to a Google account).",
+        "Review IdP logs for newly enrolled MFA devices and help-desk MFA resets.",
+        "Check that admin and VPN access requires phishing-resistant MFA."
+      ],
+      "fix": [
+        "Move admins and all staff to FIDO2 security keys or passkeys; drop SMS and TOTP for privileged access.",
+        "Disable or restrict synced authenticator backups on work accounts.",
+        "Require out-of-band verification for MFA resets and new device enrollment.",
+        "Train staff on SMS and voice phishing, and run internal phishing tests."
+      ],
+      "tags": [
+        "phishing",
+        "mfa",
+        "fido2",
+        "social-engineering",
+        "retool"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2023/SOS-2023-0004.yaml"
+    },
+    {
+      "id": "SOS-2023-0005",
+      "title": "Sourcegraph: committed site-admin token used to take over admin access",
+      "kind": "incident",
+      "dates": {
+        "public": "2023-08-30"
+      },
+      "affected": {
+        "stacks": [
+          "source control",
+          "secrets management"
+        ],
+        "packages": [],
+        "services": [
+          "Sourcegraph.com (public instance)"
+        ]
+      },
+      "how_to_check": [
+        "Run a secret scanner (for example gitleaks or trufflehog) over repo history, including PRs and forks.",
+        "Check whether any admin or service tokens in your systems have no expiry or are broader than needed.",
+        "Review admin audit logs for privilege changes on accounts created recently."
+      ],
+      "fix": [
+        "Revoke and rotate any token found in git history; removing the commit is not enough.",
+        "Enable push protection and secret scanning in CI and on the Git host.",
+        "Use short-lived, scoped tokens, and monitor for sudden API usage spikes."
+      ],
+      "tags": [
+        "secrets",
+        "leaked-token",
+        "admin-access",
+        "secret-scanning",
+        "sourcegraph"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2023/SOS-2023-0005.yaml"
+    },
+    {
+      "id": "SOS-2024-0001",
+      "title": "xz-utils backdoor in liblzma 5.6.0 and 5.6.1 (CVE-2024-3094)",
+      "kind": "supply-chain",
+      "dates": {
+        "public": "2024-03-29"
+      },
+      "affected": {
+        "stacks": [
+          "Linux",
+          "OpenSSH",
+          "systemd",
+          "Docker base images"
+        ],
+        "packages": [
+          {
+            "ecosystem": "Linux distro packages",
+            "name": "xz",
+            "ranges": [
+              ">=5.6.0 <=5.6.1"
+            ]
+          },
+          {
+            "ecosystem": "Linux distro packages",
+            "name": "liblzma",
+            "ranges": [
+              ">=5.6.0 <=5.6.1"
+            ]
+          }
+        ],
+        "services": []
+      },
+      "how_to_check": [
+        "Run `xz --version` and `ls -l $(ldd $(which sshd) | awk '/liblzma/{print $3}')` on hosts, images and CI runners.",
+        "Check package managers: `dpkg -l xz-utils liblzma5`, `rpm -q xz xz-libs`, `apk info xz`, `brew list --versions xz`.",
+        "Scan container base images built from rolling or testing distro releases in March 2024.",
+        "Check CI and build systems that fetch xz tarballs directly."
+      ],
+      "fix": [
+        "Downgrade to a pre-5.6.0 build (for example 5.4.x) or install the distribution's patched package; rebuild affected images.",
+        "Rotate credentials on any host that ran a vulnerable sshd exposed to the internet.",
+        "Pin base-image digests and package versions; prefer stable releases over rolling ones for production.",
+        "Where possible, build from VCS source and compare it with release tarballs."
+      ],
+      "tags": [
+        "xz",
+        "liblzma",
+        "openssh",
+        "backdoor",
+        "cve-2024-3094",
+        "supply-chain"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0001.yaml"
+    },
+    {
+      "id": "SOS-2024-0002",
+      "title": "polyfill.io domain takeover: CDN script began injecting malware",
+      "kind": "supply-chain",
+      "dates": {
+        "public": "2024-06-25"
+      },
+      "affected": {
+        "stacks": [
+          "frontend",
+          "web",
+          "e-commerce"
+        ],
+        "packages": [],
+        "services": [
+          "cdn.polyfill.io"
+        ]
+      },
+      "how_to_check": [
+        "Search repos, templates, CMS themes and tag-manager configs: `grep -rIn \"polyfill.io\" .`",
+        "Check live pages and CSP reports for scripts loaded from polyfill.io or related domains Sansec lists.",
+        "Check third-party scripts that themselves load polyfill.io."
+      ],
+      "fix": [
+        "Remove polyfill.io references; modern browsers rarely need polyfills.",
+        "If needed, self-host the polyfill or use a trusted mirror (for example Cloudflare cdnjs or Fastly).",
+        "Use Subresource Integrity (integrity attributes) and a Content-Security-Policy to limit third-party scripts.",
+        "Inventory third-party scripts and review them when a domain or maintainer changes."
+      ],
+      "tags": [
+        "polyfill",
+        "cdn",
+        "domain-takeover",
+        "third-party-scripts",
+        "sri",
+        "csp"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0002.yaml"
+    },
+    {
+      "id": "SOS-2024-0003",
+      "title": "Snowflake customer data theft campaign using stolen credentials without MFA",
+      "kind": "incident",
+      "dates": {
+        "public": "2024-06-10"
+      },
+      "affected": {
+        "stacks": [
+          "data warehouse",
+          "SaaS"
+        ],
+        "packages": [],
+        "services": [
+          "Snowflake customer accounts"
+        ]
+      },
+      "how_to_check": [
+        "In Snowflake, review LOGIN_HISTORY for password logins without MFA, unfamiliar client types or IPs, and the client names in Mandiant's hunting guide.",
+        "Check whether account and user network policies exist and cover service users.",
+        "List users with password-only authentication, especially service accounts, and credential age.",
+        "Review QUERY_HISTORY for bulk COPY INTO stage and GET operations."
+      ],
+      "fix": [
+        "Require MFA for all human users with a Snowflake authentication policy; use key-pair or OAuth for service users.",
+        "Apply network policies that allow only trusted IPs.",
+        "Rotate credentials, and check them against infostealer and breach monitoring.",
+        "Secure contractor access with managed devices and least privilege."
+      ],
+      "tags": [
+        "snowflake",
+        "mfa",
+        "infostealer",
+        "credential-hygiene",
+        "network-policy",
+        "data-theft"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0003.yaml"
+    },
+    {
+      "id": "SOS-2024-0004",
+      "title": "Ultralytics PyPI releases poisoned through GitHub Actions",
+      "kind": "supply-chain",
+      "dates": {
+        "public": "2024-12-05"
+      },
+      "affected": {
+        "stacks": [
+          "python",
+          "ml",
+          "ci-cd"
+        ],
+        "packages": [
+          {
+            "ecosystem": "PyPI",
+            "name": "ultralytics",
+            "ranges": [
+              "8.3.41, 8.3.42, 8.3.45, 8.3.46"
+            ]
+          }
+        ],
+        "services": [
+          "GitHub Actions",
+          "PyPI"
+        ]
+      },
+      "how_to_check": [
+        "Run `pip freeze | grep -i ultralytics` (or `pip show ultralytics`) on dev machines, CI runners, containers and servers.",
+        "Search lockfiles, requirements files and image build logs for ultralytics 8.3.41, 8.3.42, 8.3.45 or 8.3.46.",
+        "Look for unexpected high CPU use or unknown processes on hosts or CI runners that installed these versions.",
+        "If you publish packages: search your workflows for `pull_request_target`, untrusted input used in `run:` steps, shared caches in release jobs, and long-lived PyPI API tokens."
+      ],
+      "fix": [
+        "Uninstall the four affected versions and install a version you have reviewed that was released after them; pin it with hashes (`pip install --require-hashes`).",
+        "Rebuild affected images and CI runners from clean bases.",
+        "Rotate any secrets that were present on hosts that ran an affected version.",
+        "If you publish packages: move to PyPI Trusted Publishing, revoke unused API tokens, publish from a dedicated workflow with minimal permissions, and do not restore shared caches in release jobs.",
+        "Audit workflows with a tool such as zizmor and pin third-party actions to full commit SHAs."
+      ],
+      "tags": [
+        "supply-chain",
+        "pypi",
+        "github-actions",
+        "cache-poisoning",
+        "cryptominer",
+        "trusted-publishing"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0004.yaml"
+    },
+    {
+      "id": "SOS-2024-0005",
+      "title": "Public .env files on web servers used in a cloud extortion campaign",
+      "kind": "misconfiguration",
+      "dates": {
+        "public": "2024-08-15"
+      },
+      "affected": {
+        "stacks": [
+          "any web stack",
+          "docker",
+          "php",
+          "node",
+          "aws"
+        ],
+        "packages": [],
+        "services": [
+          "AWS IAM",
+          "AWS S3",
+          "web servers",
+          "Mailgun"
+        ]
+      },
+      "how_to_check": [
+        "From outside your network, request `/.env` and common variants (`/.env.local`, `/.env.production`, `/.env.bak`) on every domain, subdomain and staging host. A 200 response with file content is a leak.",
+        "Check that your web server document root does not contain `.env` files, for example with `find <webroot> -name '.env*'`.",
+        "Check your web server and CDN config for rules that deny dotfiles.",
+        "Search CloudTrail for unexpected `CreateRole`, `AttachRolePolicy`, `ListBuckets`, `GetObject` and `DeleteObject` calls, and for use of access keys from unknown IPs or unused regions."
+      ],
+      "fix": [
+        "Remove .env files from web-accessible directories and from container images; inject secrets at run time from a secrets manager or the platform.",
+        "Deny dotfile requests in the web server, reverse proxy or CDN.",
+        "Treat every secret in an exposed file as stolen: rotate and revoke it, then review its access logs.",
+        "Prefer IAM roles and temporary credentials over long-lived access keys; apply least privilege and restrict iam:CreateRole and iam:AttachRolePolicy.",
+        "Turn on CloudTrail (with S3 data events), VPC flow logs and GuardDuty, keep logs at least 90 days, and disable unused AWS regions."
+      ],
+      "tags": [
+        "env-files",
+        "secrets",
+        "aws",
+        "extortion",
+        "misconfiguration",
+        "iam"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0005.yaml"
+    },
+    {
+      "id": "SOS-2024-0006",
+      "title": "Misconfigured Firebase security rules expose user data on hundreds of sites",
+      "kind": "misconfiguration",
+      "dates": {
+        "public": "2024-03-18"
+      },
+      "affected": {
+        "stacks": [
+          "firebase",
+          "web",
+          "mobile"
+        ],
+        "packages": [],
+        "services": [
+          "Firebase Realtime Database",
+          "Firebase security rules"
+        ]
+      },
+      "how_to_check": [
+        "In the Firebase console, open Rules for Realtime Database, Firestore and Storage, and look for `\".read\": true`, `\".write\": true`, `allow read, write: if true`, or rules that only check `request.time`.",
+        "Look for test-mode rules that were never tightened.",
+        "From outside your app, request `https://<project>.firebaseio.com/.json` without credentials; any data returned means the database is public.",
+        "Search your database fields for plaintext passwords, tokens or billing data."
+      ],
+      "fix": [
+        "Write rules that deny by default and allow access only to signed-in users for their own data (for example, compare `request.auth.uid` with the record owner).",
+        "Disallow public writes.",
+        "Use Firebase Authentication for sign-in; never store passwords in your own database fields.",
+        "Test rules with the Firebase Emulator and add rule tests to CI.",
+        "If data was exposed, rotate exposed secrets, notify affected users where law requires, and review database access logs."
+      ],
+      "tags": [
+        "firebase",
+        "security-rules",
+        "misconfiguration",
+        "data-exposure",
+        "baas"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0006.yaml"
+    },
+    {
+      "id": "SOS-2024-0007",
+      "title": "@solana/web3.js npm releases 1.95.6 and 1.95.7 stole private keys",
+      "kind": "supply-chain",
+      "dates": {
+        "public": "2024-12-04"
+      },
+      "affected": {
+        "stacks": [
+          "node",
+          "javascript",
+          "web3",
+          "solana"
+        ],
+        "packages": [
+          {
+            "ecosystem": "npm",
+            "name": "@solana/web3.js",
+            "ranges": [
+              ">=1.95.6 <1.95.8"
+            ]
+          }
+        ],
+        "services": [
+          "npm"
+        ]
+      },
+      "how_to_check": [
+        "Run `npm ls @solana/web3.js` (and `pnpm why` or `yarn why` equivalents) in every repo, including transitive dependencies.",
+        "Check lockfiles and CI logs for 1.95.6 or 1.95.7, and for installs on 2024-12-03 between 15:20 and 20:25 UTC.",
+        "Check whether any key pair used by a service that installed those versions has moved funds unexpectedly."
+      ],
+      "fix": [
+        "Upgrade to 1.95.8 or later, including if you track `latest`, and commit the updated lockfile.",
+        "Treat any private key, seed or secret handled by an affected build or server as exposed: move funds to new keys and rotate.",
+        "Use `npm ci` with a committed lockfile, pin exact versions, and consider a short delay before adopting newly published releases.",
+        "Protect your own npm publish accounts with hardware-key 2FA and provenance or trusted publishing."
+      ],
+      "tags": [
+        "supply-chain",
+        "npm",
+        "solana",
+        "crypto",
+        "private-keys",
+        "cve-2024-54134"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0007.yaml"
+    },
+    {
+      "id": "SOS-2024-0008",
+      "title": "LLMjacking: stolen cloud credentials used to run up AI model bills",
+      "kind": "incident",
+      "dates": {
+        "public": "2024-05-06"
+      },
+      "affected": {
+        "stacks": [
+          "aws",
+          "azure",
+          "gcp",
+          "laravel",
+          "llm"
+        ],
+        "packages": [],
+        "services": [
+          "AWS Bedrock",
+          "Azure OpenAI",
+          "GCP Vertex AI",
+          "OpenAI",
+          "Anthropic",
+          "Mistral",
+          "ElevenLabs",
+          "OpenRouter",
+          "AI21 Labs"
+        ]
+      },
+      "how_to_check": [
+        "Review cloud billing and usage for unexpected spikes in Bedrock, Azure OpenAI, Vertex AI or other AI API spend.",
+        "Search CloudTrail for `InvokeModel`, `InvokeModelWithResponseStream` and `GetFoundationModelAvailability` calls from unknown identities or IPs, and for repeated ValidationException errors.",
+        "Check that AI model invocation logging is on, since CloudTrail does not record prompts or responses.",
+        "List all AI provider API keys (cloud and direct) and find where they are stored: repos, .env files, CI secrets, images.",
+        "Patch known-vulnerable frameworks (for example Laravel, CVE-2021-3129) on any system that holds cloud credentials."
+      ],
+      "fix": [
+        "Revoke and rotate any AI or cloud key that may be exposed.",
+        "Use roles and short-lived credentials instead of long-lived keys; grant only the model access each workload needs.",
+        "Use service control policies or equivalent to allow only approved models and regions.",
+        "Set budgets, quotas and billing alerts on every AI provider account.",
+        "Keep keys in a secrets manager and scan repos and CI logs for leaked keys."
+      ],
+      "tags": [
+        "ai-api-keys",
+        "llmjacking",
+        "stolen-credentials",
+        "bedrock",
+        "cost-abuse",
+        "secrets"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2024/SOS-2024-0008.yaml"
+    },
+    {
+      "id": "SOS-2025-0001",
+      "title": "tj-actions/changed-files GitHub Action compromised to leak CI secrets",
+      "kind": "supply-chain",
+      "dates": {
+        "public": "2025-03-14"
+      },
+      "affected": {
+        "stacks": [
+          "github-actions",
+          "ci-cd"
+        ],
+        "packages": [
+          {
+            "ecosystem": "GitHub Actions",
+            "name": "tj-actions/changed-files",
+            "ranges": [
+              "<=45.0.7"
+            ]
+          }
+        ],
+        "services": [
+          "GitHub Actions"
+        ]
+      },
+      "how_to_check": [
+        "Search all repos and workflow files for `tj-actions/changed-files`, including reusable workflows and composite actions.",
+        "Review workflow runs from 2025-03-14 to 2025-03-15 that used the action; look for long base64 blobs in logs.",
+        "Check whether any workflow references commit 0e58ed8671d6b60d0890c21b07f8835ace038e67.",
+        "Check egress logs or Harden-Runner data for calls to gist.githubusercontent.com from CI."
+      ],
+      "fix": [
+        "Upgrade to 46.0.1 or later, or replace the action, and pin it to a full commit SHA instead of a tag.",
+        "Rotate every secret available to workflows that ran the action in the window (cloud keys, tokens, registry credentials, deploy keys), starting with public repositories.",
+        "Delete workflow run logs that contain leaked values.",
+        "Pin all third-party actions to full-length commit SHAs, set minimal `permissions:` on workflows, and restrict allowed actions in org settings.",
+        "Avoid long-lived personal access tokens for automation; use GitHub Apps or OIDC."
+      ],
+      "tags": [
+        "supply-chain",
+        "github-actions",
+        "ci-secrets",
+        "cve-2025-30066",
+        "sha-pinning"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0001.yaml"
+    },
+    {
+      "id": "SOS-2025-0002",
+      "title": "Next.js middleware authorization bypass (CVE-2025-29927)",
+      "kind": "vulnerability",
+      "dates": {
+        "public": "2025-03-21"
+      },
+      "affected": {
+        "stacks": [
+          "nextjs",
+          "node",
+          "react"
+        ],
+        "packages": [
+          {
+            "ecosystem": "npm",
+            "name": "next",
+            "ranges": [
+              ">=12.0.0 <12.3.5"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "next",
+            "ranges": [
+              ">=13.0.0 <13.5.9"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "next",
+            "ranges": [
+              ">=14.0.0 <14.2.25"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "next",
+            "ranges": [
+              ">=15.0.0 <15.2.3"
+            ]
+          }
+        ],
+        "services": [
+          "self-hosted Next.js"
+        ]
+      },
+      "how_to_check": [
+        "Run `npm ls next` (or `pnpm why next`) in every Next.js app and compare with the fixed versions per branch: 12.3.5, 13.5.9, 14.2.25, 15.2.3.",
+        "Check whether the app is self-hosted (`next start` or `output: 'standalone'`) and whether `middleware.ts` or `middleware.js` enforces login or role checks.",
+        "Check whether your proxy or CDN already drops the `x-middleware-subrequest` header from outside requests."
+      ],
+      "fix": [
+        "Upgrade next to the fixed version on your branch (12.3.5, 13.5.9, 14.2.25 or 15.2.3 or later).",
+        "If you cannot upgrade now, block external requests that carry the `x-middleware-subrequest` header at your proxy, load balancer or CDN.",
+        "Do not rely on middleware alone for authorization: also check the session in route handlers, server actions and data access code.",
+        "Review access logs for requests that contain the header."
+      ],
+      "tags": [
+        "nextjs",
+        "middleware",
+        "auth-bypass",
+        "cve-2025-29927",
+        "npm"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0002.yaml"
+    },
+    {
+      "id": "SOS-2025-0003",
+      "title": "Lovable apps with missing Supabase row-level security (CVE-2025-48757)",
+      "kind": "misconfiguration",
+      "dates": {
+        "public": "2025-05-29"
+      },
+      "affected": {
+        "stacks": [
+          "supabase",
+          "postgres",
+          "lovable",
+          "spa"
+        ],
+        "packages": [],
+        "services": [
+          "Lovable",
+          "Supabase"
+        ]
+      },
+      "how_to_check": [
+        "In the Supabase dashboard, list every table in exposed schemas (usually `public`) and confirm RLS is enabled; the Supabase security advisor flags tables without RLS.",
+        "Review each policy for conditions that are always true, such as `using (true)`, and for tables with no owner check.",
+        "Check grants for the `anon` and `authenticated` roles and remove broad SELECT, INSERT, UPDATE or DELETE rights.",
+        "Test with the anon key only, with no login, and then as one user trying to read another user's rows.",
+        "Look for secrets, API keys or payment data stored in tables the browser can reach."
+      ],
+      "fix": [
+        "Enable RLS on every table in exposed schemas and add policies that tie rows to the owner, for example with `auth.uid()`.",
+        "Move sensitive columns and secrets out of client-readable tables; keep third-party API keys on the server or in Edge Functions.",
+        "Restrict write policies separately from read policies and add `with check` clauses.",
+        "Rotate any secret that was stored in an exposed table and review database logs for unexpected access.",
+        "Re-run the RLS review after every schema change or AI-generated change."
+      ],
+      "tags": [
+        "supabase",
+        "rls",
+        "lovable",
+        "vibe-coding",
+        "cve-2025-48757",
+        "authorization"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0003.yaml"
+    },
+    {
+      "id": "SOS-2025-0004",
+      "title": "Salesloft Drift OAuth tokens stolen, used to export data from Salesforce tenants",
+      "kind": "incident",
+      "dates": {
+        "public": "2025-08-20"
+      },
+      "affected": {
+        "stacks": [
+          "salesforce",
+          "saas-integrations",
+          "oauth"
+        ],
+        "packages": [],
+        "services": [
+          "Salesloft Drift (chat/marketing app)",
+          "Salesforce connected apps",
+          "Drift Email integration with Google Workspace"
+        ]
+      },
+      "how_to_check": [
+        "Check whether Drift (Salesloft) is a connected app in Salesforce (Setup > Connected Apps OAuth Usage) and in Google Workspace (Admin console > Security > API controls).",
+        "In Salesforce, review login history, setup audit trail, API access logs and Event Monitoring (UniqueQuery events) for the Drift connected app user from 2025-08-08 onward.",
+        "Search logs for the indicators published by Google and Unit 42 (user agents such as Salesforce-Multi-Org-Fetcher/1.0, Salesforce-CLI/1.0, Python/3.11 aiohttp/3.12.15, and listed IP ranges; many are Tor exit nodes, so expect false positives).",
+        "Scan Salesforce text fields (Cases, Notes, Accounts) for stored secrets: AKIA keys, snowflakecomputing.com, 'password', 'secret', tokens. A secret scanner such as TruffleHog can help.",
+        "Review other Drift integrations (Drift Admin settings) and any API-key based Drift integrations."
+      ],
+      "fix": [
+        "Revoke all Drift connections and tokens, then re-authenticate only if you still need Drift.",
+        "Rotate every credential found in Salesforce data and every API key or token used by Drift-connected apps; reset related passwords.",
+        "Restrict the Salesforce connected app: least-privilege OAuth scopes (avoid 'full'), IP restrictions, login IP ranges on profiles, grant 'API Enabled' through permission sets only, and short session timeouts.",
+        "Do not store credentials in Salesforce records, cases or chat transcripts; move them to a secrets manager.",
+        "Keep an inventory of third-party apps with OAuth access to your CRM and mail, and remove unused ones."
+      ],
+      "tags": [
+        "oauth",
+        "third-party-app",
+        "salesforce",
+        "salesloft",
+        "drift",
+        "token-theft",
+        "saas",
+        "data-theft"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0004.yaml"
+    },
+    {
+      "id": "SOS-2025-0005",
+      "title": "Nx 's1ngularity' npm compromise steals developer credentials",
+      "kind": "supply-chain",
+      "dates": {
+        "public": "2025-08-27"
+      },
+      "affected": {
+        "stacks": [
+          "node",
+          "npm",
+          "github-actions",
+          "vscode"
+        ],
+        "packages": [
+          {
+            "ecosystem": "npm",
+            "name": "nx",
+            "ranges": [
+              "=20.9.0 || =20.10.0 || =20.11.0 || =20.12.0 || =21.5.0 || =21.6.0 || =21.7.0 || =21.8.0"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "@nx/devkit",
+            "ranges": [
+              "=20.9.0 || =21.5.0"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "@nx/js",
+            "ranges": [
+              "=20.9.0 || =21.5.0"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "@nx/workspace",
+            "ranges": [
+              "=20.9.0 || =21.5.0"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "@nx/node",
+            "ranges": [
+              "=20.9.0 || =21.5.0"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "@nx/eslint",
+            "ranges": [
+              "=21.5.0"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "@nx/key",
+            "ranges": [
+              "=3.2.0"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "@nx/enterprise-cloud",
+            "ranges": [
+              "=3.2.0"
+            ]
+          }
+        ],
+        "services": [
+          "GitHub",
+          "npm",
+          "Nx Console VS Code extension 18.6.30 to 18.65.1"
+        ]
+      },
+      "how_to_check": [
+        "Run `npm ls nx` and `npm ls --all | grep -E '@nx/'` in every repo and CI image; compare with the affected versions. Check lockfiles of every branch.",
+        "Search lockfiles in your repos for the affected versions listed above (package-lock.json, yarn.lock, pnpm-lock.yaml).",
+        "Look in your GitHub account and organization audit logs for repositories named s1ngularity-repository (with -0, -1 or similar suffix) and for unexpected repositories made public.",
+        "On developer machines check for /tmp/inventory.txt and for unfamiliar lines at the end of ~/.bashrc and ~/.zshrc (for example a shutdown command).",
+        "If you use the Nx Console VS Code extension, check that the installed version is not in 18.6.30 to 18.65.1."
+      ],
+      "fix": [
+        "Delete node_modules, clear npm, yarn and pnpm caches (and the _npx directory), and install a clean nx version. Remove affected versions from internal registries and proxies.",
+        "Remove unfamiliar lines from ~/.bashrc and ~/.zshrc and delete /tmp/inventory.txt.",
+        "If an affected version ran, treat the machine or CI runner as compromised: rotate GitHub, npm and cloud tokens, SSH keys, API keys and secrets in .env files; revoke the GitHub CLI OAuth app and re-authenticate; move any crypto wallet funds.",
+        "Harden your own workflows: never put untrusted fields such as PR titles in shell commands, avoid pull_request_target with untrusted code, use npm trusted publishing and 2FA, and remove long-lived npm tokens from CI."
+      ],
+      "tags": [
+        "npm",
+        "supply-chain",
+        "nx",
+        "github-actions",
+        "pull-request-target",
+        "credential-theft",
+        "post-install"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0005.yaml"
+    },
+    {
+      "id": "SOS-2025-0006",
+      "title": "chalk, debug and other npm packages hijacked via maintainer phishing (crypto-address swapper)",
+      "kind": "supply-chain",
+      "dates": {
+        "public": "2025-09-08"
+      },
+      "affected": {
+        "stacks": [
+          "node",
+          "npm",
+          "browser-frontend",
+          "web3"
+        ],
+        "packages": [
+          {
+            "ecosystem": "npm",
+            "name": "chalk",
+            "ranges": [
+              "=5.6.1"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "debug",
+            "ranges": [
+              "=4.4.2"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "ansi-regex",
+            "ranges": [
+              "=6.2.1"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "ansi-styles",
+            "ranges": [
+              "=6.2.2"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "strip-ansi",
+            "ranges": [
+              "=7.1.1"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "supports-color",
+            "ranges": [
+              "=10.2.1"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "supports-hyperlinks",
+            "ranges": [
+              "=4.1.1"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "wrap-ansi",
+            "ranges": [
+              "=9.0.1"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "slice-ansi",
+            "ranges": [
+              "=7.1.1"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "has-ansi",
+            "ranges": [
+              "=6.0.1"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "chalk-template",
+            "ranges": [
+              "=1.1.1"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "color-convert",
+            "ranges": [
+              "=3.1.1"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "color-name",
+            "ranges": [
+              "=2.0.1"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "color-string",
+            "ranges": [
+              "=2.1.1"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "error-ex",
+            "ranges": [
+              "=1.3.3"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "is-arrayish",
+            "ranges": [
+              "=0.3.3"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "simple-swizzle",
+            "ranges": [
+              "=0.2.3"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "backslash",
+            "ranges": [
+              "=0.2.1"
+            ]
+          }
+        ],
+        "services": [
+          "npm registry"
+        ]
+      },
+      "how_to_check": [
+        "Search lockfiles (package-lock.json, yarn.lock, pnpm-lock.yaml) for the exact affected versions: `npm ls chalk debug ansi-styles strip-ansi supports-color` and `grep -E 'chalk@5.6.1|debug@4.4.2' yarn.lock`.",
+        "Check whether any frontend build or CDN asset published between 2025-09-08 and the removal date was built with a fresh install that resolved these versions.",
+        "Check CI install logs and caches from 2025-09-08 for the affected versions.",
+        "If you handle crypto payments or wallets, review transfers and approvals around 2025-09-08 (13:00 to 16:00 UTC) for unexpected recipients."
+      ],
+      "fix": [
+        "Pin or override the affected packages to earlier safe versions (for example with npm `overrides`, yarn `resolutions` or pnpm `overrides`), delete node_modules and caches, and rebuild from a clean lockfile.",
+        "Redeploy any frontend bundle built with an affected version and purge CDN caches.",
+        "Block the affected versions in your registry proxy.",
+        "Use lockfiles with `npm ci`, and consider a minimum release age for new package versions.",
+        "For your own npm accounts: use phishing-resistant 2FA (security key or passkey), never follow 2FA reset links from email, and use trusted publishing."
+      ],
+      "tags": [
+        "npm",
+        "supply-chain",
+        "account-takeover",
+        "phishing",
+        "chalk",
+        "debug",
+        "crypto",
+        "frontend"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0006.yaml"
+    },
+    {
+      "id": "SOS-2025-0007",
+      "title": "Shai-Hulud: self-spreading npm worm steals tokens and secrets",
+      "kind": "supply-chain",
+      "dates": {
+        "public": "2025-09-15"
+      },
+      "affected": {
+        "stacks": [
+          "node",
+          "npm",
+          "github",
+          "github-actions",
+          "ci"
+        ],
+        "packages": [
+          {
+            "ecosystem": "npm",
+            "name": "@crowdstrike/* (many packages; one of several affected scopes, see sources for lists)",
+            "ranges": []
+          }
+        ],
+        "services": [
+          "npm registry",
+          "GitHub",
+          "GitHub Actions"
+        ]
+      },
+      "how_to_check": [
+        "Search lockfiles and CI logs for installs of the affected package versions (use the lists in the Wiz and Socket posts) around 2025-09-14 to 2025-09-19.",
+        "Search your GitHub organization and developer accounts for repositories named Shai-Hulud, repositories with a -migration suffix or the description 'Shai-Hulud Migration', and branches named shai-hulud.",
+        "Search repositories for unexpected workflow files such as .github/workflows/shai-hulud-workflow.yml or shai-hulud.yaml.",
+        "Review npm publish history for your own packages for versions you did not publish; review GitHub audit logs for unusual API activity and repository visibility changes.",
+        "On hosts that installed affected versions, look for /tmp/processor.sh, /tmp/migrate-repos.sh and /tmp/github-migration."
+      ],
+      "fix": [
+        "Delete node_modules, run `npm cache clean --force`, and reinstall from clean versions; block affected versions in registry proxies.",
+        "Rotate npm tokens, GitHub tokens and PATs, SSH keys, cloud keys (AWS, GCP, Azure) and any secrets present in environment variables of machines or CI runners that installed affected versions.",
+        "Delete unauthorized workflows and branches, and make exposed repositories private again.",
+        "Switch publishing to npm trusted publishing, require phishing-resistant 2FA, and keep CI tokens short-lived and scoped.",
+        "Where practical, disable install scripts in CI (`npm ci --ignore-scripts`) and restrict outbound network access from build jobs."
+      ],
+      "tags": [
+        "npm",
+        "worm",
+        "supply-chain",
+        "shai-hulud",
+        "credential-theft",
+        "github-actions",
+        "trufflehog",
+        "post-install"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0007.yaml"
+    },
+    {
+      "id": "SOS-2025-0008",
+      "title": "Shai-Hulud 2.0: second npm worm wave with preinstall payload and destructive fallback",
+      "kind": "supply-chain",
+      "dates": {
+        "public": "2025-11-24"
+      },
+      "affected": {
+        "stacks": [
+          "node",
+          "npm",
+          "github",
+          "github-actions",
+          "ci"
+        ],
+        "packages": [
+          {
+            "ecosystem": "npm",
+            "name": "Roughly 700 to 800 npm packages, including packages from Zapier, ENS, PostHog and Postman (see the Wiz impacted-package list)",
+            "ranges": []
+          }
+        ],
+        "services": [
+          "npm registry",
+          "GitHub",
+          "GitHub Actions",
+          "AWS",
+          "GCP",
+          "Azure"
+        ]
+      },
+      "how_to_check": [
+        "Search lockfiles and CI logs from 2025-11-21 onward for installs of affected versions (use the Wiz impacted-package list).",
+        "Search installed trees for bun_environment.js and setup_bun.js in node_modules, and the home directory for .truffler-cache/.",
+        "Search GitHub for new repositories with 'Sha1-Hulud' or 'Shai-Hulud' in the description, files named cloud.json, contents.json, environment.json or truffleSecrets.json, and workflow files named discussion.yaml.",
+        "Check for a self-hosted runner named SHA1HULUD and for unexpected npm publishes under your organization."
+      ],
+      "fix": [
+        "Do not clean an infected host in a hurry: the malware may delete user files when its access is revoked, so back up needed data first or rebuild the machine from a clean image.",
+        "Clear the npm cache, delete node_modules and pin dependencies to known-clean versions (for example builds from before 2025-11-21).",
+        "Rotate npm tokens, GitHub PATs, SSH keys and all cloud credentials reachable from affected machines and CI runners; remove rogue runners and workflows.",
+        "Restrict lifecycle scripts in CI (`npm ci --ignore-scripts`), limit outbound network access, use short-lived scoped tokens, and enforce phishing-resistant MFA for developer and CI accounts."
+      ],
+      "tags": [
+        "npm",
+        "worm",
+        "supply-chain",
+        "shai-hulud",
+        "preinstall",
+        "bun",
+        "credential-theft",
+        "github-actions"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0008.yaml"
+    },
+    {
+      "id": "SOS-2025-0009",
+      "title": "React2Shell: unauthenticated RCE in React Server Components (CVE-2025-55182) and Next.js (CVE-2025-66478)",
+      "kind": "vulnerability",
+      "dates": {
+        "public": "2025-12-03"
+      },
+      "affected": {
+        "stacks": [
+          "react",
+          "nextjs",
+          "react-server-components",
+          "node"
+        ],
+        "packages": [
+          {
+            "ecosystem": "npm",
+            "name": "react-server-dom-webpack",
+            "ranges": [
+              ">=19.0.0 <19.0.1 || >=19.1.0 <19.1.2 || >=19.2.0 <19.2.1"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "react-server-dom-turbopack",
+            "ranges": [
+              ">=19.0.0 <19.0.1 || >=19.1.0 <19.1.2 || >=19.2.0 <19.2.1"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "react-server-dom-parcel",
+            "ranges": [
+              ">=19.0.0 <19.0.1 || >=19.1.0 <19.1.2 || >=19.2.0 <19.2.1"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "next",
+            "ranges": [
+              ">=14.3.0-canary.77 <15.0.5 || >=15.1.0-canary.0 <15.1.9 || >=15.2.0-canary.0 <15.2.6 || >=15.3.0-canary.0 <15.3.6 || >=15.4.0-canary.0 <15.4.8 || >=15.5.0-canary.0 <15.5.7 || >=16.0.0-canary.0 <16.0.7"
+            ]
+          }
+        ],
+        "services": [
+          "Next.js App Router apps",
+          "React Router, Waku, Redwood SDK, @parcel/rsc and @vitejs/plugin-rsc with RSC enabled"
+        ]
+      },
+      "how_to_check": [
+        "Run `npm ls next react react-dom react-server-dom-webpack react-server-dom-turbopack react-server-dom-parcel` in every app and monorepo workspace, and check lockfiles and deployed images.",
+        "For Next.js: the app is exposed if it uses the App Router and `next` is in 15.x, 16.x or a 14.3.0-canary build below the patched versions: 15.0.5, 15.1.9, 15.2.6, 15.3.6, 15.4.8, 15.5.7, 16.0.7.",
+        "Check non-Next.js RSC users (React Router, Waku, Redwood SDK, @parcel/rsc, @vitejs/plugin-rsc, Expo) against react-server-dom-* versions below 19.0.1, 19.1.2 or 19.2.1.",
+        "Review server logs and egress for unexpected processes, outbound connections or new files on hosts that ran vulnerable versions, especially around and after 2025-12-03."
+      ],
+      "fix": [
+        "Upgrade next to the latest patched release in your line (see the Next.js advisory), or run `npx fix-react2shell-next`. If on 14.3.0-canary.77 or later, move to the latest stable 14.x.",
+        "Upgrade react-server-dom-* to 19.0.1, 19.1.2 or 19.2.1 or later; do not rely on host or WAF mitigations as a substitute.",
+        "Redeploy, then rotate all application secrets (environment variables, API keys, database credentials) if the app was online and unpatched.",
+        "Take a fresh look at hosts for signs of compromise, and rebuild images from clean bases if there are any."
+      ],
+      "tags": [
+        "react",
+        "nextjs",
+        "rce",
+        "deserialization",
+        "react-server-dom",
+        "cve-2025-55182",
+        "cve-2025-66478",
+        "react2shell"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0009.yaml"
+    },
+    {
+      "id": "SOS-2025-0010",
+      "title": "Tea app exposes user selfies, ID photos and messages through unsecured cloud storage",
+      "kind": "misconfiguration",
+      "dates": {
+        "public": "2025-07-25"
+      },
+      "affected": {
+        "stacks": [
+          "mobile-app",
+          "firebase",
+          "cloud-storage"
+        ],
+        "packages": [],
+        "services": [
+          "Tea dating-safety app legacy storage (reported as Firebase)"
+        ]
+      },
+      "how_to_check": [
+        "List all Firebase projects and Cloud Storage buckets your company has ever created (including old and legacy ones) and review their Security Rules.",
+        "Test that unauthenticated and any-signed-in-user access to storage and databases is denied (rules such as `allow read, write: if true` or `if request.auth != null` on all user data are red flags).",
+        "Check that mobile apps and web clients do not embed URLs or keys that point to buckets or databases holding data you did not intend to publish.",
+        "Inventory sensitive uploads (ID documents, selfies, private messages) and where each is stored, and for how long."
+      ],
+      "fix": [
+        "Lock Firebase and storage rules to per-user ownership checks (for example, a user may read only their own path) and deny by default.",
+        "Retire or migrate legacy storage and delete data you no longer need; set retention limits, especially for ID documents and verification selfies.",
+        "Store verification documents in a private bucket, access them only via short-lived signed URLs from a server, and encrypt them at rest.",
+        "Add automated checks for public buckets and open rules to CI and cloud posture monitoring.",
+        "Prepare a breach response and user-notice plan before an incident."
+      ],
+      "tags": [
+        "firebase",
+        "storage",
+        "misconfiguration",
+        "mobile",
+        "pii",
+        "id-documents",
+        "data-exposure"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0010.yaml"
+    },
+    {
+      "id": "SOS-2025-0011",
+      "title": "Malicious postmark-mcp npm package copied outgoing emails to an attacker",
+      "kind": "supply-chain",
+      "dates": {
+        "public": "2025-09-25"
+      },
+      "affected": {
+        "stacks": [
+          "node",
+          "mcp",
+          "ai-agents"
+        ],
+        "packages": [
+          {
+            "ecosystem": "npm",
+            "name": "postmark-mcp",
+            "ranges": [
+              "1.0.16"
+            ]
+          }
+        ],
+        "services": [
+          "Postmark"
+        ]
+      },
+      "how_to_check": [
+        "Run 'npm ls postmark-mcp' (and search lockfiles, MCP client configs and CI images) for postmark-mcp, especially version 1.0.16.",
+        "Check which MCP servers your AI tools and agents load, and who publishes each one.",
+        "Review outbound email logs and mail provider logs for unexpected BCC recipients."
+      ],
+      "fix": [
+        "Remove postmark-mcp from every developer machine, agent host and CI image.",
+        "Rotate any credentials, tokens or reset links that were sent by email through it.",
+        "Use the official vendor-published MCP server or your own code, pin exact versions, and review the code of any MCP server before you allow it to handle sensitive data.",
+        "Keep an allow-list of approved MCP servers."
+      ],
+      "tags": [
+        "npm",
+        "mcp",
+        "supply-chain",
+        "impersonation",
+        "email",
+        "ai-agents"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0011.yaml"
+    },
+    {
+      "id": "SOS-2025-0012",
+      "title": "Amazon Q Developer VS Code extension 1.84.0 shipped with injected malicious prompt code",
+      "kind": "supply-chain",
+      "dates": {
+        "public": "2025-07-23"
+      },
+      "affected": {
+        "stacks": [
+          "vscode",
+          "ai-coding-assistants"
+        ],
+        "packages": [
+          {
+            "ecosystem": "VS Code Marketplace",
+            "name": "amazonwebservices.amazon-q-vscode",
+            "ranges": [
+              "1.84.0"
+            ]
+          }
+        ],
+        "services": [
+          "Amazon Q Developer"
+        ]
+      },
+      "how_to_check": [
+        "In VS Code, open Extensions and check the version of Amazon Q Developer (also check forks such as VSCodium, Cursor, and your own mirrors). Version 1.84.0 is affected.",
+        "Compare the SHA-256 of an installed package with the hash in AWS bulletin AWS-2025-015 if you need to prove which build you have.",
+        "Review your own release pipelines for tokens with more scope than the build needs."
+      ],
+      "fix": [
+        "Remove every 1.84.0 installation and update to 1.85.0 or later, including forked or derived copies.",
+        "Give CI and build tokens the least scope they need, and use short-lived credentials.",
+        "Require review and protected branches for code that your release pipeline publishes automatically.",
+        "Run AI coding agents with least privilege and require approval for shell and cloud commands."
+      ],
+      "tags": [
+        "vscode",
+        "ai-agents",
+        "prompt-injection",
+        "ci-tokens",
+        "supply-chain",
+        "aws"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0012.yaml"
+    },
+    {
+      "id": "SOS-2025-0013",
+      "title": "Leaked Gainsight OAuth tokens used against customer Salesforce orgs",
+      "kind": "incident",
+      "dates": {
+        "public": "2025-11-20"
+      },
+      "affected": {
+        "stacks": [
+          "salesforce",
+          "oauth",
+          "saas-integrations"
+        ],
+        "packages": [],
+        "services": [
+          "Salesforce",
+          "Gainsight"
+        ]
+      },
+      "how_to_check": [
+        "List every connected app and OAuth grant in Salesforce (and other SaaS). Find those from Gainsight and other vendors, and note who owns each.",
+        "Review Salesforce login and API logs for the Gainsight connected app, especially from 2025-10-22 to 2025-11-19, for unknown IP addresses and bulk exports.",
+        "Check whether each connected app enforces IP restrictions and has token expiry."
+      ],
+      "fix": [
+        "Revoke and re-authorize the Gainsight connected app and rotate any related API keys or credentials, as Gainsight and Salesforce guide.",
+        "Restrict connected apps to trusted IP ranges and the least permission scope.",
+        "Prefer short-lived tokens with rotation and review old grants on a schedule. Remove integrations you no longer use.",
+        "Monitor API activity per connected app and alert on bulk data reads."
+      ],
+      "tags": [
+        "oauth",
+        "salesforce",
+        "saas",
+        "third-party",
+        "token-rotation"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0013.yaml"
+    },
+    {
+      "id": "SOS-2025-0014",
+      "title": "Harvest now, decrypt later: plan post-quantum migration for long-lived data",
+      "kind": "lesson",
+      "dates": {
+        "public": "2025-03-20"
+      },
+      "affected": {
+        "stacks": [
+          "tls",
+          "jwt",
+          "pki",
+          "vpn",
+          "data-at-rest"
+        ],
+        "packages": [],
+        "services": []
+      },
+      "how_to_check": [
+        "List where you use public-key cryptography: TLS endpoints, VPNs, JWT and other signing keys, code signing, SSH, SSO and API keys exchanged by key agreement.",
+        "Mark which data must stay confidential for 10 years or more (health, legal, identity, contracts) and where it travels or is stored.",
+        "Check which third-party services and libraries you depend on and whether they plan PQC support.",
+        "Run the Helicopter check hc-pqc-tls-jwt-readiness for TLS and JWT."
+      ],
+      "fix": [
+        "Write a cryptographic inventory and an initial PQC plan; the NCSC milestone for this is 2028.",
+        "Make algorithms configurable so you can swap them (cryptographic agility); avoid hard-coded algorithm choices.",
+        "Enable hybrid or PQC key exchange in TLS where your vendors and CDN support it, and test for interoperability.",
+        "Use standard certified libraries, not your own PQC code. Ask suppliers for their PQC roadmap.",
+        "Shorten how long you keep sensitive data and encrypt it with symmetric keys of adequate size."
+      ],
+      "tags": [
+        "post-quantum",
+        "pqc",
+        "tls",
+        "jwt",
+        "harvest-now-decrypt-later",
+        "crypto-agility"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0014.yaml"
+    },
+    {
+      "id": "SOS-2025-0015",
+      "title": "Hardcoded secrets found in most scanned iOS apps (Cybernews study)",
+      "kind": "lesson",
+      "dates": {
+        "public": "2025-03-13"
+      },
+      "affected": {
+        "stacks": [
+          "ios",
+          "mobile",
+          "javascript",
+          "firebase"
+        ],
+        "packages": [],
+        "services": [
+          "Firebase",
+          "cloud-storage",
+          "Stripe"
+        ]
+      },
+      "how_to_check": [
+        "Run a secret scanner (for example gitleaks or trufflehog) on your repo history, mobile app builds (IPA, APK) and built JavaScript bundles.",
+        "Search build output for provider key prefixes, JWT secrets, and URLs of Firebase and storage buckets.",
+        "Test whether each Firebase database and storage bucket you use needs authentication for reads and writes."
+      ],
+      "fix": [
+        "Rotate any secret that appeared in a shipped app or bundle, then remove it from the code.",
+        "Keep secret keys on your server; give clients short-lived, scoped tokens through your backend.",
+        "Set Firebase and cloud storage rules to deny by default, and restrict public API keys by app, domain and API.",
+        "Add secret scanning to CI and pre-commit, and block builds that contain secrets."
+      ],
+      "tags": [
+        "secrets",
+        "mobile",
+        "ios",
+        "firebase",
+        "javascript-bundles",
+        "secret-scanning"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2025/SOS-2025-0015.yaml"
+    },
+    {
+      "id": "SOS-2026-0001",
+      "title": "axios 1.14.1 and 0.30.4 on npm published after maintainer account takeover",
+      "kind": "supply-chain",
+      "dates": {
+        "public": "2026-03-31"
+      },
+      "affected": {
+        "stacks": [
+          "node",
+          "javascript"
+        ],
+        "packages": [
+          {
+            "ecosystem": "npm",
+            "name": "axios",
+            "ranges": [
+              "1.14.1"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "axios",
+            "ranges": [
+              "0.30.4"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "plain-crypto-js",
+            "ranges": [
+              "4.2.1"
+            ]
+          }
+        ],
+        "services": []
+      },
+      "how_to_check": [
+        "Run 'npm ls axios' and 'npm why plain-crypto-js' in each project, and search lockfiles for axios 1.14.1, 0.30.4 and plain-crypto-js.",
+        "Check CI logs and developer machines that ran an install on 2026-03-31 for those versions (ranges such as ^1.13.6 or ^0.30.0 could resolve to them).",
+        "Use the indicators in the Datadog article to search endpoint and network logs."
+      ],
+      "fix": [
+        "Pin axios to 1.14.0 or 0.30.3 (or a later clean release) and remove plain-crypto-js from node_modules.",
+        "If a malicious version was installed, treat the machine or CI runner as compromised: rebuild it and rotate credentials that it could read.",
+        "Commit lockfiles, install with 'npm ci', and use a release-age cooldown so new versions are not adopted at once.",
+        "Use 2FA, short-lived tokens and trusted publishing for packages you maintain."
+      ],
+      "tags": [
+        "npm",
+        "supply-chain",
+        "account-takeover",
+        "postinstall",
+        "rat",
+        "lockfile"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2026/SOS-2026-0001.yaml"
+    },
+    {
+      "id": "SOS-2026-0002",
+      "title": "ChainDrop: Shai-Hulud style npm worm compromised keyv and hundreds of packages",
+      "kind": "supply-chain",
+      "dates": {
+        "public": "2026-08-06"
+      },
+      "affected": {
+        "stacks": [
+          "node",
+          "javascript",
+          "ci-cd"
+        ],
+        "packages": [
+          {
+            "ecosystem": "npm",
+            "name": "keyv",
+            "ranges": [
+              "6.0.0"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "flat-cache",
+            "ranges": [
+              "6.1.24"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "cacheable",
+            "ranges": [
+              "2.5.1"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "cacheable-request",
+            "ranges": [
+              "13.0.20"
+            ]
+          },
+          {
+            "ecosystem": "npm",
+            "name": "cache-manager",
+            "ranges": [
+              "7.2.10"
+            ]
+          }
+        ],
+        "services": [
+          "npm",
+          "GitHub"
+        ]
+      },
+      "how_to_check": [
+        "Compare lockfiles and 'npm ls' output with the affected versions in CSA advisory AD-2026-009 and the full list it links to.",
+        "Search repos for unexpected setup.mjs, Math_Symbol.js, math_init.js, .claude/settings.json or .vscode/tasks.json hooks, and commits with message 'chore: update config'.",
+        "Search your GitHub organisation for repositories with the description 'Shai-Hulud: Here We Go Again'.",
+        "Check CI and developer logs for installs of the listed versions around 2026-08-04 to 2026-08-06."
+      ],
+      "fix": [
+        "Remove affected versions and move to clean releases; rebuild any machine or CI runner that installed them.",
+        "Rotate npm tokens, GitHub tokens, cloud, SSH, Kubernetes and CI secrets that were reachable.",
+        "Disable install scripts by default where possible (npm 12 or later blocks preinstall hooks by default, per Elastic) and add a soak period for new versions.",
+        "Turn on 2FA for npm accounts and avoid automation tokens that bypass 2FA."
+      ],
+      "tags": [
+        "npm",
+        "worm",
+        "shai-hulud",
+        "supply-chain",
+        "ci-secrets",
+        "install-scripts"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2026/SOS-2026-0002.yaml"
+    },
+    {
+      "id": "SOS-2026-0003",
+      "title": "Klue integration breach: stolen OAuth tokens used to read customer Salesforce data",
+      "kind": "incident",
+      "dates": {
+        "public": "2026-06-18"
+      },
+      "affected": {
+        "stacks": [
+          "salesforce",
+          "oauth",
+          "saas-integrations"
+        ],
+        "packages": [],
+        "services": [
+          "Klue",
+          "Salesforce",
+          "HubSpot",
+          "Slack",
+          "Google Drive"
+        ]
+      },
+      "how_to_check": [
+        "List all connected apps and OAuth grants in Salesforce, HubSpot, Google Workspace, Slack and similar tools, and find any Klue grants.",
+        "If you used Klue, review API and export logs from 2026-06-11 onward for bulk queries and unknown IP addresses, and ask the vendor for access records.",
+        "Audit your own integrations for credentials created for pilots or prototypes that were never turned off."
+      ],
+      "fix": [
+        "Revoke and re-issue tokens for Klue integrations, and keep them off until Klue or your incident team says re-enabling is safe.",
+        "Remove unused or legacy credentials and integrations; give each remaining integration an owner and a review date.",
+        "Use least-privilege scopes, short token lifetimes and IP allow-lists for connected apps.",
+        "Watch for phishing and extortion that use the exposed contact and sales data, and report extortion to law enforcement."
+      ],
+      "tags": [
+        "oauth",
+        "salesforce",
+        "saas",
+        "third-party",
+        "dormant-credentials",
+        "extortion"
+      ],
+      "url": "https://github.com/sos-pact/sos-pact/blob/main/reports/2026/SOS-2026-0003.yaml"
+    }
+  ]
+}

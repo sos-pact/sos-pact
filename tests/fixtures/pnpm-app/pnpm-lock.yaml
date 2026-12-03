@@ -1,0 +1,8 @@
+lockfileVersion: '9.0'
+packages:
+  '@scope/pkg@1.1.2':
+    resolution: {integrity: x}
+  next@14.2.10(react@18.3.1):
+    resolution: {integrity: y}
+snapshots:
+  next@14.2.10(react@18.3.1): {}
