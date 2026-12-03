@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+sos-report.yaml
+sos-report.private.json
