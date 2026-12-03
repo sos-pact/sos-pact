@@ -25,6 +25,50 @@ Add a short block to your AGENTS.md. At the start of dependency or security work
    ```
    PyYAML is needed to read YAML (`pip install pyyaml`). The GitHub CLI `gh` must be installed and logged in. If not, `submit` writes `sos-report.private.json`: email it to security@helicopter.dev.
 
+## More ways to run `sos check`
+
+**GitHub Action.** Needs no token. It runs on the runner and uploads nothing. Pin the action by full commit SHA, not by the moving `v0` tag (replace `<full-sha>` with the commit you reviewed).
+
+```yaml
+name: SOS check
+on:
+  push: { branches: [main] }
+  pull_request:
+  schedule: [{ cron: "0 6 * * 1" }]
+permissions:
+  contents: read
+jobs:
+  sos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@<full-sha>          # pin by SHA
+      - uses: sos-pact/sos-pact@<full-sha>         # v0; pin by SHA
+        with:
+          fail-on: affected                        # or: never
+```
+
+Inputs: `index` (default: the raw index.json URL), `fail-on` (`affected` or `never`). Outputs: `affected`, `check-by-hand`, `not-affected`. The job summary lists each AFFECTED report with evidence and fix steps.
+
+**MCP server** ([mcp/sos_mcp.py](../mcp/sos_mcp.py), stdio, Python standard library only). Tools: `sos_check(path)`, `sos_report_draft()`, `sos_report_submit(file)`.
+
+```
+claude mcp add sos -- python3 /path/to/sos-pact/mcp/sos_mcp.py
+```
+
+Generic `mcp.json`:
+
+```json
+{ "mcpServers": { "sos": { "command": "python3", "args": ["/path/to/sos-pact/mcp/sos_mcp.py"] } } }
+```
+
+**uvx / pip (after a future release; not published yet).** `pyproject.toml` is ready. Then: `uvx sos-pact check .` and `uvx sos-pact report new`. The command is `sos`.
+
+**Badge.** Add to your README (static image, no tracking):
+
+```
+[![SOS checked](https://img.shields.io/badge/SOS-checked-2ea44f)](https://helicopter.dev/sos)
+```
+
 ## For maintainers
 
 The SOS Pact repository must have **Private vulnerability reporting** enabled (Settings > Code security). Without it the API refuses reports, and `submit` falls back to `sos-report.private.json`.
