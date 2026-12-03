@@ -1,0 +1,30 @@
+id: SOS-2025-0008
+title: "Shai-Hulud 2.0: second npm worm wave with preinstall payload and destructive fallback"
+kind: supply-chain
+disclosure: public-source
+dates: {happened: "2025-11-21", public: "2025-11-24"}
+reporter: {name: "SOS Pact seed (helicopter.dev)", credit: false}
+affected:
+  stacks: [node, npm, github, github-actions, ci]
+  packages:
+    - {ecosystem: npm, name: "Roughly 700 to 800 npm packages, including packages from Zapier, ENS, PostHog and Postman (see the Wiz impacted-package list)"}
+  services: ["npm registry", "GitHub", "GitHub Actions", "AWS", "GCP", "Azure"]
+summary: "From about 2025-11-21 to 2025-11-24 a new, evolved Shai-Hulud wave published hundreds of trojanized npm package versions that run on preinstall and steal developer and CI secrets. Wiz counted over 25,000 affected repositories, and verified leaked GitHub, AWS, GCP and Azure credentials. Some variants try to destroy user data if they lose access to both GitHub and npm."
+what_happened: "Wiz and GitLab describe malicious versions published through compromised maintainer accounts. The install-time files setup_bun.js and bun_environment.js installed the Bun runtime, downloaded the TruffleHog scanner, harvested GitHub, npm and cloud credentials, and uploaded them to new public GitHub repositories, marked with the description 'Sha1-Hulud: The Second Coming'. The malware also tried to register a self-hosted GitHub Actions runner, used stolen npm tokens to republish the victim's other packages, and, per GitLab, tried to delete or overwrite user files if it lost access to both GitHub and npm. In CI it runs synchronously. Wiz saw further abuse of leaked credentials on 2025-11-26 and GitHub revoking tokens and removing repositories."
+how_to_check:
+  - "Search lockfiles and CI logs from 2025-11-21 onward for installs of affected versions (use the Wiz impacted-package list)."
+  - "Search installed trees for bun_environment.js and setup_bun.js in node_modules, and the home directory for .truffler-cache/."
+  - "Search GitHub for new repositories with 'Sha1-Hulud' or 'Shai-Hulud' in the description, files named cloud.json, contents.json, environment.json or truffleSecrets.json, and workflow files named discussion.yaml."
+  - "Check for a self-hosted runner named SHA1HULUD and for unexpected npm publishes under your organization."
+fix:
+  - "Do not clean an infected host in a hurry: the malware may delete user files when its access is revoked, so back up needed data first or rebuild the machine from a clean image."
+  - "Clear the npm cache, delete node_modules and pin dependencies to known-clean versions (for example builds from before 2025-11-21)."
+  - "Rotate npm tokens, GitHub PATs, SSH keys and all cloud credentials reachable from affected machines and CI runners; remove rogue runners and workflows."
+  - "Restrict lifecycle scripts in CI (`npm ci --ignore-scripts`), limit outbound network access, use short-lived scoped tokens, and enforce phishing-resistant MFA for developer and CI accounts."
+sources:
+  - "https://www.wiz.io/blog/shai-hulud-2-0-ongoing-supply-chain-attack"
+  - "https://about.gitlab.com/blog/gitlab-discovers-widespread-npm-supply-chain-attack/"
+helicopter_check: null
+tags: [npm, worm, supply-chain, shai-hulud, preinstall, bun, credential-theft, github-actions]
+reviewed_by: "pending-human-review"
+status: published

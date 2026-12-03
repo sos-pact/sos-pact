@@ -1,0 +1,26 @@
+id: SOS-2023-0001
+title: "CircleCI breach: stolen session cookie exposed customer secrets stored in CI"
+kind: incident
+disclosure: public-source
+dates: {happened: "2022-12-16", fixed: "2023-01-07", public: "2023-01-04"}
+reporter: {name: "SOS Pact seed (helicopter.dev)", credit: false}
+affected: {stacks: [CI/CD, GitHub, Bitbucket, AWS], packages: [], services: [CircleCI cloud]}
+summary: "CircleCI reported that an attacker stole a valid SSO session cookie from an engineer laptop and reached production systems holding customer secrets. CircleCI told all customers to treat secrets stored in CircleCI as compromised and rotate them."
+what_happened: "Per CircleCI, malware on an engineer laptop (compromised 2022-12-16) stole a 2FA-backed SSO session cookie. The attacker used it to reach a subset of production systems and exfiltrated customer environment variables, tokens and keys; encryption keys were also taken from a running process. CircleCI disclosed on 2023-01-04, revoked Project and Personal API tokens, and rotated GitHub and Bitbucket OAuth tokens. AWS notified customers whose AWS keys were stored in CircleCI. CircleCI said fewer than five customers reported unauthorized access to third-party systems at the time of its report."
+how_to_check:
+  - "List every secret stored in CircleCI: project environment variables, contexts, SSH keys, runner tokens, API tokens."
+  - "Check whether each was created or last changed before 2023-01-05; if so, treat it as exposed."
+  - "Review audit logs of the systems those secrets reach (cloud, registries, GitHub) from 2022-12-16 to the date you rotated."
+  - "Look for AWS emails titled \"[Action Required] CircleCI Security Alert to Rotate Access Keys\"."
+fix:
+  - "Rotate each secret at its source (AWS, GitHub, registry, etc.), then store the new value in CircleCI. Deleting it from CircleCI alone is not enough."
+  - "Replace project SSH keys and API tokens; rotate runner tokens."
+  - "Prefer short-lived credentials (OIDC) over long-lived keys in CI."
+  - "Restrict CI secrets with contexts and least-privilege scopes, and alert on unusual use of cloud keys."
+sources:
+  - "https://circleci.com/blog/january-4-2023-security-alert/"
+  - "https://circleci.com/blog/jan-4-2023-incident-report/"
+helicopter_check: null
+tags: [ci-cd, secrets, session-hijack, rotation, circleci]
+reviewed_by: "pending-human-review"
+status: published

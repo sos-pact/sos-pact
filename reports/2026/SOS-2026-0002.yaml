@@ -1,0 +1,64 @@
+id: SOS-2026-0002
+title: 'ChainDrop: Shai-Hulud style npm worm compromised keyv and hundreds of packages'
+kind: supply-chain
+disclosure: public-source
+dates:
+  happened: '2026-08-04'
+  public: '2026-08-06'
+reporter:
+  name: SOS Pact seed (helicopter.dev)
+  credit: false
+affected:
+  stacks:
+  - node
+  - javascript
+  - ci-cd
+  packages:
+  - ecosystem: npm
+    name: keyv
+    ranges:
+    - 6.0.0
+  - ecosystem: npm
+    name: flat-cache
+    ranges:
+    - 6.1.24
+  - ecosystem: npm
+    name: cacheable
+    ranges:
+    - 2.5.1
+  - ecosystem: npm
+    name: cacheable-request
+    ranges:
+    - 13.0.20
+  - ecosystem: npm
+    name: cache-manager
+    ranges:
+    - 7.2.10
+  services:
+  - npm
+  - GitHub
+summary: Elastic Security Labs and the Singapore CSA reported a self-spreading npm worm called ChainDrop (a Shai-Hulud variant). It started with the keyv maintainer and trojanized more than 400 packages (Elastic) and over 1,300 versions (CSA). It steals developer and CI credentials during install.
+what_happened: Elastic identified the campaign on 2026-08-04 and published on 2026-08-06. A preinstall hook runs a dropper. The worm uses stolen npm tokens that can publish without 2FA to republish other packages the victim can write to. With GitHub tokens it adds malicious hooks to repositories, including config files that run when a folder is opened in Claude Code or VS Code. It targets cloud, GitHub, SSH, Kubernetes, npm and AI tool credentials. The CSA advisory AD-2026-009 lists notable affected versions. This report does not confirm the date of clean-up; check the advisory links for the current state.
+how_to_check:
+- Compare lockfiles and 'npm ls' output with the affected versions in CSA advisory AD-2026-009 and the full list it links to.
+- 'Search repos for unexpected setup.mjs, Math_Symbol.js, math_init.js, .claude/settings.json or .vscode/tasks.json hooks, and commits with message ''chore: update config''.'
+- 'Search your GitHub organisation for repositories with the description ''Shai-Hulud: Here We Go Again''.'
+- Check CI and developer logs for installs of the listed versions around 2026-08-04 to 2026-08-06.
+fix:
+- Remove affected versions and move to clean releases; rebuild any machine or CI runner that installed them.
+- Rotate npm tokens, GitHub tokens, cloud, SSH, Kubernetes and CI secrets that were reachable.
+- Disable install scripts by default where possible (npm 12 or later blocks preinstall hooks by default, per Elastic) and add a soak period for new versions.
+- Turn on 2FA for npm accounts and avoid automation tokens that bypass 2FA.
+sources:
+- https://www.elastic.co/security-labs/shai-hulud-chaindrop-npm-supply-chain
+- https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-009/
+helicopter_check: null
+tags:
+- npm
+- worm
+- shai-hulud
+- supply-chain
+- ci-secrets
+- install-scripts
+reviewed_by: pending-human-review
+status: published

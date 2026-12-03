@@ -1,0 +1,104 @@
+name: Public report
+description: Share your own fixed incident or an already-public lesson. Never use this for unpatched issues in someone else's software.
+title: "[report] "
+labels: ["report", "needs-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form only for **Path 1 (PUBLIC)**: your own incident or bug that is already fixed, or an already-public advisory or post-mortem.
+        For a hole in someone else's product, or anything not fixed yet, **stop** and use the private path in DISCLOSURE.md.
+        Maintainers assign the report ID.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: "This is fixed or already public, no secrets, no exploit steps."
+          required: true
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      description: Short and factual.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [incident, vulnerability, misconfiguration, supply-chain, lesson]
+    validations:
+      required: true
+  - type: dropdown
+    id: disclosure
+    attributes:
+      label: Disclosure
+      options: [own-incident-fixed, public-source]
+    validations:
+      required: true
+  - type: input
+    id: dates
+    attributes:
+      label: Dates
+      description: "happened (optional), fixed, in YYYY-MM-DD. Example: happened 2026-10-02, fixed 2026-10-03"
+    validations:
+      required: true
+  - type: input
+    id: reporter
+    attributes:
+      label: Reporter name and GitHub handle
+    validations:
+      required: true
+  - type: dropdown
+    id: credit
+    attributes:
+      label: Credit
+      options: ["Show my name", "Anonymous"]
+    validations:
+      required: true
+  - type: textarea
+    id: affected
+    attributes:
+      label: Affected
+      description: "Stacks (for example node, django), packages (ecosystem, name, version ranges) and services."
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Two or three sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What happened
+      description: Facts in order. No secrets, internal hostnames, customer data or exploit steps.
+    validations:
+      required: true
+  - type: textarea
+    id: how_to_check
+    attributes:
+      label: How to check
+      description: Steps a startup can follow to find out if it is affected.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Fix
+      description: Steps to fix and to confirm the fix.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: One https URL per line. Required for already-public items.
+  - type: input
+    id: tags
+    attributes:
+      label: Tags
+      description: Comma-separated, lowercase.

@@ -1,0 +1,154 @@
+# SOS report schema v0.
+# JSON Schema (draft 2020-12) written in YAML. Every file in reports/ is validated against it.
+# scripts/validate.py enforces the same rules without extra dependencies.
+# Licence: MIT (this schema). Reports themselves are CC-BY-4.0.
+$schema: "https://json-schema.org/draft/2020-12/schema"
+$id: "sos-pact/report.v0"
+title: SOS report v0
+description: >-
+  One security lesson shared under the SOS Pact. Never include secrets, internal hostnames,
+  customer data or step-by-step exploit details. Never describe an unpatched hole in
+  someone else's software: use the private path in DISCLOSURE.md.
+type: object
+additionalProperties: false
+required:
+  - id
+  - title
+  - kind
+  - disclosure
+  - dates
+  - reporter
+  - affected
+  - summary
+  - what_happened
+  - how_to_check
+  - fix
+  - sources
+  - helicopter_check
+  - tags
+  - reviewed_by
+  - status
+properties:
+  id:
+    description: Report ID. YYYY is the year of acceptance. NNNN counts up from 0001 in that year.
+    type: string
+    pattern: "^SOS-[0-9]{4}-[0-9]{4}$"
+  title:
+    description: Short factual title. No blame, no hype.
+    type: string
+    minLength: 5
+    maxLength: 120
+  kind:
+    type: string
+    enum: [incident, vulnerability, misconfiguration, supply-chain, lesson]
+  disclosure:
+    description: >-
+      own-incident-fixed: your own incident or bug, already fixed.
+      public-source: already public (advisory or post-mortem), cited in sources.
+      coordinated-after-fix: reported privately, public after the vendor fix or 90 days.
+    type: string
+    enum: [own-incident-fixed, public-source, coordinated-after-fix]
+  dates:
+    type: object
+    additionalProperties: false
+    required: [public]
+    properties:
+      happened:
+        description: Optional. When it happened (YYYY-MM-DD).
+        type: [string, "null"]
+        format: date
+      fixed:
+        description: >-
+          When it was fixed (YYYY-MM-DD). Required when disclosure is own-incident-fixed
+          or coordinated-after-fix.
+        type: [string, "null"]
+        format: date
+      public:
+        description: When this report became public (YYYY-MM-DD).
+        type: string
+        format: date
+  reporter:
+    type: object
+    additionalProperties: false
+    required: [name, credit]
+    properties:
+      name:
+        type: string
+        minLength: 1
+      github:
+        description: Optional GitHub handle, without "@".
+        type: [string, "null"]
+      credit:
+        description: true = show the name on the report, the derived check and CREDITS.md. false = anonymous.
+        type: boolean
+  affected:
+    type: object
+    additionalProperties: false
+    required: [stacks, packages, services]
+    properties:
+      stacks:
+        description: Languages, frameworks or platforms, for example "node", "django", "kubernetes".
+        type: array
+        items: {type: string, minLength: 1}
+      packages:
+        type: array
+        items:
+          type: object
+          additionalProperties: false
+          required: [ecosystem, name]
+          properties:
+            ecosystem:
+              description: OSV ecosystem name, for example npm, PyPI, Go, crates.io, Maven, RubyGems.
+              type: string
+              minLength: 1
+            name: {type: string, minLength: 1}
+            ranges:
+              description: Optional affected version ranges, for example "<4.2.1" or ">=2.0.0 <2.3.4".
+              type: array
+              items: {type: string, minLength: 1}
+      services:
+        description: Hosted services or products involved, for example "github-actions", "aws-s3".
+        type: array
+        items: {type: string, minLength: 1}
+  summary:
+    description: Two or three sentences. What a startup needs to know.
+    type: string
+    minLength: 20
+  what_happened:
+    description: Facts in plain words, in order. No secrets, no exploit steps.
+    type: string
+    minLength: 20
+  how_to_check:
+    description: Steps a startup can follow to find out if it is affected.
+    type: array
+    minItems: 1
+    items: {type: string, minLength: 1}
+  fix:
+    description: Steps to fix and to confirm the fix.
+    type: array
+    minItems: 1
+    items: {type: string, minLength: 1}
+  sources:
+    description: Public sources. https URLs only. At least one when disclosure is public-source.
+    type: array
+    items: {type: string, pattern: "^https://[^\\s]+$"}
+  helicopter_check:
+    description: >-
+      ID of the helicopter.dev check (see helisec/check.v0) derived from this report,
+      or null if there is none yet.
+    type: [string, "null"]
+  tags:
+    type: array
+    items: {type: string, pattern: "^[a-z0-9][a-z0-9-]*$"}
+  reviewed_by:
+    description: GitHub handle of the maintainer who reviewed it. null only while status is draft.
+    type: [string, "null"]
+  status:
+    type: string
+    enum: [draft, published, withdrawn]
+# Rules checked by scripts/validate.py beyond the schema above:
+#   - ids are unique across reports/
+#   - the file is reports/YYYY/<id>.yaml and YYYY matches the id
+#   - status published needs reviewed_by and dates.public
+#   - disclosure own-incident-fixed or coordinated-after-fix needs dates.fixed
+#   - disclosure public-source needs at least one source

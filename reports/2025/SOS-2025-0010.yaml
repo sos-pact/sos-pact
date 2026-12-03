@@ -1,0 +1,31 @@
+id: SOS-2025-0010
+title: "Tea app exposes user selfies, ID photos and messages through unsecured cloud storage"
+kind: misconfiguration
+disclosure: public-source
+dates: {happened: "2025-07-25", public: "2025-07-25"}
+reporter: {name: "SOS Pact seed (helicopter.dev)", credit: false}
+affected:
+  stacks: [mobile-app, firebase, cloud-storage]
+  packages: []
+  services: ["Tea dating-safety app legacy storage (reported as Firebase)"]
+summary: "On 2025-07-25 404 Media reported that a database of Tea app user images was posted on 4chan after being found in an exposed Firebase storage bucket with no authentication. Tea said about 72,000 images were taken, including about 13,000 selfies and photo IDs. A second exposure of more than 1 million direct messages followed."
+what_happened: "404 Media reported that 4chan users found a public Firebase bucket and that the bucket URL matched one in Tea's Android app. Tea stated that a legacy storage system, holding data from before February 2024 that had not been migrated to its newer system, was accessed without authorization: about 13,000 selfies and ID photos submitted for verification and about 59,000 images from posts, comments and messages. Tea said emails and phone numbers were not exposed. Security Affairs and 404 Media later reported a second exposure of about 1.1 million direct messages from 2023 to 2025, attributed to a researcher finding that any user with an API key could read the data. Some details (the exact bucket and data age) are disputed in press reports. Startups can use this as a lesson on locked-down storage, legacy data and retention."
+how_to_check:
+  - "List all Firebase projects and Cloud Storage buckets your company has ever created (including old and legacy ones) and review their Security Rules."
+  - "Test that unauthenticated and any-signed-in-user access to storage and databases is denied (rules such as `allow read, write: if true` or `if request.auth != null` on all user data are red flags)."
+  - "Check that mobile apps and web clients do not embed URLs or keys that point to buckets or databases holding data you did not intend to publish."
+  - "Inventory sensitive uploads (ID documents, selfies, private messages) and where each is stored, and for how long."
+fix:
+  - "Lock Firebase and storage rules to per-user ownership checks (for example, a user may read only their own path) and deny by default."
+  - "Retire or migrate legacy storage and delete data you no longer need; set retention limits, especially for ID documents and verification selfies."
+  - "Store verification documents in a private bucket, access them only via short-lived signed URLs from a server, and encrypt them at rest."
+  - "Add automated checks for public buckets and open rules to CI and cloud posture monitoring."
+  - "Prepare a breach response and user-notice plan before an incident."
+sources:
+  - "https://404media.co/women-dating-safety-app-tea-breached-users-ids-posted-to-4chan"
+  - "https://securityaffairs.com/180539/data-breach/hackers-leak-images-and-comments-from-women-dating-safety-app-tea.html"
+  - "https://simonwillison.net/2025/Jul/26/official-statement-from-tea/"
+helicopter_check: null
+tags: [firebase, storage, misconfiguration, mobile, pii, id-documents, data-exposure]
+reviewed_by: "pending-human-review"
+status: published

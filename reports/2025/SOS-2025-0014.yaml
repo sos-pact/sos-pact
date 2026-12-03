@@ -1,0 +1,31 @@
+id: SOS-2025-0014
+title: "Harvest now, decrypt later: plan post-quantum migration for long-lived data"
+kind: lesson
+disclosure: public-source
+dates: {public: "2025-03-20"}
+reporter: {name: "SOS Pact seed (helicopter.dev)", credit: false}
+affected:
+  stacks: [tls, jwt, pki, vpn, data-at-rest]
+  packages: []
+  services: []
+summary: "Public bodies now publish post-quantum cryptography (PQC) timelines: the UK NCSC (2028 plan, 2031 early migration, 2035 complete), the EU coordinated roadmap (start by end of 2026, high-risk use cases by end of 2030) and NIST IR 8547. Data that must stay secret for many years can be recorded now and decrypted later when quantum computers exist, so startups with long-lived sensitive data should begin an inventory."
+what_happened: "The UK NCSC published PQC migration timelines on 2025-03-20. The European Commission published the coordinated implementation roadmap on 2025-06-23, with milestones from the NIS Cooperation Group. NIST published the final NIST IR 8547, Transition to Post-Quantum Cryptography Standards, in October 2026 (initial draft 2024-11-12), building on the PQC standards it released in August 2024. NCSC advises organisations to record how long data must stay confidential, map their cryptography, build cryptographic agility and engage suppliers. This is guidance, not a single incident."
+how_to_check:
+  - "List where you use public-key cryptography: TLS endpoints, VPNs, JWT and other signing keys, code signing, SSH, SSO and API keys exchanged by key agreement."
+  - "Mark which data must stay confidential for 10 years or more (health, legal, identity, contracts) and where it travels or is stored."
+  - "Check which third-party services and libraries you depend on and whether they plan PQC support."
+  - "Run the Helicopter check hc-pqc-tls-jwt-readiness for TLS and JWT."
+fix:
+  - "Write a cryptographic inventory and an initial PQC plan; the NCSC milestone for this is 2028."
+  - "Make algorithms configurable so you can swap them (cryptographic agility); avoid hard-coded algorithm choices."
+  - "Enable hybrid or PQC key exchange in TLS where your vendors and CDN support it, and test for interoperability."
+  - "Use standard certified libraries, not your own PQC code. Ask suppliers for their PQC roadmap."
+  - "Shorten how long you keep sensitive data and encrypt it with symmetric keys of adequate size."
+sources:
+  - https://www.ncsc.gov.uk/guidance/pqc-migration-timelines
+  - https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography
+  - https://csrc.nist.gov/pubs/ir/8547/final
+helicopter_check: hc-pqc-tls-jwt-readiness
+tags: [post-quantum, pqc, tls, jwt, harvest-now-decrypt-later, crypto-agility]
+reviewed_by: "pending-human-review"
+status: published

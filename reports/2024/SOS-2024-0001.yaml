@@ -1,0 +1,50 @@
+id: SOS-2024-0001
+title: xz-utils backdoor in liblzma 5.6.0 and 5.6.1 (CVE-2024-3094)
+kind: supply-chain
+disclosure: public-source
+dates:
+  public: '2024-03-29'
+reporter:
+  name: SOS Pact seed (helicopter.dev)
+  credit: false
+affected:
+  stacks:
+  - Linux
+  - OpenSSH
+  - systemd
+  - Docker base images
+  packages:
+  - ecosystem: Linux distro packages
+    name: xz
+    ranges:
+    - '>=5.6.0 <=5.6.1'
+  - ecosystem: Linux distro packages
+    name: liblzma
+    ranges:
+    - '>=5.6.0 <=5.6.1'
+  services: []
+summary: Andres Freund reported on 2024-03-29 that the upstream xz release tarballs 5.6.0 and 5.6.1 contained obfuscated code that alters liblzma at build time. On affected x86-64 Linux builds it can interfere with sshd authentication. Red Hat assigned CVE-2024-3094.
+what_happened: Freund noticed slow SSH logins and Valgrind errors on Debian sid and traced them to xz. The malicious script appears only in the release tarballs, not the git source, and unpacks an object file hidden in test files. It targets x86-64 Linux builds with glibc, GCC and the GNU linker (Debian and RPM packaging), and reaches sshd through libsystemd's dependency on liblzma. Most stable distributions had not shipped the versions; Debian stable releases are listed as not affected. Vegard Nossum wrote a detection script and Florian Weimer extracted the injected code.
+how_to_check:
+- Run `xz --version` and `ls -l $(ldd $(which sshd) | awk '/liblzma/{print $3}')` on hosts, images and CI runners.
+- 'Check package managers: `dpkg -l xz-utils liblzma5`, `rpm -q xz xz-libs`, `apk info xz`, `brew list --versions xz`.'
+- Scan container base images built from rolling or testing distro releases in March 2024.
+- Check CI and build systems that fetch xz tarballs directly.
+fix:
+- Downgrade to a pre-5.6.0 build (for example 5.4.x) or install the distribution's patched package; rebuild affected images.
+- Rotate credentials on any host that ran a vulnerable sshd exposed to the internet.
+- Pin base-image digests and package versions; prefer stable releases over rolling ones for production.
+- Where possible, build from VCS source and compare it with release tarballs.
+sources:
+- https://openwall.com/lists/oss-security/2024/03/29/4
+- https://security-tracker.debian.org/tracker/CVE-2024-3094
+helicopter_check: null
+tags:
+- xz
+- liblzma
+- openssh
+- backdoor
+- cve-2024-3094
+- supply-chain
+reviewed_by: pending-human-review
+status: published

@@ -1,0 +1,66 @@
+id: SOS-2025-0009
+title: 'React2Shell: unauthenticated RCE in React Server Components (CVE-2025-55182) and Next.js (CVE-2025-66478)'
+kind: vulnerability
+disclosure: public-source
+dates:
+  happened: '2025-11-29'
+  fixed: '2025-12-03'
+  public: '2025-12-03'
+reporter:
+  name: SOS Pact seed (helicopter.dev)
+  credit: false
+affected:
+  stacks:
+  - react
+  - nextjs
+  - react-server-components
+  - node
+  packages:
+  - ecosystem: npm
+    name: react-server-dom-webpack
+    ranges:
+    - '>=19.0.0 <19.0.1 || >=19.1.0 <19.1.2 || >=19.2.0 <19.2.1'
+  - ecosystem: npm
+    name: react-server-dom-turbopack
+    ranges:
+    - '>=19.0.0 <19.0.1 || >=19.1.0 <19.1.2 || >=19.2.0 <19.2.1'
+  - ecosystem: npm
+    name: react-server-dom-parcel
+    ranges:
+    - '>=19.0.0 <19.0.1 || >=19.1.0 <19.1.2 || >=19.2.0 <19.2.1'
+  - ecosystem: npm
+    name: next
+    ranges:
+    - '>=14.3.0-canary.77 <15.0.5 || >=15.1.0-canary.0 <15.1.9 || >=15.2.0-canary.0 <15.2.6 || >=15.3.0-canary.0 <15.3.6 || >=15.4.0-canary.0 <15.4.8 || >=15.5.0-canary.0 <15.5.7 || >=16.0.0-canary.0 <16.0.7'
+  services:
+  - Next.js App Router apps
+  - React Router, Waku, Redwood SDK, @parcel/rsc and @vitejs/plugin-rsc with RSC enabled
+summary: A critical (CVSS 10.0) unauthenticated remote code execution flaw in how React Server Components deserialize requests was disclosed on 2025-12-03 and tracked as CVE-2025-55182 (React) and CVE-2025-66478 (Next.js). An attacker could send a crafted HTTP request to a vulnerable server. Fixes are React 19.0.1, 19.1.2 and 19.2.1 and patched Next.js releases; the Next.js advisory says there is no workaround other than upgrading.
+what_happened: The vulnerability was reported to the Meta Bug Bounty program on 2025-11-29 by Lachlan Davidson, confirmed on 2025-11-30, fixed on 2025-12-01 and published on npm with the CVE on 2025-12-03. The weakness is unsafe deserialization (CWE-502) in the react-server-dom-* packages. Apps are affected if they use a framework or bundler that supports React Server Components, even without defining Server Function endpoints. Apps without a server, or not using RSC, are not affected. For Next.js, only apps using the App Router on 15.x, 16.x or 14.3.0-canary.77 and later canaries are affected; 13.x, 14.x stable, Pages Router and Edge Runtime are not. Vercel advised that apps online and unpatched as of 2025-12-04 13:00 PT should rotate secrets. Later React advisories cover follow-up denial-of-service and source exposure issues, so move to the latest patch in your line.
+how_to_check:
+- Run `npm ls next react react-dom react-server-dom-webpack react-server-dom-turbopack react-server-dom-parcel` in every app and monorepo workspace, and check lockfiles and deployed images.
+- 'For Next.js: the app is exposed if it uses the App Router and `next` is in 15.x, 16.x or a 14.3.0-canary build below the patched versions: 15.0.5, 15.1.9, 15.2.6, 15.3.6, 15.4.8, 15.5.7, 16.0.7.'
+- Check non-Next.js RSC users (React Router, Waku, Redwood SDK, @parcel/rsc, @vitejs/plugin-rsc, Expo) against react-server-dom-* versions below 19.0.1, 19.1.2 or 19.2.1.
+- Review server logs and egress for unexpected processes, outbound connections or new files on hosts that ran vulnerable versions, especially around and after 2025-12-03.
+fix:
+- Upgrade next to the latest patched release in your line (see the Next.js advisory), or run `npx fix-react2shell-next`. If on 14.3.0-canary.77 or later, move to the latest stable 14.x.
+- Upgrade react-server-dom-* to 19.0.1, 19.1.2 or 19.2.1 or later; do not rely on host or WAF mitigations as a substitute.
+- Redeploy, then rotate all application secrets (environment variables, API keys, database credentials) if the app was online and unpatched.
+- Take a fresh look at hosts for signs of compromise, and rebuild images from clean bases if there are any.
+sources:
+- https://react.dev/blog/2025/12/03/critical-security-vulnerability-in-react-server-components
+- https://github.com/facebook/react/security/advisories/GHSA-fv66-9v8q-g76r
+- https://nextjs.org/blog/CVE-2025-66478
+- https://github.com/advisories/GHSA-9qr9-h5gf-34mp
+helicopter_check: null
+tags:
+- react
+- nextjs
+- rce
+- deserialization
+- react-server-dom
+- cve-2025-55182
+- cve-2025-66478
+- react2shell
+reviewed_by: pending-human-review
+status: published

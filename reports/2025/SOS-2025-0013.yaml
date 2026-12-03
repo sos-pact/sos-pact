@@ -1,0 +1,29 @@
+id: SOS-2025-0013
+title: "Leaked Gainsight OAuth tokens used against customer Salesforce orgs"
+kind: incident
+disclosure: public-source
+dates: {happened: "2025-11-16", public: "2025-11-20"}
+reporter: {name: "SOS Pact seed (helicopter.dev)", credit: false}
+affected:
+  stacks: [salesforce, oauth, saas-integrations]
+  packages: []
+  services: [Salesforce, Gainsight]
+summary: "On 2025-11-19 Salesforce found unusual API activity from Gainsight-published connected apps and revoked all active access and refresh tokens for them. Gainsight says attackers used old Salesforce OAuth tokens issued to its connector, and that long-lived tokens were the root issue. Salesforce said it found no flaw in its platform."
+what_happened: "Gainsight's CTO says a self-identified threat actor sent Mandiant a file of 285 Salesforce OAuth tokens on 2025-11-20, tested about 250 of them in bulk on 2025-10-22, and used working tokens against customer orgs between 2025-11-16 and 2025-11-19. Some tokens dated back to 2017. Mandiant and CrowdStrike could not find the source of the leak. Salesforce revoked the tokens and briefly removed the apps from AppExchange. Gainsight then added token rotation, single-use refresh tokens, trusted IP ranges and PKCE. Other vendors, such as Zendesk, Gong and HubSpot, disabled related connectors as a precaution."
+how_to_check:
+  - "List every connected app and OAuth grant in Salesforce (and other SaaS). Find those from Gainsight and other vendors, and note who owns each."
+  - "Review Salesforce login and API logs for the Gainsight connected app, especially from 2025-10-22 to 2025-11-19, for unknown IP addresses and bulk exports."
+  - "Check whether each connected app enforces IP restrictions and has token expiry."
+fix:
+  - "Revoke and re-authorize the Gainsight connected app and rotate any related API keys or credentials, as Gainsight and Salesforce guide."
+  - "Restrict connected apps to trusted IP ranges and the least permission scope."
+  - "Prefer short-lived tokens with rotation and review old grants on a schedule. Remove integrations you no longer use."
+  - "Monitor API activity per connected app and alert on bulk data reads."
+sources:
+  - https://www.recordedfuture.com/blog/salesforce-gainsight-security-incident
+  - https://www.bleepingcomputer.com/news/security/salesforce-investigates-customer-data-theft-via-gainsight-breach/
+  - https://www.gainsight.com/blog/how-we-accelerated-a-year-of-security-work-in-weeks/
+helicopter_check: null
+tags: [oauth, salesforce, saas, third-party, token-rotation]
+reviewed_by: "pending-human-review"
+status: published

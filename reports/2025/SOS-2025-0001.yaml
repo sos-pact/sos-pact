@@ -1,0 +1,48 @@
+id: SOS-2025-0001
+title: tj-actions/changed-files GitHub Action compromised to leak CI secrets
+kind: supply-chain
+disclosure: public-source
+dates:
+  happened: '2025-03-14'
+  fixed: '2025-03-15'
+  public: '2025-03-14'
+reporter:
+  name: SOS Pact seed (helicopter.dev)
+  credit: false
+affected:
+  stacks:
+  - github-actions
+  - ci-cd
+  packages:
+  - ecosystem: GitHub Actions
+    name: tj-actions/changed-files
+    ranges:
+    - <=45.0.7
+  services:
+  - GitHub Actions
+summary: On 2025-03-14 an attacker used a compromised token to repoint most release tags of tj-actions/changed-files to a malicious commit. The code printed secrets from CI runner memory into workflow logs (CVE-2025-30066). StepSecurity detected it; the advisory counts over 23,000 repositories using the action.
+what_happened: StepSecurity's Harden-Runner flagged an unexpected request to gist.githubusercontent.com. The malicious commit (0e58ed8671d6b60d0890c21b07f8835ace038e67) ran a script that read secrets from the runner process and wrote them, base64-encoded, to the build log. In public repositories anyone could read these logs. The maintainer said a personal access token for the tj-actions-bot account was compromised, and GitHub could not determine how. GitHub removed the action on 2025-03-15 and restored it after cleanup. The advisory lists 46.0.1 as patched.
+how_to_check:
+- Search all repos and workflow files for `tj-actions/changed-files`, including reusable workflows and composite actions.
+- Review workflow runs from 2025-03-14 to 2025-03-15 that used the action; look for long base64 blobs in logs.
+- Check whether any workflow references commit 0e58ed8671d6b60d0890c21b07f8835ace038e67.
+- Check egress logs or Harden-Runner data for calls to gist.githubusercontent.com from CI.
+fix:
+- Upgrade to 46.0.1 or later, or replace the action, and pin it to a full commit SHA instead of a tag.
+- Rotate every secret available to workflows that ran the action in the window (cloud keys, tokens, registry credentials, deploy keys), starting with public repositories.
+- Delete workflow run logs that contain leaked values.
+- Pin all third-party actions to full-length commit SHAs, set minimal `permissions:` on workflows, and restrict allowed actions in org settings.
+- Avoid long-lived personal access tokens for automation; use GitHub Apps or OIDC.
+sources:
+- https://github.com/advisories/GHSA-mrrh-fwg8-r2c3
+- https://www.stepsecurity.io/blog/harden-runner-detection-tj-actions-changed-files-action-is-compromised
+- https://github.com/tj-actions/changed-files/issues/2464
+helicopter_check: null
+tags:
+- supply-chain
+- github-actions
+- ci-secrets
+- cve-2025-30066
+- sha-pinning
+reviewed_by: pending-human-review
+status: published

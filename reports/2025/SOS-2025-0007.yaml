@@ -1,0 +1,33 @@
+id: SOS-2025-0007
+title: "Shai-Hulud: self-spreading npm worm steals tokens and secrets"
+kind: supply-chain
+disclosure: public-source
+dates: {happened: "2025-09-14", public: "2025-09-15"}
+reporter: {name: "SOS Pact seed (helicopter.dev)", credit: false}
+affected:
+  stacks: [node, npm, github, github-actions, ci]
+  packages:
+    - {ecosystem: npm, name: "@crowdstrike/* (many packages; one of several affected scopes, see sources for lists)"}
+  services: ["npm registry", "GitHub", "GitHub Actions"]
+summary: "From 2025-09-14, a worm named Shai-Hulud compromised hundreds of npm package versions (Socket counted 526; Wiz cited 100+ packages, GitHub removed more than 500). Installing an infected version ran a script that harvested secrets and used stolen npm tokens to infect the victim's own packages. GitHub removed the packages and blocked uploads with the malware's indicators."
+what_happened: "Wiz and Socket describe a post-install script that downloaded the TruffleHog scanner, searched the host and environment for tokens and cloud keys (including metadata service credentials), and sent them to an attacker webhook. With npm tokens it published infected versions of every package the victim could write to; with GitHub tokens it created public repositories named Shai-Hulud, added a workflow that exfiltrated repository secrets, and moved private repositories to public repositories with a -migration suffix. Wiz assessed that credentials from the earlier Nx s1ngularity attack were the likely upstream source. Socket documented waves from 2025-09-14 and reported compromised CrowdStrike packages published by the crowdstrike-publisher account. GitHub, notified on 2025-09-14, removed over 500 packages and announced npm changes: trusted publishing, 2FA required for local publishing, short-lived granular tokens, and FIDO-based 2FA."
+how_to_check:
+  - "Search lockfiles and CI logs for installs of the affected package versions (use the lists in the Wiz and Socket posts) around 2025-09-14 to 2025-09-19."
+  - "Search your GitHub organization and developer accounts for repositories named Shai-Hulud, repositories with a -migration suffix or the description 'Shai-Hulud Migration', and branches named shai-hulud."
+  - "Search repositories for unexpected workflow files such as .github/workflows/shai-hulud-workflow.yml or shai-hulud.yaml."
+  - "Review npm publish history for your own packages for versions you did not publish; review GitHub audit logs for unusual API activity and repository visibility changes."
+  - "On hosts that installed affected versions, look for /tmp/processor.sh, /tmp/migrate-repos.sh and /tmp/github-migration."
+fix:
+  - "Delete node_modules, run `npm cache clean --force`, and reinstall from clean versions; block affected versions in registry proxies."
+  - "Rotate npm tokens, GitHub tokens and PATs, SSH keys, cloud keys (AWS, GCP, Azure) and any secrets present in environment variables of machines or CI runners that installed affected versions."
+  - "Delete unauthorized workflows and branches, and make exposed repositories private again."
+  - "Switch publishing to npm trusted publishing, require phishing-resistant 2FA, and keep CI tokens short-lived and scoped."
+  - "Where practical, disable install scripts in CI (`npm ci --ignore-scripts`) and restrict outbound network access from build jobs."
+sources:
+  - "https://www.wiz.io/blog/shai-hulud-npm-supply-chain-attack"
+  - "https://socket.dev/blog/ongoing-supply-chain-attack-targets-crowdstrike-npm-packages"
+  - "https://blog.github.com/security/supply-chain-security/our-plan-for-a-more-secure-npm-supply-chain/"
+helicopter_check: null
+tags: [npm, worm, supply-chain, shai-hulud, credential-theft, github-actions, trufflehog, post-install]
+reviewed_by: "pending-human-review"
+status: published

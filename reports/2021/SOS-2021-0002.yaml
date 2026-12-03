@@ -1,0 +1,34 @@
+id: SOS-2021-0002
+title: "Codecov Bash Uploader tampered with to steal CI secrets"
+kind: supply-chain
+disclosure: public-source
+dates:
+  happened: "2021-01-31"
+  fixed: "2021-04-01"
+  public: "2021-04-15"
+reporter: {name: "SOS Pact seed (helicopter.dev)", credit: false}
+affected:
+  stacks: [ci, github-actions, circleci, bitrise, bash]
+  packages:
+    - {ecosystem: other, name: "Codecov Bash Uploader (codecov.io/bash)"}
+    - {ecosystem: GitHub Actions, name: codecov/codecov-action}
+  services: [Codecov, CircleCI Codecov Orb, Bitrise Codecov Step]
+summary: "Between 2021-01-31 and 2021-04-01 an unknown party modified Codecov's Bash Uploader script so that it sent CI environment variables and git remote data to an outside server. A customer found it when the script checksum did not match the one on GitHub. Anyone who ran the script in CI in that period must treat the secrets in that CI job as exposed."
+what_happened: "Codecov reported that an attacker extracted a Google Cloud Storage service account HMAC key from an intermediate layer of its public self-hosted Docker image, then used it to change the Bash Uploader file that users download. The Codecov GitHub Action, CircleCI Orb and Bitrise Step used the same script. Codecov revoked the key, removed the change, rotated production keys, rebuilt its public images, and said it would sign the new uploader. It disclosed the incident on 2021-04-15 and began in-app notices on 2021-04-29."
+how_to_check:
+  - "Search CI configs for `codecov.io/bash`, `codecov/codecov-action`, the Codecov CircleCI Orb and the Bitrise Codecov Step."
+  - "Find CI runs between 2021-01-31 and 2021-04-01 that used the Bash Uploader."
+  - "List which environment variables and tokens those jobs could read (`env` output in a job, CI secret settings)."
+  - "If you keep a local copy of the script, compare its SHA checksum with the value published by Codecov."
+fix:
+  - "Rotate every credential, token and key that was available to an affected CI job, then review how those credentials were used."
+  - "Replace the Bash Uploader with Codecov's current signed uploader, and verify the checksum or signature in CI."
+  - "Pin third-party actions and orbs to a full commit SHA and avoid piping downloaded scripts into a shell without verification."
+  - "Give CI jobs only the secrets they need, and prefer short-lived credentials."
+sources:
+  - "https://about.codecov.io/security-update/"
+  - "https://about.codecov.io/apr-2021-post-mortem/"
+helicopter_check: null
+tags: [codecov, ci, supply-chain, secrets, rotation]
+reviewed_by: "pending-human-review"
+status: published

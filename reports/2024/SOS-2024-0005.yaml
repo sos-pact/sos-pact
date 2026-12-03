@@ -1,0 +1,30 @@
+id: SOS-2024-0005
+title: "Public .env files on web servers used in a cloud extortion campaign"
+kind: misconfiguration
+disclosure: public-source
+dates: {public: "2024-08-15"}
+reporter: {name: "SOS Pact seed (helicopter.dev)", credit: false}
+affected:
+  stacks: [any web stack, docker, php, node, aws]
+  packages: []
+  services: [AWS IAM, AWS S3, web servers, Mailgun]
+summary: "Palo Alto Networks Unit 42 reported a large campaign that scanned the internet for publicly readable .env files and used the cloud keys inside to reach AWS accounts, copy data and demand payment. Unit 42 put the cause on misconfigured victim servers, not on a flaw in any vendor."
+what_happened: "Unit 42 reported that attackers scanned more than 230 million targets and found about 110,000 domains that served .env files. The files held over 90,000 unique variables, including about 7,000 cloud service keys and about 1,500 social media keys. The attackers used exposed AWS IAM keys to gain access, created new roles, scanned for S3 data, exfiltrated and deleted it, and left ransom notes. Some files also held Mailgun credentials."
+how_to_check:
+  - "From outside your network, request `/.env` and common variants (`/.env.local`, `/.env.production`, `/.env.bak`) on every domain, subdomain and staging host. A 200 response with file content is a leak."
+  - "Check that your web server document root does not contain `.env` files, for example with `find <webroot> -name '.env*'`."
+  - "Check your web server and CDN config for rules that deny dotfiles."
+  - "Search CloudTrail for unexpected `CreateRole`, `AttachRolePolicy`, `ListBuckets`, `GetObject` and `DeleteObject` calls, and for use of access keys from unknown IPs or unused regions."
+fix:
+  - "Remove .env files from web-accessible directories and from container images; inject secrets at run time from a secrets manager or the platform."
+  - "Deny dotfile requests in the web server, reverse proxy or CDN."
+  - "Treat every secret in an exposed file as stolen: rotate and revoke it, then review its access logs."
+  - "Prefer IAM roles and temporary credentials over long-lived access keys; apply least privilege and restrict iam:CreateRole and iam:AttachRolePolicy."
+  - "Turn on CloudTrail (with S3 data events), VPC flow logs and GuardDuty, keep logs at least 90 days, and disable unused AWS regions."
+sources:
+  - "https://unit42.paloaltonetworks.com/large-scale-cloud-extortion-operation/"
+  - "https://thehackernews.com/2024/08/attackers-exploit-public-env-files-to.html"
+helicopter_check: null
+tags: [env-files, secrets, aws, extortion, misconfiguration, iam]
+reviewed_by: "pending-human-review"
+status: published

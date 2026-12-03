@@ -1,0 +1,30 @@
+id: SOS-2024-0006
+title: "Misconfigured Firebase security rules expose user data on hundreds of sites"
+kind: misconfiguration
+disclosure: public-source
+dates: {public: "2024-03-18"}
+reporter: {name: "SOS Pact seed (helicopter.dev)", credit: false}
+affected:
+  stacks: [firebase, web, mobile]
+  packages: []
+  services: [Firebase Realtime Database, Firebase security rules]
+summary: "Three researchers (mrbruh, xyzeva and logykk) scanned about 5 million domains and found roughly 900 sites whose Firebase databases were open because security rules were missing or too loose. About 125 million records were readable, and many sites also allowed writes."
+what_happened: "The researchers built an internet-wide scanner for Firebase instances. According to The Register and Malwarebytes, they found 916 sites with misconfigured instances, exposing names, emails, phone numbers, passwords (about 20 million, almost all in plaintext) and billing data. Some instances had no security rules at all, and most affected sites also allowed anyone to write. The researchers emailed 842 site owners; only about 1 percent replied, and about a quarter of owners fixed the issue. This is a configuration mistake by app owners, not a Firebase vulnerability."
+how_to_check:
+  - "In the Firebase console, open Rules for Realtime Database, Firestore and Storage, and look for `\".read\": true`, `\".write\": true`, `allow read, write: if true`, or rules that only check `request.time`."
+  - "Look for test-mode rules that were never tightened."
+  - "From outside your app, request `https://<project>.firebaseio.com/.json` without credentials; any data returned means the database is public."
+  - "Search your database fields for plaintext passwords, tokens or billing data."
+fix:
+  - "Write rules that deny by default and allow access only to signed-in users for their own data (for example, compare `request.auth.uid` with the record owner)."
+  - "Disallow public writes."
+  - "Use Firebase Authentication for sign-in; never store passwords in your own database fields."
+  - "Test rules with the Firebase Emulator and add rule tests to CI."
+  - "If data was exposed, rotate exposed secrets, notify affected users where law requires, and review database access logs."
+sources:
+  - "https://www.theregister.com/2024/03/18/google_firebase_cloud_security/"
+  - "https://www.malwarebytes.com/blog/privacy/2024/03/19-million-plaintext-passwords-exposed-by-incorrectly-configured-firebase-instances"
+helicopter_check: null
+tags: [firebase, security-rules, misconfiguration, data-exposure, baas]
+reviewed_by: "pending-human-review"
+status: published

@@ -1,0 +1,31 @@
+id: SOS-2024-0008
+title: "LLMjacking: stolen cloud credentials used to run up AI model bills"
+kind: incident
+disclosure: public-source
+dates: {public: "2024-05-06"}
+reporter: {name: "SOS Pact seed (helicopter.dev)", credit: false}
+affected:
+  stacks: [aws, azure, gcp, laravel, llm]
+  packages: []
+  services: [AWS Bedrock, Azure OpenAI, GCP Vertex AI, OpenAI, Anthropic, Mistral, ElevenLabs, OpenRouter, AI21 Labs]
+summary: "Sysdig reported attackers using stolen cloud credentials to call hosted LLM services, probably to resell access while the victim paid. Sysdig estimated worst-case cost for a victim at over 46,000 USD per day."
+what_happened: "Sysdig's Threat Research Team described an attack that began with a system running a vulnerable Laravel version (CVE-2021-3129), from which cloud credentials were taken. The attackers then used a script to test credentials against ten AI services and tried to invoke Claude models on AWS Bedrock. They checked what the keys could do without running real queries, and checked logging settings to avoid detection. Sysdig noted possible resale through a reverse proxy, quota exhaustion for the real owner, and possible model data theft."
+how_to_check:
+  - "Review cloud billing and usage for unexpected spikes in Bedrock, Azure OpenAI, Vertex AI or other AI API spend."
+  - "Search CloudTrail for `InvokeModel`, `InvokeModelWithResponseStream` and `GetFoundationModelAvailability` calls from unknown identities or IPs, and for repeated ValidationException errors."
+  - "Check that AI model invocation logging is on, since CloudTrail does not record prompts or responses."
+  - "List all AI provider API keys (cloud and direct) and find where they are stored: repos, .env files, CI secrets, images."
+  - "Patch known-vulnerable frameworks (for example Laravel, CVE-2021-3129) on any system that holds cloud credentials."
+fix:
+  - "Revoke and rotate any AI or cloud key that may be exposed."
+  - "Use roles and short-lived credentials instead of long-lived keys; grant only the model access each workload needs."
+  - "Use service control policies or equivalent to allow only approved models and regions."
+  - "Set budgets, quotas and billing alerts on every AI provider account."
+  - "Keep keys in a secrets manager and scan repos and CI logs for leaked keys."
+sources:
+  - "https://sysdig.com/blog/llmjacking-stolen-cloud-credentials-used-in-new-ai-attack/"
+  - "https://thehackernews.com/2024/05/researchers-uncover-llmjacking-scheme.html"
+helicopter_check: null
+tags: [ai-api-keys, llmjacking, stolen-credentials, bedrock, cost-abuse, secrets]
+reviewed_by: "pending-human-review"
+status: published

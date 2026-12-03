@@ -1,0 +1,225 @@
+#!/usr/bin/env python3
+"""Validate SOS report files. Stdlib plus PyYAML.
+
+Usage:
+    python3 scripts/validate.py            # checks every reports/**/*.yaml
+    python3 scripts/validate.py PATH ...   # checks the given files or folders
+
+Exit code 0 = no errors. Exit code 1 = at least one error.
+"""
+from __future__ import annotations
+
+import re
+import sys
+from datetime import date
+from pathlib import Path
+
+try:
+    import yaml
+except ImportError:  # pragma: no cover
+    sys.exit("error: PyYAML is required (pip install pyyaml)")
+
+ROOT = Path(__file__).resolve().parent.parent
+ID_RE = re.compile(r"^SOS-(\d{4})-(\d{4})$")
+TAG_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
+URL_RE = re.compile(r"^https://[^\s/]+\S*$")
+KINDS = {"incident", "vulnerability", "misconfiguration", "supply-chain", "lesson"}
+DISCLOSURES = {"own-incident-fixed", "public-source", "coordinated-after-fix"}
+STATUSES = {"draft", "published", "withdrawn"}
+TOP_KEYS = {
+    "id", "title", "kind", "disclosure", "dates", "reporter", "affected", "summary",
+    "what_happened", "how_to_check", "fix", "sources", "helicopter_check", "tags",
+    "reviewed_by", "status",
+}
+
+
+def is_str(v, min_len=1):
+    return isinstance(v, str) and len(v.strip()) >= min_len
+
+
+def as_date(v):
+    """YAML turns 2026-10-02 into a date object; accept strings too."""
+    if isinstance(v, date):
+        return v
+    if isinstance(v, str):
+        try:
+            return date.fromisoformat(v)
+        except ValueError:
+            return None
+    return None
+
+
+def str_list(v, name, errs, min_items=0):
+    if not isinstance(v, list):
+        errs.append(f"{name}: must be a list")
+        return []
+    if len(v) < min_items:
+        errs.append(f"{name}: needs at least {min_items} item(s)")
+    for i, item in enumerate(v):
+        if not is_str(item):
+            errs.append(f"{name}[{i}]: must be a non-empty string")
+    return v
+
+
+def check_report(d, path: Path) -> tuple[list[str], str | None]:
+    errs: list[str] = []
+    if not isinstance(d, dict):
+        return ["top level must be a mapping"], None
+    for k in sorted(TOP_KEYS - d.keys()):
+        errs.append(f"missing required field: {k}")
+    for k in sorted(d.keys() - TOP_KEYS):
+        errs.append(f"unknown field: {k}")
+
+    rid = d.get("id")
+    if "id" in d:
+        m = ID_RE.match(rid) if isinstance(rid, str) else None
+        if not m:
+            errs.append("id: must look like SOS-YYYY-NNNN")
+        else:
+            if path.parent.name != "schema":  # schema/ holds the example only
+                if path.stem != rid:
+                    errs.append(f"id: file name {path.name} must be {rid}.yaml")
+                if path.parent.name != m.group(1):
+                    errs.append(f"id: file must be in a folder named {m.group(1)}")
+    if "title" in d and not (is_str(d["title"], 5) and len(d["title"]) <= 120):
+        errs.append("title: 5 to 120 characters")
+    if "kind" in d and d["kind"] not in KINDS:
+        errs.append(f"kind: must be one of {sorted(KINDS)}")
+    if "disclosure" in d and d["disclosure"] not in DISCLOSURES:
+        errs.append(f"disclosure: must be one of {sorted(DISCLOSURES)}")
+    if "status" in d and d["status"] not in STATUSES:
+        errs.append(f"status: must be one of {sorted(STATUSES)}")
+
+    dates = d.get("dates")
+    if "dates" in d:
+        if not isinstance(dates, dict):
+            errs.append("dates: must be a mapping")
+        else:
+            for k in dates.keys() - {"happened", "fixed", "public"}:
+                errs.append(f"dates.{k}: unknown field")
+            if "public" not in dates or as_date(dates.get("public")) is None:
+                errs.append("dates.public: required, format YYYY-MM-DD")
+            for k in ("happened", "fixed"):
+                if dates.get(k) is not None and as_date(dates[k]) is None:
+                    errs.append(f"dates.{k}: format YYYY-MM-DD or null")
+            h, f = as_date(dates.get("happened")), as_date(dates.get("fixed"))
+            if h and f and f < h:
+                errs.append("dates: fixed is before happened")
+            if (d.get("disclosure") in {"own-incident-fixed", "coordinated-after-fix"}
+                    and isinstance(dates, dict) and as_date(dates.get("fixed")) is None):
+                errs.append(f"dates.fixed: required when disclosure is {d['disclosure']}")
+
+    rep = d.get("reporter")
+    if "reporter" in d:
+        if not isinstance(rep, dict):
+            errs.append("reporter: must be a mapping")
+        else:
+            for k in rep.keys() - {"name", "github", "credit"}:
+                errs.append(f"reporter.{k}: unknown field")
+            if not is_str(rep.get("name")):
+                errs.append("reporter.name: required")
+            if not isinstance(rep.get("credit"), bool):
+                errs.append("reporter.credit: required, true or false")
+            gh = rep.get("github")
+            if gh is not None and not (is_str(gh) and not gh.startswith("@")):
+                errs.append("reporter.github: handle without '@', or null")
+
+    aff = d.get("affected")
+    if "affected" in d:
+        if not isinstance(aff, dict):
+            errs.append("affected: must be a mapping")
+        else:
+            for k in aff.keys() - {"stacks", "packages", "services"}:
+                errs.append(f"affected.{k}: unknown field")
+            for k in ("stacks", "services"):
+                if k not in aff:
+                    errs.append(f"affected.{k}: required (use [] if none)")
+                else:
+                    str_list(aff[k], f"affected.{k}", errs)
+            pk = aff.get("packages")
+            if pk is None:
+                errs.append("affected.packages: required (use [] if none)")
+            elif not isinstance(pk, list):
+                errs.append("affected.packages: must be a list")
+            else:
+                for i, p in enumerate(pk):
+                    n = f"affected.packages[{i}]"
+                    if not isinstance(p, dict):
+                        errs.append(f"{n}: must be a mapping")
+                        continue
+                    for k in p.keys() - {"ecosystem", "name", "ranges"}:
+                        errs.append(f"{n}.{k}: unknown field")
+                    for k in ("ecosystem", "name"):
+                        if not is_str(p.get(k)):
+                            errs.append(f"{n}.{k}: required")
+                    if "ranges" in p:
+                        str_list(p["ranges"], f"{n}.ranges", errs)
+
+    for k in ("summary", "what_happened"):
+        if k in d and not is_str(d[k], 20):
+            errs.append(f"{k}: at least 20 characters")
+    for k in ("how_to_check", "fix"):
+        if k in d:
+            str_list(d[k], k, errs, min_items=1)
+
+    if "sources" in d:
+        src = str_list(d["sources"], "sources", errs)
+        for i, u in enumerate(src):
+            if isinstance(u, str) and not URL_RE.match(u):
+                errs.append(f"sources[{i}]: must be an https URL")
+        if d.get("disclosure") == "public-source" and not src:
+            errs.append("sources: public-source needs at least one source")
+
+    if "helicopter_check" in d and d["helicopter_check"] is not None and not is_str(d["helicopter_check"]):
+        errs.append("helicopter_check: a check id string or null")
+    if "tags" in d:
+        for i, t in enumerate(str_list(d["tags"], "tags", errs)):
+            if isinstance(t, str) and not TAG_RE.match(t):
+                errs.append(f"tags[{i}]: lowercase letters, digits and '-' only")
+    if "reviewed_by" in d and d["reviewed_by"] is not None and not is_str(d["reviewed_by"]):
+        errs.append("reviewed_by: a GitHub handle or null")
+    if d.get("status") == "published" and not is_str(d.get("reviewed_by")):
+        errs.append("reviewed_by: required when status is published")
+    return errs, rid if isinstance(rid, str) else None
+
+
+def collect(args: list[str]) -> list[Path]:
+    targets = [Path(a) for a in args] or [ROOT / "reports"]
+    files: list[Path] = []
+    for t in targets:
+        if t.is_dir():
+            files += sorted(t.rglob("*.yaml"))
+        elif t.is_file():
+            files.append(t)
+        else:
+            print(f"error: not found: {t}")
+            sys.exit(1)
+    return files
+
+
+def main(argv: list[str]) -> int:
+    files = collect(argv)
+    seen: dict[str, Path] = {}
+    n_err = 0
+    for f in files:
+        try:
+            data = yaml.safe_load(f.read_text(encoding="utf-8"))
+        except yaml.YAMLError as e:
+            print(f"{f}: invalid YAML: {e}")
+            n_err += 1
+            continue
+        errs, rid = check_report(data, f)
+        if rid:
+            if rid in seen:
+                errs.append(f"duplicate id (also in {seen[rid]})")
+            else:
+                seen[rid] = f
+        for e in errs:
+            print(f"{f}: {e}")
+        n_err += len(errs)
+    print(f"checked {len(files)} file(s): {n_err} error(s)")
+    return 1 if n_err else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

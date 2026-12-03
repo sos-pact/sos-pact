@@ -1,0 +1,24 @@
+id: SOS-2023-0005
+title: "Sourcegraph: committed site-admin token used to take over admin access"
+kind: incident
+disclosure: public-source
+dates: {happened: "2023-07-14", fixed: "2023-08-30", public: "2023-08-30"}
+reporter: {name: "SOS Pact seed (helicopter.dev)", credit: false}
+affected: {stacks: [source control, secrets management], packages: [], services: [Sourcegraph.com (public instance)]}
+summary: "Sourcegraph disclosed that an engineer committed an active site-admin access token on 2023-07-14. An attacker used it on 2023-08-30 to gain admin access to Sourcegraph.com and run a free-API proxy. Self-hosted customer instances and private code were not affected."
+what_happened: "Per Sourcegraph, the token passed its code analysis checks. An attacker created an account on 2023-08-28 and on 2023-08-30 used the token to raise it to site-admin. They raised API rate limits and set up a proxy app that gave others free use of the APIs and LLM. Sourcegraph's team found it the same day, revoked access and rotated license keys that may have been seen. Exposed data may have included license recipient names and emails, a subset of license keys and community user emails; Sourcegraph found no sign of private code or data being accessed."
+how_to_check:
+  - "Run a secret scanner (for example gitleaks or trufflehog) over repo history, including PRs and forks."
+  - "Check whether any admin or service tokens in your systems have no expiry or are broader than needed."
+  - "Review admin audit logs for privilege changes on accounts created recently."
+fix:
+  - "Revoke and rotate any token found in git history; removing the commit is not enough."
+  - "Enable push protection and secret scanning in CI and on the Git host."
+  - "Use short-lived, scoped tokens, and monitor for sudden API usage spikes."
+sources:
+  - "https://sourcegraph.com/blog/security-update-august-2023"
+  - "https://www.securityweek.com/sourcegraph-discloses-data-breach-following-access-token-leak/"
+helicopter_check: null
+tags: [secrets, leaked-token, admin-access, secret-scanning, sourcegraph]
+reviewed_by: "pending-human-review"
+status: published

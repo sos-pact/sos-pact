@@ -1,0 +1,53 @@
+id: SOS-2026-0001
+title: axios 1.14.1 and 0.30.4 on npm published after maintainer account takeover
+kind: supply-chain
+disclosure: public-source
+dates:
+  happened: '2026-03-31'
+  fixed: '2026-03-31'
+  public: '2026-03-31'
+reporter:
+  name: SOS Pact seed (helicopter.dev)
+  credit: false
+affected:
+  stacks:
+  - node
+  - javascript
+  packages:
+  - ecosystem: npm
+    name: axios
+    ranges:
+    - 1.14.1
+  - ecosystem: npm
+    name: axios
+    ranges:
+    - 0.30.4
+  - ecosystem: npm
+    name: plain-crypto-js
+    ranges:
+    - 4.2.1
+  services: []
+summary: On 2026-03-31 attackers took over an axios maintainer's npm account and published axios 1.14.1 and 0.30.4, which added the dependency plain-crypto-js 4.2.1. Its postinstall script downloaded a remote access trojan. npm removed the versions within about 3 hours. Datadog reported the versions were live from about 00:21 to 03:25 UTC.
+what_happened: Datadog Security Labs reports the attacker used social engineering against a maintainer to get access to the npm credentials, then published both versions by hand, bypassing the project's GitHub Actions trusted publishing. The malicious dependency never appeared in axios code but ran a postinstall script. After the maintainer contacted npm, npm replaced plain-crypto-js with a security placeholder, removed the compromised axios versions and revoked tokens. The Register reported Google attributed the attack to a suspected North Korean actor. The maintainer reset credentials and revoked a long-lived token.
+how_to_check:
+- Run 'npm ls axios' and 'npm why plain-crypto-js' in each project, and search lockfiles for axios 1.14.1, 0.30.4 and plain-crypto-js.
+- Check CI logs and developer machines that ran an install on 2026-03-31 for those versions (ranges such as ^1.13.6 or ^0.30.0 could resolve to them).
+- Use the indicators in the Datadog article to search endpoint and network logs.
+fix:
+- Pin axios to 1.14.0 or 0.30.3 (or a later clean release) and remove plain-crypto-js from node_modules.
+- 'If a malicious version was installed, treat the machine or CI runner as compromised: rebuild it and rotate credentials that it could read.'
+- Commit lockfiles, install with 'npm ci', and use a release-age cooldown so new versions are not adopted at once.
+- Use 2FA, short-lived tokens and trusted publishing for packages you maintain.
+sources:
+- https://securitylabs.datadoghq.com/articles/axios-npm-supply-chain-compromise/
+- https://theregister.com/2026/03/31/axios_npm_backdoor_rat
+helicopter_check: null
+tags:
+- npm
+- supply-chain
+- account-takeover
+- postinstall
+- rat
+- lockfile
+reviewed_by: pending-human-review
+status: published

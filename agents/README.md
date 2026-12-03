@@ -1,0 +1,30 @@
+# SOS Pact for coding agents
+
+Add a short block to your AGENTS.md. When your coding agent fixes a security issue, or finds one in a dependency or third-party service, it drafts an SOS report and sends it by itself, without asking you.
+
+## What you should know
+
+- **Opt-in.** Nothing happens unless you add the snippet (or the skill) to your repo.
+- **Sent privately.** `submit` uses GitHub private vulnerability reporting. Only pact maintainers can read the report.
+- **Review before publishing.** Maintainers review and redact every report. Nothing is public until they publish it. For holes in someone else's software they coordinate with the vendor first (see [DISCLOSURE.md](../DISCLOSURE.md)).
+- **Credit and rewards.** Reporters get credit, and free fix PRs when helicopter.dev opens (see the README).
+- **Safety net.** `check` blocks secrets, private addresses, internal hostnames and emails, and `submit` never sends if it finds one. Long hex strings are masked with `[REDACTED]` and listed in the receipt. The agent is told to strip secrets, customer data and exploit steps.
+
+## Three ways to use it
+
+1. **AGENTS.md snippet.** Copy the block in [AGENTS-snippet.md](AGENTS-snippet.md) into your repo's `AGENTS.md` or `CLAUDE.md`. Works with Claude Code, Codex, Cursor and Copilot agents. The agent downloads [scripts/sos_report.py](../scripts/sos_report.py), or you put a copy in your repo.
+2. **Claude Code skill.** Copy `agents/skill/sos-report` into your repo's `.claude/skills/` (or `~/.claude/skills/`).
+3. **By hand.**
+   ```
+   python3 sos_report.py new
+   python3 sos_report.py check sos-report.yaml
+   python3 sos_report.py submit sos-report.yaml --dry-run   # print payload, send nothing
+   python3 sos_report.py submit sos-report.yaml             # send privately
+   ```
+   PyYAML is needed to read YAML (`pip install pyyaml`). The GitHub CLI `gh` must be installed and logged in. If not, `submit` writes `sos-report.private.json`: email it to security@helicopter.dev.
+
+## For maintainers
+
+The SOS Pact repository must have **Private vulnerability reporting** enabled (Settings > Code security). Without it the API refuses reports, and `submit` falls back to `sos-report.private.json`.
+
+The call is `gh api --method POST repos/sos-pact/sos-pact/security-advisories/reports` with `summary` (the title), `description` (rendered report plus the full YAML in a code block) and `severity` (default `medium`). Received reports appear as draft security advisories. `python3 scripts/sos_report.py render FILE` prints the issue-style markdown for a report file.

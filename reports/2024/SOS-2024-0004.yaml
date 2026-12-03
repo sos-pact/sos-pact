@@ -1,0 +1,50 @@
+id: SOS-2024-0004
+title: Ultralytics PyPI releases poisoned through GitHub Actions
+kind: supply-chain
+disclosure: public-source
+dates:
+  happened: '2024-12-04'
+  fixed: '2024-12-05'
+  public: '2024-12-05'
+reporter:
+  name: SOS Pact seed (helicopter.dev)
+  credit: false
+affected:
+  stacks:
+  - python
+  - ml
+  - ci-cd
+  packages:
+  - ecosystem: PyPI
+    name: ultralytics
+    ranges:
+    - 8.3.41, 8.3.42, 8.3.45, 8.3.46
+  services:
+  - GitHub Actions
+  - PyPI
+summary: Four ultralytics releases on PyPI carried a cryptocurrency miner that was not in the public GitHub repository. PyPI, Trail of Bits and Socket traced it to the project's GitHub Actions workflows and a leftover PyPI API token, not to a PyPI flaw.
+what_happened: The first two bad releases (8.3.41 and 8.3.42) were built and published by the project's own release workflow. Researchers, including William Woodruff of Trail of Bits and Adnan Khan, assessed that an attacker poisoned the GitHub Actions cache that the release job later restored, after a script injection in a workflow that used pull_request_target. Two later releases (8.3.45 and 8.3.46) were uploaded with a PyPI API token that had not been revoked. PyPI removed all four versions. Build attestations still looked valid, so they did not reveal the cache poisoning.
+how_to_check:
+- Run `pip freeze | grep -i ultralytics` (or `pip show ultralytics`) on dev machines, CI runners, containers and servers.
+- Search lockfiles, requirements files and image build logs for ultralytics 8.3.41, 8.3.42, 8.3.45 or 8.3.46.
+- Look for unexpected high CPU use or unknown processes on hosts or CI runners that installed these versions.
+- 'If you publish packages: search your workflows for `pull_request_target`, untrusted input used in `run:` steps, shared caches in release jobs, and long-lived PyPI API tokens.'
+fix:
+- Uninstall the four affected versions and install a version you have reviewed that was released after them; pin it with hashes (`pip install --require-hashes`).
+- Rebuild affected images and CI runners from clean bases.
+- Rotate any secrets that were present on hosts that ran an affected version.
+- 'If you publish packages: move to PyPI Trusted Publishing, revoke unused API tokens, publish from a dedicated workflow with minimal permissions, and do not restore shared caches in release jobs.'
+- Audit workflows with a tool such as zizmor and pin third-party actions to full commit SHAs.
+sources:
+- https://blog.pypi.org/posts/2024-12-11-ultralytics-attack-analysis/
+- https://socket.dev/blog/ultralytics-pypi-package-compromised-through-github-actions-cache-poisoning
+helicopter_check: null
+tags:
+- supply-chain
+- pypi
+- github-actions
+- cache-poisoning
+- cryptominer
+- trusted-publishing
+reviewed_by: pending-human-review
+status: published

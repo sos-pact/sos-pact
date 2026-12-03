@@ -1,0 +1,24 @@
+id: SOS-2023-0002
+title: "3CX Desktop App trojanized in a supply chain attack (CVE-2023-29059)"
+kind: supply-chain
+disclosure: public-source
+dates: {happened: "2023-03-03", public: "2023-03-30"}
+reporter: {name: "SOS Pact seed (helicopter.dev)", credit: false}
+affected: {stacks: [Windows, macOS, VoIP], packages: [], services: [3CX Desktop App (Electron Windows and macOS clients)]}
+summary: "Signed 3CX Desktop App installers and updates contained malicious libraries. CrowdStrike and Sophos, among others, flagged it, and 3CX confirmed it on 2023-03-30; the issue is tracked as CVE-2023-29059."
+what_happened: "Security vendors (SentinelOne, CrowdStrike, ESET and others) alerted on the legitimate, signed 3CX app from 2023-03-22. The MSI or an update delivered a malicious ffmpeg.dll that loaded a payload from d3dcompiler_47.dll, which fetched an information stealer targeting browser data. Affected Windows builds were 18.12.407 and 18.12.416; macOS builds were 18.11.1213, 18.12.402, 18.12.407 and 18.12.416. CrowdStrike assessed involvement of a North Korea-linked actor; Sophos said it could not verify that attribution with high confidence. 3CX advised uninstalling the desktop app and using the PWA client until fixed builds shipped."
+how_to_check:
+  - "Search endpoint inventory (MDM, EDR, software list) for 3CXDesktopApp, especially versions 18.12.407, 18.12.416 (Windows) and 18.11.1213, 18.12.402, 18.12.407, 18.12.416 (macOS)."
+  - "Search EDR and DNS logs from March 2023 for the indicator domains in the CrowdStrike post."
+  - "Check for unexpected ffmpeg.dll or d3dcompiler_47.dll in the 3CX install folder."
+fix:
+  - "Uninstall the affected desktop app; use the browser PWA client or a fixed version from 3CX."
+  - "If a host ran an affected build, reset passwords and sessions for accounts used in its browsers and re-image if EDR shows second-stage activity."
+  - "Add a review step (allow-list or staged rollout) for auto-updating third-party desktop software."
+sources:
+  - "https://www.crowdstrike.com/en-us/blog/crowdstrike-detects-and-prevents-active-intrusion-campaign-targeting-3cxdesktopapp-customers/"
+  - "https://www.bleepingcomputer.com/news/security/hackers-compromise-3cx-desktop-app-in-a-supply-chain-attack/"
+helicopter_check: null
+tags: [supply-chain, desktop-app, dll-sideloading, cve-2023-29059, 3cx]
+reviewed_by: "pending-human-review"
+status: published

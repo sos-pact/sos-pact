@@ -1,0 +1,28 @@
+id: SOS-2025-0015
+title: "Hardcoded secrets found in most scanned iOS apps (Cybernews study)"
+kind: lesson
+disclosure: public-source
+dates: {public: "2025-03-13"}
+reporter: {name: "SOS Pact seed (helicopter.dev)", credit: false}
+affected:
+  stacks: [ios, mobile, javascript, firebase]
+  packages: []
+  services: [Firebase, cloud-storage, Stripe]
+summary: "Cybernews researchers analysed more than 156,000 iOS apps and found more than 815,000 hardcoded secrets. About 71% of apps leaked at least one secret, and the average was 5.2 per app. Many were low-risk identifiers, but the set included cloud storage endpoints without authentication and some payment keys."
+what_happened: "Cybernews scanned the code of about 156,000 iOS apps (about 8% of the App Store). Reports say it found about 83,000 hardcoded cloud storage endpoints, of which 836 needed no authentication and could expose more than 400 TB of data, and about 51,000 Firebase endpoints, thousands of them open to outsiders. It also found 19 Stripe secret keys. TechRadar and Malwarebytes covered the study in March 2025. Anything shipped inside an app or JavaScript bundle can be extracted by users, so it is not a secret."
+how_to_check:
+  - "Run a secret scanner (for example gitleaks or trufflehog) on your repo history, mobile app builds (IPA, APK) and built JavaScript bundles."
+  - "Search build output for provider key prefixes, JWT secrets, and URLs of Firebase and storage buckets."
+  - "Test whether each Firebase database and storage bucket you use needs authentication for reads and writes."
+fix:
+  - "Rotate any secret that appeared in a shipped app or bundle, then remove it from the code."
+  - "Keep secret keys on your server; give clients short-lived, scoped tokens through your backend."
+  - "Set Firebase and cloud storage rules to deny by default, and restrict public API keys by app, domain and API."
+  - "Add secret scanning to CI and pre-commit, and block builds that contain secrets."
+sources:
+  - https://www.malwarebytes.com/blog/news/2025/03/research-on-ios-apps-shows-widespread-exposure-of-secrets
+  - https://www.techradar.com/pro/security/thousands-of-ios-apps-found-to-expose-user-data-and-leak-stripe-keys
+helicopter_check: null
+tags: [secrets, mobile, ios, firebase, javascript-bundles, secret-scanning]
+reviewed_by: "pending-human-review"
+status: published

@@ -1,0 +1,43 @@
+id: SOS-2024-0002
+title: 'polyfill.io domain takeover: CDN script began injecting malware'
+kind: supply-chain
+disclosure: public-source
+dates:
+  happened: '2024-02-01'
+  fixed: '2024-06-27'
+  public: '2024-06-25'
+reporter:
+  name: SOS Pact seed (helicopter.dev)
+  credit: false
+affected:
+  stacks:
+  - frontend
+  - web
+  - e-commerce
+  packages: []
+  services:
+  - cdn.polyfill.io
+summary: After the polyfill.io domain was sold in early 2024, scripts served from cdn.polyfill.io were changed to inject malware into mobile visitors. Sansec published details on 2024-06-25, estimating over 100,000 sites embedded it.
+what_happened: Cloudflare noted in February 2024 that the domain had moved to a new owner (Funnull), raising supply chain concerns. Sansec reports the dynamically generated polyfill code later redirected some mobile users to a betting site via a fake analytics domain, and avoided admin users and analytics tools. Cloudflare began rewriting cdn.polyfill.io requests to its own mirror on 2024-06-27, and Namecheap put the domain on hold the same day. Sansec lists JSTOR, Intuit and the World Economic Forum among embedding sites.
+how_to_check:
+- 'Search repos, templates, CMS themes and tag-manager configs: `grep -rIn "polyfill.io" .`'
+- Check live pages and CSP reports for scripts loaded from polyfill.io or related domains Sansec lists.
+- Check third-party scripts that themselves load polyfill.io.
+fix:
+- Remove polyfill.io references; modern browsers rarely need polyfills.
+- If needed, self-host the polyfill or use a trusted mirror (for example Cloudflare cdnjs or Fastly).
+- Use Subresource Integrity (integrity attributes) and a Content-Security-Policy to limit third-party scripts.
+- Inventory third-party scripts and review them when a domain or maintainer changes.
+sources:
+- https://sansec.io/research/polyfill-supply-chain-attack
+- https://blog.cloudflare.com/polyfill-io-now-available-on-cdnjs-reduce-your-supply-chain-risk/
+helicopter_check: null
+tags:
+- polyfill
+- cdn
+- domain-takeover
+- third-party-scripts
+- sri
+- csp
+reviewed_by: pending-human-review
+status: published

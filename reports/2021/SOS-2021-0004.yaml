@@ -1,0 +1,45 @@
+id: SOS-2021-0004
+title: GitHub Actions pull_request_target 'pwn request' misconfiguration
+kind: misconfiguration
+disclosure: public-source
+dates:
+  public: '2021-08-03'
+reporter:
+  name: SOS Pact seed (helicopter.dev)
+  credit: false
+affected:
+  stacks:
+  - github-actions
+  - ci
+  packages:
+  - ecosystem: GitHub Actions
+    name: any workflow using the pull_request_target trigger
+  services:
+  - GitHub Actions
+summary: GitHub Security Lab (Jaroslav Lobacevski, 2021-08-03) described the 'pwn request' class. A workflow on `pull_request_target` runs with write access and secrets. If it also checks out and builds the pull request's code, an outside contributor's code runs with those rights.
+what_happened: The `pull_request_target` trigger runs in the context of the base repository, with a writable token and access to secrets, even for pull requests from forks. Workflows that check out the PR head and then run builds, tests or package install steps run untrusted code with those privileges. GitHub Security Lab recommends the plain `pull_request` trigger, or a split design in which an unprivileged workflow produces artifacts and a separate `workflow_run` workflow acts on them. A later Security Lab post (Alvaro Munoz, 2025) adds related patterns such as time-of-check races on a mutable branch name, vulnerable workflows kept on non-default branches, and cache poisoning.
+how_to_check:
+- 'Search all repos for `pull_request_target`: `grep -rn ''pull_request_target'' .github/workflows`.'
+- For each hit, look for `actions/checkout` with `ref` set to the PR head (`github.event.pull_request.head.*`), followed by build, test, `npm install` or script steps.
+- Check which secrets and which `permissions:` those workflows can use.
+- Check non-default branches for old copies of the same workflows.
+fix:
+- Use `pull_request` unless the workflow truly needs secrets or write access.
+- Never run code from the PR in a privileged workflow. Split into an unprivileged `pull_request` workflow plus a privileged `workflow_run` workflow, and treat passed artifacts as untrusted data.
+- Set default `GITHUB_TOKEN` permissions to read-only and grant extra permissions per job.
+- 'Set `persist-credentials: false` on `actions/checkout` when write access is not needed.'
+- Do not place PR titles or branch names directly into inline scripts; pass them through environment variables.
+- Pin actions to full commit SHAs. If a workflow may have run attacker code, rotate the secrets it could read.
+sources:
+- https://securitylab.github.com/resources/github-actions-preventing-pwn-requests/
+- https://docs.github.com/en/actions/reference/security/secure-use
+- https://securitylab.github.com/resources/github-actions-new-patterns-and-mitigations/
+helicopter_check: null
+tags:
+- github-actions
+- ci
+- pull-request-target
+- secrets
+- least-privilege
+reviewed_by: pending-human-review
+status: published

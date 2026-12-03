@@ -1,0 +1,32 @@
+id: SOS-2022-0001
+title: "Stolen Heroku and Travis CI OAuth tokens used to clone private GitHub repos"
+kind: incident
+disclosure: public-source
+dates:
+  happened: "2022-04-07"
+  public: "2022-04-15"
+reporter: {name: "SOS Pact seed (helicopter.dev)", credit: false}
+affected:
+  stacks: [github, heroku, ci]
+  packages: []
+  services: [GitHub OAuth apps, Heroku Dashboard GitHub integration, Travis CI]
+summary: "In April 2022 an attacker used stolen OAuth user tokens issued to Heroku and Travis CI to download private repositories from dozens of GitHub organizations, including npm. GitHub reported it on 2022-04-15 and Heroku published an incident review. Startups using those integrations had to review authorized apps and rotate secrets stored in repos."
+what_happened: "GitHub began investigating on 2022-04-12 after unauthorized access to npm's production infrastructure. It found that the attacker listed users' organizations and private repositories and cloned some of them with tokens stolen from Heroku and Travis CI, not from GitHub. Heroku said the actor reached a database on 2022-04-07 and took stored GitHub integration OAuth tokens. Heroku revoked all Dashboard GitHub integration tokens on 2022-04-15 and later reported that pipeline config variables for Review Apps and Heroku CI were also taken. GitHub believed the attacker was looking for secrets in the repositories."
+how_to_check:
+  - "In GitHub, review authorized OAuth apps for each user and your organization (Settings, Applications) and look for Heroku and Travis CI."
+  - "Search the organization audit log for unexpected repository clones or listings and for API access from unfamiliar IPs in April 2022."
+  - "Check whether you received a GitHub or Heroku notification email about this incident."
+  - "List the secrets that exist inside private repos and in Heroku Review App and CI config variables."
+fix:
+  - "Remove OAuth apps and integrations you no longer need, and restrict third-party app access for the organization."
+  - "Reconnect only needed integrations after the vendor has re-issued tokens."
+  - "Rotate secrets found in private repositories and in affected Heroku config variables."
+  - "Keep secrets out of source control; use a secrets manager and scan repos for committed keys."
+  - "Enable MFA and unique passwords for Heroku and GitHub accounts."
+sources:
+  - "https://blog.github.com/news-insights/company-news/security-alert-stolen-oauth-user-tokens/"
+  - "https://www.heroku.com/blog/april-2022-incident-review/"
+helicopter_check: null
+tags: [oauth, github, heroku, travis-ci, token-theft, secrets]
+reviewed_by: "pending-human-review"
+status: published

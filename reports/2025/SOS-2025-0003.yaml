@@ -1,0 +1,47 @@
+id: SOS-2025-0003
+title: Lovable apps with missing Supabase row-level security (CVE-2025-48757)
+kind: misconfiguration
+disclosure: public-source
+dates:
+  happened: '2025-03-20'
+  public: '2025-05-29'
+reporter:
+  name: SOS Pact seed (helicopter.dev)
+  credit: false
+affected:
+  stacks:
+  - supabase
+  - postgres
+  - lovable
+  - spa
+  packages: []
+  services:
+  - Lovable
+  - Supabase
+summary: CVE-2025-48757 covers Lovable-generated apps whose Supabase tables had missing or insufficient row-level security (RLS) policies. Anyone with the public anon key could read, and in some cases write, other users' data. Lovable disputes the CVE, saying customers are responsible for protecting their app data.
+what_happened: Researcher Matt Palmer reported that Lovable apps call the database directly from the browser with the public `anon` key and depend wholly on RLS for access control. He found tables holding personal data, payment data and third-party API keys exposed through missing or weak policies. His write-up gives discovery on 2025-03-20, vendor notice on 2025-03-21 and public disclosure on 2025-05-29. NVD text covers Lovable through 2025-04-15; INCIBE-CERT records the supplier's dispute. The risk applies to any Supabase app, not only Lovable.
+how_to_check:
+- In the Supabase dashboard, list every table in exposed schemas (usually `public`) and confirm RLS is enabled; the Supabase security advisor flags tables without RLS.
+- Review each policy for conditions that are always true, such as `using (true)`, and for tables with no owner check.
+- Check grants for the `anon` and `authenticated` roles and remove broad SELECT, INSERT, UPDATE or DELETE rights.
+- Test with the anon key only, with no login, and then as one user trying to read another user's rows.
+- Look for secrets, API keys or payment data stored in tables the browser can reach.
+fix:
+- Enable RLS on every table in exposed schemas and add policies that tie rows to the owner, for example with `auth.uid()`.
+- Move sensitive columns and secrets out of client-readable tables; keep third-party API keys on the server or in Edge Functions.
+- Restrict write policies separately from read policies and add `with check` clauses.
+- Rotate any secret that was stored in an exposed table and review database logs for unexpected access.
+- Re-run the RLS review after every schema change or AI-generated change.
+sources:
+- https://mattpalmer.io/posts/CVE-2025-48757/
+- https://www.incibe.es/en/incibe-cert/early-warning/vulnerabilities/cve-2025-48757
+helicopter_check: null
+tags:
+- supabase
+- rls
+- lovable
+- vibe-coding
+- cve-2025-48757
+- authorization
+reviewed_by: pending-human-review
+status: published

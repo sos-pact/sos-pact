@@ -1,0 +1,51 @@
+id: SOS-2021-0001
+title: 'Log4Shell: remote code execution in Apache Log4j 2 (CVE-2021-44228)'
+kind: vulnerability
+disclosure: public-source
+dates:
+  public: '2021-12-10'
+reporter:
+  name: SOS Pact seed (helicopter.dev)
+  credit: false
+affected:
+  stacks:
+  - java
+  - jvm
+  - spring
+  - elasticsearch
+  - kafka
+  packages:
+  - ecosystem: Maven
+    name: org.apache.logging.log4j:log4j-core
+    ranges:
+    - '>=2.0-beta9 <2.3.1, >=2.4 <2.12.2, >=2.13.0 <2.15.0'
+  services:
+  - any Java service or vendor appliance that bundles Log4j 2
+summary: A critical flaw (CVSS 10.0) in Log4j 2 let an attacker who controls logged text trigger JNDI lookups that load and run remote code. It was reported by Chen Zhaojun of the Alibaba Cloud Security Team. It hit almost every Java company, directly or through vendor products.
+what_happened: Log4j 2 log-message lookups could resolve JNDI references, including LDAP. Any application that logged attacker-influenced strings (HTTP headers, usernames, error messages) could be made to fetch and run code from a remote server. Apache fixed it in 2.15.0 (Java 8+), 2.12.2 (Java 7) and 2.3.1 (Java 6). The GitHub advisory notes that 2.15.0 did not fully close the issue and recommends 2.16.0 or later, which disables JNDI by default and removes message lookups. Applications that use only log4j-api are not affected. Log4j 1 is a different, end-of-life library with lower risk.
+how_to_check:
+- 'List Log4j versions in every Java build: `mvn dependency:tree | grep log4j`, `gradle dependencies | grep log4j`.'
+- 'Search deployed artifacts and containers for bundled copies, including fat JARs: `find / -name ''log4j-core*.jar'' 2>/dev/null`.'
+- Treat any log4j-core below 2.16.0 as vulnerable.
+- Ask each vendor and SaaS product you self-host (search, messaging, build tools) whether it bundles Log4j 2 and which version.
+- Check logs and egress monitoring for unexpected outbound LDAP/RMI connections from application servers.
+fix:
+- Upgrade log4j-core to 2.16.0 or later (or the newest release for your Java version, as listed on logging.apache.org).
+- Rebuild and redeploy every service and image, not only the source repository.
+- Apply vendor patches for products that bundle Log4j.
+- Block outbound traffic from servers to the internet by default, so a lookup cannot reach an attacker host.
+- If a host was exposed before patching, review it for compromise and rotate secrets that were available to the application.
+- Add a dependency scanner (SCA) to CI so the next library flaw is found within hours.
+sources:
+- https://logging.apache.org/log4j/2.x/security.html
+- https://github.com/advisories/GHSA-jfh8-c2jp-5v3q
+helicopter_check: null
+tags:
+- log4j
+- java
+- rce
+- cve-2021-44228
+- dependency
+- news-hits-everyone
+reviewed_by: pending-human-review
+status: published

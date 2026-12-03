@@ -1,0 +1,120 @@
+id: SOS-2025-0006
+title: chalk, debug and other npm packages hijacked via maintainer phishing (crypto-address swapper)
+kind: supply-chain
+disclosure: public-source
+dates:
+  happened: '2025-09-08'
+  fixed: '2025-09-08'
+  public: '2025-09-08'
+reporter:
+  name: SOS Pact seed (helicopter.dev)
+  credit: false
+affected:
+  stacks:
+  - node
+  - npm
+  - browser-frontend
+  - web3
+  packages:
+  - ecosystem: npm
+    name: chalk
+    ranges:
+    - =5.6.1
+  - ecosystem: npm
+    name: debug
+    ranges:
+    - =4.4.2
+  - ecosystem: npm
+    name: ansi-regex
+    ranges:
+    - =6.2.1
+  - ecosystem: npm
+    name: ansi-styles
+    ranges:
+    - =6.2.2
+  - ecosystem: npm
+    name: strip-ansi
+    ranges:
+    - =7.1.1
+  - ecosystem: npm
+    name: supports-color
+    ranges:
+    - =10.2.1
+  - ecosystem: npm
+    name: supports-hyperlinks
+    ranges:
+    - =4.1.1
+  - ecosystem: npm
+    name: wrap-ansi
+    ranges:
+    - =9.0.1
+  - ecosystem: npm
+    name: slice-ansi
+    ranges:
+    - =7.1.1
+  - ecosystem: npm
+    name: has-ansi
+    ranges:
+    - =6.0.1
+  - ecosystem: npm
+    name: chalk-template
+    ranges:
+    - =1.1.1
+  - ecosystem: npm
+    name: color-convert
+    ranges:
+    - =3.1.1
+  - ecosystem: npm
+    name: color-name
+    ranges:
+    - =2.0.1
+  - ecosystem: npm
+    name: color-string
+    ranges:
+    - =2.1.1
+  - ecosystem: npm
+    name: error-ex
+    ranges:
+    - =1.3.3
+  - ecosystem: npm
+    name: is-arrayish
+    ranges:
+    - =0.3.3
+  - ecosystem: npm
+    name: simple-swizzle
+    ranges:
+    - =0.2.3
+  - ecosystem: npm
+    name: backslash
+    ranges:
+    - =0.2.1
+  services:
+  - npm registry
+summary: On 2025-09-08 the npm account of a maintainer (Qix) was phished and malicious versions of 18 very widely used packages, including chalk and debug, were published for about 2 hours. The code ran in browsers and tried to swap cryptocurrency recipient addresses in wallet and payment flows. Wiz also reported that the campaign extended to some DuckDB packages.
+what_happened: 'Socket and Wiz report that the maintainer received a spoofed npm support email asking for a 2FA reset, and attackers then published malicious releases on 2025-09-08. The code was obfuscated and designed for frontend bundles: it hooked fetch, XMLHttpRequest and wallet requests, looked for crypto addresses and replaced recipients with look-alike attacker addresses. It had no telemetry or persistence, and server-only Node use carried lower risk; web apps bundling the code carried the highest. The maintainer acknowledged the compromise and the versions were removed from npm within hours. Wiz lists further affected versions in other packages (for example duckdb 1.3.3 and related @duckdb packages).'
+how_to_check:
+- 'Search lockfiles (package-lock.json, yarn.lock, pnpm-lock.yaml) for the exact affected versions: `npm ls chalk debug ansi-styles strip-ansi supports-color` and `grep -E ''chalk@5.6.1|debug@4.4.2'' yarn.lock`.'
+- Check whether any frontend build or CDN asset published between 2025-09-08 and the removal date was built with a fresh install that resolved these versions.
+- Check CI install logs and caches from 2025-09-08 for the affected versions.
+- If you handle crypto payments or wallets, review transfers and approvals around 2025-09-08 (13:00 to 16:00 UTC) for unexpected recipients.
+fix:
+- Pin or override the affected packages to earlier safe versions (for example with npm `overrides`, yarn `resolutions` or pnpm `overrides`), delete node_modules and caches, and rebuild from a clean lockfile.
+- Redeploy any frontend bundle built with an affected version and purge CDN caches.
+- Block the affected versions in your registry proxy.
+- Use lockfiles with `npm ci`, and consider a minimum release age for new package versions.
+- 'For your own npm accounts: use phishing-resistant 2FA (security key or passkey), never follow 2FA reset links from email, and use trusted publishing.'
+sources:
+- https://www.wiz.io/blog/widespread-npm-supply-chain-attack-breaking-down-impact-scope-across-debug-chalk
+- https://socket.dev/blog/npm-author-qix-compromised-in-major-supply-chain-attack
+helicopter_check: null
+tags:
+- npm
+- supply-chain
+- account-takeover
+- phishing
+- chalk
+- debug
+- crypto
+- frontend
+reviewed_by: pending-human-review
+status: published

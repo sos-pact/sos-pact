@@ -1,0 +1,42 @@
+id: SOS-2024-0003
+title: Snowflake customer data theft campaign using stolen credentials without MFA
+kind: incident
+disclosure: public-source
+dates:
+  happened: '2024-04-01'
+  public: '2024-06-10'
+reporter:
+  name: SOS Pact seed (helicopter.dev)
+  credit: false
+affected:
+  stacks:
+  - data warehouse
+  - SaaS
+  packages: []
+  services:
+  - Snowflake customer accounts
+summary: Mandiant reported that threat actor UNC5537 used credentials stolen by infostealer malware to log in to Snowflake customer accounts that had no MFA and no network allow list. Mandiant and Snowflake notified about 165 potentially exposed organizations; Mandiant found no evidence of a breach of Snowflake's own environment.
+what_happened: Mandiant (Google Cloud) says it learned of the activity in April 2024 and identified the wider campaign on 2024-05-22. The actor used old, still-valid credentials (at least 79.7 percent of accounts used had prior exposure), logged in from unexpected locations, listed tables, staged data into temporary stages and exfiltrated it, then extorted victims. Infections often began on contractor devices. Snowflake published detection and hardening guidance on 2024-05-30 and in July 2024 added admin-controlled MFA policies.
+how_to_check:
+- In Snowflake, review LOGIN_HISTORY for password logins without MFA, unfamiliar client types or IPs, and the client names in Mandiant's hunting guide.
+- Check whether account and user network policies exist and cover service users.
+- List users with password-only authentication, especially service accounts, and credential age.
+- Review QUERY_HISTORY for bulk COPY INTO stage and GET operations.
+fix:
+- Require MFA for all human users with a Snowflake authentication policy; use key-pair or OAuth for service users.
+- Apply network policies that allow only trusted IPs.
+- Rotate credentials, and check them against infostealer and breach monitoring.
+- Secure contractor access with managed devices and least privilege.
+sources:
+- https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion
+- https://www.theregister.com/2024/07/10/snowflake_mandatory_mfa/
+helicopter_check: null
+tags:
+- snowflake
+- mfa
+- infostealer
+- credential-hygiene
+- network-policy
+- data-theft
+reviewed_by: pending-human-review
+status: published

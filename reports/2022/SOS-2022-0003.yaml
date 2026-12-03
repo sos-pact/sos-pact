@@ -1,0 +1,54 @@
+id: SOS-2022-0003
+title: 'node-ipc protestware: maintainer-added destructive code (CVE-2022-23812)'
+kind: supply-chain
+disclosure: public-source
+dates:
+  happened: '2022-03-07'
+  fixed: '2022-03-08'
+  public: '2022-03-16'
+reporter:
+  name: SOS Pact seed (helicopter.dev)
+  credit: false
+affected:
+  stacks:
+  - node
+  - javascript
+  - vue-cli
+  - electron
+  packages:
+  - ecosystem: npm
+    name: node-ipc
+    ranges:
+    - '>=10.1.1 <10.1.3'
+  - ecosystem: npm
+    name: peacenotwar
+  - ecosystem: npm
+    name: '@vue/cli'
+    ranges:
+    - <4.5.16, >=5.0.0 <5.0.3
+  services:
+  - npm registry
+summary: In March 2022 the maintainer of node-ipc published versions 10.1.1 and 10.1.2 with code that overwrote files when the machine's IP geolocated to Russia or Belarus. Other releases (9.2.2, 11.x) added a dependency that wrote a message file to the desktop. Snyk and GitHub tracked it as CVE-2022-23812 (critical). Fixed version for the destructive code is 10.1.3.
+what_happened: Snyk reported that node-ipc 10.1.1 was published on 2022-03-07 with obfuscated code that checked geolocation and, for Russia or Belarus, overwrote files with a heart symbol. 10.1.3 removed it on 2022-03-08. The same day the maintainer published `peacenotwar`, and node-ipc 9.2.2 and 11.x depended on it and wrote a file to the user's desktop. Vue CLI was affected through its dependency range and fixed in 4.5.16 and 5.0.3. The GitHub advisory describes the code as embedded malicious code introduced by the maintainer.
+how_to_check:
+- Run `npm ls node-ipc peacenotwar` in every project, including transitive use through `@vue/cli`.
+- Search lockfiles for node-ipc 10.1.1, 10.1.2, 9.2.2 and 11.x and for peacenotwar.
+- Check CI logs and developer machines for installs in March 2022; look for unexpected files on desktops or overwritten files.
+fix:
+- Upgrade `@vue/cli` to 4.5.16 or 5.0.3 or later if used.
+- Remove node-ipc if you can; otherwise pin it to a known good version (Snyk suggests 9.2.1 or 10.1.0) with npm `overrides`, and commit the lockfile.
+- Restore any overwritten files from backups or version control.
+- Pin dependencies with lockfiles, use `npm ci`, and review changes to critical dependencies before upgrading.
+- Consider delaying adoption of brand-new package releases with a cool-down period.
+sources:
+- https://github.com/advisories/GHSA-97m3-w2cp-4xx6
+- https://snyk.io/blog/peacenotwar-malicious-npm-node-ipc-package-vulnerability/
+helicopter_check: null
+tags:
+- npm
+- protestware
+- maintainer-sabotage
+- lockfile
+- cve-2022-23812
+reviewed_by: pending-human-review
+status: published

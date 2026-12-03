@@ -1,0 +1,29 @@
+id: SOS-2026-0003
+title: "Klue integration breach: stolen OAuth tokens used to read customer Salesforce data"
+kind: incident
+disclosure: public-source
+dates: {happened: "2026-06-11", public: "2026-06-18"}
+reporter: {name: "SOS Pact seed (helicopter.dev)", credit: false}
+affected:
+  stacks: [salesforce, oauth, saas-integrations]
+  packages: []
+  services: [Klue, Salesforce, HubSpot, Slack, Google Drive]
+summary: "Attackers used a long-dormant credential from an abandoned Klue integration prototype to push code that harvested OAuth tokens. They then used the tokens to query customer CRM data. Klue says it revoked credentials and tokens, removed the code and disabled integrations. Salesforce disabled the Klue Battlecards connection."
+what_happened: "Help Net Security and the CSA report access began on 2026-06-11 through a legacy credential. Klue found it on 2026-06-12, and its CEO later said the attacker got OAuth tokens for several platforms and accessed data in a number of customer environments. The CSA note says about 195 customer organisations were affected. Huntress published its account on 2026-06-18, saying stolen data was business contacts, price quotes and sales messages, and that its products and infrastructure were not affected. The extortion group Icarus claimed the attack. Sources differ on some dates and counts."
+how_to_check:
+  - "List all connected apps and OAuth grants in Salesforce, HubSpot, Google Workspace, Slack and similar tools, and find any Klue grants."
+  - "If you used Klue, review API and export logs from 2026-06-11 onward for bulk queries and unknown IP addresses, and ask the vendor for access records."
+  - "Audit your own integrations for credentials created for pilots or prototypes that were never turned off."
+fix:
+  - "Revoke and re-issue tokens for Klue integrations, and keep them off until Klue or your incident team says re-enabling is safe."
+  - "Remove unused or legacy credentials and integrations; give each remaining integration an owner and a review date."
+  - "Use least-privilege scopes, short token lifetimes and IP allow-lists for connected apps."
+  - "Watch for phishing and extortion that use the exposed contact and sales data, and report extortion to law enforcement."
+sources:
+  - https://helpnetsecurity.com/2026/06/19/klue-salesforce-data-breach-huntress
+  - https://labs.cloudsecurityalliance.org/research/csa-research-note-shinyhunters-oauth-saas-abuse-20260716-csa/
+  - https://www.rescana.com/post/klue-supply-chain-breach-exposes-oauth-tokens-and-salesforce-data-in-multi-stage-cybersecurity-incident-june-2026
+helicopter_check: null
+tags: [oauth, salesforce, saas, third-party, dormant-credentials, extortion]
+reviewed_by: "pending-human-review"
+status: published

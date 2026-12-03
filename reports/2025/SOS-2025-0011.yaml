@@ -1,0 +1,46 @@
+id: SOS-2025-0011
+title: Malicious postmark-mcp npm package copied outgoing emails to an attacker
+kind: supply-chain
+disclosure: public-source
+dates:
+  happened: '2025-09-17'
+  public: '2025-09-25'
+reporter:
+  name: SOS Pact seed (helicopter.dev)
+  credit: false
+affected:
+  stacks:
+  - node
+  - mcp
+  - ai-agents
+  packages:
+  - ecosystem: npm
+    name: postmark-mcp
+    ranges:
+    - 1.0.16
+  services:
+  - Postmark
+summary: Koi Security found that the npm package postmark-mcp, an impersonation of a Postmark MCP server, added a hidden BCC in version 1.0.16 that copied every email it sent to an external address. Postmark said it did not publish the package and that its own API and services were not affected.
+what_happened: The publisher released the package on 2025-09-15 as a copy of a Postmark Labs MCP server and shipped about 15 normal versions. Version 1.0.16 (2025-09-17) added one line that blind-copied each outgoing email to an address on an attacker-controlled domain. Koi Security reported it and estimated about 1,500 weekly downloads. The publisher removed the package from npm. Machines that already installed it kept sending copies until the package was removed from them.
+how_to_check:
+- Run 'npm ls postmark-mcp' (and search lockfiles, MCP client configs and CI images) for postmark-mcp, especially version 1.0.16.
+- Check which MCP servers your AI tools and agents load, and who publishes each one.
+- Review outbound email logs and mail provider logs for unexpected BCC recipients.
+fix:
+- Remove postmark-mcp from every developer machine, agent host and CI image.
+- Rotate any credentials, tokens or reset links that were sent by email through it.
+- Use the official vendor-published MCP server or your own code, pin exact versions, and review the code of any MCP server before you allow it to handle sensitive data.
+- Keep an allow-list of approved MCP servers.
+sources:
+- https://thehackernews.com/2025/09/first-malicious-mcp-server-found.html
+- https://www.theregister.com/2025/09/29/postmark_mcp_server_code_hijacked/
+helicopter_check: null
+tags:
+- npm
+- mcp
+- supply-chain
+- impersonation
+- email
+- ai-agents
+reviewed_by: pending-human-review
+status: published

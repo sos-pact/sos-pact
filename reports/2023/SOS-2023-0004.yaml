@@ -1,0 +1,25 @@
+id: SOS-2023-0004
+title: "Retool phishing: Google Authenticator cloud sync turned MFA into one factor"
+kind: incident
+disclosure: public-source
+dates: {happened: "2023-08-27", public: "2023-09-15"}
+reporter: {name: "SOS Pact seed (helicopter.dev)", credit: false}
+affected: {stacks: [identity, MFA], packages: [], services: [Retool cloud, Okta, Google Workspace, Google Authenticator]}
+summary: "Retool reported that an SMS phishing and voice call attack on one employee led to takeover of 27 cloud customer accounts. Synced one-time codes in the employee Google account gave the attacker the extra factors."
+what_happened: "Retool says that on 2023-08-27 an employee entered credentials and an MFA code on a fake login page after a text pretending to be IT. A follow-up call, using what Retool describes as a deepfaked voice, got another code, and the attacker added their own device to the employee Okta account. Because Google Authenticator cloud sync was on, control of the Google account exposed all stored codes, giving access to VPN and internal admin tools. The attacker changed emails and reset passwords for 27 cloud customers (mostly crypto firms); Retool notified them on 2023-08-29. On-premise customers were not affected. Retool published its write-up in September 2023."
+how_to_check:
+  - "Check whether staff use authenticator apps with cloud sync (for example Google Authenticator synced to a Google account)."
+  - "Review IdP logs for newly enrolled MFA devices and help-desk MFA resets."
+  - "Check that admin and VPN access requires phishing-resistant MFA."
+fix:
+  - "Move admins and all staff to FIDO2 security keys or passkeys; drop SMS and TOTP for privileged access."
+  - "Disable or restrict synced authenticator backups on work accounts."
+  - "Require out-of-band verification for MFA resets and new device enrollment."
+  - "Train staff on SMS and voice phishing, and run internal phishing tests."
+sources:
+  - "https://retool.com/blog/mfa-isnt-mfa"
+  - "https://www.bleepingcomputer.com/news/security/retool-blames-breach-on-google-authenticator-mfa-cloud-sync-feature/"
+helicopter_check: null
+tags: [phishing, mfa, fido2, social-engineering, retool]
+reviewed_by: "pending-human-review"
+status: published

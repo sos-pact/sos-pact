@@ -1,0 +1,48 @@
+id: SOS-2024-0007
+title: '@solana/web3.js npm releases 1.95.6 and 1.95.7 stole private keys'
+kind: supply-chain
+disclosure: public-source
+dates:
+  happened: '2024-12-03'
+  fixed: '2024-12-04'
+  public: '2024-12-04'
+reporter:
+  name: SOS Pact seed (helicopter.dev)
+  credit: false
+affected:
+  stacks:
+  - node
+  - javascript
+  - web3
+  - solana
+  packages:
+  - ecosystem: npm
+    name: '@solana/web3.js'
+    ranges:
+    - '>=1.95.6 <1.95.8'
+  services:
+  - npm
+summary: An attacker took over a publish account for @solana/web3.js and released versions 1.95.6 and 1.95.7 with code that exfiltrated private key material. The advisory (CVE-2024-54134) says only projects that installed during a window of about 5 hours on 2024-12-03 appear at risk.
+what_happened: The maintainers' advisory says a publish-access account was compromised and unauthorized versions were released; Anza's root cause analysis, quoted by The Register, describes a phishing email to a member with publish access. Datadog researcher Christophe Tafani-Dereeper analysed the backdoor in 1.95.7. The bad versions were live from 15:20 to 20:25 UTC on 2024-12-03 and were then unpublished. Projects that handle private keys directly, such as bots and backends, were most at risk; non-custodial wallets should not be affected.
+how_to_check:
+- Run `npm ls @solana/web3.js` (and `pnpm why` or `yarn why` equivalents) in every repo, including transitive dependencies.
+- Check lockfiles and CI logs for 1.95.6 or 1.95.7, and for installs on 2024-12-03 between 15:20 and 20:25 UTC.
+- Check whether any key pair used by a service that installed those versions has moved funds unexpectedly.
+fix:
+- Upgrade to 1.95.8 or later, including if you track `latest`, and commit the updated lockfile.
+- 'Treat any private key, seed or secret handled by an affected build or server as exposed: move funds to new keys and rotate.'
+- Use `npm ci` with a committed lockfile, pin exact versions, and consider a short delay before adopting newly published releases.
+- Protect your own npm publish accounts with hardware-key 2FA and provenance or trusted publishing.
+sources:
+- https://osv.dev/vulnerability/GHSA-jcxm-7wvp-g6p5
+- https://www.theregister.com/2024/12/05/solana_javascript_sdk_compromised/
+helicopter_check: null
+tags:
+- supply-chain
+- npm
+- solana
+- crypto
+- private-keys
+- cve-2024-54134
+reviewed_by: pending-human-review
+status: published

@@ -1,0 +1,31 @@
+id: SOS-2025-0004
+title: "Salesloft Drift OAuth tokens stolen, used to export data from Salesforce tenants"
+kind: incident
+disclosure: public-source
+dates: {happened: "2025-08-08", fixed: "2025-08-20", public: "2025-08-20"}
+reporter: {name: "SOS Pact seed (helicopter.dev)", credit: false}
+affected:
+  stacks: [salesforce, saas-integrations, oauth]
+  packages: []
+  services: ["Salesloft Drift (chat/marketing app)", "Salesforce connected apps", "Drift Email integration with Google Workspace"]
+summary: "From at least 2025-08-08 to 2025-08-18, an actor tracked by Google Threat Intelligence Group as UNC6395 used stolen OAuth tokens of the Salesloft Drift app to export data from many customers' Salesforce instances. The core Salesforce platform was not at fault. Any startup that connected Drift to Salesforce or Google Workspace should treat the tokens and any secrets stored in Salesforce as exposed."
+what_happened: "Google Threat Intelligence Group (Austin Larsen, Matt Lin, Tyler McLellan, Omar ElAhdan) reported that UNC6395 used compromised OAuth access and refresh tokens tied to the Drift third-party app to query Salesforce objects such as Accounts, Contacts, Cases, Users and Opportunities at scale. The actor then searched the exported data for secrets such as AWS access key IDs, passwords and Snowflake tokens, and deleted query jobs to hide activity, although logs remained. On 2025-08-20 Salesloft and Salesforce revoked all active Drift tokens, and Salesforce removed Drift from AppExchange. On 2025-08-28 Google updated its report: Drift Email tokens were also compromised, so a very small number of Google Workspace accounts were reached and other Drift integrations were in scope. Palo Alto Networks Unit 42 published a parallel threat brief."
+how_to_check:
+  - "Check whether Drift (Salesloft) is a connected app in Salesforce (Setup > Connected Apps OAuth Usage) and in Google Workspace (Admin console > Security > API controls)."
+  - "In Salesforce, review login history, setup audit trail, API access logs and Event Monitoring (UniqueQuery events) for the Drift connected app user from 2025-08-08 onward."
+  - "Search logs for the indicators published by Google and Unit 42 (user agents such as Salesforce-Multi-Org-Fetcher/1.0, Salesforce-CLI/1.0, Python/3.11 aiohttp/3.12.15, and listed IP ranges; many are Tor exit nodes, so expect false positives)."
+  - "Scan Salesforce text fields (Cases, Notes, Accounts) for stored secrets: AKIA keys, snowflakecomputing.com, 'password', 'secret', tokens. A secret scanner such as TruffleHog can help."
+  - "Review other Drift integrations (Drift Admin settings) and any API-key based Drift integrations."
+fix:
+  - "Revoke all Drift connections and tokens, then re-authenticate only if you still need Drift."
+  - "Rotate every credential found in Salesforce data and every API key or token used by Drift-connected apps; reset related passwords."
+  - "Restrict the Salesforce connected app: least-privilege OAuth scopes (avoid 'full'), IP restrictions, login IP ranges on profiles, grant 'API Enabled' through permission sets only, and short session timeouts."
+  - "Do not store credentials in Salesforce records, cases or chat transcripts; move them to a secrets manager."
+  - "Keep an inventory of third-party apps with OAuth access to your CRM and mail, and remove unused ones."
+sources:
+  - "https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift"
+  - "https://unit42.paloaltonetworks.com/threat-brief-compromised-salesforce-instances/"
+helicopter_check: null
+tags: [oauth, third-party-app, salesforce, salesloft, drift, token-theft, saas, data-theft]
+reviewed_by: "pending-human-review"
+status: published

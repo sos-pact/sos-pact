@@ -1,0 +1,81 @@
+id: SOS-2025-0005
+title: Nx 's1ngularity' npm compromise steals developer credentials
+kind: supply-chain
+disclosure: public-source
+dates:
+  happened: '2025-08-26'
+  fixed: '2025-08-27'
+  public: '2025-08-27'
+reporter:
+  name: SOS Pact seed (helicopter.dev)
+  credit: false
+affected:
+  stacks:
+  - node
+  - npm
+  - github-actions
+  - vscode
+  packages:
+  - ecosystem: npm
+    name: nx
+    ranges:
+    - =20.9.0 || =20.10.0 || =20.11.0 || =20.12.0 || =21.5.0 || =21.6.0 || =21.7.0 || =21.8.0
+  - ecosystem: npm
+    name: '@nx/devkit'
+    ranges:
+    - =20.9.0 || =21.5.0
+  - ecosystem: npm
+    name: '@nx/js'
+    ranges:
+    - =20.9.0 || =21.5.0
+  - ecosystem: npm
+    name: '@nx/workspace'
+    ranges:
+    - =20.9.0 || =21.5.0
+  - ecosystem: npm
+    name: '@nx/node'
+    ranges:
+    - =20.9.0 || =21.5.0
+  - ecosystem: npm
+    name: '@nx/eslint'
+    ranges:
+    - =21.5.0
+  - ecosystem: npm
+    name: '@nx/key'
+    ranges:
+    - =3.2.0
+  - ecosystem: npm
+    name: '@nx/enterprise-cloud'
+    ranges:
+    - =3.2.0
+  services:
+  - GitHub
+  - npm
+  - Nx Console VS Code extension 18.6.30 to 18.65.1
+summary: On 2025-08-26 attackers published malicious versions of nx and related packages to npm after stealing the publish token through a vulnerable GitHub Actions workflow. A post-install script collected credentials and files from developer machines and uploaded them to public GitHub repositories. Nrwl published advisory GHSA-cxm3-wv7p-598c (no CVE).
+what_happened: According to the Nx maintainers (Nrwl), a GitHub Actions workflow built a bash command from pull request titles and used the pull_request_target trigger, which allowed command injection. This exposed the npm publish token, which the attacker used to publish malicious versions on 2025-08-26 for about 2 hours. npm removed them the same night. The malicious post-install script (Linux and macOS) searched for wallets, .env files, SSH keys, and GitHub and npm tokens, invoked locally installed AI command-line tools to help search, uploaded encoded results to a public repository named s1ngularity-repository in the victim's GitHub account, and appended a shutdown command to shell startup files. The Nx Console VS Code extension also ran npm to check the latest nx version, so some users were hit without using Nx in the project. Wiz reported a second phase (2025-08-28 and 2025-08-29) where leaked GitHub tokens were used to make private repositories public; Wiz counted over 400 users or organizations and over 5,500 repositories.
+how_to_check:
+- Run `npm ls nx` and `npm ls --all | grep -E '@nx/'` in every repo and CI image; compare with the affected versions. Check lockfiles of every branch.
+- Search lockfiles in your repos for the affected versions listed above (package-lock.json, yarn.lock, pnpm-lock.yaml).
+- Look in your GitHub account and organization audit logs for repositories named s1ngularity-repository (with -0, -1 or similar suffix) and for unexpected repositories made public.
+- On developer machines check for /tmp/inventory.txt and for unfamiliar lines at the end of ~/.bashrc and ~/.zshrc (for example a shutdown command).
+- If you use the Nx Console VS Code extension, check that the installed version is not in 18.6.30 to 18.65.1.
+fix:
+- Delete node_modules, clear npm, yarn and pnpm caches (and the _npx directory), and install a clean nx version. Remove affected versions from internal registries and proxies.
+- Remove unfamiliar lines from ~/.bashrc and ~/.zshrc and delete /tmp/inventory.txt.
+- 'If an affected version ran, treat the machine or CI runner as compromised: rotate GitHub, npm and cloud tokens, SSH keys, API keys and secrets in .env files; revoke the GitHub CLI OAuth app and re-authenticate; move any crypto wallet funds.'
+- 'Harden your own workflows: never put untrusted fields such as PR titles in shell commands, avoid pull_request_target with untrusted code, use npm trusted publishing and 2FA, and remove long-lived npm tokens from CI.'
+sources:
+- https://github.com/nrwl/nx/security/advisories/GHSA-cxm3-wv7p-598c
+- https://www.wiz.io/blog/s1ngularity-supply-chain-attack
+helicopter_check: null
+tags:
+- npm
+- supply-chain
+- nx
+- github-actions
+- pull-request-target
+- credential-theft
+- post-install
+reviewed_by: pending-human-review
+status: published

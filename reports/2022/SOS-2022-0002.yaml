@@ -1,0 +1,33 @@
+id: SOS-2022-0002
+title: "0ktapus: SMS phishing of Okta logins that breached Twilio and others"
+kind: incident
+disclosure: public-source
+dates:
+  happened: "2022-03-01"
+  public: "2022-08-07"
+reporter: {name: "SOS Pact seed (helicopter.dev)", credit: false}
+affected:
+  stacks: [sso, okta, mfa, saas]
+  packages: []
+  services: [Okta, Twilio, Cloudflare, Mailchimp, Klaviyo]
+summary: "A phishing campaign that Group-IB named 0ktapus used text messages and fake Okta login pages to steal passwords and one-time codes from employees of 130+ organizations. Twilio was breached (209 customer accounts and 93 Authy users affected). Cloudflare was targeted but not breached because it used FIDO2 hardware keys."
+what_happened: "Employees received SMS messages with links to lookalike company Okta sign-in pages. The pages collected the username, password and the time-based code, and the attackers used them at once. Twilio disclosed on 2022-08-07 that this let attackers reach internal admin tools and customer data. Cloudflare (2022-07-20) reported that three employees entered passwords but the attacker could not pass the hardware key step. Group-IB counted 169 phishing domains and 9,931 stolen credentials, and tracked the campaign from March 2022. Twilio then moved all employees to FIDO2 keys."
+how_to_check:
+  - "List which accounts use SMS or app-based one-time codes instead of phishing-resistant MFA (passkeys, FIDO2 keys)."
+  - "Review whether admin and SSO accounts for your IdP, cloud, source host and email require hardware keys or passkeys."
+  - "Search identity provider logs for logins from unknown VPNs, residential proxies and new devices."
+  - "Check DNS and brand monitoring for lookalike domains of your company or IdP (for example with your company name plus 'okta' or 'sso')."
+fix:
+  - "Require FIDO2 hardware keys or passkeys for all staff, starting with admins and engineers, and remove SMS and TOTP fallbacks where you can."
+  - "Block or isolate newly registered domains and report lookalike domains to the registrar and host."
+  - "Give staff an easy, blameless way to report suspicious texts quickly; reset credentials and end sessions on any report."
+  - "Centralise logs and session control so a compromised user's sessions can be ended fast."
+  - "Tell customers and staff that you never ask for passwords or codes by text."
+sources:
+  - "https://www.twilio.com/en-us/blog/august-2022-social-engineering-attack"
+  - "https://blog.cloudflare.com/2022-07-sms-phishing-attacks/"
+  - "https://www.group-ib.com/blog/0ktapus/"
+helicopter_check: null
+tags: [phishing, mfa, fido2, okta, social-engineering, 0ktapus]
+reviewed_by: "pending-human-review"
+status: published

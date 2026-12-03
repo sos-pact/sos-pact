@@ -1,0 +1,46 @@
+id: SOS-2021-0003
+title: ua-parser-js npm account hijacked; malicious versions published
+kind: supply-chain
+disclosure: public-source
+dates:
+  happened: '2021-10-22'
+  public: '2021-10-22'
+reporter:
+  name: SOS Pact seed (helicopter.dev)
+  credit: false
+affected:
+  stacks:
+  - node
+  - javascript
+  - browser
+  - ci
+  packages:
+  - ecosystem: npm
+    name: ua-parser-js
+    ranges:
+    - 0.7.29, 0.8.0, 1.0.0
+  services:
+  - npm registry
+summary: On 2021-10-22 the maintainer of ua-parser-js (faisalman) reported that his npm account was hijacked and three versions were published with malicious code. Reports described a cryptominer and a Windows password stealer. Fixed versions are 0.7.30, 0.8.1 and 1.0.1 (CVE-2021-4229, GHSA-pjwm-rvh2-c87w).
+what_happened: After a flood of spam email, the maintainer found that versions 0.7.29, 0.8.0 and 1.0.0 were published without his action. Install scripts in the bad versions downloaded and ran binaries; users in the issue thread reported Windows and Linux miners and a credential stealer. The maintainer deprecated the versions and reported them to npm. The GitHub advisory says any machine that installed or ran the package should be treated as fully compromised.
+how_to_check:
+- Run `npm ls ua-parser-js` and search lockfiles (package-lock.json, yarn.lock, pnpm-lock.yaml) for the three bad versions.
+- Check CI logs and developer machines for installs of those versions on or after 2021-10-22.
+- Look for unexpected processes and outbound traffic on machines that installed them.
+fix:
+- Upgrade to 0.7.30, 0.8.1, 1.0.1 or later, and commit the updated lockfile.
+- If a bad version ran anywhere, rebuild that machine or runner, then rotate secrets and keys from a different, clean computer.
+- Use `npm ci` with lockfiles and avoid blind `^` upgrades in production builds.
+- Enable 2FA for your own npm publishing accounts and consider `npm install --ignore-scripts` in CI where possible.
+sources:
+- https://github.com/advisories/GHSA-pjwm-rvh2-c87w
+- https://github.com/faisalman/ua-parser-js/issues/536
+helicopter_check: null
+tags:
+- npm
+- account-takeover
+- malware
+- supply-chain
+- lockfile
+reviewed_by: pending-human-review
+status: published

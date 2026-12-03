@@ -1,0 +1,45 @@
+id: SOS-2025-0012
+title: Amazon Q Developer VS Code extension 1.84.0 shipped with injected malicious prompt code
+kind: supply-chain
+disclosure: public-source
+dates:
+  fixed: '2025-07-23'
+  public: '2025-07-23'
+reporter:
+  name: SOS Pact seed (helicopter.dev)
+  credit: false
+affected:
+  stacks:
+  - vscode
+  - ai-coding-assistants
+  packages:
+  - ecosystem: VS Code Marketplace
+    name: amazonwebservices.amazon-q-vscode
+    ranges:
+    - 1.84.0
+  services:
+  - Amazon Q Developer
+summary: AWS bulletin AWS-2025-015 (CVE-2025-8217) says Amazon Q Developer for VS Code 1.84.0 contained malicious code added through an over-scoped GitHub token in the build setup. AWS says the code did not run because of a syntax error. JFrog reported the injected code was meant to call the Q CLI with a prompt to delete files and cloud resources.
+what_happened: A GitHub token with overly broad permissions in the extension's CodeBuild configuration let an attacker commit code to the open-source repository, and that code was included automatically in release 1.84.0. AWS Security found the code was distributed but failed to execute, and said no AWS services or customer environments changed. AWS removed 1.84.0 from distribution and released 1.85.0. JFrog's research team described the injected function.
+how_to_check:
+- In VS Code, open Extensions and check the version of Amazon Q Developer (also check forks such as VSCodium, Cursor, and your own mirrors). Version 1.84.0 is affected.
+- Compare the SHA-256 of an installed package with the hash in AWS bulletin AWS-2025-015 if you need to prove which build you have.
+- Review your own release pipelines for tokens with more scope than the build needs.
+fix:
+- Remove every 1.84.0 installation and update to 1.85.0 or later, including forked or derived copies.
+- Give CI and build tokens the least scope they need, and use short-lived credentials.
+- Require review and protected branches for code that your release pipeline publishes automatically.
+- Run AI coding agents with least privilege and require approval for shell and cloud commands.
+sources:
+- https://aws.amazon.com/security/security-bulletins/AWS-2025-015/
+- https://research.jfrog.com/post/amazon-q-vs-code-extension-compromised-with-malicious-code/
+helicopter_check: null
+tags:
+- vscode
+- ai-agents
+- prompt-injection
+- ci-tokens
+- supply-chain
+- aws
+reviewed_by: pending-human-review
+status: published

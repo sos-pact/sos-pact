@@ -1,0 +1,57 @@
+id: SOS-2025-0002
+title: Next.js middleware authorization bypass (CVE-2025-29927)
+kind: vulnerability
+disclosure: public-source
+dates:
+  fixed: '2025-03-18'
+  public: '2025-03-21'
+reporter:
+  name: SOS Pact seed (helicopter.dev)
+  credit: false
+affected:
+  stacks:
+  - nextjs
+  - node
+  - react
+  packages:
+  - ecosystem: npm
+    name: next
+    ranges:
+    - '>=12.0.0 <12.3.5'
+  - ecosystem: npm
+    name: next
+    ranges:
+    - '>=13.0.0 <13.5.9'
+  - ecosystem: npm
+    name: next
+    ranges:
+    - '>=14.0.0 <14.2.25'
+  - ecosystem: npm
+    name: next
+    ranges:
+    - '>=15.0.0 <15.2.3'
+  services:
+  - self-hosted Next.js
+summary: A Critical (CVSS 9.1) flaw let requests skip Next.js middleware, so authorization checks done only in middleware could be bypassed. Self-hosted apps using `next start` or standalone output are affected; Vercel-hosted apps, Netlify, Cloudflare and static exports are not.
+what_happened: Next.js used an internal header, x-middleware-subrequest, to detect middleware recursion. External requests that set it could make Next.js skip middleware. The GitHub advisory credits reporter cold-try, with analysis by Wenxin-Jiang and credits to Allam Rachid and Allam Yasser. Vercel's postmortem says the report arrived on 2025-02-27, the fix was merged on 2025-03-17, patches shipped in 14.2.25 and 15.2.3, and backports followed for 13.5.9 and 12.3.5. Version 11.x is not patched; the advisory points to the header workaround.
+how_to_check:
+- 'Run `npm ls next` (or `pnpm why next`) in every Next.js app and compare with the fixed versions per branch: 12.3.5, 13.5.9, 14.2.25, 15.2.3.'
+- 'Check whether the app is self-hosted (`next start` or `output: ''standalone''`) and whether `middleware.ts` or `middleware.js` enforces login or role checks.'
+- Check whether your proxy or CDN already drops the `x-middleware-subrequest` header from outside requests.
+fix:
+- Upgrade next to the fixed version on your branch (12.3.5, 13.5.9, 14.2.25 or 15.2.3 or later).
+- If you cannot upgrade now, block external requests that carry the `x-middleware-subrequest` header at your proxy, load balancer or CDN.
+- 'Do not rely on middleware alone for authorization: also check the session in route handlers, server actions and data access code.'
+- Review access logs for requests that contain the header.
+sources:
+- https://github.com/advisories/GHSA-f82v-jwr5-mffw
+- https://vercel.com/blog/postmortem-on-next-js-middleware-bypass
+helicopter_check: hc-2025-nextjs-middleware-bypass
+tags:
+- nextjs
+- middleware
+- auth-bypass
+- cve-2025-29927
+- npm
+reviewed_by: pending-human-review
+status: published

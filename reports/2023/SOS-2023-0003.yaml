@@ -1,0 +1,25 @@
+id: SOS-2023-0003
+title: "Okta support system breach: session tokens in uploaded HAR files"
+kind: incident
+disclosure: public-source
+dates: {happened: "2023-09-28", fixed: "2023-10-17", public: "2023-10-20"}
+reporter: {name: "SOS Pact seed (helicopter.dev)", credit: false}
+affected: {stacks: [identity, support tooling], packages: [], services: [Okta customer support case system]}
+summary: "An attacker used a stored service-account credential to open Okta's support case system and download HAR files that customers had attached. The files held live session tokens, which were used to hijack sessions at 5 customers. 1Password, BeyondTrust and Cloudflare were among those who detected it."
+what_happened: "Okta reports unauthorized access between 2023-09-28 and 2023-10-17. A service account with rights to view and update support cases had its credentials saved in an employee personal Google profile on a company laptop. The attacker downloaded HAR files from cases; Okta confirmed files of 134 customers were accessed and revoked tokens found in them. 1Password (2023-09-29) and BeyondTrust (2023-10-02) reported suspicious activity first. Okta's own logs initially missed the downloads because the Files tab produces different log events than opening a file."
+how_to_check:
+  - "Search your Okta support cases and other vendor tickets for attached HAR files or browser traces, and note upload dates."
+  - "Review Okta System Log for admin or API actions from unexpected IPs or networks since late September 2023."
+  - "Ask your Okta security contact whether your org was in the list of customers with accessed files."
+fix:
+  - "Before uploading a HAR file to any vendor, remove cookies, Authorization headers and tokens (sanitize it)."
+  - "Revoke sessions and API tokens (SSWS) that may have been in a shared file."
+  - "Enable admin session binding to network or IP, step-up MFA for admin actions, and an allowlisted network zone for API tokens."
+  - "Block personal Google profiles in managed Chrome and never store service-account passwords in browser profiles."
+sources:
+  - "https://sec.okta.com/harfiles"
+  - "https://sec.okta.com/articles/2023/11/unauthorized-access-oktas-support-case-management-system-root-cause/"
+helicopter_check: null
+tags: [okta, har-files, session-token, support-tooling, credential-hygiene]
+reviewed_by: "pending-human-review"
+status: published
