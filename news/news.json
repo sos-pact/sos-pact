@@ -1,7 +1,130 @@
 {
- "generated": "2026-12-05T15:36:53.754340+00:00",
- "count": 335,
+ "generated": "2026-12-05T22:28:30.760315+00:00",
+ "count": 354,
  "items": [
+  {
+   "id": "c620185f8eba",
+   "title": "Mixpanel discloses new security breach impacting customers",
+   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "source": "rss:bleepingcomputer",
+   "published": "2026-12-05T20:33:30+00:00",
+   "category": "breach",
+   "score": 33.0,
+   "cves": [],
+   "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]"
+  },
+  {
+   "id": "063580fd709b",
+   "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+   "url": "https://dreamstation.systems/personal/dkimdebian.html",
+   "source": "hn",
+   "published": "2026-12-05T19:12:56+00:00",
+   "category": "vulnerability",
+   "score": 33.0,
+   "cves": [
+    "CVE-2008-0166"
+   ],
+   "summary": "Hacker News: 119 points, 22 comments."
+  },
+  {
+   "id": "d256ccd11961",
+   "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+   "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+   "source": "rss:securityweek",
+   "published": "2026-12-05T18:48:22+00:00",
+   "category": "advisory",
+   "score": 23.0,
+   "cves": [],
+   "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek ."
+  },
+  {
+   "id": "67011adda16f",
+   "title": "China is defying the laws of economics to manufacture ever more",
+   "url": "https://www.economist.com/interactive/briefing/2026/12/03/china-is-defying-the-laws-of-economics-to-manufacture-ever-more",
+   "source": "hn",
+   "published": "2026-12-05T18:43:00+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 22 points, 6 comments."
+  },
+  {
+   "id": "50afcaf81d82",
+   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "source": "rss:thehackernews",
+   "published": "2026-12-05T18:12:30+00:00",
+   "category": "advisory",
+   "score": 48.0,
+   "cves": [],
+   "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The..."
+  },
+  {
+   "id": "afbc1ad60728",
+   "title": "Elliptic Curve Keys Can Be Broken with Less Than $25M of Compute – CEO",
+   "url": "https://app.godelterminal.com/news/f3d15c63-4e09-42c8-84e7-0f36d05f1dba?title=**%20ELLIPTIC%20CURVE%20KEYS%20CAN%20BE%20BROKEN%20WITH%20LESS%20THAN%20%2425M%20OF%20COMPUTE%20--%20TECH%20CEO%20SOURCE",
+   "source": "hn",
+   "published": "2026-12-05T18:10:39+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 11 points, 0 comments."
+  },
+  {
+   "id": "adfec11ac3ac",
+   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "source": "rss:thehackernews",
+   "published": "2026-12-05T17:28:53+00:00",
+   "category": "advisory",
+   "score": 23.0,
+   "cves": [],
+   "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools..."
+  },
+  {
+   "id": "92d4a76d70df",
+   "title": "Vexy Ransomware claims UNKNOWN - United States (US)",
+   "url": "https://www.ransomware.live/id/VU5LTk9XTiAtIFVuaXRlZCBTdGF0ZXNAVmV4eSBSYW5zb213YXJl",
+   "source": "ransomware.live",
+   "published": "2026-12-05T16:56:20.135385+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "No description."
+  },
+  {
+   "id": "4d40e781db95",
+   "title": "lamashtu claims Hunza Group (PK)",
+   "url": "https://www.ransomware.live/id/SHVuemEgR3JvdXBAbGFtYXNodHU=",
+   "source": "ransomware.live",
+   "published": "2026-12-05T16:36:21.235965+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "With more than four and a half decades of experience across a diverse suite of residential and commercial properties under its belt, Hunza Group is trusted by homeowners in the region for its high-quality homes and service excellence. Our outstanding"
+  },
+  {
+   "id": "35f664cc6d27",
+   "title": "Wallstreet claims iDocket (US)",
+   "url": "https://www.ransomware.live/id/aURvY2tldEBXYWxsc3RyZWV0",
+   "source": "ransomware.live",
+   "published": "2026-12-05T15:29:09.255987+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "iDocket.com is a platform for local-government and public-record services. Depending on the participating county and subscription, people can search court cases and calendars, access property-record indexes and documents"
+  },
+  {
+   "id": "f6f8e69ef51d",
+   "title": "AI data centers are paying up to 20x more than homebuilders for land",
+   "url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo",
+   "source": "hn",
+   "published": "2026-12-05T15:23:40+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 29 points, 2 comments."
+  },
   {
    "id": "6e9e8a3946ee",
    "title": "GL.iNet admits using reverse shells on routers during breach response",
@@ -9,9 +132,53 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-05T15:05:15+00:00",
    "category": "breach",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [],
    "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]"
+  },
+  {
+   "id": "efc461748eb8",
+   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+   "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+   "source": "hn",
+   "published": "2026-12-05T14:23:49+00:00",
+   "category": "vulnerability",
+   "score": 23.0,
+   "cves": [],
+   "summary": "Hacker News: 91 points, 39 comments."
+  },
+  {
+   "id": "5e2a303b4eca",
+   "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+   "url": "https://rlvrbook.com/",
+   "source": "hn",
+   "published": "2026-12-05T14:18:04+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 97 points, 9 comments."
+  },
+  {
+   "id": "c4f93bd5356f",
+   "title": "qilin claims Enteracloud (US)",
+   "url": "https://www.ransomware.live/id/RW50ZXJhY2xvdWRAcWlsaW4=",
+   "source": "ransomware.live",
+   "published": "2026-12-05T14:17:56.579984+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "N/A"
+  },
+  {
+   "id": "75e31bd772eb",
+   "title": "A growing number of heists target cargoes of kit for data centres",
+   "url": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
+   "source": "hn",
+   "published": "2026-12-05T13:46:02+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 57 points, 9 comments."
   },
   {
    "id": "32b3df888408",
@@ -20,9 +187,53 @@
    "source": "hn",
    "published": "2026-12-05T13:23:42+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 13 points, 1 comments."
+  },
+  {
+   "id": "4f2e5fee8ac4",
+   "title": "akira claims Leware Construction Company of Florida (US)",
+   "url": "https://www.ransomware.live/id/TGV3YXJlIENvbnN0cnVjdGlvbiBDb21wYW55IG9mIEZsb3JpZGFAYWtpcmE=",
+   "source": "ransomware.live",
+   "published": "2026-12-05T12:27:13.450141+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Leware Construction Company is a Florida bridge contractor specializing in major bridge constr uction: intermediate bridges, prestressed piling, prestressed beams, pile driving, sheet pilin g installation, heavy civil bridge work, marine construction, repair/rehabilitation, and deck overlays...."
+  },
+  {
+   "id": "0f3d77381f4a",
+   "title": "Kotik claims bloomapp.com (US)",
+   "url": "https://www.ransomware.live/id/Ymxvb21hcHAuY29tQEtvdGlr",
+   "source": "ransomware.live",
+   "published": "2026-12-05T12:22:04.950683+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Status: Active | Publication date: 2026-12-06"
+  },
+  {
+   "id": "be69963376ce",
+   "title": "qilin claims ZYCA (Zamsky Yao Chartered Accountants) (AU)",
+   "url": "https://www.ransomware.live/id/WllDQSAoWmFtc2t5IFlhbyBDaGFydGVyZWQgQWNjb3VudGFudHMpQHFpbGlu",
+   "source": "ransomware.live",
+   "published": "2026-12-05T12:14:15.286524+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "N/A"
+  },
+  {
+   "id": "11797d6ee4aa",
+   "title": "qilin claims NCM Engineering (GB)",
+   "url": "https://www.ransomware.live/id/TkNNIEVuZ2luZWVyaW5nQHFpbGlu",
+   "source": "ransomware.live",
+   "published": "2026-12-05T12:13:38.864956+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "N/A"
   },
   {
    "id": "615036abdf2c",
@@ -31,7 +242,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-05T11:16:48+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods..."
   },
@@ -42,7 +253,7 @@
    "source": "rss:stepsecurity",
    "published": "2026-12-05T11:06:42+00:00",
    "category": "other",
-   "score": 36.0,
+   "score": 31.0,
    "cves": [],
    "summary": "910 GitHub repos still carry MIOU's loader, 621 of them forks of removed repos. Fake MCP servers rank first on Glama and remain listed on LobeHub."
   },
@@ -53,7 +264,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-05T11:04:59+00:00",
    "category": "breach",
-   "score": 38.0,
+   "score": 33.0,
    "cves": [
     "CVE-2026-58072"
    ],
@@ -198,7 +409,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-04T21:50:23+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "If you use OpenEMR, update to the latest fixed version ASAP"
   },
@@ -209,7 +420,7 @@
    "source": "hn",
    "published": "2026-12-04T21:32:42+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "Hacker News: 11 points, 2 comments."
   },
@@ -220,7 +431,7 @@
    "source": "hn",
    "published": "2026-12-04T21:01:55+00:00",
    "category": "other",
-   "score": 43.0,
+   "score": 40.0,
    "cves": [],
    "summary": "Hacker News: 21 points, 6 comments."
   },
@@ -231,7 +442,7 @@
    "source": "rss:therecord",
    "published": "2026-12-04T21:00:00+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration."
   },
@@ -242,7 +453,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-04T20:39:25+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution."
   },
@@ -253,7 +464,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T20:25:47.979303+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "37,966 employees · 36,315 SSNs · 36,231 DOB · 32,505 salary records · sample public | Publication deadline: 2026-12-20T23:59:59Z"
   },
@@ -264,7 +475,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T19:52:16.492030+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Status: Active | Publication date: 2026-12-05"
   },
@@ -275,7 +486,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T19:51:52.230515+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "USA"
   },
@@ -286,7 +497,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T19:25:12.652090+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "thebest3c.pt The Best 3C, Unipessoal Lda (NIF 514252910, registered 19 January 2017, formerly \"Proporção Mágica\") is the Portuguese company behind the croissant chain \"O Melhor Croissant da Rua\", founded by André Cidade in Sesimbra in 2014–2016. It is a small company (51–100 employees, €40,000..."
   },
@@ -297,7 +508,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T19:24:51.716495+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "jacobi.net Jacobi Group (Jacobi Carbons AB, Kalmar, Sweden, founded 1916) is the world's largest manufacturer of coconut-shell activated carbon and one of the top three producers globally, wholly owned by Japan's Osaka Gas Chemicals since 2014. It runs 20 manufacturing and processing sites, two..."
   },
@@ -308,7 +519,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T19:24:31.056191+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "bancosanjuan.com Banco de San Juan S.A. (CUIT 30-50000944-2, founded 1943, privatized in 1996) is a regional Argentine commercial bank headquartered in San Juan and controlled by the Eskenazi family's Grupo Petersen with 70.14%, while the provincial government holds 16.78%. It serves as the..."
   },
@@ -319,7 +530,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T19:24:10.192015+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "jure.gr 5TB Jure Law Firm (\"Mourgelas – Dimitropoulos – Konstantelias\") is a Greek law firm founded in 1980 and headquartered in central Athens, with 120+ in-house lawyers, 70+ administrative staff and an exclusive network of 140 external collaborating lawyers across Greece. It is best known for..."
   },
@@ -330,7 +541,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T19:23:59.475065+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "mailmak.com MailMak – Portoservice A/S (CVR 27098053, founded 3 April 2003) is a small Danish company in Pandrup, North Jutland, providing subscription and CRM software plus postal and distribution services to media houses, NGOs, membership organisations, customer clubs and webshops. Its core..."
   },
@@ -341,7 +552,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T19:22:47.194544+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Country: Millenium Plaza Tower B 403,404 Gurgaon, India | Website: www.bauer-india.com | Revenue: $17.9 Million | Industry: Civil Engineering Construction | Employees: 201-500 | Properties: 704 GB (743,349 Files, 174,786 Folders)"
   },
@@ -352,7 +563,7 @@
    "source": "hn",
    "published": "2026-12-04T19:11:31+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 25 points, 8 comments."
   },
@@ -363,7 +574,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T18:42:46.188399+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "consumer goods (household and personal care brands) · London, United Kingdom | [PENDING EXPOSURE]"
   },
@@ -374,7 +585,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T18:34:43.157762+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Status: Not yet exposed - company contacted | Deadline: 2026-12-03 18:32 +0100 | Domains: mymooney.it, pew-secure-dev.mobilesoftapps.it | MOONEY + PEW — PII INVENTORY & NUMBERS Date of extraction: 2026-07-10 Source: MOONEY_PEW_DATA_BREACH_MASTER_2026-07-10.md Classification: CONFIDENTIAL —..."
   },
@@ -385,7 +596,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T18:34:22.195125+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Status: Exposed | What is in hand (quantified exposure) # Asset Quantity Notes 1 Case reports (table f1 ) 149,184 2000-07-27 → 2026-10-31; 119,129 with submitter IP 2 CMS accounts (table users ) 3,969 2,713 active + 1,256 \"deleted\" but retained in dump 3 — accounts with plaintext password 3,969..."
   },
@@ -396,7 +607,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T18:34:01.253488+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Status: Not yet exposed - company contacted | Deadline: 2026-12-03 18:31 +0100 | 2. Data Inventory — What We Have 2.1 People / PII (Most Regulated Data) Dataset Field Populated Notes Contact Email 53,136 (55.2%) — 52,559 distinct Direct Addresses Contact MobilePhone 36,910 (38.4%) — 36,078..."
   },
@@ -407,7 +618,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T18:33:40.108289+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Status: Not yet exposed - company contacted | Deadline: 2026-12-03 18:32 +0100 | NUMBERS (actually exfiltrated data) Category Quantity Detail Complete PII records ~693,463 62,709 (pref. 213/200) + 630,754 (extended breach) — name, email, address, DOB, phone, client_no, key_staat WebQueue records..."
   },
@@ -418,7 +629,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T18:33:19.056907+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Status: Exposed | Deadline: 2026-11-27 21:46 +0100 | WHAT WE HAVE IN HAND (verified inventory) 3.3 Document Categories (matching filenames, overlapping) Category No. CV / Resume 109 References / Letters 39 Diplomas / Certificates 21 Passport 20 Medical Certificate / ENG1 / Fitness 11 STCW / GMDSS..."
   },
@@ -429,7 +640,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T18:32:58.124129+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Status: Exposed | Deadline: 2026-11-27 21:46 +0100 | What is exposed (data inventory) Class Volume Sensitivity Notes Candidates (identity) 41 records High (GDPR art. 4, 9) name, email, position, nationality, city, geolocation (IP-derived), status, check-in Candidate direct emails 36 High Personal..."
   },
@@ -440,7 +651,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T18:32:36.958223+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Status: Not yet exposed - company contacted | Deadline: 2026-12-03 18:33 +0100 | Exfiltrated Data Inventory Total: 182,356 records (~172 MB). DocType Record Content Really populated sensitive fields Employee 55 Employee Profile 55 Dates of Birth · 55 Nationalities · 55 Gender · 28 Job Titles · 34..."
   },
@@ -451,7 +662,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T18:32:15.969632+00:00",
    "category": "ransomware",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "Status: Not yet exposed - company contacted | Deadline: 2026-12-01 21:50 +0100 | Complete AWS S3 Bucket 120GB of data containing passports, medical certification, CVs and much more Database records/tabular PII (sum of main datasets) ~300,000 rows (44,377+27,558+13,267+2,262+17,527+13,938+23,000 =..."
   },
@@ -462,7 +673,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T18:31:54.945309+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Status: Not yet exposed - company contacted | Deadline: 2026-12-04 10:07 +0100 | TOTAL BREACH — FREISERYACHTS (CONSOLIDATED REGISTER) Document date: 2026-12-01 · Session 24 (extension) · Standard: complete UNMASKED values (MASTER rule 11 — domain/IP only aliased in anonymized deliverables) This..."
   },
@@ -473,7 +684,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T17:42:03.262216+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] N/A"
   },
@@ -484,7 +695,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T17:33:06.986933+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Mariner Investment Group is a global investment firm that manages hedge funds, fixed-income securities, and alternative investments for institutional clients."
   },
@@ -495,7 +706,7 @@
    "source": "rss:sans-isc",
    "published": "2026-12-04T17:26:31+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [
     "CVE-2026-114938"
    ],
@@ -508,7 +719,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-04T17:02:00+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Three-month deadline set to raise resilience of web infrastructure"
   },
@@ -519,7 +730,7 @@
    "source": "hn",
    "published": "2026-12-04T16:56:40+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 30 points, 10 comments."
   },
@@ -530,7 +741,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T16:37:57.166897+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] Infor is an American enterprise software company headquartered in New York City, United States. It develops and sells industry-specific cloud-based ERP (Enterprise Resource Planning) software and business applications, serving sectors such as manufacturing, healthcare, retail,..."
   },
@@ -541,7 +752,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-04T16:25:19+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades."
   },
@@ -552,7 +763,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-04T16:16:11+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed..."
   },
@@ -563,7 +774,7 @@
    "source": "hn",
    "published": "2026-12-04T15:44:29+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 359 points, 137 comments."
   },
@@ -2801,7 +3012,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-03T06:44:42+00:00",
    "category": "vulnerability",
-   "score": 55.0,
+   "score": 50.0,
    "cves": [
     "CVE-2026-136858"
    ],
