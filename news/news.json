@@ -1,7 +1,18 @@
 {
- "generated": "2026-12-04T23:47:57.499161+00:00",
- "count": 315,
+ "generated": "2026-12-05T06:06:03.701230+00:00",
+ "count": 321,
  "items": [
+  {
+   "id": "9f148804a0c0",
+   "title": "Spirals claims Certificate Retrieval System | Nexent Innovations (US)",
+   "url": "https://www.ransomware.live/id/Q2VydGlmaWNhdGUgUmV0cmlldmFsIFN5c3RlbSB8IE5leGVudCBJbm5vdmF0aW9uc0BTcGlyYWxz",
+   "source": "ransomware.live",
+   "published": "2026-12-05T01:36:09.351926+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "https://www.crscerts.com Certificate Retrieval System Software for Calibration & Compliance"
+  },
   {
    "id": "65b9cf49cf63",
    "title": "Nvidia finds 'material weakness' in controls over financial reporting",
@@ -9,9 +20,20 @@
    "source": "hn",
    "published": "2026-12-04T22:35:46+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 14 points, 1 comments."
+  },
+  {
+   "id": "d9881f5018cd",
+   "title": "OpenAI Tells Researchers to Steer Clear of Cryptography-Breaking Math",
+   "url": "https://archive.ph/NgmHY#selection-853.0-853.69",
+   "source": "hn",
+   "published": "2026-12-04T22:31:32+00:00",
+   "category": "other",
+   "score": 31.0,
+   "cves": [],
+   "summary": "Hacker News: 10 points, 4 comments."
   },
   {
    "id": "73132b20a96f",
@@ -20,9 +42,20 @@
    "source": "rss:theregister-security",
    "published": "2026-12-04T21:50:23+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "If you use OpenEMR, update to the latest fixed version ASAP"
+  },
+  {
+   "id": "4ec8e46e212d",
+   "title": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
+   "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
+   "source": "hn",
+   "published": "2026-12-04T21:32:42+00:00",
+   "category": "breach",
+   "score": 28.0,
+   "cves": [],
+   "summary": "Hacker News: 11 points, 2 comments."
   },
   {
    "id": "bff6323c1f3c",
@@ -31,7 +64,7 @@
    "source": "hn",
    "published": "2026-12-04T21:01:55+00:00",
    "category": "other",
-   "score": 48.0,
+   "score": 43.0,
    "cves": [],
    "summary": "Hacker News: 21 points, 6 comments."
   },
@@ -42,7 +75,7 @@
    "source": "rss:therecord",
    "published": "2026-12-04T21:00:00+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration."
   },
@@ -53,9 +86,42 @@
    "source": "rss:darkreading",
    "published": "2026-12-04T20:39:25+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution."
+  },
+  {
+   "id": "7653b9ef4c06",
+   "title": "takahashi claims Consolidated Electrical Distributors (US)",
+   "url": "https://www.ransomware.live/id/Q29uc29saWRhdGVkIEVsZWN0cmljYWwgRGlzdHJpYnV0b3JzQHRha2FoYXNoaQ==",
+   "source": "ransomware.live",
+   "published": "2026-12-04T20:25:47.979303+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "37,966 employees · 36,315 SSNs · 36,231 DOB · 32,505 salary records · sample public | Publication deadline: 2026-12-20T23:59:59Z"
+  },
+  {
+   "id": "2fb277144b6a",
+   "title": "Kotik claims dubapp.com (IE)",
+   "url": "https://www.ransomware.live/id/ZHViYXBwLmNvbUBLb3Rpaw==",
+   "source": "ransomware.live",
+   "published": "2026-12-04T19:52:16.492030+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Status: Active | Publication date: 2026-12-05"
+  },
+  {
+   "id": "fb38734cfe0b",
+   "title": "play claims Jasper County Remc (US)",
+   "url": "https://www.ransomware.live/id/SmFzcGVyIENvdW50eSBSZW1jQHBsYXk=",
+   "source": "ransomware.live",
+   "published": "2026-12-04T19:51:52.230515+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "USA"
   },
   {
    "id": "af7c688d5d21",
@@ -64,7 +130,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T19:25:12.652090+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "thebest3c.pt The Best 3C, Unipessoal Lda (NIF 514252910, registered 19 January 2017, formerly \"Proporção Mágica\") is the Portuguese company behind the croissant chain \"O Melhor Croissant da Rua\", founded by André Cidade in Sesimbra in 2014–2016. It is a small company (51–100 employees, €40,000..."
   },
@@ -75,7 +141,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T19:24:51.716495+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "jacobi.net Jacobi Group (Jacobi Carbons AB, Kalmar, Sweden, founded 1916) is the world's largest manufacturer of coconut-shell activated carbon and one of the top three producers globally, wholly owned by Japan's Osaka Gas Chemicals since 2014. It runs 20 manufacturing and processing sites, two..."
   },
@@ -86,7 +152,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T19:24:31.056191+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "bancosanjuan.com Banco de San Juan S.A. (CUIT 30-50000944-2, founded 1943, privatized in 1996) is a regional Argentine commercial bank headquartered in San Juan and controlled by the Eskenazi family's Grupo Petersen with 70.14%, while the provincial government holds 16.78%. It serves as the..."
   },
@@ -97,7 +163,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T19:24:10.192015+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "jure.gr 5TB Jure Law Firm (\"Mourgelas – Dimitropoulos – Konstantelias\") is a Greek law firm founded in 1980 and headquartered in central Athens, with 120+ in-house lawyers, 70+ administrative staff and an exclusive network of 140 external collaborating lawyers across Greece. It is best known for..."
   },
@@ -108,7 +174,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T19:23:59.475065+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "mailmak.com MailMak – Portoservice A/S (CVR 27098053, founded 3 April 2003) is a small Danish company in Pandrup, North Jutland, providing subscription and CRM software plus postal and distribution services to media houses, NGOs, membership organisations, customer clubs and webshops. Its core..."
   },
@@ -119,7 +185,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T19:22:47.194544+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Country: Millenium Plaza Tower B 403,404 Gurgaon, India | Website: www.bauer-india.com | Revenue: $17.9 Million | Industry: Civil Engineering Construction | Employees: 201-500 | Properties: 704 GB (743,349 Files, 174,786 Folders)"
   },
@@ -130,7 +196,7 @@
    "source": "hn",
    "published": "2026-12-04T19:11:31+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 25 points, 8 comments."
   },
@@ -141,7 +207,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T18:42:46.188399+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "consumer goods (household and personal care brands) · London, United Kingdom | [PENDING EXPOSURE]"
   },
@@ -152,7 +218,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T18:34:43.157762+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Status: Not yet exposed - company contacted | Deadline: 2026-12-03 18:32 +0100 | Domains: mymooney.it, pew-secure-dev.mobilesoftapps.it | MOONEY + PEW — PII INVENTORY & NUMBERS Date of extraction: 2026-07-10 Source: MOONEY_PEW_DATA_BREACH_MASTER_2026-07-10.md Classification: CONFIDENTIAL —..."
   },
@@ -163,7 +229,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T18:34:22.195125+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Status: Exposed | What is in hand (quantified exposure) # Asset Quantity Notes 1 Case reports (table f1 ) 149,184 2000-07-27 → 2026-10-31; 119,129 with submitter IP 2 CMS accounts (table users ) 3,969 2,713 active + 1,256 \"deleted\" but retained in dump 3 — accounts with plaintext password 3,969..."
   },
@@ -174,7 +240,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T18:34:01.253488+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Status: Not yet exposed - company contacted | Deadline: 2026-12-03 18:31 +0100 | 2. Data Inventory — What We Have 2.1 People / PII (Most Regulated Data) Dataset Field Populated Notes Contact Email 53,136 (55.2%) — 52,559 distinct Direct Addresses Contact MobilePhone 36,910 (38.4%) — 36,078..."
   },
@@ -185,7 +251,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T18:33:40.108289+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Status: Not yet exposed - company contacted | Deadline: 2026-12-03 18:32 +0100 | NUMBERS (actually exfiltrated data) Category Quantity Detail Complete PII records ~693,463 62,709 (pref. 213/200) + 630,754 (extended breach) — name, email, address, DOB, phone, client_no, key_staat WebQueue records..."
   },
@@ -196,7 +262,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T18:33:19.056907+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Status: Exposed | Deadline: 2026-11-27 21:46 +0100 | WHAT WE HAVE IN HAND (verified inventory) 3.3 Document Categories (matching filenames, overlapping) Category No. CV / Resume 109 References / Letters 39 Diplomas / Certificates 21 Passport 20 Medical Certificate / ENG1 / Fitness 11 STCW / GMDSS..."
   },
@@ -207,7 +273,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T18:32:58.124129+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Status: Exposed | Deadline: 2026-11-27 21:46 +0100 | What is exposed (data inventory) Class Volume Sensitivity Notes Candidates (identity) 41 records High (GDPR art. 4, 9) name, email, position, nationality, city, geolocation (IP-derived), status, check-in Candidate direct emails 36 High Personal..."
   },
@@ -218,7 +284,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T18:32:36.958223+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Status: Not yet exposed - company contacted | Deadline: 2026-12-03 18:33 +0100 | Exfiltrated Data Inventory Total: 182,356 records (~172 MB). DocType Record Content Really populated sensitive fields Employee 55 Employee Profile 55 Dates of Birth · 55 Nationalities · 55 Gender · 28 Job Titles · 34..."
   },
@@ -229,7 +295,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T18:32:15.969632+00:00",
    "category": "ransomware",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "Status: Not yet exposed - company contacted | Deadline: 2026-12-01 21:50 +0100 | Complete AWS S3 Bucket 120GB of data containing passports, medical certification, CVs and much more Database records/tabular PII (sum of main datasets) ~300,000 rows (44,377+27,558+13,267+2,262+17,527+13,938+23,000 =..."
   },
@@ -240,7 +306,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T18:31:54.945309+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Status: Not yet exposed - company contacted | Deadline: 2026-12-04 10:07 +0100 | TOTAL BREACH — FREISERYACHTS (CONSOLIDATED REGISTER) Document date: 2026-12-01 · Session 24 (extension) · Standard: complete UNMASKED values (MASTER rule 11 — domain/IP only aliased in anonymized deliverables) This..."
   },
@@ -299,7 +365,7 @@
    "category": "other",
    "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 27 points, 9 comments."
+   "summary": "Hacker News: 30 points, 10 comments."
   },
   {
    "id": "204823d47526",
@@ -849,7 +915,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-04T06:00:15+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "AVO Security, developed by Aifinity Solutions, combines a mobile security checkup with web filtering, link and QR code checks, AI-assisted scam analysis, and email breach monitoring. I tested the iPhone app, starting with the first-run checkup and then trying Web Shield, the AI Scam Checker, the..."
   },
@@ -860,7 +926,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-04T05:30:57+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "Devices reachable from the internet became the fastest-growing way into industrial networks this year, named as an initial attack vector by 44% compared with 33% in 2025, according to the SANS Institute’s 2026 survey on AI threats to OT and IC security. The survey also found that 39% had seen..."
   },
@@ -871,7 +937,7 @@
    "source": "hn",
    "published": "2026-12-04T04:50:41+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "Hacker News: 10 points, 3 comments."
   },
@@ -882,7 +948,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:41:20.035827+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Flügel & Klement GmbH is an Austrian lift (elevator) company based in Vienna with operations in Slovakia. It manufactures, modernises and maintains passenger and freight elevator systems for residential and commercial buildings. Stolen: --"
   },
@@ -893,7 +959,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:40:12.364166+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "1300 776 427 , Progas is an Australian supplier of LPG and CNG fuel-system parts for automotive, forklift, industrial and carburetion applications. The company stocks converters, regulators, tanks, brackets and compliance accessories and ships Australia-wide. Stolen: --"
   },
@@ -904,7 +970,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:39:10.110887+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "+1 877-248-5444 , Noah's Park & Playgrounds LLC is a US national distributor of commercial playground and park equipment based in Edmond, Oklahoma, with more than 20 years in the trade. It supplies and installs play structures, shade, surfacing and outdoor fitness for schools, churches, daycares..."
   },
@@ -915,7 +981,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:38:09.736392+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Northpoint Consulting Inc. is a boutique ICT knowledge-solutions and managed-services provider headquartered in Bridgetown, Barbados, serving the Caribbean and Latin America. Its portfolio covers telecommunications and enterprise networking, 24/7 network operations and managed ICT services for..."
   },
@@ -926,7 +992,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:37:09.480683+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "+40 729 884 488 , Blue Logic is a Romanian software company with more than 24 years of experience and over 200 completed implementations. It develops custom ERP (Trendix ERP, Trendix Restaurant, Trendix Hotel), web and mobile applications, online payments, cloud services and e-Factura..."
   },
@@ -937,7 +1003,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:36:09.436536+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "5S Transportes is a Brazilian logistics operator specialised in temperature-controlled transport for the pharmaceutical and cosmetics industries, hospitals, clinics and public-sector clients. Its refrigerated fleet exceeds 150 trucks and vans, with hygienised cargo space and GPS traceability at..."
   },
@@ -948,7 +1014,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:35:08.964678+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "+55 43 3338-8099 , Sagres Automação Comercial is a Brazilian retail-automation software house based in Londrina, Paraná, with a branch in Curitiba. It supplies fiscal document (NF-e/NFC-e), POS, ERP and Android solutions to retailers and offers 24/7/365 support. Stolen: --"
   },
@@ -959,7 +1025,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:34:08.470857+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "+1 888-282-4946 , SoCal Payroll Services LLC is a Los Angeles-based payroll and human-resources outsourcing provider. It delivers payroll processing, tax filing, time and attendance, reporting and HR services to mid-sized and large employers. Stolen: --"
   },
@@ -970,7 +1036,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:33:08.058246+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "+31 72 562 2407 , GMTO is a Dutch automotive aftermarket service provider based in Noord-Holland. It supplies workshops with training, diagnostic equipment, remote coding and technical support for passenger cars, trucks and motorcycles. Stolen: --"
   },
@@ -981,7 +1047,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:32:07.878114+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "+1 419-834-9484 , BAMBA Computers of Bucyrus (Ohio) is a computer repair and IT services business offering on-site home computer repair, business computing, Windows Server support and small-office networking (VPN, wired and secure wireless), marketed as \"You break it, we fix it\". Stolen: --"
   },
@@ -992,7 +1058,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:31:08.152308+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "+1 541-714-5882 , Levrum Data Technologies Inc is a US public-safety software company based in Corvallis, Oregon. It develops fire-department and EMS simulation, deployment-analytics and response-planning tools that combine simulation with machine learning. Stolen: --"
   },
@@ -1003,7 +1069,7 @@
    "source": "rss:sans-isc",
    "published": "2026-12-04T02:30:12+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": ""
   },
@@ -1014,7 +1080,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:30:07.033870+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "ArshiSoft (Pvt) Ltd is a Pakistani software house founded in 2020 in Lahore. The company builds web, mobile, desktop, SaaS and ERP products and provides dedicated development teams for international clients. Stolen: --"
   },
@@ -1025,7 +1091,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:29:00.090407+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "barloso.com resolves to an unconfigured GoDaddy website-builder placeholder (the Norwegian \"Starter snart\" page with a contact form); no company, brand or activity is published on the domain, so the owner cannot be identified. Stolen: --"
   },
@@ -1036,7 +1102,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:28:00.020036+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Santex Products (Pvt.) Ltd is a Pakistani personal-hygiene manufacturer headquartered in Karachi. Its portfolio of baby, feminine and household hygiene products is sold nationwide under brands such as Butterfly, Trust, Daisy, Papillon and Butterfly Moms. Stolen: --"
   },
@@ -1047,7 +1113,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:27:00.434554+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "+44 1707 518400 , Creative Audio-Visual Solutions Ltd (CAV Solutions) is a UK audio-visual integrator incorporated in 2004 and based in Hertfordshire. It designs, installs and supports sound, projection and live-streaming systems for churches, schools and commercial spaces nationwide. Stolen: --"
   },
@@ -1058,7 +1124,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:26:00.214363+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Zogg AG is a Swiss family business in Wädenswil near Zurich with around 75 years of history, now run by the fourth generation. It provides timber construction, roofing, parquet and solar-panel installation services across the Zurich region. Stolen: --"
   },
@@ -1069,7 +1135,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:24:48.521001+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Lafuente is a Spanish wine and spirits merchant established in 1951 in Málaga and run by three generations of the Lafuente family. The company retails premium national and imported wines, sparkling wines, distillates and gourmet products through shops and an online store. Stolen: --"
   },
@@ -1080,7 +1146,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:23:47.960838+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "+64 3 377 1170 , 4Technology Ltd is a manufacturing execution and traceability software vendor founded in 1999 and based in Christchurch, New Zealand. Its platform covers connected factories, connected supply chains, product management, traceability and batch tracking for discrete and process..."
   },
@@ -1091,7 +1157,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:22:48.798577+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "+34 971 53 05 07 , Can Torrandell is a family hardware and household-goods retailer in Pollença, Mallorca, trading for more than 75 years and operating the OPTIMUS ferreteria and home stores. The business covers tools, kitchenware, garden, pool and DIY products through physical shops and an..."
   },
@@ -1102,7 +1168,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:21:48.546967+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Sun Valley Cyprus is a property developer and resort management company based in Kyrenia, Northern Cyprus, building the Sun Valley resort and residence community in Esentepe. The company covers master planning, construction and facility management of villas and apartments. Stolen: --"
   },
@@ -1113,7 +1179,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:20:48.680880+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "+91 22 6106 9999 , Sunways India Pvt Ltd is an Indian pharmaceutical company incorporated in 1951 and headquartered in Mumbai. It specialises in ophthalmic and eyecare formulations such as antibiotic drops and lubricant dry-eye products, sold across India through pharmacies and hospitals. Stolen: --"
   },
@@ -1124,7 +1190,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:19:45.504308+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "KWANPEN is a Singapore luxury house founded in 1938 and specialised in hand-made bags, clutches and small leather goods from exotic crocodile skin. The brand sells through its own boutiques and an international online store. Stolen: --"
   },
@@ -1135,7 +1201,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:19:32.359820+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Küre Mühendislik LTD ŞTİ is a Turkish surveying and mapping engineering firm operating since 1998, headquartered in Çankaya, Ankara. Services cover geodesy, photogrammetry, aerial photography, LIDAR, GIS applications and 3D smart-city modelling. Stolen: --"
   },
@@ -1146,7 +1212,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:18:31.933435+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Pascon Group Pty Ltd operates as Pascon (pascon.com.au), a Melbourne-based (Albert Park) luxury custom home builder founded by George Passas with more than 25 years of construction experience. The company designs and builds bespoke homes, knockdown rebuilds and architectural renovations across..."
   },
@@ -1157,7 +1223,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:17:30.732360+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "+32 51 30 04 33 , Vervaecke-Nollet NV is a Belgian consumer-electronics and telecom retailer and installer in Izegem, West Flanders, registered in 1984. The company sells TV, audio, smartphones and household appliances and runs its own technical service and projects department. Stolen: --"
   },
@@ -1168,7 +1234,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:16:25.141862+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "+41 26 677 96 60 , RBM Electricité SA is a Swiss electrical contractor in the canton of Fribourg, taken over in 1985 by Michel Marchand and Georges Baeriswyl. It installs and maintains electrical systems, building automation and telecom cabling for private, commercial and industrial customers...."
   },
@@ -1179,7 +1245,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:15:23.230707+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "+1 201-226-9245 , Cha & Reiter, LLC is a US intellectual-property law firm established in 1996 and located in Paramus, New Jersey. The firm focuses on patents, trademarks, copyrights and trade secrets for technology and life-science clients. Stolen: --"
   },
@@ -1190,7 +1256,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:14:20.104811+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "WK Tecnologia is a Brazilian IT services provider founded in 2001 and based in São Paulo. The company delivers IT infrastructure, cloud computing, cybersecurity and outsourcing for large enterprises, SMEs and public organisations. Stolen: --"
   },
@@ -1201,7 +1267,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:13:17.448769+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "+27 11 680 3443 , Formulated IT Group (FITG) is a South African multi-brand business ICT company headquartered in Towerby, Johannesburg, with a branch in Cape Town. It consolidates printing, PABX, CCTV, networking and managed IT services into integrated office solutions for corporate clients...."
   },
@@ -1212,7 +1278,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:12:16.061911+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "+55 27 3267-1162 , Frigorifico Forte Boi Industria de Alimentos LTDA is a Brazilian meat-processing company registered in 2003 and based on the BR-101 highway in Fundão, Espírito Santo. The plant slaughters cattle and produces beef cuts and by-products, with its own cold storage and regional..."
   },
@@ -1223,7 +1289,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:11:14.702077+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "+49 5424 3962300 , Thele GmbH is a German automation specialist based in Bad Laer in the southern district of Osnabrück. The company designs and builds individual PLC and IPC drive solutions, controls, control cabinets and special-purpose machines for industrial customers. Stolen: --"
   },
@@ -1234,7 +1300,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T02:10:12.988317+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "The domain lax.it is registered and resolves to an Aruba.it parking/redirect server (X-ServerName: redirposta02.ad.aruba.it, HTTP 302 to www.lax.it), but no website answers on either host and no company is published on the domain, so the owner cannot be identified. Stolen: --"
   },
@@ -1245,7 +1311,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T01:52:34.580436+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Contact us via Tox within 48 hours or your data will be available for download. Complete patient-consent registry exfiltrated: 751,784 identifiable US/EU patients with names, addresses, DOBs, phones, emails and clinical histories (123,404 at full depth-PII), a 226,311 physician HCP registry keyed..."
   },
@@ -1256,7 +1322,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T01:52:14.972197+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Contact us via Tox within 48 hours or your data will be available for download. 193,992 real patients with DOB, diagnoses, prescribed brands and home addresses (100,333 at full depth-PII incl. SSN4), 1,168 signed handwritten Gulf consent PDFs, 3,838 live copay cards (RxID/RxBIN/RxPCN), a 380,081..."
   },
@@ -1267,7 +1333,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T01:51:55.380938+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Contact us via Tox within 48 hours or your data will be available for download. 1,419,788 unique full Social Security Numbers with names, dates of birth, addresses, pay rates and tax withholding status (77,671 minors), 670,516 Oracle HCM payroll rows covering 114,840 employee identities, 16.2M..."
   },
@@ -1278,7 +1344,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T01:51:35.604385+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Contact us via Tox within 48 hours or your data will be available for download. 238 GB of KFC OneDrive content including packaging artworks, AOP FINAL strategic decks, brand guidelines and your own Cybersecurity Awareness Program 2026 training, 857,182 ServiceNow users (824,681 with emails) plus..."
   },
@@ -1289,7 +1355,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-04T01:08:48+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]"
   },
@@ -1300,7 +1366,7 @@
    "source": "hn",
    "published": "2026-12-04T01:05:36+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 34 points, 3 comments."
   },
@@ -1311,7 +1377,7 @@
    "source": "kev",
    "published": "2026-12-04T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 70.0,
+   "score": 67.0,
    "cves": [
     "CVE-2026-139934"
    ],
@@ -1324,11 +1390,11 @@
    "source": "kev",
    "published": "2026-12-04T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 72.0,
    "cves": [
     "CVE-2026-80325"
    ],
-   "summary": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application."
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December..."
   },
   {
    "id": "d82c2a3f3138",
@@ -1337,7 +1403,7 @@
    "source": "kev",
    "published": "2026-12-04T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2026-80326"
    ],
@@ -2746,7 +2812,7 @@
    "source": "kev",
    "published": "2026-12-03T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 65.0,
+   "score": 60.0,
    "cves": [
     "CVE-2026-87887"
    ],
