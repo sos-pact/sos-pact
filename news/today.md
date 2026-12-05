@@ -1,64 +1,64 @@
 # Security news, last 24 hours
 
-Generated 2026-12-05 06:06 UTC. 20 top items by relevance. Machine-readable: [news.json](news.json).
+Generated 2026-12-05 15:36 UTC. 20 top items by relevance. Machine-readable: [news.json](news.json).
 
-1. **[GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers](https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html)**  
-   breach | score 53 | rss:thehackernews | 2026-12-04 12:02 UTC
-   A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an...
-2. **[Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust](https://www.helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection/)**  
-   vulnerability | score 48 | rss:helpnetsecurity | 2026-12-04 09:17 UTC
-   Anthropic tested four methods that use LLMs to find logic bugs in software. Agentic code review found the most bugs when the model received only the source code. In a separate round of testing,...
-3. **[Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday](https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/)**  
-   advisory | score 43 | rss:securityweek | 2026-12-04 13:18 UTC
-   Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday...
-4. **[Cloudflare CEO liked a post referencing the P=BQP claim](https://twitter.com/yuvadm/status/2128951990319210705)**  
+1. **[Cloudflare CEO liked a post referencing the P=BQP claim](https://twitter.com/yuvadm/status/2128951990319210705)**  
    other | score 43 | hn | 2026-12-04 21:01 UTC
    Hacker News: 21 points, 6 comments.
-5. **[ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway](https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html)**  
-   other | score 31 | rss:thehackernews | 2026-12-04 11:01 UTC
-   On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing...
-6. **[Fears over OpenAI missing revenue targets prompt tech sell-off](https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off)**  
-   other | score 31 | hn | 2026-12-04 13:52 UTC
-   Hacker News: 239 points, 145 comments.
-7. **[Microsoft 365 phishers make themselves at home in hundreds of corporate networks](https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595)**  
-   other | score 31 | rss:theregister-security | 2026-12-04 14:01 UTC
-   Password resets alone won't evict crooks who've registered their own devices in victims' Entra ID environments
-8. **[OpenAI Tells Researchers to Steer Clear of Cryptography-Breaking Math](https://archive.ph/NgmHY#selection-853.0-853.69)**  
+2. **[Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html)** (CVE-2026-58072)  
+   breach | score 38 | rss:thehackernews | 2026-12-05 11:04 UTC
+   The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities,...
+3. **[MIOU After Disclosure: 910 Live Malicious Repos, Fake MCP Servers Back at #1, and a 27,170 USDT Clipper Payment](https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure)**  
+   other | score 36 | rss:stepsecurity | 2026-12-05 11:06 UTC
+   910 GitHub repos still carry MIOU's loader, 621 of them forks of removed repos. Fake MCP servers rank first on Glama and remain listed on LobeHub.
+4. **[GL.iNet admits using reverse shells on routers during breach response](https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/)**  
+   breach | score 33 | rss:bleepingcomputer | 2026-12-05 15:05 UTC
+   GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as...
+5. **[OpenAI Tells Researchers to Steer Clear of Cryptography-Breaking Math](https://archive.ph/NgmHY#selection-853.0-853.69)**  
    other | score 31 | hn | 2026-12-04 22:31 UTC
    Hacker News: 10 points, 4 comments.
-9. **[Woolworths suspends loyalty program as 14 million members’ PII compromised](https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540)**  
-   breach | score 28 | rss:theregister-security | 2026-12-04 07:03 UTC
-   Due to a cyberattack that giant Australian retailer warns may put precious loyalty points at risk
-10. **[December 2026 Patch Tuesday forecast: Patch without unexpected downtime](https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast/)** (CVE-2026-124194)  
-   vulnerability | score 28 | rss:helpnetsecurity | 2026-12-04 07:37 UTC
-   I normally look for patch activity to slow down at the end of the year, but it doesn’t look like a break is on the way. Microsoft continues to crank out updates pushing 1,000 CVEs or more reported in...
-11. **[Woolworths discloses data breach affecting up to 14 million Australians](https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/)**  
-   breach | score 28 | rss:bleepingcomputer | 2026-12-04 08:38 UTC
-   Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million...
-12. **[DoorDash breached by attackers using AI, user data accessed](https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/)**  
-   breach | score 28 | rss:helpnetsecurity | 2026-12-04 09:35 UTC
-   Attackers using automated AI tools broke into DoorDash systems and accessed users’ information, the company disclosed. DoorDash is the largest food delivery service in the United States, with an app...
-13. **[Acquia Data Breach Puts Customer Credentials at Risk](https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/)**  
-   breach | score 28 | rss:securityweek | 2026-12-04 11:34 UTC
-   The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first...
-14. **[Texas investigating cyberattack on state environmental agency](https://therecord.media/texas-cyberattack-environmental-outage)**  
-   breach | score 28 | rss:therecord | 2026-12-04 15:00 UTC
-   Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency’s offices.
-15. **[Vibe hacking: AI lowers the bar for tinkerers and attackers](https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/)**  
-   breach | score 28 | rss:bleepingcomputer | 2026-12-04 15:00 UTC
-   AI-assisted "vibe hacking" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical...
-16. **[Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)](https://isc.sans.edu/diary/rss/33576)** (CVE-2026-114938)  
+6. **[Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)](https://isc.sans.edu/diary/rss/33576)** (CVE-2026-114938)  
    vulnerability | score 28 | rss:sans-isc | 2026-12-04 17:26 UTC
    About two weeks ago, the "Java4Shell" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing...
-17. **[Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies](https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html)**  
+7. **[Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies](https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html)**  
    breach | score 28 | hn | 2026-12-04 21:32 UTC
    Hacker News: 11 points, 2 comments.
-18. **[Slow security in a hospital doesn’t stop attackers, it stops doctors](https://www.helpnetsecurity.com/2026/12/04/evangelos-markatos-university-of-crete-healthcare-security-risks/)**  
-   vulnerability | score 23 | rss:helpnetsecurity | 2026-12-04 06:30 UTC
-   In this interview with Help Net Security, Evangelos Markatos, a professor at the University of Crete and Head of the DCS Lab at ICS-FORTH, explains how healthcare security differs from other sectors....
-19. **[New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets](https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html)**  
-   vulnerability | score 23 | rss:thehackernews | 2026-12-04 07:26 UTC
-   An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company...
-20. **[Hackers exploit new Acronis Backup vulnerability in the wild](https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/)**  
-   vulnerability | score 23 | rss:bleepingcomputer | 2026-12-04 07:37 UTC
-   Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]
+8. **[The State of Cybersecurity in the Age of AI](https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html)**  
+   vulnerability | score 28 | rss:thehackernews | 2026-12-05 11:16 UTC
+   Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and...
+9. **[h4x0r LAaB claims IYC](https://www.ransomware.live/id/SVlDQGg0eDByIExBYUI=)**  
+   ransomware | score 23 | ransomware.live | 2026-12-04 18:32 UTC
+   Status: Not yet exposed - company contacted | Deadline: 2026-12-01 21:50 +0100 | Complete AWS S3 Bucket 120GB of data containing passports, medical certification, CVs and much more Database...
+10. **[Millions of PLCs At Risk From 40 New CODESYS Bugs](https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs)**  
+   vulnerability | score 23 | rss:darkreading | 2026-12-04 20:39 UTC
+   Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.
+11. **[everest claims Infor (US)](https://www.ransomware.live/id/SW5mb3JAZXZlcmVzdA==)**  
+   ransomware | score 11 | ransomware.live | 2026-12-04 16:37 UTC
+   [AI generated] Infor is an American enterprise software company headquartered in New York City, United States. It develops and sells industry-specific cloud-based ERP (Enterprise Resource Planning)...
+12. **[Scarlettgroup claims marinercapital.com (US)](https://www.ransomware.live/id/bWFyaW5lcmNhcGl0YWwuY29tQFNjYXJsZXR0Z3JvdXA=)**  
+   ransomware | score 11 | ransomware.live | 2026-12-04 17:33 UTC
+   Mariner Investment Group is a global investment firm that manages hedge funds, fixed-income securities, and alternative investments for institutional clients.
+13. **[everest claims DentalRay](https://www.ransomware.live/id/RGVudGFsUmF5QGV2ZXJlc3Q=)**  
+   ransomware | score 11 | ransomware.live | 2026-12-04 17:42 UTC
+   [AI generated] N/A
+14. **[h4x0r LAaB claims FRASERYACHTS (GB)](https://www.ransomware.live/id/RlJBU0VSWUFDSFRTQGg0eDByIExBYUI=)**  
+   ransomware | score 11 | ransomware.live | 2026-12-04 18:31 UTC
+   Status: Not yet exposed - company contacted | Deadline: 2026-12-04 10:07 +0100 | TOTAL BREACH — FREISERYACHTS (CONSOLIDATED REGISTER) Document date: 2026-12-01 · Session 24 (extension) · Standard:...
+15. **[h4x0r LAaB claims Schmidt and Schmidt (DE)](https://www.ransomware.live/id/U2NobWlkdCBhbmQgU2NobWlkdEBoNHgwciBMQWFC)**  
+   ransomware | score 11 | ransomware.live | 2026-12-04 18:32 UTC
+   Status: Not yet exposed - company contacted | Deadline: 2026-12-03 18:33 +0100 | Exfiltrated Data Inventory Total: 182,356 records (~172 MB). DocType Record Content Really populated sensitive fields...
+16. **[h4x0r LAaB claims SuperYachtCrew](https://www.ransomware.live/id/U3VwZXJZYWNodENyZXdAaDR4MHIgTEFhQg==)**  
+   ransomware | score 11 | ransomware.live | 2026-12-04 18:32 UTC
+   Status: Exposed | Deadline: 2026-11-27 21:46 +0100 | What is exposed (data inventory) Class Volume Sensitivity Notes Candidates (identity) 41 records High (GDPR art. 4, 9) name, email, position,...
+17. **[h4x0r LAaB claims Marinescence (FR)](https://www.ransomware.live/id/TWFyaW5lc2NlbmNlQGg0eDByIExBYUI=)**  
+   ransomware | score 11 | ransomware.live | 2026-12-04 18:33 UTC
+   Status: Exposed | Deadline: 2026-11-27 21:46 +0100 | WHAT WE HAVE IN HAND (verified inventory) 3.3 Document Categories (matching filenames, overlapping) Category No. CV / Resume 109 References /...
+18. **[h4x0r LAaB claims Pantaenius Yacht Insurance (DE)](https://www.ransomware.live/id/UGFudGFlbml1cyBZYWNodCBJbnN1cmFuY2VAaDR4MHIgTEFhQg==)**  
+   ransomware | score 11 | ransomware.live | 2026-12-04 18:33 UTC
+   Status: Not yet exposed - company contacted | Deadline: 2026-12-03 18:32 +0100 | NUMBERS (actually exfiltrated data) Category Quantity Detail Complete PII records ~693,463 62,709 (pref. 213/200) +...
+19. **[h4x0r LAaB claims Burgess Yachts (GB)](https://www.ransomware.live/id/QnVyZ2VzcyBZYWNodHNAaDR4MHIgTEFhQg==)**  
+   ransomware | score 11 | ransomware.live | 2026-12-04 18:34 UTC
+   Status: Not yet exposed - company contacted | Deadline: 2026-12-03 18:31 +0100 | 2. Data Inventory — What We Have 2.1 People / PII (Most Regulated Data) Dataset Field Populated Notes Contact Email...
+20. **[h4x0r LAaB claims MUFON (US)](https://www.ransomware.live/id/TVVGT05AaDR4MHIgTEFhQg==)**  
+   ransomware | score 11 | ransomware.live | 2026-12-04 18:34 UTC
+   Status: Exposed | What is in hand (quantified exposure) # Asset Quantity Notes 1 Case reports (table f1 ) 149,184 2000-07-27 → 2026-10-31; 119,129 with submitter IP 2 CMS accounts (table users )...

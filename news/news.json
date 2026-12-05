@@ -1,7 +1,152 @@
 {
- "generated": "2026-12-05T06:06:03.701230+00:00",
- "count": 321,
+ "generated": "2026-12-05T15:36:53.754340+00:00",
+ "count": 335,
  "items": [
+  {
+   "id": "6e9e8a3946ee",
+   "title": "GL.iNet admits using reverse shells on routers during breach response",
+   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "source": "rss:bleepingcomputer",
+   "published": "2026-12-05T15:05:15+00:00",
+   "category": "breach",
+   "score": 33.0,
+   "cves": [],
+   "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]"
+  },
+  {
+   "id": "32b3df888408",
+   "title": "Families who can't sleep near a New Jersey data center are now suing Microsoft",
+   "url": "https://newjerseymonitor.com/2026/12/03/vineland-data-center-lawsuit/",
+   "source": "hn",
+   "published": "2026-12-05T13:23:42+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 13 points, 1 comments."
+  },
+  {
+   "id": "615036abdf2c",
+   "title": "The State of Cybersecurity in the Age of AI",
+   "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+   "source": "rss:thehackernews",
+   "published": "2026-12-05T11:16:48+00:00",
+   "category": "vulnerability",
+   "score": 28.0,
+   "cves": [],
+   "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods..."
+  },
+  {
+   "id": "02ddfcde3b63",
+   "title": "MIOU After Disclosure: 910 Live Malicious Repos, Fake MCP Servers Back at #1, and a 27,170 USDT Clipper Payment",
+   "url": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure",
+   "source": "rss:stepsecurity",
+   "published": "2026-12-05T11:06:42+00:00",
+   "category": "other",
+   "score": 36.0,
+   "cves": [],
+   "summary": "910 GitHub repos still carry MIOU's loader, 621 of them forks of removed repos. Fake MCP servers rank first on Glama and remain listed on LobeHub."
+  },
+  {
+   "id": "d4d78b40951e",
+   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "source": "rss:thehackernews",
+   "published": "2026-12-05T11:04:59+00:00",
+   "category": "breach",
+   "score": 38.0,
+   "cves": [
+    "CVE-2026-58072"
+   ],
+   "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072..."
+  },
+  {
+   "id": "bf5b1116b5d1",
+   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+   "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+   "source": "rss:thehackernews",
+   "published": "2026-12-05T05:55:22+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on..."
+  },
+  {
+   "id": "b36eabc52d9e",
+   "title": "Congress nears ban on cheap Chinese cars",
+   "url": "https://www.usatoday.com/story/cars/technology/2026/12/04/congress-cheap-chinese-car-ban/93073829007/",
+   "source": "hn",
+   "published": "2026-12-05T05:47:35+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 10 points, 4 comments."
+  },
+  {
+   "id": "2a5181048558",
+   "title": "SoulGroup claims Turkish Airlines Business Class Services (TR)",
+   "url": "https://www.ransomware.live/id/VHVya2lzaCBBaXJsaW5lcyBCdXNpbmVzcyBDbGFzcyBTZXJ2aWNlc0BTb3VsR3JvdXA=",
+   "source": "ransomware.live",
+   "published": "2026-12-05T04:27:08.151868+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "This company has more than 40 years of experience operating and maintaining fixed-wing and rotary-wing aircraft. Its services are aircraft management (AOC), aircraft maintenance, charter services and hangar services. Sector: Business (general) aviation. Location: Turkey. Revenue: $9.8 million...."
+  },
+  {
+   "id": "cfc73eccf8e1",
+   "title": "Scarlettgroup claims specialty-hospital.com",
+   "url": "https://www.ransomware.live/id/c3BlY2lhbHR5LWhvc3BpdGFsLmNvbUBTY2FybGV0dGdyb3Vw",
+   "source": "ransomware.live",
+   "published": "2026-12-05T04:26:11.773100+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "The Specialty Hospital is a private teaching hospital in Amman, Jordan, established in 1993, offering advanced medical care and specialized surgical services to local and international patients."
+  },
+  {
+   "id": "74a817ca1cdd",
+   "title": "Redwire claims Ochsner Health (US)",
+   "url": "https://www.ransomware.live/id/T2Noc25lciBIZWFsdGhAUmVkd2lyZQ==",
+   "source": "ransomware.live",
+   "published": "2026-12-05T04:25:21.503072+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Status: Pending | Leak date: 2026-12-07 03:09 UTC Ochsner Health is a US nonprofit health system and the largest healthcare provider in Louisiana (ochsner.org, $8.4B revenue) We hold ≈95,000 patient records with names, DOBs, home addresses, mobile numbers and email addresses, ≈84,000 care-program..."
+  },
+  {
+   "id": "0d7392d41260",
+   "title": "takahashi claims Graphic Packaging International (US)",
+   "url": "https://www.ransomware.live/id/R3JhcGhpYyBQYWNrYWdpbmcgSW50ZXJuYXRpb25hbEB0YWthaGFzaGk=",
+   "source": "ransomware.live",
+   "published": "2026-12-05T03:43:27.351497+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "31,745 employees · 25,559 SSNs · 25,636 DOB · 24,965 next-of-kin · 23,413 salary records · sample public | Publication deadline: 2026-12-20T23:59:59Z"
+  },
+  {
+   "id": "f96b5132f1e6",
+   "title": "G.Skill's Site Appears to Have Been Hijacked to Serve Malware",
+   "url": "https://www.pcmag.com/news/gskills-site-appears-to-have-been-hijacked-to-serve-malware",
+   "source": "hn",
+   "published": "2026-12-05T03:01:11+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 11 points, 2 comments."
+  },
+  {
+   "id": "a01032c7a0c9",
+   "title": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert",
+   "url": "https://www.triplebit.org/blog/pqc-2026-caddy/",
+   "source": "hn",
+   "published": "2026-12-05T02:33:21+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 50 points, 3 comments."
+  },
   {
    "id": "9f148804a0c0",
    "title": "Spirals claims Certificate Retrieval System | Nexent Innovations (US)",
@@ -9,9 +154,20 @@
    "source": "ransomware.live",
    "published": "2026-12-05T01:36:09.351926+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "https://www.crscerts.com Certificate Retrieval System Software for Calibration & Compliance"
+  },
+  {
+   "id": "4ebc2144e8cc",
+   "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+   "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+   "source": "hn",
+   "published": "2026-12-05T01:29:03+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 10 points, 1 comments."
   },
   {
    "id": "65b9cf49cf63",
@@ -418,7 +574,7 @@
    "source": "rss:securityweek",
    "published": "2026-12-04T15:13:53+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities appeared first on..."
   },
@@ -429,7 +585,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-04T15:00:10+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]"
   },
@@ -440,7 +596,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-04T15:00:00+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy."
   },
@@ -451,7 +607,7 @@
    "source": "rss:therecord",
    "published": "2026-12-04T15:00:00+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency’s offices."
   },
@@ -462,7 +618,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-04T14:46:00+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Delivery giant turns the same technology against intruders, but won't say how many people were affected"
   },
@@ -473,7 +629,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T14:22:02.114099+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Status: upcoming | Deadline: 2026-12-14T00:00:00Z"
   },
@@ -484,7 +640,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-04T14:15:23+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]"
   },
@@ -495,7 +651,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-04T14:14:58+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear."
   },
@@ -506,7 +662,7 @@
    "source": "rss:therecord",
    "published": "2026-12-04T14:13:00+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "A November 30 incident forced the Poland's National Public Health Institute to take down connections with some external services."
   },
@@ -517,7 +673,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-04T14:01:00+00:00",
    "category": "other",
-   "score": 31.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Password resets alone won't evict crooks who've registered their own devices in victims' Entra ID environments"
   },
@@ -528,7 +684,7 @@
    "source": "rss:therecord",
    "published": "2026-12-04T14:00:00+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "Google announced that the Chrome web browser will stop trusting certificates issued using one of the internet’s most widely used cryptographic algorithms, amid broader concerns about new unconfirmed cryptographic vulnerabilities."
   },
@@ -539,7 +695,7 @@
    "source": "hn",
    "published": "2026-12-04T13:52:04+00:00",
    "category": "other",
-   "score": 31.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Hacker News: 239 points, 145 comments."
   },
@@ -550,7 +706,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-04T13:22:43+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Millions of scam ads on Facebook and Instagram have racked up billions of impressions in the EU, and Meta has not done enough to understand or limit the danger they pose to users, the European Commission said on Thursday in preliminary findings under the Digital Services Act (DSA). The DSA is the..."
   },
@@ -561,7 +717,7 @@
    "source": "rss:securityweek",
    "published": "2026-12-04T13:18:36+00:00",
    "category": "advisory",
-   "score": 43.0,
+   "score": 40.0,
    "cves": [],
    "summary": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek ."
   },
@@ -572,7 +728,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-04T13:05:24+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]"
   },
@@ -583,7 +739,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-04T12:41:06+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "A device code phishing campaign registered 468 attacker-controlled Windows devices in the Microsoft Entra ID tenants of 305 organizations, according to Huntress. The devices, registered in November, were tied to 326 user identities, and each carried a name made of the “MH-” prefix followed by 16..."
   },
@@ -594,7 +750,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T12:35:58.658159+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Medical"
   },
@@ -605,7 +761,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T12:35:20.545513+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] N/A"
   },
@@ -616,7 +772,7 @@
    "source": "ransomware.live",
    "published": "2026-12-04T12:34:42.928450+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] Toyota Motor Corporation is a Japanese multinational automotive manufacturer headquartered in Toyota City, Aichi, Japan. It designs, manufactures, and sells passenger cars, trucks, buses, and related parts, and is a leader in hybrid and fuel-cell vehicle technology. Operating..."
   },
@@ -627,7 +783,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-04T12:29:00+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Russia-speaking SEVA service allegedly laundered billions of dollars worth of criminal transactions"
   },
@@ -638,9 +794,9 @@
    "source": "rss:thehackernews",
    "published": "2026-12-04T12:02:04+00:00",
    "category": "breach",
-   "score": 53.0,
+   "score": 50.0,
    "cves": [],
-   "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to..."
+   "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned..."
   },
   {
    "id": "c2afb23ff2c4",
@@ -649,7 +805,7 @@
    "source": "rss:securityweek",
    "published": "2026-12-04T11:50:11+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek ."
   },
@@ -660,7 +816,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-04T11:44:00+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Free ebook library says it fixed the damage in three days, but is still waiting for its university host to give it the all-clear"
   },
@@ -671,9 +827,9 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-04T11:43:14+00:00",
    "category": "advisory",
-   "score": 18.0,
+   "score": 15.0,
    "cves": [],
-   "summary": "Google says Chrome intends to stop trusting certificate authority (CA) keys that use ECDSA P-256, also known as secp256r1, starting March 15, 2027. Under the plan, visitors to sites whose TLS certificates chain to an affected CA will see a full-page security warning. Website operators will need to..."
+   "summary": "Google says Chrome intends to stop trusting certificate authority (CA) keys that use ECDSA P-256, also known as secp256r1, starting March 15, 2027. Under the plan, visitors to sites whose TLS certificates chain to an affected CA will see a full-page security warning. Website operators will need..."
   },
   {
    "id": "6b07480ef2f1",
@@ -682,9 +838,9 @@
    "source": "rss:thehackernews",
    "published": "2026-12-04T11:36:14+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
-   "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the..."
+   "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described..."
   },
   {
    "id": "a34077d90dbd",
@@ -693,7 +849,7 @@
    "source": "rss:securityweek",
    "published": "2026-12-04T11:34:01+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek ."
   },
@@ -704,7 +860,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-04T11:01:47+00:00",
    "category": "other",
-   "score": 31.0,
+   "score": 28.0,
    "cves": [],
    "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite..."
   },
@@ -715,7 +871,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-04T10:50:25+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]"
   },
@@ -726,7 +882,7 @@
    "source": "rss:securityweek",
    "published": "2026-12-04T10:42:06+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek ."
   },
@@ -737,7 +893,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-04T10:24:12+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Method has announced a $140 million Series B financing led by Thrive Capital and Elad Gil, with participation from existing investors Andreessen Horowitz and General Catalyst, and Pax Ventures, as well as new investors 137 Ventures, Glynn Capital, Positive Sum, and Cognition Ventures. The funding..."
   },
@@ -748,7 +904,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-04T09:56:39+00:00",
    "category": "advisory",
-   "score": 18.0,
+   "score": 15.0,
    "cves": [],
    "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will..."
   },
@@ -759,7 +915,7 @@
    "source": "hn",
    "published": "2026-12-04T09:40:19+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 20 points, 3 comments."
   },
@@ -770,7 +926,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-04T09:35:54+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "Attackers using automated AI tools broke into DoorDash systems and accessed users’ information, the company disclosed. DoorDash is the largest food delivery service in the United States, with an app that connects customers with local restaurants and stores and uses independent couriers, which it..."
   },
@@ -781,7 +937,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-04T09:17:04+00:00",
    "category": "vulnerability",
-   "score": 48.0,
+   "score": 45.0,
    "cves": [],
    "summary": "Anthropic tested four methods that use LLMs to find logic bugs in software. Agentic code review found the most bugs when the model received only the source code. In a separate round of testing, researchers found previously undisclosed bugs in Caliptra, macOS, the Linux eBPF verifier and the Rust..."
   },
@@ -792,7 +948,7 @@
    "source": "rss:securityweek",
    "published": "2026-12-04T08:54:17+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. The post F5 Bets $700 Million on AI Agent Security With Zenity Deal appeared first on SecurityWeek ."
   },
@@ -803,7 +959,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-04T08:45:00+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "'This is a strategic call to arms. It is not a tactical emergency'"
   },
@@ -814,7 +970,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-04T08:38:40+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]"
   },
@@ -825,7 +981,7 @@
    "source": "rss:securityweek",
    "published": "2026-12-04T08:02:45+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek ."
   },
@@ -836,7 +992,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-04T07:37:14+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]"
   },
@@ -847,11 +1003,11 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-04T07:37:09+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [
     "CVE-2026-124194"
    ],
-   "summary": "I normally look for patch activity to slow down at the end of the year, but it doesn’t look like a break is on the way. Microsoft continues to crank out updates pushing 1,000 CVEs or more reported in each of the past three months. The Patch Apocalypse is here Last month we saw 1,093 CVEs reported,..."
+   "summary": "I normally look for patch activity to slow down at the end of the year, but it doesn’t look like a break is on the way. Microsoft continues to crank out updates pushing 1,000 CVEs or more reported in each of the past three months. The Patch Apocalypse is here Last month we saw 1,093 CVEs..."
   },
   {
    "id": "d90d73473f8a",
@@ -860,9 +1016,9 @@
    "source": "rss:thehackernews",
    "published": "2026-12-04T07:26:58+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
-   "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five..."
+   "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report,..."
   },
   {
    "id": "f826bc33c8c8",
@@ -871,7 +1027,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-04T07:08:57+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be..."
   },
@@ -882,7 +1038,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-04T07:03:00+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "Due to a cyberattack that giant Australian retailer warns may put precious loyalty points at risk"
   },
@@ -893,7 +1049,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-04T06:30:51+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "In this interview with Help Net Security, Evangelos Markatos, a professor at the University of Crete and Head of the DCS Lab at ICS-FORTH, explains how healthcare security differs from other sectors. He says hospitals must put availability and integrity first, because downtime or altered records..."
   },
@@ -904,7 +1060,7 @@
    "source": "hn",
    "published": "2026-12-04T06:18:27+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 11 points, 1 comments."
   },
@@ -2645,7 +2801,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-03T06:44:42+00:00",
    "category": "vulnerability",
-   "score": 60.0,
+   "score": 55.0,
    "cves": [
     "CVE-2026-136858"
    ],
@@ -2812,11 +2968,11 @@
    "source": "kev",
    "published": "2026-12-03T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 60.0,
+   "score": 55.0,
    "cves": [
     "CVE-2026-87887"
    ],
-   "summary": "Attackers have exploited an incorrect authorization vulnerability (CVE-2026-87887) in Acronis’ backup add-ons for cPanel, WebHost Manager (WHM) and Plesk, the company warns. “Exploitation of this vulnerability has been detected in the wild in limited, targeted attacks against Acronis Backup plugin..."
+   "summary": "Attackers have exploited an incorrect authorization vulnerability (CVE-2026-87887) in Acronis’ backup add-ons for cPanel, WebHost Manager (WHM) and Plesk, the company warns. “Exploitation of this vulnerability has been detected in the wild in limited, targeted attacks against Acronis Backup..."
   },
   {
    "id": "3a17d5ccb376",
