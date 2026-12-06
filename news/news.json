@@ -1,7 +1,260 @@
 {
- "generated": "2026-12-06T12:25:21.426267+00:00",
- "count": 363,
+ "generated": "2026-12-06T20:48:39.165718+00:00",
+ "count": 387,
  "items": [
+  {
+   "id": "2885dc19223c",
+   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+   "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+   "source": "rss:bleepingcomputer",
+   "published": "2026-12-06T18:36:49+00:00",
+   "category": "breach",
+   "score": 33.0,
+   "cves": [],
+   "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]"
+  },
+  {
+   "id": "b2ea951bbf45",
+   "title": "FBI urges automated defenses against AI-powered cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+   "source": "rss:bleepingcomputer",
+   "published": "2026-12-06T17:23:14+00:00",
+   "category": "breach",
+   "score": 33.0,
+   "cves": [],
+   "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]"
+  },
+  {
+   "id": "eec2a17135a0",
+   "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+   "url": "https://opsh.dev/",
+   "source": "hn",
+   "published": "2026-12-06T17:20:26+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 21 points, 12 comments."
+  },
+  {
+   "id": "11caa8a2affd",
+   "title": "Japanese artist baits hackers with 600M fake identities",
+   "url": "https://www.notebookcheck.net/Japanese-artist-baits-hackers-with-600-million-fake-identities.1469426.0.html",
+   "source": "hn",
+   "published": "2026-12-06T15:27:13+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 16 points, 2 comments."
+  },
+  {
+   "id": "024c0d1ccfbd",
+   "title": "OBSOFT claims Company #7 me*****le*****co.*** (US)",
+   "url": "https://www.ransomware.live/id/Q29tcGFueSAjNyBtZSoqKioqbGUqKioqKmNvLioqKkBPQlNPRlQ=",
+   "source": "ransomware.live",
+   "published": "2026-12-06T15:22:23.160199+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Status: Pending Deadline: 2026-12-09T15:04:00.000Z"
+  },
+  {
+   "id": "90a9181d9a4c",
+   "title": "Monash IVF data breach exposes fertility, patient data",
+   "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+   "source": "rss:bleepingcomputer",
+   "published": "2026-12-06T15:13:25+00:00",
+   "category": "breach",
+   "score": 33.0,
+   "cves": [],
+   "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]"
+  },
+  {
+   "id": "3b5d2e22bd02",
+   "title": "Spirals claims Kurume Intelligence System (JP)",
+   "url": "https://www.ransomware.live/id/S3VydW1lIEludGVsbGlnZW5jZSBTeXN0ZW1AU3BpcmFscw==",
+   "source": "ransomware.live",
+   "published": "2026-12-06T15:03:44.130200+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] N/A I don't have reliable, verifiable information about a company called \"Kurume Intelligence System.\" Rather than provide a fabricated or speculative description, I'm flagging this as unknown. If you have additional context (such as a parent company, location details, or industry..."
+  },
+  {
+   "id": "dfec9d1f3ced",
+   "title": "2027 Dataleaks claims Arnold Thomas & Becker (AU)",
+   "url": "https://www.ransomware.live/id/QXJub2xkIFRob21hcyAmIEJlY2tlckAyMDI3IERhdGFsZWFrcw==",
+   "source": "ransomware.live",
+   "published": "2026-12-06T14:59:01.748353+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Their clients never agreed to this We have obtained and reviewed internal records belonging to Australian injury law firm Arnold Thomas & Becker. The material includes client enquiries about workplace injuries, alleged medical negligence and institutional sexual abuse; clinical opinions and..."
+  },
+  {
+   "id": "4a03e1750c4e",
+   "title": "2027 Dataleaks claims Velocity Trade (AU)",
+   "url": "https://www.ransomware.live/id/VmVsb2NpdHkgVHJhZGVAMjAyNyBEYXRhbGVha3M=",
+   "source": "ransomware.live",
+   "published": "2026-12-06T14:58:47.521291+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Mid sized australian finance firm. Status: Published"
+  },
+  {
+   "id": "bebe5913edf2",
+   "title": "2027 Dataleaks claims Ackroyd Legal LLP (GB)",
+   "url": "https://www.ransomware.live/id/QWNrcm95ZCBMZWdhbCBMTFBAMjAyNyBEYXRhbGVha3M=",
+   "source": "ransomware.live",
+   "published": "2026-12-06T14:58:33.651471+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Ackroyd Legal 7000+ files include a 12-staff credential register with 36 rows, a separate list of 21 populated service credentials and 13 Thirdfort reports covering 12 clients. Manchester KYC report records passport-chip and facial checks beside a birth date and bank transactions. A..."
+  },
+  {
+   "id": "947ca1041629",
+   "title": "2027 Dataleaks claims Ashtons Legal (GB)",
+   "url": "https://www.ransomware.live/id/QXNodG9ucyBMZWdhbEAyMDI3IERhdGFsZWFrcw==",
+   "source": "ransomware.live",
+   "published": "2026-12-06T14:58:19.985813+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Ashtons Legal’s (UK) files include 329 identity-bearing documents: 183 passport-value, 133 licence-value and 49 NI-value files in the overlapping initial register. A further 715 AML reports carry birth dates. A probate/deputyship attendance note records an email-encryption password derived from a..."
+  },
+  {
+   "id": "27ba1e5ac943",
+   "title": "2027 Dataleaks claims Connective.ca (CA)",
+   "url": "https://www.ransomware.live/id/Q29ubmVjdGl2ZS5jYUAyMDI3IERhdGFsZWFrcw==",
+   "source": "ransomware.live",
+   "published": "2026-12-06T14:58:06.048441+00:00",
+   "category": "ransomware",
+   "score": 41.0,
+   "cves": [],
+   "summary": "Connective says it supports more than 7,600 people through 91 programs and 1,618 housing units. Its resident files are exposed. We hold 446,589 client notes and 435,181 service-delivery records from its Salesforce org. These are not anonymous statistics: engagement records contain birth dates,..."
+  },
+  {
+   "id": "226f66fc139d",
+   "title": "2027 Dataleaks claims Berry Smith (GB)",
+   "url": "https://www.ransomware.live/id/QmVycnkgU21pdGhAMjAyNyBEYXRhbGVha3M=",
+   "source": "ransomware.live",
+   "published": "2026-12-06T14:57:51.183175+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Berry Smith (UK) files contain labelled UN/PW pairs for plc and Lender Exchange, plus a 2019 support-portal welcome with a named account and initial password. A September 2026 personnel form combines an employee’s NI, bank and family-emergency details. Twelve payslips cover two people at a client..."
+  },
+  {
+   "id": "1eea4405872b",
+   "title": "2027 Dataleaks claims 42br.com (GB)",
+   "url": "https://www.ransomware.live/id/NDJici5jb21AMjAyNyBEYXRhbGVha3M=",
+   "source": "ransomware.live",
+   "published": "2026-12-06T14:57:37.138296+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "A 42BR document lists ten supplier/public-sector portals with plaintext credentials and repeated password variants. The September 2026 dashboard reports £16.1m billed YTD. A complete 52-page October remittance contains 143 distinct legal-aid case references and 52 payments totalling £207,836.70...."
+  },
+  {
+   "id": "186ec0b565b2",
+   "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+   "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+   "source": "hn",
+   "published": "2026-12-06T14:28:54+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 175 points, 103 comments."
+  },
+  {
+   "id": "f8a5feccef82",
+   "title": "qilin claims Spine Institute of Central Florida (US)",
+   "url": "https://www.ransomware.live/id/U3BpbmUgSW5zdGl0dXRlIG9mIENlbnRyYWwgRmxvcmlkYUBxaWxpbg==",
+   "source": "ransomware.live",
+   "published": "2026-12-06T13:34:36.952795+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "N/A"
+  },
+  {
+   "id": "5d3f9a4e6348",
+   "title": "incransom claims L (US)",
+   "url": "https://www.ransomware.live/id/TEBpbmNyYW5zb20=",
+   "source": "ransomware.live",
+   "published": "2026-12-06T12:31:34.530931+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Vanaire specializes in designing, manufacturing, and installing air pollution control solutions, including fume scrubbers and ventilation equipment. Their products cater to various industries such as chemical manufacturing, pharmaceuticals, food processing, and municipal wastewater treatment. The..."
+  },
+  {
+   "id": "45435e9e7653",
+   "title": "qilin claims Grebing Law (US)",
+   "url": "https://www.ransomware.live/id/R3JlYmluZyBMYXdAcWlsaW4=",
+   "source": "ransomware.live",
+   "published": "2026-12-06T10:14:24.510659+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "N/A"
+  },
+  {
+   "id": "6cea47df2ec8",
+   "title": "qilin claims Antonyan Miranda (AR)",
+   "url": "https://www.ransomware.live/id/QW50b255YW4gTWlyYW5kYUBxaWxpbg==",
+   "source": "ransomware.live",
+   "published": "2026-12-06T10:13:32.200565+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "N/A"
+  },
+  {
+   "id": "e6123dee52b5",
+   "title": "qilin claims Sunland RV Resorts (US)",
+   "url": "https://www.ransomware.live/id/U3VubGFuZCBSViBSZXNvcnRzQHFpbGlu",
+   "source": "ransomware.live",
+   "published": "2026-12-06T10:12:39.667229+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "N/A"
+  },
+  {
+   "id": "3c896eb2b518",
+   "title": "qilin claims Duckor Metzger & Wynne (GB)",
+   "url": "https://www.ransomware.live/id/RHVja29yIE1ldHpnZXIgJiBXeW5uZUBxaWxpbg==",
+   "source": "ransomware.live",
+   "published": "2026-12-06T10:11:47.514303+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "N/A"
+  },
+  {
+   "id": "e7ff05200ca1",
+   "title": "qilin claims Centext Legal Services (US)",
+   "url": "https://www.ransomware.live/id/Q2VudGV4dCBMZWdhbCBTZXJ2aWNlc0BxaWxpbg==",
+   "source": "ransomware.live",
+   "published": "2026-12-06T10:10:55.406294+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "N/A"
+  },
+  {
+   "id": "07520ba68149",
+   "title": "qilin claims Casey Gerry (US)",
+   "url": "https://www.ransomware.live/id/Q2FzZXkgR2VycnlAcWlsaW4=",
+   "source": "ransomware.live",
+   "published": "2026-12-06T10:10:01.575276+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "N/A"
+  },
   {
    "id": "81bd67227166",
    "title": "Week in review: SAP tight-lipped on its GitHub environment breach, Patch Tuesday forecast",
@@ -9,7 +262,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-06T09:00:13+00:00",
    "category": "breach",
-   "score": 58.0,
+   "score": 53.0,
    "cves": [],
    "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Zurich’s CISO on Microsoft 365, rogue AI projects and 3 a.m. incidents In this Help Net Security interview, René Christian Gehlen, CISO for the City of Zürich, explains how a city whose security team..."
   },
@@ -25,6 +278,17 @@
     "CVE-2026-125812"
    ],
    "summary": "Hacker News: 24 points, 13 comments."
+  },
+  {
+   "id": "bfa4d322edc5",
+   "title": "Open-Source Developer Stands Up Against Synaptics Legal Threats over DisplayLink",
+   "url": "https://www.phoronix.com/news/Vino-Driver-Redacted-Back",
+   "source": "hn",
+   "published": "2026-12-06T05:23:21+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 35 points, 1 comments."
   },
   {
    "id": "157f41c81f2d",
@@ -88,7 +352,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-05T20:33:30+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]"
   },
@@ -99,7 +363,7 @@
    "source": "ransomware.live",
    "published": "2026-12-05T19:40:31.122171+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Mudajaya Group Berhad is a Malaysian company engaged in construction, infrastructure development, property development, power generation, and the manufacturing and trading of building materials, including cement and construction products."
   },
@@ -110,7 +374,7 @@
    "source": "hn",
    "published": "2026-12-05T19:12:56+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [
     "CVE-2008-0166"
    ],
@@ -123,7 +387,7 @@
    "source": "rss:securityweek",
    "published": "2026-12-05T18:48:22+00:00",
    "category": "advisory",
-   "score": 18.0,
+   "score": 15.0,
    "cves": [],
    "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek ."
   },
@@ -134,7 +398,7 @@
    "source": "hn",
    "published": "2026-12-05T18:43:00+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 22 points, 6 comments."
   },
@@ -145,7 +409,7 @@
    "source": "hn",
    "published": "2026-12-05T18:38:28+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 15 points, 1 comments."
   },
@@ -156,7 +420,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-05T18:12:30+00:00",
    "category": "advisory",
-   "score": 43.0,
+   "score": 40.0,
    "cves": [],
    "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The..."
   },
@@ -167,7 +431,7 @@
    "source": "hn",
    "published": "2026-12-05T18:10:39+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 27 points, 12 comments."
   },
@@ -178,7 +442,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-05T17:28:53+00:00",
    "category": "advisory",
-   "score": 18.0,
+   "score": 15.0,
    "cves": [],
    "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools..."
   },
@@ -189,7 +453,7 @@
    "source": "ransomware.live",
    "published": "2026-12-05T16:56:20.135385+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "No description."
   },
@@ -200,7 +464,7 @@
    "source": "ransomware.live",
    "published": "2026-12-05T16:36:21.235965+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "With more than four and a half decades of experience across a diverse suite of residential and commercial properties under its belt, Hunza Group is trusted by homeowners in the region for its high-quality homes and service excellence. Our outstanding"
   },
@@ -211,7 +475,7 @@
    "source": "ransomware.live",
    "published": "2026-12-05T15:29:09.255987+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "iDocket.com is a platform for local-government and public-record services. Depending on the participating county and subscription, people can search court cases and calendars, access property-record indexes and documents"
   },
@@ -222,7 +486,7 @@
    "source": "hn",
    "published": "2026-12-05T15:23:40+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 29 points, 2 comments."
   },
@@ -233,7 +497,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-05T15:05:15+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]"
   },
@@ -244,7 +508,7 @@
    "source": "hn",
    "published": "2026-12-05T14:23:49+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "Hacker News: 124 points, 49 comments."
   },
@@ -255,7 +519,7 @@
    "source": "hn",
    "published": "2026-12-05T14:18:04+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 108 points, 13 comments."
   },
@@ -266,7 +530,7 @@
    "source": "ransomware.live",
    "published": "2026-12-05T14:17:56.579984+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -277,7 +541,7 @@
    "source": "hn",
    "published": "2026-12-05T13:46:02+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 76 points, 20 comments."
   },
@@ -288,7 +552,7 @@
    "source": "hn",
    "published": "2026-12-05T13:23:42+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 13 points, 1 comments."
   },
@@ -299,7 +563,7 @@
    "source": "ransomware.live",
    "published": "2026-12-05T12:27:13.450141+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Leware Construction Company is a Florida bridge contractor specializing in major bridge constr uction: intermediate bridges, prestressed piling, prestressed beams, pile driving, sheet pilin g installation, heavy civil bridge work, marine construction, repair/rehabilitation, and deck overlays...."
   },
