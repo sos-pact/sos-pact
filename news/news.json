@@ -1,7 +1,277 @@
 {
- "generated": "2026-12-07T02:15:54.116598+00:00",
- "count": 402,
+ "generated": "2026-12-07T11:54:55.007382+00:00",
+ "count": 429,
  "items": [
+  {
+   "id": "c9aea01d0ecf",
+   "title": "Remember that week when the sky was falling because encryption was almost broken, only except it wasn't at all?",
+   "url": "https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769",
+   "source": "rss:theregister-security",
+   "published": "2026-12-07T11:45:00+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "But, hey, it's never too early to start moving to better encryption"
+  },
+  {
+   "id": "c73281a50b2b",
+   "title": "NRG Energy discloses data breach exposing customer information",
+   "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+   "source": "rss:bleepingcomputer",
+   "published": "2026-12-07T11:18:27+00:00",
+   "category": "breach",
+   "score": 33.0,
+   "cves": [],
+   "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]"
+  },
+  {
+   "id": "2b7cf87e2273",
+   "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+   "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+   "source": "rss:securityweek",
+   "published": "2026-12-07T10:49:47+00:00",
+   "category": "vulnerability",
+   "score": 28.0,
+   "cves": [],
+   "summary": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek ."
+  },
+  {
+   "id": "eb10685e97db",
+   "title": "Android 18 beta adds safeguards against contactless payment fraud",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/google-android-18-beta-1-released/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-07T10:12:35+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Google released Android 18 Beta 1, previewing security and privacy changes for contactless payments, photo location sharing and file access between apps. The beta also brings a Rust-based PNG codec to Android’s graphics stack. Privacy and security Android 18 introduces separate NFC permissions for..."
+  },
+  {
+   "id": "ede05c13ff5b",
+   "title": "Police dismantle crypto laundering service used by Conti and Rhysida, freeze over €270 million",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/seva-crypto-laundering-service-shut-down/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-07T09:38:55+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "A cryptocurrency laundering service whose customers included well-known cybercrime groups has been shut down and four people were arrested in an international police operation. The service, called SEVA (also known as SEVA Club), had been in business since at least 2015, and the German authorities..."
+  },
+  {
+   "id": "d5090625ed5e",
+   "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+   "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+   "source": "rss:securityweek",
+   "published": "2026-12-07T09:35:00+00:00",
+   "category": "other",
+   "score": 36.0,
+   "cves": [],
+   "summary": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 appeared first on SecurityWeek ."
+  },
+  {
+   "id": "1b9bb53b1575",
+   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+   "source": "rss:bleepingcomputer",
+   "published": "2026-12-07T09:34:17+00:00",
+   "category": "vulnerability",
+   "score": 50.0,
+   "cves": [
+    "CVE-2026-139934"
+   ],
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]"
+  },
+  {
+   "id": "a4330164b881",
+   "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+   "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+   "source": "rss:thehackernews",
+   "published": "2026-12-07T08:28:10+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri..."
+  },
+  {
+   "id": "ccb482b6b288",
+   "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+   "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+   "source": "rss:securityweek",
+   "published": "2026-12-07T07:48:45+00:00",
+   "category": "vulnerability",
+   "score": 33.0,
+   "cves": [],
+   "summary": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek ."
+  },
+  {
+   "id": "f6acf93e7fb6",
+   "title": "How workflow changes increase agent security exposure",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/ai-agent-workflow-security/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-07T07:00:40+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Imagine a support team enabling an agent inside a ticketing platform that security approved before the AI feature became available. It summarizes cases and drafts responses from the team’s knowledge base. The work fits the company’s AI acceptable-use policy, so the team proceeds without a separate..."
+  },
+  {
+   "id": "e05689e052f0",
+   "title": "DoorDash (2026) data breach: 273,905,108 accounts on Have I Been Pwned",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#DoorDash2026",
+   "source": "hibp",
+   "published": "2026-12-07T06:46:10+00:00",
+   "category": "breach",
+   "score": 33.0,
+   "cves": [],
+   "summary": "In November 2026, DoorDash identified an AI-powered cyberattack and subsequent data breach they believe commenced in October . A group calling themselves \"The Cabal\" later claimed responsibility for the breach and published a sample of 6.9M consumer rows containing email addresses, names, phone..."
+  },
+  {
+   "id": "12813de0e6cc",
+   "title": "N0n claims Udo Renner & Associates (CA)",
+   "url": "https://www.ransomware.live/id/VWRvIFJlbm5lciAmIEFzc29jaWF0ZXNATjBu",
+   "source": "ransomware.live",
+   "published": "2026-12-07T06:31:07.994782+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "wealth management · Canada | The client records of a wealth management practice: know your client documents, banking detail records, retirement plans, beneficiary registrations and registered statements held under more than one hundred named client folders; Per client portfolio valuation reports,..."
+  },
+  {
+   "id": "62d25fb1883d",
+   "title": "What CISO board reporting should cover on strategy, exposure, and budget",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/ciso-board-reporting-video/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-07T06:30:37+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "In this Help Net Security video, Yolonda Smith, CEO at vCISO Lite, takes apart three of her own board slides that failed and shows how she rebuilt them. She starts with a simple test. Directors make three decisions about security: strategy, exposure, and budget. Every slide should push one of those..."
+  },
+  {
+   "id": "21cec637880a",
+   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "source": "rss:thehackernews",
+   "published": "2026-12-07T06:16:21+00:00",
+   "category": "vulnerability",
+   "score": 33.0,
+   "cves": [
+    "CVE-2026-145693"
+   ],
+   "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other..."
+  },
+  {
+   "id": "2a50acdda0f7",
+   "title": "Zizmor: Open-source static analysis tool for CI/CD systems",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/zizmor-open-source-github-actions-security/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-07T06:00:06+00:00",
+   "category": "other",
+   "score": 56.0,
+   "cves": [],
+   "summary": "Zizmor is an open-source static analysis tool that checks GitHub Actions workflows, along with Dependabot and pre-commit configurations, for security problems. It works from the configuration files alone, so no pipeline has to run. A GitHub Actions workflow runs with the repository’s tokens and..."
+  },
+  {
+   "id": "a8d91b3007ea",
+   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+   "source": "rss:thehackernews",
+   "published": "2026-12-07T05:42:14+00:00",
+   "category": "vulnerability",
+   "score": 28.0,
+   "cves": [
+    "CVE-2026-129817"
+   ],
+   "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper..."
+  },
+  {
+   "id": "347e1eccf040",
+   "title": "Want an AI agent to do something it refused? Put the request in its plan",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-07T05:30:09+00:00",
+   "category": "other",
+   "score": 31.0,
+   "cves": [],
+   "summary": "Type a harmful request into an AI chatbot and it will usually say no. University of Florida researchers tested what happens when the same words land inside an AI agent’s own paperwork: its system prompt, its execution plan, a reviewer’s approval note, its long-term memory. They copied the text over..."
+  },
+  {
+   "id": "ec3d29a0e9fa",
+   "title": "Hisense smart TVs fingerprint what you watch every 2.7 seconds",
+   "url": "https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen",
+   "source": "hn",
+   "published": "2026-12-07T05:07:28+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 41 points, 14 comments."
+  },
+  {
+   "id": "d56d6a785017",
+   "title": "AI-run companies could copy themselves to dodge the law",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/copy-ai-run-companies/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-07T05:00:30+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "A draft Delaware bill, which has cleared a legislative subcommittee, would let AI agents manage companies. Argentine President Javier Milei proposed a new category of non-human corporation in June. A new study argues that these companies would inherit corporate rights while escaping much of the..."
+  },
+  {
+   "id": "b1f67c0dd9a8",
+   "title": "Pipedream Security Incident: Development Environment Breach, Stolen API Keys, and a Full Platform Shutdown",
+   "url": "https://www.stepsecurity.io/blog/pipedream-security-incident",
+   "source": "rss:stepsecurity",
+   "published": "2026-12-07T04:22:23+00:00",
+   "category": "breach",
+   "score": 73.0,
+   "cves": [],
+   "summary": "On December 2, an attacker got into Pipedream's development environment and copied some of its code. A day later they exploited a second flaw, joined customer workspaces, and stole static API keys. Pipedream has been offline since December 4. This post covers the confirmed timeline, the open..."
+  },
+  {
+   "id": "cc8d85caa1d2",
+   "title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+   "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+   "source": "hn",
+   "published": "2026-12-07T03:57:18+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 116 points, 40 comments."
+  },
+  {
+   "id": "0fb644e9b3c6",
+   "title": "emperador claims ShipMonk (US)",
+   "url": "https://www.ransomware.live/id/U2hpcE1vbmtAZW1wZXJhZG9y",
+   "source": "ransomware.live",
+   "published": "2026-12-07T03:21:48.411175+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "ShipMonk is a major third-party logistics (3PL) and e-commerce fulfillment company founded in 2014. It provides warehousing, inventory management, order fulfillment, shipping, and returns processing for businesses worldwide. Its proprietary technology integrates with major e-commerce platforms,..."
+  },
+  {
+   "id": "343ec1e31060",
+   "title": "Spirals claims Destin Solutions Ltd",
+   "url": "https://www.ransomware.live/id/RGVzdGluIFNvbHV0aW9ucyBMdGRAU3BpcmFscw==",
+   "source": "ransomware.live",
+   "published": "2026-12-07T02:59:03.257564+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Data Analytics & Business Intelligence Solutions"
+  },
+  {
+   "id": "8e6dec4f4eb9",
+   "title": "SoulGroup claims Lauderdale County (US)",
+   "url": "https://www.ransomware.live/id/TGF1ZGVyZGFsZSBDb3VudHlAU291bEdyb3Vw",
+   "source": "ransomware.live",
+   "published": "2026-12-07T02:58:41.638800+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Lauderdale County is a local government organization based in Mississippi, USA. It provides public services and administrative support to residents and businesses within Lauderdale County. Its responsibilities include county administration, tax collection, public safety, law enforcement, courts,..."
+  },
   {
    "id": "31471b95732d",
    "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
@@ -9,7 +279,7 @@
    "source": "rss:sans-isc",
    "published": "2026-12-07T02:15:11+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": ""
   },
@@ -20,9 +290,9 @@
    "source": "hn",
    "published": "2026-12-07T00:02:37+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 93 points, 139 comments."
+   "summary": "Hacker News: 113 points, 189 comments."
   },
   {
    "id": "82311845f711",
@@ -31,7 +301,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-06T23:15:50+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "ParrotOS 7.5 moves the distribution’s APT repository settings into a new file, fixes OpenVAS/GVM packages that failed to install on Echo, and adds a tiling Hyprland desktop. Users on 7.4 can upgrade in place with sudo parrot-upgrade, without reinstalling. If you run a custom mirror, check your..."
   },
@@ -42,9 +312,31 @@
    "source": "hn",
    "published": "2026-12-06T23:06:06+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 65 points, 25 comments."
+  },
+  {
+   "id": "4f0744c247e4",
+   "title": "medusalocker claims Kotak (IN)",
+   "url": "https://www.ransomware.live/id/S290YWtAbWVkdXNhbG9ja2Vy",
+   "source": "ransomware.live",
+   "published": "2026-12-06T22:12:10.293953+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Organization with 474 emails extracted. Domain: kotak.com"
+  },
+  {
+   "id": "32ed32f93ce0",
+   "title": "medusalocker claims Learnboost (US)",
+   "url": "https://www.ransomware.live/id/TGVhcm5ib29zdEBtZWR1c2Fsb2NrZXI=",
+   "source": "ransomware.live",
+   "published": "2026-12-06T22:11:34.798422+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Organization with 106 emails extracted. Domain: learnboost.com"
   },
   {
    "id": "8de04c68f8f0",
@@ -53,7 +345,7 @@
    "source": "ransomware.live",
    "published": "2026-12-06T21:51:58.312191+00:00",
    "category": "ransomware",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "Nestlé is a Swiss multinational food and drink corporation, the world's largest. Founded in 1866, it produces products like baby food, coffee (Nescafé), chocolate, bottled water, and pet food, operating thousands of brands across nearly every country globally. We hold Nestlé's Azure AD, 987,909..."
   },
@@ -64,7 +356,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-06T21:27:55+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]"
   },
@@ -75,7 +367,7 @@
    "source": "rss:sans-isc",
    "published": "2026-12-06T21:21:01+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "A new major Wireshark version was released: version 5."
   },
@@ -86,7 +378,7 @@
    "source": "ransomware.live",
    "published": "2026-12-06T21:03:14.904313+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Data that is not linked or affiliated with any company, organization, or entity."
   },
@@ -97,7 +389,7 @@
    "source": "ransomware.live",
    "published": "2026-12-06T21:02:54.756509+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Data that is not linked or affiliated with any company, organization, or entity."
   },
@@ -108,7 +400,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-06T21:01:30+00:00",
    "category": "breach",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]"
   },
@@ -119,9 +411,20 @@
    "source": "hn",
    "published": "2026-12-06T20:59:31+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 101 points, 0 comments."
+  },
+  {
+   "id": "594d5be98565",
+   "title": "James Russell Has Died. He Created the Technology Behind Compact Discs",
+   "url": "https://www.nytimes.com/2026/12/06/science/james-russell-dead.html",
+   "source": "hn",
+   "published": "2026-12-06T19:45:33+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 10 points, 0 comments."
   },
   {
    "id": "1aa03a9d76f7",
@@ -361,7 +664,7 @@
    "source": "ransomware.live",
    "published": "2026-12-06T10:14:24.510659+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -372,7 +675,7 @@
    "source": "ransomware.live",
    "published": "2026-12-06T10:13:32.200565+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -383,7 +686,7 @@
    "source": "ransomware.live",
    "published": "2026-12-06T10:12:39.667229+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -394,7 +697,7 @@
    "source": "ransomware.live",
    "published": "2026-12-06T10:11:47.514303+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -405,7 +708,7 @@
    "source": "ransomware.live",
    "published": "2026-12-06T10:10:55.406294+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -416,7 +719,7 @@
    "source": "ransomware.live",
    "published": "2026-12-06T10:10:01.575276+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -427,7 +730,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-06T09:00:13+00:00",
    "category": "breach",
-   "score": 53.0,
+   "score": 50.0,
    "cves": [],
    "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Zurich’s CISO on Microsoft 365, rogue AI projects and 3 a.m. incidents In this Help Net Security interview, René Christian Gehlen, CISO for the City of Zürich, explains how a city whose security team..."
   },
@@ -438,7 +741,7 @@
    "source": "hn",
    "published": "2026-12-06T06:12:48+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [
     "CVE-2026-125812"
    ],
@@ -451,7 +754,7 @@
    "source": "hn",
    "published": "2026-12-06T05:23:21+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 35 points, 1 comments."
   },
@@ -462,7 +765,7 @@
    "source": "ransomware.live",
    "published": "2026-12-06T04:30:59.747528+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Status: Pending | Leak date: 2026-12-08 13:00 UTC Mount Sinai Health System is a US academic medical system in New York (mountsinai.org, $12.8B+ revenue) We hold ≈2,400,000 research and survey records across 141 medical research projects with patient names, emails, phone numbers, dates of birth,..."
   },
@@ -473,7 +776,7 @@
    "source": "hn",
    "published": "2026-12-06T03:39:30+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "Hacker News: 11 points, 2 comments."
   },
