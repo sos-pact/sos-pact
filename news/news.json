@@ -1,7 +1,229 @@
 {
- "generated": "2026-12-08T23:32:19.731870+00:00",
+ "generated": "2026-12-09T07:57:42.062727+00:00",
  "count": 500,
  "items": [
+  {
+   "id": "58cfd1a42b53",
+   "title": "Microsoft’s AI safety framework treats AI agents as insider risks",
+   "url": "https://www.helpnetsecurity.com/2026/12/09/microsoft-ai-safety-framework-reporting/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-09T07:30:53+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Microsoft wants AI agents to carry their own identities and accountable owners. It also wants high-consequence systems to have a kill switch the AI can’t turn off. The company’s December framework, “AI Safety Can’t Wait,” pairs those controls with a call for mandatory government testing of the most..."
+  },
+  {
+   "id": "6348a63569da",
+   "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+   "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+   "source": "rss:thehackernews",
+   "published": "2026-12-09T07:04:21+00:00",
+   "category": "vulnerability",
+   "score": 28.0,
+   "cves": [],
+   "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys,..."
+  },
+  {
+   "id": "fbfb3b770b40",
+   "title": "RawTrail: Open-source tool records what Claude Code does on a Mac",
+   "url": "https://www.helpnetsecurity.com/2026/12/09/rawtrail-ai-coding-agent-security/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-09T07:00:50+00:00",
+   "category": "advisory",
+   "score": 23.0,
+   "cves": [],
+   "summary": "RawTrail, an open-source macOS tool, records what an AI coding agent sets in motion on a Mac: processes, file changes and network connections. It ties that activity to the Claude Code session that caused it and raises an alert when something in the session opens an SSH key or cloud credentials with..."
+  },
+  {
+   "id": "134cf6f58fbc",
+   "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+   "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+   "source": "rss:thehackernews",
+   "published": "2026-12-09T06:42:54+00:00",
+   "category": "vulnerability",
+   "score": 33.0,
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called..."
+  },
+  {
+   "id": "454cc33bf63c",
+   "title": "Product showcase: Adversa AI AIDR platform stops coding agent damage, accelerates development",
+   "url": "https://www.helpnetsecurity.com/2026/12/09/product-showcase-adversa-ai-aidr-platform/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-09T06:30:47+00:00",
+   "category": "other",
+   "score": 36.0,
+   "cves": [],
+   "summary": "Your organization has rolled out AI coding agents. They act as your employees, with the same permissions, and faster than anyone can review. A security lead who could once take apart any incident by hand now faces a growing backlog and sees a different agent configuration on every laptop. The..."
+  },
+  {
+   "id": "694b664bacc6",
+   "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+   "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+   "source": "rss:thehackernews",
+   "published": "2026-12-09T06:22:36+00:00",
+   "category": "vulnerability",
+   "score": 28.0,
+   "cves": [],
+   "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server,..."
+  },
+  {
+   "id": "31259a415776",
+   "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+   "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+   "source": "rss:thehackernews",
+   "published": "2026-12-09T06:22:09+00:00",
+   "category": "vulnerability",
+   "score": 28.0,
+   "cves": [],
+   "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM)..."
+  },
+  {
+   "id": "a19d1e49e6a1",
+   "title": "OpenWrt shrinks security support window, citing its small and part-time team",
+   "url": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472",
+   "source": "rss:theregister-security",
+   "published": "2026-12-09T06:17:35+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "This is not great news, given the open-source router OS is widely used by commercial vendors"
+  },
+  {
+   "id": "0db1a43947d8",
+   "title": "Three questions your board will ask about AI agents in 2027 Standfirst",
+   "url": "https://www.helpnetsecurity.com/2026/12/09/kanopy-security-ai-agent-audit-readiness/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-09T06:00:56+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Three questions your board will ask about AI agents in 2027 Standfirst: Employees spent 2026 building agents, skills and automations on the AI tools their companies approved. In 2027, boards and auditors will want to know what all of it can reach. Here is how security teams can have the answers..."
+  },
+  {
+   "id": "42b5eac3b752",
+   "title": "Cargo thieves are bringing highway hijackings to the inbox",
+   "url": "https://www.helpnetsecurity.com/2026/12/09/europol-cargo-fraud-lookalike-domains/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-09T05:30:19+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Criminal networks are making off with truckloads of steel, coffee and cheese in Europe by emailing cargo owners from addresses that copy those of established hauliers, with a small tweak to the domain, Europol warned. The lookalike emails are one part of a wider change. In a Spotlight report on..."
+  },
+  {
+   "id": "e9e01c982c25",
+   "title": "Sanki – Play Chess, Ōgi and Xiongqi over Nostr",
+   "url": "https://sanki.app/",
+   "source": "hn",
+   "published": "2026-12-09T05:09:51+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 10 points, 0 comments."
+  },
+  {
+   "id": "cd32ebc61c21",
+   "title": "AI agent governance has an off switch problem",
+   "url": "https://www.helpnetsecurity.com/2026/12/09/security-revoke-ai-agent-access/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-09T05:00:35+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Ask a security leader whether they could pull the plug on a misbehaving AI agent, and you’ll probably hear yes. Ask them to walk you through it, and that one plug turns into several, spread across different systems, and some might not come out at all. Survey platform Gather put that question to 214..."
+  },
+  {
+   "id": "2e324e0132d8",
+   "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+   "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+   "source": "rss:thehackernews",
+   "published": "2026-12-09T04:52:38+00:00",
+   "category": "other",
+   "score": 36.0,
+   "cves": [],
+   "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved..."
+  },
+  {
+   "id": "09518be56853",
+   "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
+   "url": "https://daemonless.io/",
+   "source": "hn",
+   "published": "2026-12-09T04:05:02+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 37 points, 3 comments."
+  },
+  {
+   "id": "c6fc9559d330",
+   "title": "Anneal – Formal verification for Rust programs in Lean 4",
+   "url": "https://github.com/google/anneal",
+   "source": "hn",
+   "published": "2026-12-09T03:30:24+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 232 points, 80 comments."
+  },
+  {
+   "id": "19ce6d1f9b01",
+   "title": "incransom claims Radiologie et Imagerie médicale de la Capitale (CA)",
+   "url": "https://www.ransomware.live/id/UmFkaW9sb2dpZSBldCBJbWFnZXJpZSBtw6lkaWNhbGUgZGUgbGEgQ2FwaXRhbGVAaW5jcmFuc29t",
+   "source": "ransomware.live",
+   "published": "2026-12-09T02:42:05.091418+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Radiologie de la Capitale is a leading radiology clinic in Quebec, formerly known as RIMC, offering a wide range of diagnostic services including ultrasound, mammography, CT scans, and virtual colonoscopy. The clinic is dedicated to providing exceptional radiology services with a focus on patient..."
+  },
+  {
+   "id": "e7354d2cbc1f",
+   "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+   "source": "rss:darkreading",
+   "published": "2026-12-09T02:00:00+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security."
+  },
+  {
+   "id": "d6c220fb3fd9",
+   "title": "AI may have become dangerously radioactive, Microsoft president warns",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457",
+   "source": "rss:theregister-security",
+   "published": "2026-12-09T01:55:55+00:00",
+   "category": "advisory",
+   "score": 18.0,
+   "cves": [],
+   "summary": "Calls for government to take over research and cloudy rivals to vet users"
+  },
+  {
+   "id": "7007220c7cf3",
+   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+   "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+   "source": "rss:krebsonsecurity",
+   "published": "2026-12-09T00:42:14+00:00",
+   "category": "vulnerability",
+   "score": 23.0,
+   "cves": [],
+   "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from..."
+  },
+  {
+   "id": "36f89c4a8486",
+   "title": "qilin claims Sfera Global (BR)",
+   "url": "https://www.ransomware.live/id/U2ZlcmEgR2xvYmFsQHFpbGlu",
+   "source": "ransomware.live",
+   "published": "2026-12-08T22:41:54.627173+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "N/A"
+  },
   {
    "id": "6f193a0eb85d",
    "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
@@ -9,7 +231,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-08T22:35:06+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed \"NemesIIS.\""
   },
@@ -20,7 +242,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-08T22:26:09+00:00",
    "category": "breach",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [],
    "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]"
   },
@@ -31,7 +253,7 @@
    "source": "rss:sans-isc",
    "published": "2026-12-08T22:19:54+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two others have already been made public. 107 of the vulnerabilities are marked as critical. This continues the recent trend of large Patch Tuesday releases exceeding 1,000..."
   },
@@ -42,7 +264,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-08T21:55:55+00:00",
    "category": "breach",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [],
    "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]"
   },
@@ -53,9 +275,42 @@
    "source": "rss:theregister-security",
    "published": "2026-12-08T21:46:25+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "Record-setting year for Redmond's security flaws"
+  },
+  {
+   "id": "81e33e82cd66",
+   "title": "play claims BLS Enterprises (US)",
+   "url": "https://www.ransomware.live/id/QkxTIEVudGVycHJpc2VzQHBsYXk=",
+   "source": "ransomware.live",
+   "published": "2026-12-08T21:42:01.873356+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "United States"
+  },
+  {
+   "id": "0d1f0d75aae3",
+   "title": "play claims Sck Contractors (GB)",
+   "url": "https://www.ransomware.live/id/U2NrIENvbnRyYWN0b3JzQHBsYXk=",
+   "source": "ransomware.live",
+   "published": "2026-12-08T21:41:27.919562+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "United States"
+  },
+  {
+   "id": "e7f540f00c09",
+   "title": "play claims AAMIL Group",
+   "url": "https://www.ransomware.live/id/QUFNSUwgR3JvdXBAcGxheQ==",
+   "source": "ransomware.live",
+   "published": "2026-12-08T21:40:52.514399+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Switzerland"
   },
   {
    "id": "ebc1544cf3ef",
@@ -64,7 +319,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-08T21:38:32+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks."
   },
@@ -75,7 +330,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-08T21:19:05+00:00",
    "category": "other",
-   "score": 36.0,
+   "score": 31.0,
    "cves": [],
    "summary": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day."
   },
@@ -86,7 +341,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-08T20:55:48+00:00",
    "category": "supply-chain",
-   "score": 48.0,
+   "score": 43.0,
    "cves": [],
    "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]"
   },
@@ -97,7 +352,7 @@
    "source": "hn",
    "published": "2026-12-08T20:40:13+00:00",
    "category": "vulnerability",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [
     "CVE-2026-145705"
    ],
@@ -110,9 +365,9 @@
    "source": "hn",
    "published": "2026-12-08T20:38:55+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 32 points, 62 comments."
+   "summary": "Hacker News: 70 points, 102 comments."
   },
   {
    "id": "e2f9f11db68f",
@@ -121,7 +376,7 @@
    "source": "rss:aws-security-bulletins",
    "published": "2026-12-08T20:27:26+00:00",
    "category": "vulnerability",
-   "score": 45.0,
+   "score": 40.0,
    "cves": [
     "CVE-2026-146623"
    ],
@@ -134,9 +389,20 @@
    "source": "rss:github-security-blog",
    "published": "2026-12-08T20:06:26+00:00",
    "category": "other",
-   "score": 36.0,
+   "score": 31.0,
    "cves": [],
    "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog ."
+  },
+  {
+   "id": "8262308a870f",
+   "title": "Vortex claims Tolmar Pharmaceuticals (US)",
+   "url": "https://www.ransomware.live/id/VG9sbWFyIFBoYXJtYWNldXRpY2Fsc0BWb3J0ZXg=",
+   "source": "ransomware.live",
+   "published": "2026-12-08T19:59:15.460023+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Deadline: 2026-12-11T19:29:07Z"
   },
   {
    "id": "c4d12c020c93",
@@ -145,9 +411,9 @@
    "source": "hn",
    "published": "2026-12-08T19:57:30+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 125 points, 30 comments."
+   "summary": "Hacker News: 323 points, 118 comments."
   },
   {
    "id": "11eca04d8452",
@@ -156,9 +422,31 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-08T19:55:16+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]"
+  },
+  {
+   "id": "b1ebe2178bae",
+   "title": "BrainCipher claims allenandallen.com (US)",
+   "url": "https://www.ransomware.live/id/YWxsZW5hbmRhbGxlbi5jb21AQnJhaW5DaXBoZXI=",
+   "source": "ransomware.live",
+   "published": "2026-12-08T19:51:45.805692+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "[AI generated] N/A I don't have verified information about a company at this specific domain. Allen & Allen is a somewhat common business name across multiple industries and countries (including a known personal injury law firm in Virginia, USA), so I cannot reliably confirm which entity..."
+  },
+  {
+   "id": "3bc476116d23",
+   "title": "BrainCipher claims wcb.ns.ca (CA)",
+   "url": "https://www.ransomware.live/id/d2NiLm5zLmNhQEJyYWluQ2lwaGVy",
+   "source": "ransomware.live",
+   "published": "2026-12-08T19:51:08.267989+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "[AI generated] WCB.ns.ca is the domain for the Workers' Compensation Board of Nova Scotia, a provincial government agency in Canada. It administers workplace injury insurance, compensation claims, and occupational health and safety programs for employers and workers in Nova Scotia. The..."
   },
   {
    "id": "a1aae36fc297",
@@ -167,7 +455,7 @@
    "source": "hn",
    "published": "2026-12-08T19:19:10+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 233 points, 52 comments."
   },
@@ -178,7 +466,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-08T19:03:53+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]"
   },
@@ -189,7 +477,7 @@
    "source": "ransomware.live",
    "published": "2026-12-08T19:01:55.589800+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Deadline: 2026-12-11T18:03:55Z"
   },
@@ -200,7 +488,7 @@
    "source": "ransomware.live",
    "published": "2026-12-08T19:01:19.328771+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Deadline: 2026-12-11T18:03:55Z"
   },
@@ -211,7 +499,7 @@
    "source": "rss:securityweek",
    "published": "2026-12-08T18:58:50+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed. The post Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day appeared first on SecurityWeek ."
   },
@@ -222,7 +510,7 @@
    "source": "ransomware.live",
    "published": "2026-12-08T18:55:29.229219+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "[AI generated] N/A Note: I don't have verified, reliable information about a specific organization at this domain. If you can confirm details (such as the organization's full name and location), I can help draft an accurate description, or if this relates to Grandview Kids, a pediatric healthcare..."
   },
@@ -233,7 +521,7 @@
    "source": "ransomware.live",
    "published": "2026-12-08T18:54:14.561195+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "[AI generated] N/A I don't have reliable, verified information about a company operating at \"24hrcares.com.\" Rather than provide speculative or potentially inaccurate details about its business model, industry classification, or country of operation, I'm flagging this as unknown. If you have..."
   },
@@ -244,7 +532,7 @@
    "source": "ransomware.live",
    "published": "2026-12-08T18:53:38.697953+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "[AI generated] N/A I don't have verified, reliable information about a company operating specifically at \"builderscapital.com.\" Rather than speculate or risk providing inaccurate details about its operations, industry classification, or country of operation, I'm indicating this as unknown. If you..."
   },
@@ -255,7 +543,7 @@
    "source": "ransomware.live",
    "published": "2026-12-08T18:53:02.934931+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "[AI generated] N/A I don't have reliable, verifiable information about a company associated with the domain \"bdiplaw.com.\" Without access to live web data or a trusted database entry for this specific domain, I cannot confirm its business activities, industry classification, or country of..."
   },
@@ -266,7 +554,7 @@
    "source": "ransomware.live",
    "published": "2026-12-08T18:52:25.219552+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "[AI generated] N/A I don't have reliable, verified information about a company or domain called \"creekmurwealth.com.\" Rather than speculate about its industry, services, or country of operation, I'm flagging this as unknown. If you have additional context or documentation about this entity, I can..."
   },
@@ -277,7 +565,7 @@
    "source": "ransomware.live",
    "published": "2026-12-08T18:51:49.006634+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "[AI generated] N/A"
   },
@@ -288,7 +576,7 @@
    "source": "ransomware.live",
    "published": "2026-12-08T18:51:13.929170+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "[AI generated] KidsAbility is a Canadian children's rehabilitation and treatment organization based in Ontario (serving the Waterloo Wellington region). It provides specialized health and developmental services for children with special needs, including physical therapy, occupational therapy,..."
   },
@@ -299,7 +587,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-08T18:46:00+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Here's hoping you're in a kernel update-level holiday lull right about now"
   },
@@ -310,7 +598,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-08T18:41:02+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]"
   },
@@ -321,7 +609,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-08T18:37:33+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal."
   },
@@ -332,7 +620,7 @@
    "source": "rss:therecord",
    "published": "2026-12-08T18:08:00+00:00",
    "category": "breach",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Australia Post's current and former employees fared worse in a recent data breach than customers did — their stolen information included salary information and retirement fund names."
   },
@@ -343,7 +631,7 @@
    "source": "ransomware.live",
    "published": "2026-12-08T17:51:29.137449+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "[AI generated] N/A I don't have reliable, verifiable information about a company operating at \"stridestoronto.ca.\" Rather than guess or fabricate details about its services, industry, or operations, I'm flagging this as unknown. If you have additional context (industry sector, parent company, or..."
   },
@@ -587,7 +875,7 @@
    "category": "other",
    "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 52 points, 8 comments."
+   "summary": "Hacker News: 73 points, 12 comments."
   },
   {
    "id": "ffb26e9a966b",
@@ -653,7 +941,7 @@
    "category": "other",
    "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 91 points, 98 comments."
+   "summary": "Hacker News: 94 points, 100 comments."
   },
   {
    "id": "a4097a314387",
@@ -809,7 +1097,7 @@
    "category": "advisory",
    "score": 18.0,
    "cves": [],
-   "summary": "WhatsApp began rolling out Scam Alert, following a limited beta announced in August. The optional feature checks incoming messages from people outside a user’s contacts and warns the recipient when a message resembles a known scam. A warning pauses the chat and gives the recipient more information..."
+   "summary": "WhatsApp began rolling out Scam Alert, following a limited beta announced in August. The optional feature checks incoming messages from people outside a user’s contacts and warns the recipient when a message resembles a known scam. A warning pauses the chat and gives the recipient more..."
   },
   {
    "id": "7000d5914257",
@@ -928,7 +1216,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-08T07:53:55+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "Woolworths’ Australian stores still open following loyalty scheme data breach, but now all e-commerce is down"
   },
@@ -939,9 +1227,9 @@
    "source": "rss:thehackernews",
    "published": "2026-12-08T07:44:42+00:00",
    "category": "advisory",
-   "score": 18.0,
+   "score": 15.0,
    "cves": [],
-   "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat..."
+   "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the..."
   },
   {
    "id": "b8fb9de80dbb",
@@ -950,7 +1238,7 @@
    "source": "ransomware.live",
    "published": "2026-12-08T07:39:22.069654+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "**Website**: savantcare.com **Website**: ovlg.com **Website**: grmtech.com **Website**: forumandlex.com **Website**: oakviewdebtrelief.com **Revenue**: $42 Million **Data**: SAVANTCARE — psych"
   },
@@ -961,7 +1249,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-08T07:36:09+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]"
   },
@@ -972,7 +1260,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-08T07:30:59+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [
     "CVE-2026-33827"
    ],
@@ -985,7 +1273,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-08T07:00:57+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "In this Help Net Security interview, Mika Newton, CEO of xCures, explains why most hospital recovery plans cover only their own systems and leave patients stranded when another provider goes offline. Newton describes a tabletop question that exposes the gap, a low-cost plan for a small oncology..."
   },
@@ -996,7 +1284,7 @@
    "source": "ransomware.live",
    "published": "2026-12-08T06:45:06.267372+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "SAATI Deutschland GmbH is a German manufacturing company and part of the Italian SAATI Group, specializing in the production of high-tech technical fabrics, synthetic meshes, and filtration materials for industrial applications."
   },
@@ -1007,7 +1295,7 @@
    "source": "ransomware.live",
    "published": "2026-12-08T06:44:08.693559+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "CeCon provides IT services to Docdens, B1 Zahnärzte, and SC Dental, including the setup, administration, maintenance, and technical support of their computer networks and IT infrastructure."
   },
@@ -1018,7 +1306,7 @@
    "source": "ransomware.live",
    "published": "2026-12-08T06:43:11.772285+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Häcker Planungsbüro für Aufzugs- und Fördertechnik GmbH & Co. KG is a German engineering and planning company specializing in the design, technical consulting, inspection, and implementation of elevator and vertical transportation systems, including projects for Deutsche Bahn (German Railways)...."
   },
@@ -1029,7 +1317,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-08T06:30:55+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Most of the trouble with AI agents at work starts without an attacker. Agents take shortcuts with permissions they were legitimately given, and Pluto Security’s data shows how common that is and how often the safety prompts are off. The same data leaves two questions open: whether non-developers..."
   },
@@ -1040,7 +1328,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-08T06:00:35+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [
     "CVE-2026-74580"
    ],
@@ -1053,7 +1341,7 @@
    "source": "ransomware.live",
    "published": "2026-12-08T05:52:53.950624+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Status: Active | Publication date: 2026-12-08"
   },
@@ -1064,7 +1352,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-08T05:30:52+00:00",
    "category": "other",
-   "score": 31.0,
+   "score": 28.0,
    "cves": [],
    "summary": "GitGuardian’s GitHub Security Audit is a free tool that helps security teams assess how exposed they are to valid, exposed credentials on public GitHub. It also identifies high-impact leaks, so remediation can start with the credentials that pose the most risk. The audit extends visibility beyond..."
   },
@@ -1075,7 +1363,7 @@
    "source": "hn",
    "published": "2026-12-08T04:07:12+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 15 points, 5 comments."
   },
@@ -1086,7 +1374,7 @@
    "source": "rss:stepsecurity",
    "published": "2026-12-08T03:36:32+00:00",
    "category": "other",
-   "score": 31.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Harden-Runner now monitors GitHub Agentic Workflows, showing what AI agents do at runtime on GitHub-hosted, self-hosted and ARC runners."
   },
@@ -1097,7 +1385,7 @@
    "source": "ransomware.live",
    "published": "2026-12-08T02:00:14.228833+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "ExxonMobil is the largest Western oil supermajor, an American multinational spanning upstream exploration (Guyana, Permian), refining, chemicals, and low-carbon ventures, operating on six continents. Descended from Rockefeller's Standard Oil. Annual revenue: $332.2 billion (2025), net income..."
   },
@@ -1108,7 +1396,7 @@
    "source": "rss:sans-isc",
    "published": "2026-12-08T02:00:03+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": ""
   },
@@ -1119,7 +1407,7 @@
    "source": "ransomware.live",
    "published": "2026-12-08T01:54:24.782728+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "The breach includes a significant volume of personal and operational data tied to shippers, recipients, and freight activity at Skynet Italia. The collection spans 25,000 records of sensitive personal, contact, and operational details covering customers, delivery recipients, and internal..."
   },
@@ -1130,7 +1418,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-08T01:44:54+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "Hypervisor breached, and guest VMs started to do odd things at NHN Cloud"
   },
@@ -1141,7 +1429,7 @@
    "source": "hn",
    "published": "2026-12-08T01:43:08+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 268 points, 140 comments."
   },
@@ -1152,7 +1440,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-08T01:25:53+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]"
   },
@@ -1163,7 +1451,7 @@
    "source": "hn",
    "published": "2026-12-07T23:45:48+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 16 points, 4 comments."
   },
@@ -1939,7 +2227,7 @@
    "cves": [
     "CVE-2026-125690"
    ],
-   "summary": "TeamViewer has fixed a critical vulnerability chain (CVE-2026-125690) in its client apps that could allow remote attackers to execute code on affected devices, with no user interaction required. The company has also implemented a temporary server-side protective measure that limits who can connect..."
+   "summary": "TeamViewer has fixed a critical vulnerability chain (CVE-2026-125690) in its client apps that could allow remote attackers to execute code on affected devices, with no user interaction required. The company has also implemented a temporary server-side protective measure that limits who can..."
   },
   {
    "id": "c715d3e9c64c",
@@ -2425,7 +2713,7 @@
    "source": "kev",
    "published": "2026-12-07T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 60.0,
+   "score": 55.0,
    "cves": [
     "CVE-2026-145693"
    ],
@@ -5255,294 +5543,6 @@
    "score": 8.0,
    "cves": [],
    "summary": "300gb"
-  },
-  {
-   "id": "88c78d409918",
-   "title": "CTO at UK cyber-agency: There IS an undisclosed issue with current cryptography, but no immediate threat",
-   "url": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346",
-   "source": "rss:theregister-security",
-   "published": "2026-12-03T16:33:38+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Expert calms infosec's jets after a series of advisories and comments sent industry into panic mode"
-  },
-  {
-   "id": "d0088b137348",
-   "title": "Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes",
-   "url": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115",
-   "source": "rss:theregister-security",
-   "published": "2026-12-03T16:30:00+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Luckily, it was a honeypot sensor - not a real MCP server - but it shows the threat is very, very, real"
-  },
-  {
-   "id": "0c9726ebaf5f",
-   "title": "Show HN: Even More Gestures – Mac trackpad gestures with presets for 60 apps",
-   "url": "https://github.com/parterburn/even-more-gestures",
-   "source": "hn",
-   "published": "2026-12-03T16:07:38+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 21 points, 4 comments."
-  },
-  {
-   "id": "9ab74cc1c5e9",
-   "title": "NYC mayor's office first-ever Public Artist in Residence: a data journalist",
-   "url": "https://www.fastcompany.com/91651614/the-nyc-mayors-office-just-named-its-first-ever-artist-in-residence-mona-chalabi",
-   "source": "hn",
-   "published": "2026-12-03T16:06:46+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 16 points, 0 comments."
-  },
-  {
-   "id": "59852fdf73db",
-   "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
-   "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
-   "source": "rss:securityweek",
-   "published": "2026-12-03T16:04:12+00:00",
-   "category": "other",
-   "score": 28.0,
-   "cves": [],
-   "summary": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared first on SecurityWeek ."
-  },
-  {
-   "id": "f0395869e8cb",
-   "title": "qilin claims Di Gennaro (DE)",
-   "url": "https://www.ransomware.live/id/RGkgR2VubmFyb0BxaWxpbg==",
-   "source": "ransomware.live",
-   "published": "2026-12-03T15:42:40.474476+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "N/A"
-  },
-  {
-   "id": "c1c8b7e0b2de",
-   "title": "Fingerprinting Chess Players by Their Move Timings",
-   "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
-   "source": "hn",
-   "published": "2026-12-03T15:40:53+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 123 points, 37 comments."
-  },
-  {
-   "id": "932c4b9dd771",
-   "title": "Jensen Huang hearing LIVE: Nvidia CEO testifies before the Senate [video]",
-   "url": "https://www.youtube.com/watch?v=d-jQsrSTNhY",
-   "source": "hn",
-   "published": "2026-12-03T15:16:47+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 14 points, 1 comments."
-  },
-  {
-   "id": "dbeb687fabb4",
-   "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
-   "url": "https://therecord.media/uk-cryptography-cyber-encryption",
-   "source": "rss:therecord",
-   "published": "2026-12-03T15:15:00+00:00",
-   "category": "other",
-   "score": 28.0,
-   "cves": [],
-   "summary": "Britain’s National Cyber Security Centre said that a new threat to encryption affects algorithms “currently in use” and is independent from the theoretical attack on next-generation cryptography Anthropic warned about this week."
-  },
-  {
-   "id": "42486d76bfb7",
-   "title": "akira claims Capsida (US)",
-   "url": "https://www.ransomware.live/id/Q2Fwc2lkYUBha2lyYQ==",
-   "source": "ransomware.live",
-   "published": "2026-12-03T15:01:31.478755+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Capsida Biotherapeutics is a leading gene therapy platform company focused on engineering novel AAVs to develop targeted, non-invasive gene therapies for patients with serious neurological a nd ocular disorders. The company aims to create next-generation genetic medicines for both rare and common..."
-  },
-  {
-   "id": "62b69d8a3ccf",
-   "title": "akira claims Benson's Auto Group",
-   "url": "https://www.ransomware.live/id/QmVuc29uJ3MgQXV0byBHcm91cEBha2lyYQ==",
-   "source": "ransomware.live",
-   "published": "2026-12-03T15:01:11.790089+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Benson's Auto Group is a dealership group that has proudly served the San Antonio area for near ly 30 years. Since 1997, we’ve proudly delivered transparent service and top-quality vehicles w ith a friendly service for a truly better experience at Benson's Auto Group! We will upload corporate..."
-  },
-  {
-   "id": "f5d21240bb3c",
-   "title": "akira claims Montelle Intimates (US)",
-   "url": "https://www.ransomware.live/id/TW9udGVsbGUgSW50aW1hdGVzQGFraXJh",
-   "source": "ransomware.live",
-   "published": "2026-12-03T15:00:51.742233+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Montelle has been designing and manufacturing women's intimate apparel since 1994. From their h ead offices in Montreal, Canada, Montelle design and distribute their high quality women's inti mates that promise comfort, quality, and value. We will upload 20gb of corporate data soon. Employee..."
-  },
-  {
-   "id": "0c23d28b73ad",
-   "title": "SoulGroup claims HESQUANDOR (US)",
-   "url": "https://www.ransomware.live/id/SEVTUVVBTkRPUkBTb3VsR3JvdXA=",
-   "source": "ransomware.live",
-   "published": "2026-12-03T14:59:08.519851+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Provides precision CNC machining services, including milling, turning, prototyping, and custom metal component manufacturing for industrial applications. Sector: Precision CNC Machining & Metal Manufacturing. Location: Seattle, Washington, USA. Revenue: $43 million. Employees: 101. Deadline:..."
-  },
-  {
-   "id": "5876e323110b",
-   "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
-   "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
-   "source": "hn",
-   "published": "2026-12-03T14:56:10+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "Hacker News: 46 points, 17 comments."
-  },
-  {
-   "id": "909fcbf5d7e1",
-   "title": "BYOD claims WVU Medicine - Final Warning",
-   "url": "https://www.ransomware.live/id/V1ZVIE1lZGljaW5lIC0gRmluYWwgV2FybmluZ0BCWU9E",
-   "source": "ransomware.live",
-   "published": "2026-12-03T14:50:23.139725+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Here's a sample for WVU Medicine & the public to view as WVU happens to deny our claims, we are giving you one last chance to reach out to us, failure to do so could result in the team kissing the 13TB of data on their SMB drive away for GOOD, and we will infact lock it completely. You can't..."
-  },
-  {
-   "id": "941e59335c7b",
-   "title": "UK tells public services to stop paying the ransomware racket",
-   "url": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266",
-   "source": "rss:theregister-security",
-   "published": "2026-12-03T14:44:00+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Critical infrastructure operators also face ban, alongside mandatory attack reporting for medium-sized and large businesses"
-  },
-  {
-   "id": "bcf1a0a3191b",
-   "title": "CVE-2026-85259: Gemini CLI Triage Flaw Lets Issue Authors Run Code in GitHub Actions",
-   "url": "https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions",
-   "source": "rss:stepsecurity",
-   "published": "2026-12-03T14:43:05+00:00",
-   "category": "vulnerability",
-   "score": 70.0,
-   "cves": [
-    "CVE-2026-85259"
-   ],
-   "summary": "This CVSS 10.0 vulnerability affects legacy Gemini issue-triage workflows. Learn how untrusted issue content reaches a runner, why checkout credentials matter, and what to change in your repositories."
-  },
-  {
-   "id": "91ce0a264489",
-   "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-   "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-   "source": "rss:thehackernews",
-   "published": "2026-12-03T14:13:09+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now..."
-  },
-  {
-   "id": "2c325b0bd384",
-   "title": "Foxconn confirms cyberattack as extortion crew demands $15M",
-   "url": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238",
-   "source": "rss:theregister-security",
-   "published": "2026-12-03T14:01:00+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Apple supplier insists it's business as usual as WhiteArmor claims to have swiped 55 GB of sensitive data"
-  },
-  {
-   "id": "b8c02e931668",
-   "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
-   "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
-   "source": "rss:securityweek",
-   "published": "2026-12-03T13:51:00+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption. The post Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography appeared first on SecurityWeek ."
-  },
-  {
-   "id": "2f7717bf487a",
-   "title": "What formal verification is in reality",
-   "url": "https://formalverification.fail/",
-   "source": "hn",
-   "published": "2026-12-03T13:43:58+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 31 points, 19 comments."
-  },
-  {
-   "id": "780090017e46",
-   "title": "Giant methane cloud spotted in gas supply fueling xAI data center",
-   "url": "https://blog.datadesk.eco/p/xai-data-centre-methane",
-   "source": "hn",
-   "published": "2026-12-03T13:40:07+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 44 points, 13 comments."
-  },
-  {
-   "id": "b0a67223f62e",
-   "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-   "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-   "source": "rss:bleepingcomputer",
-   "published": "2026-12-03T13:30:00+00:00",
-   "category": "other",
-   "score": 28.0,
-   "cves": [],
-   "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]"
-  },
-  {
-   "id": "34373d050a65",
-   "title": "Booba Project claims The NATIVE Project (US)",
-   "url": "https://www.ransomware.live/id/VGhlIE5BVElWRSBQcm9qZWN0QEJvb2JhIFByb2plY3Q=",
-   "source": "ransomware.live",
-   "published": "2026-12-03T13:23:04.547547+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Health, Wellness & Fitness Stolen data: 57 GB."
-  },
-  {
-   "id": "7bce5fb69681",
-   "title": "Booba Project claims St Francis Borgia Catholic (US)",
-   "url": "https://www.ransomware.live/id/U3QgRnJhbmNpcyBCb3JnaWEgQ2F0aG9saWNAQm9vYmEgUHJvamVjdA==",
-   "source": "ransomware.live",
-   "published": "2026-12-03T13:22:43.599499+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Education Stolen data: 5 GB."
-  },
-  {
-   "id": "aa5f195787e2",
-   "title": "Booba Project claims City of Robinson (US)",
-   "url": "https://www.ransomware.live/id/Q2l0eSBvZiBSb2JpbnNvbkBCb29iYSBQcm9qZWN0",
-   "source": "ransomware.live",
-   "published": "2026-12-03T13:22:22.466377+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Government Administration Stolen data: 22 GB."
   }
  ]
 }
