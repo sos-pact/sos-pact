@@ -1,7 +1,271 @@
 {
- "generated": "2026-12-13T03:06:53.661701+00:00",
+ "generated": "2026-12-13T17:40:27.447161+00:00",
  "count": 500,
  "items": [
+  {
+   "id": "32293f17b78a",
+   "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+   "url": "https://isc.sans.edu/diary/rss/33618",
+   "source": "rss:sans-isc",
+   "published": "2026-12-13T15:02:32+00:00",
+   "category": "vulnerability",
+   "score": 28.0,
+   "cves": [],
+   "summary": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach..."
+  },
+  {
+   "id": "82c521d981b4",
+   "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+   "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+   "source": "hn",
+   "published": "2026-12-13T13:10:05+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 412 points, 536 comments."
+  },
+  {
+   "id": "46cad266dc5a",
+   "title": "m3rx claims prophac.lu (LU)",
+   "url": "https://www.ransomware.live/id/cHJvcGhhYy5sdUBtM3J4",
+   "source": "ransomware.live",
+   "published": "2026-12-13T11:12:03.588219+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "+352 482 482-400 , Prophac, Zirnheld & Cie S.à r.l. is a Luxembourg wholesaler of pharmaceuticals, IVD diagnostics and veterinary products, founded in 1946 to import specialty medicines from Germany and Switzerland and still the Grand Duchy partner of Boehringer Mannheim's diagnostics line, which..."
+  },
+  {
+   "id": "e0fcf3eb0913",
+   "title": "qilin claims Hampden-Sydney College (US)",
+   "url": "https://www.ransomware.live/id/SGFtcGRlbi1TeWRuZXkgQ29sbGVnZUBxaWxpbg==",
+   "source": "ransomware.live",
+   "published": "2026-12-13T10:13:54.442337+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "N/A"
+  },
+  {
+   "id": "67be7cbb99d0",
+   "title": "Shard claims Sun City Hilton Head Community Association (US)",
+   "url": "https://www.ransomware.live/id/U3VuIENpdHkgSGlsdG9uIEhlYWQgQ29tbXVuaXR5IEFzc29jaWF0aW9uQFNoYXJk",
+   "source": "ransomware.live",
+   "published": "2026-12-13T09:26:39.185121+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Sun City Hilton Head is a premier 55+ active adult community located in Bluffton, South Carolina. Spanning over 5,700 acres, it features more than 10,000 homes and 17,500 residents."
+  },
+  {
+   "id": "7377e575d7b1",
+   "title": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
+   "url": "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-13T09:00:12+00:00",
+   "category": "breach",
+   "score": 53.0,
+   "cves": [],
+   "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Most risky AI agent behavior needs no attacker Most of the trouble with AI agents at work starts without an attacker. Agents take shortcuts with permissions they were legitimately given, and Pluto..."
+  },
+  {
+   "id": "a1092eec9df9",
+   "title": "Gorgona claims gr*gro****.ru",
+   "url": "https://www.ransomware.live/id/Z3IqZ3JvKioqKi5ydUBHb3Jnb25h",
+   "source": "ransomware.live",
+   "published": "2026-12-13T08:25:40.612041+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Revenue: 4.8m$ · Employees: 30+"
+  },
+  {
+   "id": "15f4d03286bd",
+   "title": "Gorgona claims etrann.com (RU)",
+   "url": "https://www.ransomware.live/id/ZXRyYW5uLmNvbUBHb3Jnb25h",
+   "source": "ransomware.live",
+   "published": "2026-12-13T08:25:39.990382+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Revenue: 23.6m$ · Employees: 250-400 · Data exfiltrated: 100gb · Sample: 4.3 MB · filelist.txt"
+  },
+  {
+   "id": "b0d391a2cf5d",
+   "title": "Gorgona claims glaza63.ru (RU)",
+   "url": "https://www.ransomware.live/id/Z2xhemE2My5ydUBHb3Jnb25h",
+   "source": "ransomware.live",
+   "published": "2026-12-13T08:25:37.618123+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Revenue: 6.8m$ · Employees: 100+ · Data exfiltrated: 300.000 · Sample: 220.0 MB · medcards.csv"
+  },
+  {
+   "id": "92761c6198c5",
+   "title": "Gorgona claims tr-gruz.ru (RU)",
+   "url": "https://www.ransomware.live/id/dHItZ3J1ei5ydUBHb3Jnb25h",
+   "source": "ransomware.live",
+   "published": "2026-12-13T08:25:33.110275+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Revenue: 20m$ · Employees: 25 · Data exfiltrated: 150Gb · Sample: Sample"
+  },
+  {
+   "id": "94d467edb41f",
+   "title": "Gorgona claims tr-tech.ru (RU)",
+   "url": "https://www.ransomware.live/id/dHItdGVjaC5ydUBHb3Jnb25h",
+   "source": "ransomware.live",
+   "published": "2026-12-13T08:25:30.781063+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Revenue: 48m$ · Employees: 50 · Data exfiltrated: 150Gb · Sample: Sample"
+  },
+  {
+   "id": "651a1e1789b9",
+   "title": "Gorgona claims vertex-awp.ru (RU)",
+   "url": "https://www.ransomware.live/id/dmVydGV4LWF3cC5ydUBHb3Jnb25h",
+   "source": "ransomware.live",
+   "published": "2026-12-13T08:25:28.531604+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Revenue: 99m$ · Employees: 300-500 · Data exfiltrated: 218Gb · Sample: Sample"
+  },
+  {
+   "id": "154f62ebbf4d",
+   "title": "Gorgona claims railsrv.ru (RU)",
+   "url": "https://www.ransomware.live/id/cmFpbHNydi5ydUBHb3Jnb25h",
+   "source": "ransomware.live",
+   "published": "2026-12-13T08:25:26.268762+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Revenue: 25m$ · Employees: 15 · Data exfiltrated: 150Gb · Sample: Sample"
+  },
+  {
+   "id": "f4479532040d",
+   "title": "Scarlettgroup claims sasol.com (ZA)",
+   "url": "https://www.ransomware.live/id/c2Fzb2wuY29tQFNjYXJsZXR0Z3JvdXA=",
+   "source": "ransomware.live",
+   "published": "2026-12-13T07:26:56.216202+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Sasol is a multinational energy and chemical company based in South Africa that produces fuels, chemicals, and industrial materials."
+  },
+  {
+   "id": "56a924eb7a65",
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "source": "rss:thehackernews",
+   "published": "2026-12-13T06:14:43+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as..."
+  },
+  {
+   "id": "f6d8f6cbb29f",
+   "title": "Memory safe C and C++, checked at compile time",
+   "url": "https://safe-c-project.github.io/",
+   "source": "hn",
+   "published": "2026-12-13T05:21:47+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 289 points, 188 comments."
+  },
+  {
+   "id": "200065f6588b",
+   "title": "Cells from other humans are living inside you, and they are shaping your health",
+   "url": "https://www.bbc.com/future/article/20261211-there-are-bits-of-other-human-beings-living-inside-you-and-they-are-shaping-your-health",
+   "source": "hn",
+   "published": "2026-12-13T04:07:18+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 14 points, 2 comments."
+  },
+  {
+   "id": "183d89f28f71",
+   "title": "JD Vance warns CEOs that growing economic inequality will lead to US socialism",
+   "url": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
+   "source": "hn",
+   "published": "2026-12-13T03:20:17+00:00",
+   "category": "advisory",
+   "score": 18.0,
+   "cves": [],
+   "summary": "Hacker News: 12 points, 2 comments."
+  },
+  {
+   "id": "8f6471f20756",
+   "title": "An AI Firm Found Chinese Code in 22 Security-Vetted US Military SW Packages",
+   "url": "https://www.ibtimes.com/air-force-restricts-platform-one-over-code-dependencies-3810786",
+   "source": "hn",
+   "published": "2026-12-13T02:51:49+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 10 points, 2 comments."
+  },
+  {
+   "id": "c7a3b4691ddc",
+   "title": "A Final Update on Ruby Central",
+   "url": "https://andre.arko.net/2026/12/12/a-final-update-on-ruby-central/",
+   "source": "hn",
+   "published": "2026-12-13T00:10:18+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 14 points, 0 comments."
+  },
+  {
+   "id": "ffe291f41064",
+   "title": "Scarlettgroup claims marchofdimes.org (US)",
+   "url": "https://www.ransomware.live/id/bWFyY2hvZmRpbWVzLm9yZ0BTY2FybGV0dGdyb3Vw",
+   "source": "ransomware.live",
+   "published": "2026-12-13T00:03:12.477848+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "March of Dimes is a nonprofit organization dedicated to improving the health of mothers and babies through research, education, advocacy, and family support."
+  },
+  {
+   "id": "08d39505fa2e",
+   "title": "Alduin claims Pôle Éco-conception (FR)",
+   "url": "https://www.ransomware.live/id/UMO0bGUgw4ljby1jb25jZXB0aW9uQEFsZHVpbg==",
+   "source": "ransomware.live",
+   "published": "2026-12-12T23:50:11.616622+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Pôle Éco-conception is the platform of the national center for eco-design in France, reportedly had a leaked 1,200 KB JSONL file containing users data, including first name, last name, email, organization, address, Twitter, Linkedin, function, activity, and owner ID. | Records: 5.6K | Status:..."
+  },
+  {
+   "id": "2ebeaa38c92e",
+   "title": "Inception claims Arthrex (US)",
+   "url": "https://www.ransomware.live/id/QXJ0aHJleEBJbmNlcHRpb24=",
+   "source": "ransomware.live",
+   "published": "2026-12-12T23:22:26.849353+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "5,601 dashed SSN/SSN-format value occurrences (4,600 distinct strings), production patient-linked rows in Redspot and 288,803 LATAM/VIP/copilot rows, 16,642 distinct SAP customer bank account numbers plus 1,367 VIM bank account numbers (only eight overlap), 12,591 Redspot API tokens, 34,674..."
+  },
+  {
+   "id": "448df5690beb",
+   "title": "Inception claims Carvana Co. (US)",
+   "url": "https://www.ransomware.live/id/Q2FydmFuYSBDby5ASW5jZXB0aW9u",
+   "source": "ransomware.live",
+   "published": "2026-12-12T23:22:07.024565+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Carvana's 1.8 TB corpus (~529,684,478 records) includes 162,376 unique unmasked organizational EINs, 669,481 unique customer/dealer emails, 186,553 unique marketing-recipient addresses with engagement behavior, 41,413,365 address rows (including 98,742 unique representatives), 41,060,001 phone..."
+  },
   {
    "id": "9bb58167b7f2",
    "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
@@ -9,7 +273,7 @@
    "source": "hn",
    "published": "2026-12-12T22:48:46+00:00",
    "category": "other",
-   "score": 36.0,
+   "score": 31.0,
    "cves": [],
    "summary": "Hacker News: 196 points, 116 comments."
   },
@@ -20,7 +284,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T22:32:48.112840+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "The hidden risks of real estate."
   },
@@ -31,7 +295,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T21:22:07.479619+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Industrial Technology - You have exactly three days to meet our demands and comply with the terms outlined. The countdown has begun, and we expect action before the deadline expires.You have been warned"
   },
@@ -42,7 +306,7 @@
    "source": "hn",
    "published": "2026-12-12T21:18:49+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 12 points, 0 comments."
   },
@@ -88,7 +352,7 @@
    "category": "breach",
    "score": 28.0,
    "cves": [],
-   "summary": "Hacker News: 13 points, 9 comments."
+   "summary": "Hacker News: 16 points, 16 comments."
   },
   {
    "id": "afa97765f91a",
@@ -196,7 +460,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T17:01:28.299244+00:00",
    "category": "ransomware",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "Status: waiting | Data size: 523GB State of Alberta Our Twitter : https://x.com/azur1337 - Wildfire data (FIRE_PROD): fires, incidents, operations, weather - HR & Finance (PII): employees, earnings, invoices - Azure Storage: 26 accounts, 415 GB - Aviation: aircraft, contracts, vendors -..."
   },
@@ -207,7 +471,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T16:56:13.356275+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Premium lab-grown and naturally mined diamonds, certified and graded to the highest international standards. Each stone represents exceptional value and quality. Gold Bullion Delivered in good delivery bars with corporate governance standards."
   },
@@ -218,7 +482,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T16:55:29.221331+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Grown Gems Private Limited, is an unlisted private company incorporated on 05 October, 2021. It is classified as a private limited company and is located in Surat, Gujarat. It's authorized share capital is INR 25.00 lac and the total paid-up capital is INR 11.00 lac."
   },
@@ -229,7 +493,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T16:54:44.665012+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Exporter of a wide range of products which include Single Cut Black Diamond, Single Cut Diamonds Lb Diamond, Single Cut Diamond and Single Cut White Diamonds."
   },
@@ -240,7 +504,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T16:53:59.370130+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Luminous FZCO is a privately held diamond trading company based in Dubai, United Arab Emirates. Established in 2019."
   },
@@ -251,7 +515,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T16:53:12.558923+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "We started our company in the year 1994 in the field of Manufacturer, Exporter & Mail Order Supplier of Gem Stone & Beads. We have very good and reputed clients of India and Foreign, Who are regularly dealing with us & placing their repeated orders and find pleasure in doing business with us."
   },
@@ -262,7 +526,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T16:52:24.525685+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Love 2 Love by PGD offers a diverse selection of loose diamonds and jewelry, including lab-grown diamonds, fancy colored diamonds, and custom bridal options, all at competitive prices. The company emphasizes a compassionate and ecologically mindful approach to jewelry, aiming to honor individual..."
   },
@@ -273,7 +537,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T15:52:58.627768+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Since 1991, Lance Bradley has been committed to helping the people of Southeast Texas with their legal needs. With offices in Mid-Jefferson County (Port Neches, Texas) and at Crystal Beach, we proudly serve clients in Jefferson and surrounding counties, as well as throughout Texas."
   },
@@ -284,7 +548,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-12T15:16:54+00:00",
    "category": "breach",
-   "score": 40.0,
+   "score": 37.0,
    "cves": [],
    "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]"
   },
@@ -295,7 +559,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T15:14:42.370183+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -306,7 +570,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T15:11:50.934979+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "JW Fowler, a major civil engineering contractor renowned for its \"build with integrity\" philosophy for three generations, long maintained that excellence and integrity were non-negotiable. But behind the scenes, they neglected cybersecuritytender documents, municipal project data, and the..."
   },
@@ -317,7 +581,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T15:11:18.514796+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Directions Group, a marketing research and strategic analysis firm formed by Directions Research, SEEK Company, and Aimpoint Research, had earned a solid reputation as a trusted advisor handling sensitive customer information and consumer data. However, they neglected cybersecurity, treating..."
   },
@@ -328,7 +592,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-12T14:10:19+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]"
   },
@@ -339,7 +603,7 @@
    "source": "hn",
    "published": "2026-12-12T13:55:48+00:00",
    "category": "other",
-   "score": 31.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Hacker News: 13 points, 1 comments."
   },
@@ -350,7 +614,7 @@
    "source": "hn",
    "published": "2026-12-12T12:57:56+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 15 points, 6 comments."
   },
@@ -361,7 +625,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-12T11:48:35+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the..."
   },
@@ -372,7 +636,7 @@
    "source": "hn",
    "published": "2026-12-12T11:27:47+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 137 points, 83 comments."
   },
@@ -383,7 +647,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-12T10:53:27+00:00",
    "category": "breach",
-   "score": 53.0,
+   "score": 50.0,
    "cves": [],
    "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported..."
   },
@@ -394,7 +658,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T10:50:32.800858+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Donor Alliance Donor Alliance, Inc. is the organ and tissue procurement organization for Colorado and most of Wyoming. It coordinates donation in hospitals across both states, runs its own recovery teams and tissue bank, and supports donor families after donation. The organization employs 274..."
   },
@@ -405,7 +669,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T10:49:36.464159+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "OCR OCR develops and integrates business applications, ensuring all technical infrastructure, systems, and communications. 360� vision and action. Beyond software, OCR provides integrated solutions and turnkey services covering various areas related to management. More"
   },
@@ -416,7 +680,7 @@
    "source": "hn",
    "published": "2026-12-12T10:19:00+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 35 points, 23 comments."
   },
@@ -427,9 +691,9 @@
    "source": "rss:thehackernews",
    "published": "2026-12-12T10:10:06+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
-   "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers'..."
+   "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the..."
   },
   {
    "id": "7e096636e473",
@@ -438,7 +702,7 @@
    "source": "rss:securityweek",
    "published": "2026-12-12T10:06:50+00:00",
    "category": "vulnerability",
-   "score": 48.0,
+   "score": 45.0,
    "cves": [],
    "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek ."
   },
@@ -449,7 +713,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-12T09:44:28+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's..."
   },
@@ -460,7 +724,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T08:59:08.387377+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "The O'Fallon Historical Museum is dedicated to preserving and showcasing the history, culture, and community stories of Baker, Montana, and Fallon County. We are going to upload company data soon. You will find financial data (audit, payment details) , personal files and customers data."
   },
@@ -471,7 +735,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T08:58:48.577737+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Bob Rogers Travel is a family-owned performance group travel provider, established in 1981 by a n educator, focusing on creating customized travel experiences for students. We are ready to upload more than 40 GB data. There are lots of essential corporate documents su ch as: financial data..."
   },
@@ -482,7 +746,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T08:15:22.540307+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Backed by an eminent and respected group of shareholders, aafaq Islamic Finance was established in 2..."
   },
@@ -493,7 +757,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T08:00:22.740010+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Hunton Andrews Kurth LLP is a global law firm with a legacy of 125 years, known for its collaborative …"
   },
@@ -504,7 +768,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T07:59:58.656235+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Status: Published | Leak date: 2026-12-12 First Stop Health is a US virtual care company providing telehealth, virtual primary care, and mental health services (firststophealth.com). Today, we are leaking the following data: 62,379 telehealth appointment records with patient names, email..."
   },
@@ -515,7 +779,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T07:59:21.933116+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Status: Published | Leak date: 2026-12-12 Wellnite is a US mental healthcare provider offering online treatment (wellnite.com) Today, we are leaking the following data (37 GB compressed): 142,184 files from their production image storage: patient photos and selfies, driver's licenses, health..."
   },
@@ -526,7 +790,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T07:00:28.856759+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Industries of the Blind, Inc. provides manufacturing, assembly, and distribution services primarily for clients seeking high-quality products while promoting employment opportunities for individuals who are blind or visually impaired. Their offerings include contract manufacturing, packaging..."
   },
@@ -537,7 +801,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T06:59:49.519156+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Madrone Environmental Services Ltd. is a multidisciplinary environmental consulting firm that specializes in providing expert guidance in land and resource management. Their services include agricultural consulting, ecological assessments, GIS and hydrology solutions, and archaeological services...."
   },
@@ -548,7 +812,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T06:59:12.287270+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Moraine is a suburb of Dayton"
   },
@@ -559,7 +823,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T06:58:34.607632+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "TRIGO-SCSI provides Logistics, Quality, Containment, and Engineering services throughout the supply chain for the world's most successful OEMs and Suppliers"
   },
@@ -570,7 +834,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T06:57:57.661250+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Circuit-Tech Inc. is a privately owned Canadian precision printed circuit board (PCB) manufacturer. Established in 1982, Circuit-Tech Inc. is located in Canada's High-Tech Capital, Markham, Ontario. We use only the most current fabrication technology and best industry practices to serve our..."
   },
@@ -581,7 +845,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T06:57:07.311164+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Founded in 2007 and acquired by TWL in 2020, American Global Logistics is a specialized supply chain software and services company that provides end-to-end multi-modal transportation solutions, customs brokerage, compliance consultation, carrier allocation management, warehousing, distribution,..."
   },
@@ -592,7 +856,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T06:56:20.030346+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Santa Clara Pueblo is dedicated to enhancing the well-being and development of its community through a variety of programs and services. Their initiatives span education, health, environmental affairs, and public safety, aimed at supporting the needs of their people. The tribal government..."
   },
@@ -603,7 +867,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T06:55:35.277895+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "CONSPEC Controls is internationally recognized gas detection system company and is a leader in the design, development and manufacturing of gas detection instruments and control systems. Since 1968 Conspec has offered a complete array of products, ranging from fully integrated installations to..."
   },
@@ -614,7 +878,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T06:54:57.938431+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "CommunityHealth is the nation's largest volunteer-based free health center, providing high-quality medical care to underserved populations in Chicago."
   },
@@ -625,7 +889,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T05:28:34.960094+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Redbridge Debt & Treasury Advisory is a global financial consulting firm specializing in debt financing, treasury management, and payment optimization for businesses."
   },
@@ -636,7 +900,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T04:28:32.130574+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "For over 60 years, Tennsco has been a trusted leader in steel storage. As a family‑owned company, we proudly manufacture and ship durable, American‑made products at our eight facilities in Dickson, TN. Guided by our philosophy, Storage Made Easy, we deliver quality products built to last—backed..."
   },
@@ -647,7 +911,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T04:22:05.098155+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Status: Active | Publication date: 2026-12-12"
   },
@@ -658,7 +922,7 @@
    "source": "hn",
    "published": "2026-12-12T04:08:10+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 10 points, 0 comments."
   },
@@ -669,7 +933,7 @@
    "source": "ransomware.live",
    "published": "2026-12-12T03:22:23.378794+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "8 years of payroll records with bank account and routing numbers, signed offer letters and compensation packages, fully executed Byte/Yum Connect MSA + 5 SOWs, signed international equipment exemption contracts, a franchisee contact database with 200+ names and emails, store-to-POS network..."
   },
@@ -5279,270 +5543,6 @@
    "score": 8.0,
    "cves": [],
    "summary": "[AI generated] N/A I don't have verified information about a company at this specific domain. Allen & Allen is a somewhat common business name across multiple industries and countries (including a known personal injury law firm in Virginia, USA), so I cannot reliably confirm which entity..."
-  },
-  {
-   "id": "3bc476116d23",
-   "title": "BrainCipher claims wcb.ns.ca (CA)",
-   "url": "https://www.ransomware.live/id/d2NiLm5zLmNhQEJyYWluQ2lwaGVy",
-   "source": "ransomware.live",
-   "published": "2026-12-08T19:51:08.267989+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] WCB.ns.ca is the domain for the Workers' Compensation Board of Nova Scotia, a provincial government agency in Canada. It administers workplace injury insurance, compensation claims, and occupational health and safety programs for employers and workers in Nova Scotia. The..."
-  },
-  {
-   "id": "a1aae36fc297",
-   "title": "Vega",
-   "url": "https://www.nianticspatial.com/blog/vega",
-   "source": "hn",
-   "published": "2026-12-08T19:19:10+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 233 points, 52 comments."
-  },
-  {
-   "id": "e1b770f7816f",
-   "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-   "source": "rss:bleepingcomputer",
-   "published": "2026-12-08T19:03:53+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]"
-  },
-  {
-   "id": "51dc3fcb0a9d",
-   "title": "Vortex claims Arcomurray",
-   "url": "https://www.ransomware.live/id/QXJjb211cnJheUBWb3J0ZXg=",
-   "source": "ransomware.live",
-   "published": "2026-12-08T19:01:55.589800+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Deadline: 2026-12-11T18:03:55Z"
-  },
-  {
-   "id": "2a48ee833568",
-   "title": "Vortex claims Freudenberg Medical (DE)",
-   "url": "https://www.ransomware.live/id/RnJldWRlbmJlcmcgTWVkaWNhbEBWb3J0ZXg=",
-   "source": "ransomware.live",
-   "published": "2026-12-08T19:01:19.328771+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Deadline: 2026-12-11T18:03:55Z"
-  },
-  {
-   "id": "e9549556b5f6",
-   "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
-   "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
-   "source": "rss:securityweek",
-   "published": "2026-12-08T18:58:50+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed. The post Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day appeared first on SecurityWeek ."
-  },
-  {
-   "id": "b281fc2dd758",
-   "title": "BrainCipher claims grandviewkids.ca (CA)",
-   "url": "https://www.ransomware.live/id/Z3JhbmR2aWV3a2lkcy5jYUBCcmFpbkNpcGhlcg==",
-   "source": "ransomware.live",
-   "published": "2026-12-08T18:55:29.229219+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A Note: I don't have verified, reliable information about a specific organization at this domain. If you can confirm details (such as the organization's full name and location), I can help draft an accurate description, or if this relates to Grandview Kids, a pediatric healthcare..."
-  },
-  {
-   "id": "446e3cbb1707",
-   "title": "BrainCipher claims 24hrcares.com (US)",
-   "url": "https://www.ransomware.live/id/MjRocmNhcmVzLmNvbUBCcmFpbkNpcGhlcg==",
-   "source": "ransomware.live",
-   "published": "2026-12-08T18:54:14.561195+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A I don't have reliable, verified information about a company operating at \"24hrcares.com.\" Rather than provide speculative or potentially inaccurate details about its business model, industry classification, or country of operation, I'm flagging this as unknown. If you have..."
-  },
-  {
-   "id": "7537147e967d",
-   "title": "BrainCipher claims builderscapital.com (US)",
-   "url": "https://www.ransomware.live/id/YnVpbGRlcnNjYXBpdGFsLmNvbUBCcmFpbkNpcGhlcg==",
-   "source": "ransomware.live",
-   "published": "2026-12-08T18:53:38.697953+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A I don't have verified, reliable information about a company operating specifically at \"builderscapital.com.\" Rather than speculate or risk providing inaccurate details about its operations, industry classification, or country of operation, I'm indicating this as unknown. If you..."
-  },
-  {
-   "id": "f469461cc610",
-   "title": "BrainCipher claims bdiplaw.com (BD)",
-   "url": "https://www.ransomware.live/id/YmRpcGxhdy5jb21AQnJhaW5DaXBoZXI=",
-   "source": "ransomware.live",
-   "published": "2026-12-08T18:53:02.934931+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A I don't have reliable, verifiable information about a company associated with the domain \"bdiplaw.com.\" Without access to live web data or a trusted database entry for this specific domain, I cannot confirm its business activities, industry classification, or country of..."
-  },
-  {
-   "id": "e7731a2c460d",
-   "title": "BrainCipher claims creekmurwealth.com (US)",
-   "url": "https://www.ransomware.live/id/Y3JlZWttdXJ3ZWFsdGguY29tQEJyYWluQ2lwaGVy",
-   "source": "ransomware.live",
-   "published": "2026-12-08T18:52:25.219552+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A I don't have reliable, verified information about a company or domain called \"creekmurwealth.com.\" Rather than speculate about its industry, services, or country of operation, I'm flagging this as unknown. If you have additional context or documentation about this entity, I can..."
-  },
-  {
-   "id": "a4ea178c203b",
-   "title": "BrainCipher claims everymind.ca (CA)",
-   "url": "https://www.ransomware.live/id/ZXZlcnltaW5kLmNhQEJyYWluQ2lwaGVy",
-   "source": "ransomware.live",
-   "published": "2026-12-08T18:51:49.006634+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A"
-  },
-  {
-   "id": "4f7452f80524",
-   "title": "BrainCipher claims kidsability.ca (CA)",
-   "url": "https://www.ransomware.live/id/a2lkc2FiaWxpdHkuY2FAQnJhaW5DaXBoZXI=",
-   "source": "ransomware.live",
-   "published": "2026-12-08T18:51:13.929170+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] KidsAbility is a Canadian children's rehabilitation and treatment organization based in Ontario (serving the Waterloo Wellington region). It provides specialized health and developmental services for children with special needs, including physical therapy, occupational therapy,..."
-  },
-  {
-   "id": "2ae45d2eab66",
-   "title": "Nine-year-old Linux kernel bug could let attackers snoop, hijack network traffic",
-   "url": "https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371",
-   "source": "rss:theregister-security",
-   "published": "2026-12-08T18:46:00+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Here's hoping you're in a kernel update-level holiday lull right about now"
-  },
-  {
-   "id": "b95f4d6ffe03",
-   "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
-   "source": "rss:bleepingcomputer",
-   "published": "2026-12-08T18:41:02+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]"
-  },
-  {
-   "id": "9784fb5c9225",
-   "title": "Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond",
-   "url": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
-   "source": "rss:darkreading",
-   "published": "2026-12-08T18:37:33+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal."
-  },
-  {
-   "id": "f5bcae1797f8",
-   "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
-   "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
-   "source": "rss:therecord",
-   "published": "2026-12-08T18:08:00+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Australia Post's current and former employees fared worse in a recent data breach than customers did — their stolen information included salary information and retirement fund names."
-  },
-  {
-   "id": "790a53573ceb",
-   "title": "BrainCipher claims stridestoronto.ca (CA)",
-   "url": "https://www.ransomware.live/id/c3RyaWRlc3Rvcm9udG8uY2FAQnJhaW5DaXBoZXI=",
-   "source": "ransomware.live",
-   "published": "2026-12-08T17:51:29.137449+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A I don't have reliable, verifiable information about a company operating at \"stridestoronto.ca.\" Rather than guess or fabricate details about its services, industry, or operations, I'm flagging this as unknown. If you have additional context (industry sector, parent company, or..."
-  },
-  {
-   "id": "b117c7ebaf3b",
-   "title": "Aoqin claims Nhôm An Lập Phát (VN)",
-   "url": "https://www.ransomware.live/id/TmjDtG0gQW4gTOG6rXAgUGjDoXRAQW9xaW4=",
-   "source": "ransomware.live",
-   "published": "2026-12-08T17:20:32.240897+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Nhôm An Lập Phát is a leading Vietnamese brand specializing in multi-functional aluminum solutions for residential and commercial applications. The company offers a range of aluminum profiles, including popular systems like DT55, 700, and 1000, known for their modern designs and versatility...."
-  },
-  {
-   "id": "58a094e015e7",
-   "title": "BrainCipher claims bestlawyers.com (US)",
-   "url": "https://www.ransomware.live/id/YmVzdGxhd3llcnMuY29tQEJyYWluQ2lwaGVy",
-   "source": "ransomware.live",
-   "published": "2026-12-08T16:52:03.787133+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] Best Lawyers is a legal industry referral and recognition organization based in the United States, operating primarily from Augusta, Georgia. It specializes in peer-reviewed attorney rankings, publishing annual lists that recognize top legal professionals across numerous practice..."
-  },
-  {
-   "id": "359d0e9d5297",
-   "title": "Mops Stealer Wants Your ~/.claude Folder: How to Detect It on Developer Machines",
-   "url": "https://www.stepsecurity.io/blog/mops-stealer-detection-claude-developer-machines",
-   "source": "rss:stepsecurity",
-   "published": "2026-12-08T16:51:50+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Mops Stealer copies .claude, .codex and .gemini folders. How to detect it on Windows endpoints and developer machines, with KQL queries and IOCs."
-  },
-  {
-   "id": "4bbf8ee253df",
-   "title": "BrainCipher claims ceto.com (MX)",
-   "url": "https://www.ransomware.live/id/Y2V0by5jb21AQnJhaW5DaXBoZXI=",
-   "source": "ransomware.live",
-   "published": "2026-12-08T16:51:27.437462+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A"
-  },
-  {
-   "id": "500d311b3b30",
-   "title": "BrainCipher claims cgmh.on.ca (CA)",
-   "url": "https://www.ransomware.live/id/Y2dtaC5vbi5jYUBCcmFpbkNpcGhlcg==",
-   "source": "ransomware.live",
-   "published": "2026-12-08T16:50:52.917975+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A I don't have reliable information to confirm details about this specific domain. The name suggests a possible connection to a hospital (CGMH could stand for a General Memorial Hospital), and \".on.ca\" indicates an Ontario, Canada-based organization, likely in the healthcare or..."
-  },
-  {
-   "id": "b2d3e6fab1ea",
-   "title": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
-   "url": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
-   "source": "rss:theregister-security",
-   "published": "2026-12-08T16:46:00+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Security biz insists customer data is safe, but questions remain over blanket license revocation"
   }
  ]
 }
