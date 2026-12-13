@@ -1,64 +1,64 @@
 # Security news, last 24 hours
 
-Generated 2026-12-12 11:24 UTC. 20 top items by relevance. Machine-readable: [news.json](news.json).
+Generated 2026-12-13 03:06 UTC. 20 top items by relevance. Machine-readable: [news.json](news.json).
 
-1. **[GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories](https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html)**  
-   breach | score 53 | rss:thehackernews | 2026-12-11 12:00 UTC
-   The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more...
-2. **[GitHub Confirms Customer Data Stolen in May Cyberattack](https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/)**  
-   breach | score 53 | rss:securityweek | 2026-12-11 13:32 UTC
-   A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen in May Cyberattack...
-3. **[AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million](https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/)**  
-   vulnerability | score 53 | rss:securityweek | 2026-12-12 10:06 UTC
+1. **[HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html)**  
+   breach | score 53 | rss:thehackernews | 2026-12-12 10:53 UTC
+   A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a "small subset" and said it has told them directly. HCP Terraform is the...
+2. **[AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million](https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/)**  
+   vulnerability | score 48 | rss:securityweek | 2026-12-12 10:06 UTC
    The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on...
-4. **[GitHub Tightens Security For Development Workflows, But Threats Persist](https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist)**  
-   vulnerability | score 48 | rss:darkreading | 2026-12-11 18:24 UTC
-   Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.
-5. **[GitLab caught prompt-injecting its users with instructions to use its tools, follow rules](https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189)**  
-   other | score 31 | rss:theregister-security | 2026-12-11 17:56 UTC
-   Repo slinger softens prompt language but leaves admins without an opt-out
-6. **[Crypto-wizards beg OpenAI and Anthropic for access to latest super-models](https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228)**  
-   other | score 31 | rss:theregister-security | 2026-12-11 21:14 UTC
-   New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter
-7. **[Avant Data Breach Impacts Close to 11 Million People](https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/)**  
-   breach | score 28 | rss:securityweek | 2026-12-11 11:54 UTC
-   With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026. The post Avant Data Breach Impacts Close to 11 Million People appeared first on...
-8. **[Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?](https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/)**  
-   breach | score 28 | rss:securityweek | 2026-12-11 14:15 UTC
-   Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. The post Your Board Knows the...
-9. **[Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html)** (CVE-2026-140097)  
-   vulnerability | score 28 | rss:thehackernews | 2026-12-11 16:41 UTC
-   Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc...
-10. **[Microsoft Issues: CVE-2026-142748, CVE-2026-145705, and CVE-2026-105519](https://aws.amazon.com/security/security-bulletins/rss/2026-212-aws/)** (CVE-2026-105519, CVE-2026-142748, CVE-2026-145705)  
-   vulnerability | score 28 | rss:aws-security-bulletins | 2026-12-11 17:53 UTC
-   Bulletin ID: 2026-212-AWS Publication Date: 12/11/2026 09:00 AM PST Description: Microsoft .NET Framework is a software development platform included in Windows Server that provides runtime services...
-11. **[Ryanair says third-party data breach affected about 500k customers' personal](https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/)**  
-   breach | score 28 | hn | 2026-12-11 18:53 UTC
-   Hacker News: 13 points, 2 comments.
-12. **[Ryanair data breach at payment provider impacts 500,000 passengers](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/)**  
-   breach | score 28 | rss:bleepingcomputer | 2026-12-11 20:16 UTC
-   Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]
-13. **[Deloitte US Payroll Data Hacked in September Cyber Incident](https://www.bloomberg.com/news/articles/2026-12-11/deloitte-us-payroll-data-hacked-in-september-cyber-incident)**  
-   breach | score 28 | hn | 2026-12-11 20:22 UTC
-   Hacker News: 10 points, 2 comments.
-14. **[Maryland declares emergency over cyberattacks targeting government agencies](https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-f1b7a062c2e6266ad4f1fb999c92f292)**  
-   breach | score 28 | hn | 2026-12-11 21:10 UTC
-   Hacker News: 30 points, 1 comments.
-15. **[CVE-2026-149916 - Potential denial of service after a key update or retry in s2n-quic FIPS builds](https://aws.amazon.com/security/security-bulletins/rss/2026-213-aws/)** (CVE-2026-149916)  
-   vulnerability | score 28 | rss:aws-security-bulletins | 2026-12-11 21:56 UTC
-   Bulletin ID: 2026-213-AWS Publication Date: 12/11/2026 13:30 PM PST Description: We identified CVE-2026-149916, an issue in s2n-quic builds that enable the FIPS TLS provider feature. A remote,...
-16. **[CVE-2026-150127 - Resource exhaustion via crafted QUIC frames in s2n-quic](https://aws.amazon.com/security/security-bulletins/rss/2026-214-aws/)** (CVE-2026-150127)  
-   vulnerability | score 28 | rss:aws-security-bulletins | 2026-12-11 21:56 UTC
-   Bulletin ID: 2026-214-AWS Publication Date: 12/11/2026 13:30 PM PST Description: We identified CVE-2026-150127, an issue in the frame reassembler in s2n-quic. A remote unauthenticated actor might...
-17. **[Ryanair reports data breach, affecting half a million passengers](https://www.bbc.com/news/articles/cwgkl47djn35o)**  
-   breach | score 28 | hn | 2026-12-12 01:06 UTC
-   Hacker News: 11 points, 2 comments.
-18. **[NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access](https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html)**  
-   vulnerability | score 28 | rss:thehackernews | 2026-12-12 10:10 UTC
+3. **[AI-powered cyberattacks can be disrupted by Tetris, Breakout](https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/)**  
+   breach | score 40 | rss:bleepingcomputer | 2026-12-12 15:16 UTC
+   AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such...
+4. **[OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/)**  
+   other | score 36 | hn | 2026-12-12 22:48 UTC
+   Hacker News: 196 points, 116 comments.
+5. **[Canadian province sues OpenAI over Tumbler Ridge school shooting](https://www.bbc.com/news/articles/c3wyz2rkgrx0o)**  
+   other | score 31 | hn | 2026-12-12 13:55 UTC
+   Hacker News: 13 points, 1 comments.
+6. **[EVE Online data breach exposes players' real-world identities](https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/)**  
+   breach | score 28 | rss:bleepingcomputer | 2026-12-12 17:50 UTC
+   Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world...
+7. **[Solid PODS – Open standard file system to solve Major Data Breaches](https://solidcommunity.au/)**  
+   breach | score 28 | hn | 2026-12-12 20:27 UTC
+   Hacker News: 13 points, 9 comments.
+8. **[EVE Online Hacked](https://www.eveonline.com/news/view/important-eve-online-security-update-11-december-2026)**  
+   breach | score 28 | hn | 2026-12-12 20:51 UTC
+   Hacker News: 23 points, 3 comments.
+9. **[NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access](https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html)**  
+   vulnerability | score 23 | rss:thehackernews | 2026-12-12 10:10 UTC
    Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on...
-19. **[A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)](https://isc.sans.edu/diary/rss/33608)**  
-   vulnerability | score 23 | rss:sans-isc | 2026-12-11 12:00 UTC
-   As many readers will have noticed from the various diaries posted since the start of December 2026, Dr. Johannes Ullrich will retire and step down as Director of the Internet Storm Center on December...
-20. **[TuxCare Pulse flags new vulnerabilities in software teams have already shipped](https://www.helpnetsecurity.com/2026/12/11/tuxcare-pulse/)**  
-   vulnerability | score 23 | rss:helpnetsecurity | 2026-12-11 12:13 UTC
-   TuxCare has announced the launch of TuxCare Pulse, a web workspace that works with the TuxCare command-line tool (CLI). The CLI scans a project’s open source dependencies once and sends the list of...
+10. **[Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html)**  
+   vulnerability | score 23 | rss:thehackernews | 2026-12-12 11:48 UTC
+   A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent...
+11. **[azur claims State of Alberta (Canada) (CA)](https://www.ransomware.live/id/U3RhdGUgb2YgQWxiZXJ0YSAoQ2FuYWRhKUBhenVy)**  
+   ransomware | score 23 | ransomware.live | 2026-12-12 17:01 UTC
+   Status: waiting | Data size: 523GB State of Alberta Our Twitter : https://x.com/azur1337 - Wildfire data (FIRE_PROD): fires, incidents, operations, weather - HR & Finance (PII): employees, earnings,...
+12. **[Falcon claims Valmet Oyj (FI)](https://www.ransomware.live/id/VmFsbWV0IE95akBGYWxjb24=)**  
+   ransomware | score 16 | ransomware.live | 2026-12-12 21:22 UTC
+   Industrial Technology - You have exactly three days to meet our demands and comply with the terms outlined. The countdown has begun, and we expect action before the deadline expires.You have been...
+13. **[anubis claims 460 Realty](https://www.ransomware.live/id/NDYwIFJlYWx0eUBhbnViaXM=)**  
+   ransomware | score 16 | ransomware.live | 2026-12-12 22:32 UTC
+   The hidden risks of real estate.
+14. **[Inception claims Pizza Hut, LLC (US)](https://www.ransomware.live/id/UGl6emEgSHV0LCBMTENASW5jZXB0aW9u)**  
+   ransomware | score 11 | ransomware.live | 2026-12-12 03:22 UTC
+   8 years of payroll records with bank account and routing numbers, signed offer letters and compensation packages, fully executed Byte/Yum Connect MSA + 5 SOWs, signed international equipment...
+15. **[Kotik claims busykid.com (US)](https://www.ransomware.live/id/YnVzeWtpZC5jb21AS290aWs=)**  
+   ransomware | score 11 | ransomware.live | 2026-12-12 04:22 UTC
+   Status: Active | Publication date: 2026-12-12
+16. **[Wallstreet claims Tennsco (US)](https://www.ransomware.live/id/VGVubnNjb0BXYWxsc3RyZWV0)**  
+   ransomware | score 11 | ransomware.live | 2026-12-12 04:28 UTC
+   For over 60 years, Tennsco has been a trusted leader in steel storage. As a family‑owned company, we proudly manufacture and ship durable, American‑made products at our eight facilities in Dickson,...
+17. **[Scarlettgroup claims redbridgedta.com (GB)](https://www.ransomware.live/id/cmVkYnJpZGdlZHRhLmNvbUBTY2FybGV0dGdyb3Vw)**  
+   ransomware | score 11 | ransomware.live | 2026-12-12 05:28 UTC
+   Redbridge Debt & Treasury Advisory is a global financial consulting firm specializing in debt financing, treasury management, and payment optimization for businesses.
+18. **[Shard claims CommunityHealth (US)](https://www.ransomware.live/id/Q29tbXVuaXR5SGVhbHRoQFNoYXJk)**  
+   ransomware | score 11 | ransomware.live | 2026-12-12 06:54 UTC
+   CommunityHealth is the nation's largest volunteer-based free health center, providing high-quality medical care to underserved populations in Chicago.
+19. **[Shard claims CONSPEC Controls (US)](https://www.ransomware.live/id/Q09OU1BFQyBDb250cm9sc0BTaGFyZA==)**  
+   ransomware | score 11 | ransomware.live | 2026-12-12 06:55 UTC
+   CONSPEC Controls is internationally recognized gas detection system company and is a leader in the design, development and manufacturing of gas detection instruments and control systems. Since 1968...
+20. **[Shard claims Santa Clara Pueblo (US)](https://www.ransomware.live/id/U2FudGEgQ2xhcmEgUHVlYmxvQFNoYXJk)**  
+   ransomware | score 11 | ransomware.live | 2026-12-12 06:56 UTC
+   Santa Clara Pueblo is dedicated to enhancing the well-being and development of its community through a variety of programs and services. Their initiatives span education, health, environmental...
