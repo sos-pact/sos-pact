@@ -1,64 +1,64 @@
 # Security news, last 24 hours
 
-Generated 2026-12-16 11:01 UTC. 20 top items by relevance. Machine-readable: [news.json](news.json).
+Generated 2026-12-16 20:17 UTC. 20 top items by relevance. Machine-readable: [news.json](news.json).
 
-1. **[Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs](https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html)**  
-   supply-chain | score 88 | rss:thehackernews | 2026-12-15 16:22 UTC
-   Cybersecurity researchers have identified a software supply chain attack targeting the "bex-co/bex" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to...
-2. **[bex-co/bex Compromised: CI Secrets Exfiltrated Through Public GitHub Actions Logs](https://www.stepsecurity.io/blog/bex-co-bex-compromise)**  
-   other | score 51 | rss:stepsecurity | 2026-12-15 16:15 UTC
-   On December 15, 2026, an attacker pushed commits directly to the main branch of bex-co/bex and used the project's own workflows to write production credentials and Kubernetes Secrets into public...
-3. **['SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365](https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365)**  
-   vulnerability | score 48 | rss:darkreading | 2026-12-15 21:06 UTC
-   Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.
-4. **[OpenAI floats a technique that makes exploits become more effective as they run](https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880)**  
-   vulnerability | score 48 | rss:theregister-security | 2026-12-16 00:27 UTC
-   Meet 'dynamic weird machine programming'
-5. **[Cloudflare lands $8.6+ billion deal as AI agents drive up CPU demand](https://www.helpnetsecurity.com/2026/12/15/cloudflare-8-6-billion-agreement/)**  
-   other | score 43 | rss:helpnetsecurity | 2026-12-15 12:33 UTC
-   Cloudflare has announced it is entering a seven-year agreement for more than $8.6 billion with a leading U.S.-based AI company. The deal consists of a $7.9 billion contract for CPU compute...
-6. **[Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations](https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/)**  
-   supply-chain | score 43 | rss:securityweek | 2026-12-15 12:54 UTC
-   Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of...
-7. **[Mailbird tells Windows users to reinstall OS after malware found in official downloads](https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702)**  
-   supply-chain | score 43 | rss:theregister-security | 2026-12-15 17:33 UTC
-   Email client maker patches supply chain compromise but can't rule out data theft
-8. **[AI-powered attack hijacked DEUTZ SerDia updates to push infostealer](https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/)**  
-   supply-chain | score 43 | rss:bleepingcomputer | 2026-12-15 20:00 UTC
-   Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered...
-9. **[Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain](https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain)**  
-   supply-chain | score 43 | rss:darkreading | 2026-12-15 22:06 UTC
-   Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.
-10. **[CVE-2026-151630 - Improper preservation of per-user storage permissions in the Gen2 migration generator in AWS Amplify CLI](https://aws.amazon.com/security/security-bulletins/rss/2026-219-aws/)** (CVE-2026-151630)  
-   vulnerability | score 40 | rss:aws-security-bulletins | 2026-12-15 21:25 UTC
-   Bulletin ID: 2026-219-AWS Publication Date: 12/15/2026 12:00 PM PST Description: We identified CVE-2026-151630, an issue in the Gen1 to Gen2 migration storage generator in AWS Amplify CLI versions...
-11. **[CVE-2026-151629 - Uncontrolled search path element in the update command in AWS CLI v2 on Windows](https://aws.amazon.com/security/security-bulletins/rss/2026-220-aws/)** (CVE-2026-151629)  
-   vulnerability | score 40 | rss:aws-security-bulletins | 2026-12-15 21:25 UTC
-   Bulletin ID: 2026-220-AWS Publication Date: 12/15/2026 12:30 PM PST Description: We identified CVE-2026-151629, an issue in the update command of AWS CLI v2 on Windows. The command located PowerShell...
-12. **[Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)](https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/)** (CVE-2026-140097)  
-   vulnerability | score 33 | rss:helpnetsecurity | 2026-12-15 13:14 UTC
-   Attackers are looking for publicly-accessible Vite development server instances and exploiting a new(ish) vulnerability (CVE-2026-140097) to deploy implants and steal credentials, threat intelligence...
-13. **[Cyberattack attribution has a consistency problem](https://www.helpnetsecurity.com/2026/12/16/cyber-threat-alliance-report-cyber-threat-attribution/)**  
-   breach | score 33 | rss:helpnetsecurity | 2026-12-16 05:30 UTC
-   Companies that investigate who is behind cyberattacks have settled on similar rules for weighing evidence, while their labels, scoring methods and frameworks still differ enough to make one vendor’s...
-14. **[Hackers target Israeli company with military ties in destructive cyberattack](https://therecord.media/hackers-target-israeli-company-with-military-ties-iran)**  
-   breach | score 33 | rss:therecord | 2026-12-16 07:00 UTC
-   The attack involved a previously undocumented strain of data-wiping malware dubbed RandReaper that was deployed across multiple computers on the company’s network, according to new research by Slovak...
-15. **[Insurance giant MetLife discloses breach of groups benefits portals](https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/)**  
-   breach | score 33 | rss:bleepingcomputer | 2026-12-16 07:19 UTC
-   MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]
-16. **[Allstate blames AI-driven cyberattacks for widespread system outages](https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/)**  
-   breach | score 33 | rss:helpnetsecurity | 2026-12-16 09:45 UTC
-   The system disruptions that cut Allstate customers and agents off from email, payments and quoting tools in November followed what the insurer believes were AI-driven cyberattacks. Allstate is a...
-17. **[Downing Street's 'first' Russian cyberattack claim needs some explaining](https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656)**  
-   breach | score 33 | rss:theregister-security | 2026-12-16 10:14 UTC
-   UK has previously attributed energy sector intrusions to the same FSB unit, leaving questions over what makes this case different
-18. **[OpenAI’s Skydive brings voice-driven computer control to ChatGPT](https://www.helpnetsecurity.com/2026/12/15/openai-skydive-chatgpt-feature/)**  
-   other | score 31 | rss:helpnetsecurity | 2026-12-15 11:41 UTC
-   OpenAI Skydive is a new computer interface that turns spoken or typed instructions into actions, allowing users to control their computers in real time. How Skydive works First-time users can...
-19. **[Attackers got Microsoft’s own servers to vouch for phishing emails spoofing over 100 brands](https://www.helpnetsecurity.com/2026/12/15/microsoft-365-softseal-spoofing-phishing/)**  
-   other | score 31 | rss:helpnetsecurity | 2026-12-15 12:31 UTC
-   For about two months, attackers abused standard Microsoft 365 features to send phishing emails that impersonated over 100 top-tier brands and passed the email authentication checks meant to catch...
-20. **[Cloud security: Credentials can be rotated, but trust can't](https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/)**  
-   other | score 31 | rss:bleepingcomputer | 2026-12-15 15:01 UTC
-   The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is...
+1. **[Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens](https://thehackernews.com/2026/12/hackers-breach-julia-programming.html)**  
+   breach | score 90 | rss:thehackernews | 2026-12-16 16:56 UTC
+   Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's...
+2. **[CISA KEV: Vercel Next.js: Vercel Next.js Improper Authorization Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2025-29927)** (CVE-2025-29927)  
+   vulnerability | score 83 | kev | 2026-12-16 00:00 UTC
+   "Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This...
+3. **[CISA KEV: SAP NetWeaver AS ABAP and ABAP Platform: SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-120017)** (CVE-2026-120017)  
+   vulnerability | score 73 | kev | 2026-12-16 00:00 UTC
+   Attackers are exploiting CVE-2026-120017, a maximum-severity SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP, Onapsis has warned. Exploitable by remote, unauthenticated attackers, the...
+4. **[CISA KEV: Fortinet FortiWeb: Fortinet FortiWeb Path Traversal Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-142383)** (CVE-2026-142383)  
+   vulnerability | score 73 | kev | 2026-12-16 00:00 UTC
+   Attackers are accessing Fortinet FortiWeb instances via a recently patched authentication bypass vulnerability (CVE-2026-142383) and are trying to reach and take over internal servers, cybersecurity...
+5. **[CISA KEV: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-131524)** (CVE-2026-131524)  
+   vulnerability | score 63 | kev | 2026-12-16 00:00 UTC
+   A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote...
+6. **[CISA KEV: Apple Multiple Products: Apple Multiple Products Out-of-Bounds Write Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2022-26771)** (CVE-2022-26771, CVE-2022-32793)  
+   vulnerability | score 58 | kev | 2026-12-16 00:00 UTC
+   Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected...
+7. **[CISA KEV: Google Chromium: Google Chromium Out-of-Bounds Write Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2024-3157)** (CVE-2024-3157)  
+   vulnerability | score 58 | kev | 2026-12-16 00:00 UTC
+   Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape...
+8. **[CISA KEV: Claris FileMaker Server: Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-86934)** (CVE-2026-86934)  
+   vulnerability | score 58 | kev | 2026-12-16 00:00 UTC
+   Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting...
+9. **[CISA KEV: Veeam Service Provider Console: Veeam Service Provider Console Path Traversal Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-58072)** (CVE-2026-58072)  
+   vulnerability | score 58 | kev | 2026-12-16 00:00 UTC
+   Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.
+10. **[CISA KEV: Veeam Service Provider Console: Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-58073)** (CVE-2026-58073)  
+   vulnerability | score 58 | kev | 2026-12-16 00:00 UTC
+   Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and...
+11. **[CISA KEV: F5 BIG-IP: F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-41225)** (CVE-2026-41225)  
+   vulnerability | score 58 | kev | 2026-12-16 00:00 UTC
+   F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create...
+12. **[CISA KEV: Adobe Experience Manager: Adobe Experience Manager Server-Side Request Forgery Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2025-54249)** (CVE-2025-54249)  
+   vulnerability | score 58 | kev | 2026-12-16 00:00 UTC
+   Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain...
+13. **[CISA KEV: Liferay Portal and DXP: Liferay Portal and DXP Cross-Site Scripting Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2025-4576)** (CVE-2025-4388, CVE-2025-4576)  
+   vulnerability | score 58 | kev | 2026-12-16 00:00 UTC
+   Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog...
+14. **[CISA KEV: Grafana Grafana: Grafana Cross-Site Scripting and Open Redirect Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2025-4123)** (CVE-2025-4123)  
+   vulnerability | score 58 | kev | 2026-12-16 00:00 UTC
+   Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin,...
+15. **[CISA KEV: ADOdb ADOdb: ADOdb SQL Injection Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2025-46337)** (CVE-2025-46337)  
+   vulnerability | score 58 | kev | 2026-12-16 00:00 UTC
+   ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to...
+16. **[CISA KEV: Apache HTTP Server: Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2024-38474)** (CVE-2024-38474)  
+   vulnerability | score 58 | kev | 2026-12-16 00:00 UTC
+   Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server...
+17. **[CISA KEV: Liferay Portal and DXP: Liferay Portal and DXP Open Redirect Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2024-25608)** (CVE-2024-25608)  
+   vulnerability | score 58 | kev | 2026-12-16 00:00 UTC
+   Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.
+18. **[CISA KEV: Argo Project Argo CD: Argo Project Argo CD Improper Authentication Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2024-37152)** (CVE-2024-37152)  
+   vulnerability | score 58 | kev | 2026-12-16 00:00 UTC
+   Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other...
+19. **[CISA KEV: Apache Tomcat: Apache Tomcat Improper Input Validation Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2023-45648)** (CVE-2023-45648)  
+   vulnerability | score 58 | kev | 2026-12-16 00:00 UTC
+   Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that...
+20. **[CISA KEV: Zyxel Multiple Firewalls: Zyxel Multiple Firewalls Improper Authentication Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2022-0342)** (CVE-2022-0342)  
+   vulnerability | score 58 | kev | 2026-12-16 00:00 UTC
+   Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An...
