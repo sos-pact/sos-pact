@@ -1,7 +1,242 @@
 {
- "generated": "2026-12-16T20:17:07.200266+00:00",
+ "generated": "2026-12-17T01:30:30.156060+00:00",
  "count": 500,
  "items": [
+  {
+   "id": "b5bd8a025f35",
+   "title": "Linux privilege escalation on every kernel from v4.20",
+   "url": "https://seclists.org/oss-sec/2026/q4/1214",
+   "source": "hn",
+   "published": "2026-12-17T00:04:32+00:00",
+   "category": "vulnerability",
+   "score": 28.0,
+   "cves": [],
+   "summary": "Hacker News: 44 points, 5 comments."
+  },
+  {
+   "id": "2b39fa5c5ed5",
+   "title": "CVE-2026-149930 - Command injection through alias arguments in AWS CLI on Windows",
+   "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-224-aws/",
+   "source": "rss:aws-security-bulletins",
+   "published": "2026-12-16T23:39:14+00:00",
+   "category": "vulnerability",
+   "score": 45.0,
+   "cves": [
+    "CVE-2026-149930"
+   ],
+   "summary": "Bulletin ID: 2026-224-AWS Publication Date: 12/16/2026 12:30 PM PST Description: We identified CVE-2026-149930, an issue in the external alias argument handling of the AWS CLI on Windows that might allow a context-dependent actor to execute arbitrary commands with the privileges of the local user...."
+  },
+  {
+   "id": "0930701821d7",
+   "title": "CVE-2026-151802 - Field-Level Security Bypass via terms_lookup Document-Level Security in OpenSearch Security Plugin",
+   "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-222-aws/",
+   "source": "rss:aws-security-bulletins",
+   "published": "2026-12-16T23:36:10+00:00",
+   "category": "vulnerability",
+   "score": 45.0,
+   "cves": [
+    "CVE-2026-151802"
+   ],
+   "summary": "Bulletin ID: 2026-222-AWS Publication Date: 12/16/2026 11:30 AM PST Description: AWS is aware of CVE-2026-151802, an issue in the Field-Level Security enforcement logic in the OpenSearch Security plugin. An authenticated user with read access to multiple indices might be able to bypass Field-Level..."
+  },
+  {
+   "id": "e75b2bb73faf",
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "source": "rss:bleepingcomputer",
+   "published": "2026-12-16T22:32:21+00:00",
+   "category": "breach",
+   "score": 33.0,
+   "cves": [],
+   "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]"
+  },
+  {
+   "id": "d098d7cef8ce",
+   "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+   "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+   "source": "rss:darkreading",
+   "published": "2026-12-16T22:23:17+00:00",
+   "category": "vulnerability",
+   "score": 28.0,
+   "cves": [],
+   "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections."
+  },
+  {
+   "id": "355b36037db9",
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "source": "rss:bleepingcomputer",
+   "published": "2026-12-16T21:37:40+00:00",
+   "category": "breach",
+   "score": 33.0,
+   "cves": [],
+   "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]"
+  },
+  {
+   "id": "295d58a32dc7",
+   "title": "rhysida claims Braip (BR)",
+   "url": "https://www.ransomware.live/id/QnJhaXBAcmh5c2lkYQ==",
+   "source": "ransomware.live",
+   "published": "2026-12-16T21:09:42.257363+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Braip GMV 2019�2022: R$ 2,043,456,945.93 over 12,399,132 salesPlatform fee: R$ 156,664,336.20 (7.67%)Average ticket: R$ 164.81User payouts1,101,944 withdrawal requests, R$ 2,086,347,833.64 (2018�2026)Peak 2022: R$ 448.3M; 2026 down to R$ 7.3M/monthBank details15,006 requests with full details:..."
+  },
+  {
+   "id": "def35a6d530e",
+   "title": "play claims Rhode Island Novelty (US)",
+   "url": "https://www.ransomware.live/id/UmhvZGUgSXNsYW5kIE5vdmVsdHlAcGxheQ==",
+   "source": "ransomware.live",
+   "published": "2026-12-16T21:08:40.797948+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "United States"
+  },
+  {
+   "id": "2ebfe0df6708",
+   "title": "Canadian Government's Digital disruption checklist",
+   "url": "https://www.cyber.gc.ca/en/guidance/digital-disruption-checklist",
+   "source": "hn",
+   "published": "2026-12-16T21:04:30+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 10 points, 1 comments."
+  },
+  {
+   "id": "404e8f36cebf",
+   "title": "Warner plans AI focus as Senate Intel Committee chair",
+   "url": "https://therecord.media/warner-senate-intelligence-ai",
+   "source": "rss:therecord",
+   "published": "2026-12-16T21:00:00+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture towards adversaries like Iran and Russia."
+  },
+  {
+   "id": "ab60c85c03ff",
+   "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+   "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+   "source": "rss:therecord",
+   "published": "2026-12-16T20:52:00+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug."
+  },
+  {
+   "id": "f26315eff8d9",
+   "title": "Resy dining reservation service taken offline after security incident",
+   "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+   "source": "rss:bleepingcomputer",
+   "published": "2026-12-16T20:46:03+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]"
+  },
+  {
+   "id": "341b9d0a6d95",
+   "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
+   "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+   "source": "rss:therecord",
+   "published": "2026-12-16T20:43:00+00:00",
+   "category": "breach",
+   "score": 33.0,
+   "cves": [],
+   "summary": "A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said."
+  },
+  {
+   "id": "f2ca3f45283c",
+   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "source": "rss:bleepingcomputer",
+   "published": "2026-12-16T20:42:34+00:00",
+   "category": "vulnerability",
+   "score": 28.0,
+   "cves": [],
+   "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]"
+  },
+  {
+   "id": "d8b074e7fcef",
+   "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+   "source": "rss:darkreading",
+   "published": "2026-12-16T20:38:20+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication."
+  },
+  {
+   "id": "5757dcf29019",
+   "title": "anubis claims R. S. & Associates, CPA-PSC (US)",
+   "url": "https://www.ransomware.live/id/Ui4gUy4gJiBBc3NvY2lhdGVzLCBDUEEtUFNDQGFudWJpcw==",
+   "source": "ransomware.live",
+   "published": "2026-12-16T19:38:51.355714+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Weak passwords, serious financial data."
+  },
+  {
+   "id": "d4be2e897371",
+   "title": "anubis claims IRCCS Ospedale San Raffaele (IT)",
+   "url": "https://www.ransomware.live/id/SVJDQ1MgT3NwZWRhbGUgU2FuIFJhZmZhZWxlQGFudWJpcw==",
+   "source": "ransomware.live",
+   "published": "2026-12-16T19:37:56.414463+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "A small breach with a big privacy problem."
+  },
+  {
+   "id": "7ca20fb218c8",
+   "title": "Whitearmor claims Ardian (FR)",
+   "url": "https://www.ransomware.live/id/QXJkaWFuQFdoaXRlYXJtb3I=",
+   "source": "ransomware.live",
+   "published": "2026-12-16T19:36:43.575941+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Ardian is a French private investment house and world leader in private equity secondaries, managing around $160 billion in assets. Founded in 1996, it invests across private equity, infrastructure, real estate, and private credit for institutional clients. We hold Ardian's full Dynamics 365 CRM:..."
+  },
+  {
+   "id": "5b4cf16199ec",
+   "title": "Anna's Archive Ceased Operation",
+   "url": "https://en.wikipedia.org/wiki/Anna%27s_Archive",
+   "source": "hn",
+   "published": "2026-12-16T19:33:44+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 11 points, 1 comments."
+  },
+  {
+   "id": "fd21c5cb0348",
+   "title": "2027 Dataleaks claims tutera.com (MX)",
+   "url": "https://www.ransomware.live/id/dHV0ZXJhLmNvbUAyMDI3IERhdGFsZWFrcw==",
+   "source": "ransomware.live",
+   "published": "2026-12-16T19:28:20.306943+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Tutera’s 8,823-file archive exposes the private details of life inside its care facilities: residents’ names, rooms, medications, diagnoses, hospice and code status, hospital transfers, falls, wounds and discharge arrangements. These are populated care records, not just blank clinical forms...."
+  },
+  {
+   "id": "b0851fb3036c",
+   "title": "2027 Dataleaks claims upwardhealth.com (US)",
+   "url": "https://www.ransomware.live/id/dXB3YXJkaGVhbHRoLmNvbUAyMDI3IERhdGFsZWFrcw==",
+   "source": "ransomware.live",
+   "published": "2026-12-16T19:27:46.164147+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Upward Health’s 13,989-file archive contains large patient and health-plan member datasets. One risk-adjustment outreach workbook has 39,953 data rows; names, birth dates, home addresses, phone numbers and Medicaid identifiers are populated on more than 38,000 of them, alongside diagnoses, risk..."
+  },
   {
    "id": "69f115acb15e",
    "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
@@ -9,11 +244,44 @@
    "source": "rss:thehackernews",
    "published": "2026-12-16T19:26:51+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 53.0,
    "cves": [
     "CVE-2026-145930"
    ],
    "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS,..."
+  },
+  {
+   "id": "060f082f9ebb",
+   "title": "2027 Dataleaks claims vocovision.com (DE)",
+   "url": "https://www.ransomware.live/id/dm9jb3Zpc2lvbi5jb21AMjAyNyBEYXRhbGVha3M=",
+   "source": "ransomware.live",
+   "published": "2026-12-16T19:26:38.758748+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "US staffing business VocoVision’s archive contains 8,109 files, including 2,889 in its personnel area. Among résumés, licences and credentialing material are completed records with unusually intrusive detail. One clinician application contains a home address, date of birth, partial Social..."
+  },
+  {
+   "id": "e6750bbde528",
+   "title": "2027 Dataleaks claims wilhitelawfirm.com (US)",
+   "url": "https://www.ransomware.live/id/d2lsaGl0ZWxhd2Zpcm0uY29tQDIwMjcgRGF0YWxlYWtz",
+   "source": "ransomware.live",
+   "published": "2026-12-16T19:24:56.761781+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "The Wilhite Law Firm’s files lay open personal-injury practice at case level. A trust workbook contains 3,550 named matter rows with clients, opposing parties, staff handling assignments, trust balances and case costs. Separate litigation and settlement spreadsheets track clients, disbursements..."
+  },
+  {
+   "id": "86c1e08385ea",
+   "title": "2027 Dataleaks claims hearing.com.au (AU)",
+   "url": "https://www.ransomware.live/id/aGVhcmluZy5jb20uYXVAMjAyNyBEYXRhbGVha3M=",
+   "source": "ransomware.live",
+   "published": "2026-12-16T19:22:52.629745+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hearing Australia’s 6,458-file archive exposes 59,326 appointment rows across 732 exports and 76,970 voucher entries across another 776, alongside children’s clinical reports and stored site-account passwords. The appointment material places clients at particular hearing centres and times, with..."
   },
   {
    "id": "7c2f08e53550",
@@ -22,9 +290,42 @@
    "source": "hn",
    "published": "2026-12-16T19:22:42+00:00",
    "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 125 points, 78 comments."
+  },
+  {
+   "id": "9575371d343b",
+   "title": "2027 Dataleaks claims howardkennedy.com (GB)",
+   "url": "https://www.ransomware.live/id/aG93YXJka2VubmVkeS5jb21AMjAyNyBEYXRhbGVha3M=",
+   "source": "ransomware.live",
+   "published": "2026-12-16T19:21:43.932455+00:00",
+   "category": "ransomware",
    "score": 11.0,
    "cves": [],
-   "summary": "Hacker News: 62 points, 22 comments."
+   "summary": "Howard Kennedy’s 2,345 files expose banking clients’ transaction pipelines, trust balances, litigation budgets and privileged legal strategy across the firm’s work. A banking pipeline records dozens of live or prospective matters with clients, responsible teams, anticipated fees and monthly..."
+  },
+  {
+   "id": "2c8a3ce35b07",
+   "title": "2027 Dataleaks claims infinityrehab.com (AE)",
+   "url": "https://www.ransomware.live/id/aW5maW5pdHlyZWhhYi5jb21AMjAyNyBEYXRhbGVha3M=",
+   "source": "ransomware.live",
+   "published": "2026-12-16T19:21:20.959288+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Infinity Rehab’s patient records expose rehabilitation as a continuing, deeply personal timeline rather than a stack of blank care forms. One workbook carries 412 named entries across 16 weekly clinical worksheets, with hundreds of rows recording treatment progress, mobility, cognition,..."
+  },
+  {
+   "id": "a6b930028beb",
+   "title": "2027 Dataleaks claims intersolutions.com (US)",
+   "url": "https://www.ransomware.live/id/aW50ZXJzb2x1dGlvbnMuY29tQDIwMjcgRGF0YWxlYWtz",
+   "source": "ransomware.live",
+   "published": "2026-12-16T19:20:34.520273+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "InterSolutions’ 2,909-file exposure turns staffing operations into a ready-made identity-theft and payroll-fraud dataset. One payroll export contains 9,088 named rows with employee IDs, 9,084 populated Social Security number fields and 8,352 primary bank account and routing fields. Another..."
   },
   {
    "id": "8106835fdd6c",
@@ -33,7 +334,7 @@
    "source": "rss:aws-security-bulletins",
    "published": "2026-12-16T19:17:15+00:00",
    "category": "vulnerability",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [
     "CVE-2026-152905"
    ],
@@ -46,9 +347,20 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-16T19:04:36+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]"
+  },
+  {
+   "id": "83cbaee1cfdb",
+   "title": "incransom claims R&F Property Australia (US)",
+   "url": "https://www.ransomware.live/id/UiZGIFByb3BlcnR5IEF1c3RyYWxpYUBpbmNyYW5zb20=",
+   "source": "ransomware.live",
+   "published": "2026-12-16T18:23:23.312030+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "R&F Property Australia is an international developer of residential and commercial real estate operating in the Australian market. We are in possession of over 40GB of company data, which will be published soon."
   },
   {
    "id": "05adc58b2554",
@@ -57,9 +369,20 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-16T18:15:05+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]"
+  },
+  {
+   "id": "3a52d27d825d",
+   "title": "N0n claims Company #383 (US)",
+   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzgzQE4wbg==",
+   "source": "ransomware.live",
+   "published": "2026-12-16T17:53:51.880461+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "specialty pharmaceutical (hospital and cardiovascular produc · United States | [PENDING EXPOSURE]"
   },
   {
    "id": "4986573c5025",
@@ -68,9 +391,75 @@
    "source": "hn",
    "published": "2026-12-16T17:53:23+00:00",
    "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 87 points, 107 comments."
+  },
+  {
+   "id": "98174b7b7256",
+   "title": "Memory Hole claims aerasmedical.com (US)",
+   "url": "https://www.ransomware.live/id/YWVyYXNtZWRpY2FsLmNvbUBNZW1vcnkgSG9sZQ==",
+   "source": "ransomware.live",
+   "published": "2026-12-16T17:37:52.606851+00:00",
+   "category": "ransomware",
    "score": 11.0,
    "cves": [],
-   "summary": "Hacker News: 72 points, 59 comments."
+   "summary": "Medical device distribution — importer, registration holder, and wholesaler of medical equipment: anaesthesia and respiratory devices, cardiovascular devices, and precision/scientific equipment (bastionhale.com, scam.sg) MedTech / IoT and telemedicine — the SmartRx app for telemedicine and remote..."
+  },
+  {
+   "id": "f034616ba4b4",
+   "title": "Memory Hole claims thepropertycrew.co.uk (GB)",
+   "url": "https://www.ransomware.live/id/dGhlcHJvcGVydHljcmV3LmNvLnVrQE1lbW9yeSBIb2xl",
+   "source": "ransomware.live",
+   "published": "2026-12-16T17:36:45.287609+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "The Property Crew is a British company specializing in property maintenance, refurbishment, and project management. Core activities: Building maintenance Property refurbishment and renovation Turnkey construction and renovation project management Tags: обслуживание. Status: Pending release on..."
+  },
+  {
+   "id": "1eb62ea5d6af",
+   "title": "Memory Hole claims The Accounting & Business Coach LLC (US)",
+   "url": "https://www.ransomware.live/id/VGhlIEFjY291bnRpbmcgJiBCdXNpbmVzcyBDb2FjaCBMTENATWVtb3J5IEhvbGU=",
+   "source": "ransomware.live",
+   "published": "2026-12-16T17:36:09.541902+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "The domain is owned by The Accounting & Business Coach LLC, which provides specialized consulting and accounting services. Its main areas of activity include: Business coaching and consulting for small business owners and accounting firms. Interim financial management services. Payroll services..."
+  },
+  {
+   "id": "a9b64ca4421c",
+   "title": "Memory Hole claims iyelo.com (CO)",
+   "url": "https://www.ransomware.live/id/aXllbG8uY29tQE1lbW9yeSBIb2xl",
+   "source": "ransomware.live",
+   "published": "2026-12-16T17:33:24.357708+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "iyelo.com — the website of Yelo, a major car rental chain (formerly Al-Wefaq Rent A Car) operating in Saudi Arabia and the UAE. • Owner: A private company founded in 2000. In 2023, Majd Investment (Almajdouie Group) acquired a 25% stake. • Revenue and scale: Estimated annual revenue is..."
+  },
+  {
+   "id": "b0939a1ee7c8",
+   "title": "Memory Hole claims Hospital Santa Teresinha (BR)",
+   "url": "https://www.ransomware.live/id/SG9zcGl0YWwgU2FudGEgVGVyZXNpbmhhQE1lbW9yeSBIb2xl",
+   "source": "ransomware.live",
+   "published": "2026-12-16T17:32:50.657066+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "The Associação Beneficente Santa Teresinha, operating under the name Hospital Santa Teresinha, is a typical regional charitable (\"philanthropic\") hospital that primarily serves SUS patients (Brazil's Unified Health System). Based on public contracts, its annual revenue is estimated to be in the..."
+  },
+  {
+   "id": "50331d39dbc4",
+   "title": "Memory Hole claims fzr.ch (CH)",
+   "url": "https://www.ransomware.live/id/ZnpyLmNoQE1lbW9yeSBIb2xl",
+   "source": "ransomware.live",
+   "published": "2026-12-16T17:31:44.165812+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "FZR (Fahrzeugzubehör Reusszopf AG) is a specialized Swiss supplier of spare parts and accessories for commercial vehicles. Core business activities: Sale of spare parts for trucks, buses, and specialized machinery Accessories for commercial vehicles (including pewag servomatik snow chains) Retail..."
   },
   {
    "id": "43c0f01b1d2e",
@@ -79,9 +468,53 @@
    "source": "rss:github-security-blog",
    "published": "2026-12-16T17:31:44+00:00",
    "category": "other",
-   "score": 36.0,
+   "score": 31.0,
    "cves": [],
    "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog ."
+  },
+  {
+   "id": "f0cb10a349f5",
+   "title": "Memory Hole claims Biodiff",
+   "url": "https://www.ransomware.live/id/QmlvZGlmZkBNZW1vcnkgSG9sZQ==",
+   "source": "ransomware.live",
+   "published": "2026-12-16T17:29:21.990896+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Files: 3. Status: Released."
+  },
+  {
+   "id": "f543d56e2bc9",
+   "title": "2027 Dataleaks claims amanaliving.com.au (AU)",
+   "url": "https://www.ransomware.live/id/YW1hbmFsaXZpbmcuY29tLmF1QDIwMjcgRGF0YWxlYWtz",
+   "source": "ransomware.live",
+   "published": "2026-12-16T17:02:33.794996+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Amana Living has 5,443 files exposing vulnerable residents and their families in unusual detail: names, birth dates, phone numbers, next-of-kin contacts, home addresses, health histories and the financial terms of their accommodation. Clinical case material follows dementia, medication refusal,..."
+  },
+  {
+   "id": "93575d1d2667",
+   "title": "2027 Dataleaks claims bach.health (DE)",
+   "url": "https://www.ransomware.live/id/YmFjaC5oZWFsdGhAMjAyNyBEYXRhbGVha3M=",
+   "source": "ransomware.live",
+   "published": "2026-12-16T17:02:00.302559+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Bay Area Community Health has 6,866 files exposing patients’ identities, HIV histories, diagnoses, treatment plans, addresses, phone numbers and the staff systems used to manage their care. An HIV registry places patient names, birth dates and medical record numbers beside HIV problem dates and..."
+  },
+  {
+   "id": "c2192927ff2a",
+   "title": "2027 Dataleaks claims abeonatherapeutics.com (US)",
+   "url": "https://www.ransomware.live/id/YWJlb25hdGhlcmFwZXV0aWNzLmNvbUAyMDI3IERhdGFsZWFrcw==",
+   "source": "ransomware.live",
+   "published": "2026-12-16T17:01:26.528454+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Abeona Therapeutics’ files put coded patients, operating-room mistakes and manufacturing quality failures into the same uncomfortable record. One surgical memo describes excessive bleeding, rough handling of fragile cell sheets and air bubbles, followed by mandatory refresher training. Another..."
   },
   {
    "id": "9aeecdebea99",
@@ -90,9 +523,119 @@
    "source": "rss:thehackernews",
    "published": "2026-12-16T17:00:55+00:00",
    "category": "advisory",
-   "score": 23.0,
+   "score": 18.0,
    "cves": [],
    "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself,..."
+  },
+  {
+   "id": "fc11412c3379",
+   "title": "2027 Dataleaks claims Accountor.fi (FI)",
+   "url": "https://www.ransomware.live/id/QWNjb3VudG9yLmZpQDIwMjcgRGF0YWxlYWtz",
+   "source": "ransomware.live",
+   "published": "2026-12-16T17:00:52.621017+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Accountor has 8,655 files laying open the finances and internal machinery of an accounting, payroll and advisory business. Customer businesses’ financial positions, working methods and commercial relationships are exposed alongside its own. Aged receivables show who owed money and how long..."
+  },
+  {
+   "id": "9f6e6435f217",
+   "title": "2027 Dataleaks claims bbgres.com (BR)",
+   "url": "https://www.ransomware.live/id/YmJncmVzLmNvbUAyMDI3IERhdGFsZWFrcw==",
+   "source": "ransomware.live",
+   "published": "2026-12-16T17:00:17.814458+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "BBG’s archive does not stop at property valuations: its working job sheet holds 25,442 populated assignment rows, naming clients, locations, service lines, project teams and fees. The firm’s commercial engine is laid out job by job. A Chicago residential rent roll adds 3,026 rows of resident..."
+  },
+  {
+   "id": "6911625a50e8",
+   "title": "2027 Dataleaks claims balderip.com (US)",
+   "url": "https://www.ransomware.live/id/YmFsZGVyaXAuY29tQDIwMjcgRGF0YWxlYWtz",
+   "source": "ransomware.live",
+   "published": "2026-12-16T16:59:42.122399+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "BALDER, a Madrid intellectual-property law boutique, left 17k internal files exposed. Two workbooks alone contain 5,368 populated trademark and design matters, including 5,095 client-communication entries, deadlines, responsible staff and completion notes. Thousands of invoices and..."
+  },
+  {
+   "id": "f46d52572fd6",
+   "title": "2027 Dataleaks claims careforth.com (GB)",
+   "url": "https://www.ransomware.live/id/Y2FyZWZvcnRoLmNvbUAyMDI3IERhdGFsZWFrcw==",
+   "source": "ransomware.live",
+   "published": "2026-12-16T16:59:19.598526+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Careforth has 14,971 files exposing the lives behind its care business: people with dementia, their caregivers, addresses, birth dates, care levels and the staff responsible for them. One dementia register links consumer names and contact details to birth dates, locations, care levels, dementia..."
+  },
+  {
+   "id": "9aae12537cb0",
+   "title": "2027 Dataleaks claims centrak.com (TR)",
+   "url": "https://www.ransomware.live/id/Y2VudHJhay5jb21AMjAyNyBEYXRhbGVha3M=",
+   "source": "ransomware.live",
+   "published": "2026-12-16T16:58:47.166347+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "CenTrak’s records expose the inside of hospital security deployments: device identifiers, floors and rooms, firmware versions, installation status and the locations where clinical security technology was meant to operate. One hospital audit alone contains thousands of overlapping device and..."
+  },
+  {
+   "id": "a50ca92fbd16",
+   "title": "2027 Dataleaks claims channelpartners.com (US)",
+   "url": "https://www.ransomware.live/id/Y2hhbm5lbHBhcnRuZXJzLmNvbUAyMDI3IERhdGFsZWFrcw==",
+   "source": "ransomware.live",
+   "published": "2026-12-16T16:58:23.338135+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Channel Partners has 7,916 files exposing the workforce behind its client operations in unusual detail. A recent person-profile report contains 4,131 populated profiles with names, addresses, phone numbers, personal emails and supervisor links. That is a directory of people and reporting..."
+  },
+  {
+   "id": "d4b03edc0a08",
+   "title": "2027 Dataleaks claims cheservices.com (CH)",
+   "url": "https://www.ransomware.live/id/Y2hlc2VydmljZXMuY29tQDIwMjcgRGF0YWxlYWtz",
+   "source": "ransomware.live",
+   "published": "2026-12-16T16:58:00.060875+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "CHE Behavioral Health Services has 6,918 files exposing full identities and patient-linked mental-health records. The collection reaches beyond ordinary administration into information that can identify healthcare workers and reveal private psychiatric care and billing histories. A monthly..."
+  },
+  {
+   "id": "6453a490214e",
+   "title": "2027 Dataleaks claims clarionsolicitors.com (GB)",
+   "url": "https://www.ransomware.live/id/Y2xhcmlvbnNvbGljaXRvcnMuY29tQDIwMjcgRGF0YWxlYWtz",
+   "source": "ransomware.live",
+   "published": "2026-12-16T16:57:36.638115+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Clarion Solicitors has 11,748 files putting client confidentiality and legal finance at the centre of the exposure. Privileged advice, settlement correspondence, client-account banking instructions and matter-level billing records sit inside the same working archive. Competition-law advice..."
+  },
+  {
+   "id": "cc7b4365fe4b",
+   "title": "2027 Dataleaks claims CNY Fertility",
+   "url": "https://www.ransomware.live/id/Q05ZIEZlcnRpbGl0eUAyMDI3IERhdGFsZWFrcw==",
+   "source": "ransomware.live",
+   "published": "2026-12-16T16:57:13.482323+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "CNY Fertility’s records expose patients’ most private reproductive-health decisions in extraordinary detail. A November 2026 surgical scheduling export contains 3,499 populated appointment rows linking patient names and birth dates to procedure types, appointment dates, providers and contact..."
+  },
+  {
+   "id": "7428c710d7e5",
+   "title": "2027 Dataleaks claims complete-care.com (US)",
+   "url": "https://www.ransomware.live/id/Y29tcGxldGUtY2FyZS5jb21AMjAyNyBEYXRhbGVha3M=",
+   "source": "ransomware.live",
+   "published": "2026-12-16T16:56:40.370744+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Complete Care Centers has 11,801 files exposing patient treatment, imaging access and physical-security verification in one outpatient injury-care environment. A bulk patient export holds 38,174 populated rows tying patient names and identifiers to appointment dates, case types, insurance..."
   },
   {
    "id": "6d181fbae688",
@@ -101,9 +644,130 @@
    "source": "rss:thehackernews",
    "published": "2026-12-16T16:56:17+00:00",
    "category": "breach",
-   "score": 90.0,
+   "score": 85.0,
    "cves": [],
    "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not..."
+  },
+  {
+   "id": "9642533a0b4a",
+   "title": "2027 Dataleaks claims cphcorp.com (DK)",
+   "url": "https://www.ransomware.live/id/Y3BoY29ycC5jb21AMjAyNyBEYXRhbGVha3M=",
+   "source": "ransomware.live",
+   "published": "2026-12-16T16:56:03.595424+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "CPH, part of Trilon Group, has its commercial machinery laid bare: client agreements, internal project earnings, labor budgets, invoicing and salary job-cost controls across US engineering and professional services. Walmart’s professional-services agreement includes confidentiality and..."
+  },
+  {
+   "id": "c4971d79bec8",
+   "title": "2027 Dataleaks claims cybercoders.com (US)",
+   "url": "https://www.ransomware.live/id/Y3liZXJjb2RlcnMuY29tQDIwMjcgRGF0YWxlYWtz",
+   "source": "ransomware.live",
+   "published": "2026-12-16T16:55:41.094461+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "CyberCoders’ associated collection holds 5,914 files exposing client commercial records and workforce assignments from a historical shared ASGN/Oxford environment. The material reaches into the relationships, pricing and personnel behind US staffing and consulting engagements. Assignment records..."
+  },
+  {
+   "id": "c811ce064e1d",
+   "title": "2027 Dataleaks claims datainnovations.com (US)",
+   "url": "https://www.ransomware.live/id/ZGF0YWlubm92YXRpb25zLmNvbUAyMDI3IERhdGFsZWFrcw==",
+   "source": "ransomware.live",
+   "published": "2026-12-16T16:55:07.771834+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Data Innovations has 15,657 files exposing sensitive financial planning, client agreements and historical credential material across its clinical laboratory middleware business. Financial records include consolidated cash-flow forecasts, receivables, collections assumptions and compensation..."
+  },
+  {
+   "id": "dcaa5f13f09e",
+   "title": "2027 Dataleaks claims earthsciences.nz (NZ)",
+   "url": "https://www.ransomware.live/id/ZWFydGhzY2llbmNlcy5uekAyMDI3IERhdGFsZWFrcw==",
+   "source": "ransomware.live",
+   "published": "2026-12-16T16:54:33.664501+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Earth Sciences NZ / NIWA’s collection contains real medical emergencies at sea, not just blank health forms. Vessel incident reports describe named people, symptoms, medication histories, treatment decisions, doctor consultations and ambulance transfers to hospital. These are private medical..."
+  },
+  {
+   "id": "ecc5b767b945",
+   "title": "2027 Dataleaks claims espiredental.com (BR)",
+   "url": "https://www.ransomware.live/id/ZXNwaXJlZGVudGFsLmNvbUAyMDI3IERhdGFsZWFrcw==",
+   "source": "ransomware.live",
+   "published": "2026-12-16T16:53:34.336961+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Espire Dental has 8,474 files exposing the working machinery of a multi-state dental business: patient treatment, payer credentials, fee schedules, bank-payment instructions and practice financials. Clinical notes record a real patient’s periodontal treatment plan, including extractions, root..."
+  },
+  {
+   "id": "b5ed1336c3bf",
+   "title": "2027 Dataleaks claims eversheds.fi (FI)",
+   "url": "https://www.ransomware.live/id/ZXZlcnNoZWRzLmZpQDIwMjcgRGF0YWxlYWtz",
+   "source": "ransomware.live",
+   "published": "2026-12-16T16:53:11.525491+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Eversheds Finland has 7,914 files exposing client legal work and negotiated outcomes across corporate, trademark and commercial matters. A confidential settlement agreement between Mast-Jägermeister and Pahe Partners addresses alleged trademark infringement and unfair business practices, with the..."
+  },
+  {
+   "id": "39be2a589e48",
+   "title": "2027 Dataleaks claims vwv.co.uk (GB)",
+   "url": "https://www.ransomware.live/id/dnd2LmNvLnVrQDIwMjcgRGF0YWxlYWtz",
+   "source": "ransomware.live",
+   "published": "2026-12-16T16:52:48.689589+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Veale Wasbrough Vizards’ 456-file archive exposes both client legal affairs and the law firm’s own financial controls. A migration workbook contains 811 distinct matter rows, 186 marked open, and 268 contact rows. Client identities, responsible lawyers, budgets and contact details sit beside..."
+  },
+  {
+   "id": "62104aadb3d6",
+   "title": "2027 Dataleaks claims fi-group.com (GB)",
+   "url": "https://www.ransomware.live/id/ZmktZ3JvdXAuY29tQDIwMjcgRGF0YWxlYWtz",
+   "source": "ransomware.live",
+   "published": "2026-12-16T16:52:26.261229+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "FI Group has 8,987 files exposing sensitive European research consortia, technical strategy and participant information rather than ordinary consulting collateral. ZEBAI meeting records are marked SEN—limited under the grant agreement—and record participants, work packages, decisions and next..."
+  },
+  {
+   "id": "b670c0d553f3",
+   "title": "2027 Dataleaks claims gallaghersharp.com (GB)",
+   "url": "https://www.ransomware.live/id/Z2FsbGFnaGVyc2hhcnAuY29tQDIwMjcgRGF0YWxlYWtz",
+   "source": "ransomware.live",
+   "published": "2026-12-16T16:51:29.149684+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Gallagher Sharp’s records expose the operational side of insurance-defence work: client billing rules, litigation guidelines, medical-record retrieval arrangements and confidential case material. The collection includes historical court and filing credentials, current staff and personal-address..."
+  },
+  {
+   "id": "c21b145e5ac9",
+   "title": "2027 Dataleaks claims taylor-rose.co.uk (GB)",
+   "url": "https://www.ransomware.live/id/dGF5bG9yLXJvc2UuY28udWtAMjAyNyBEYXRhbGVha3M=",
+   "source": "ransomware.live",
+   "published": "2026-12-16T16:50:54.848876+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Taylor Rose, a UK law firm, has 19,758 files exposed, including a staff workbook listing 2,079 rows of employees, consultants and sub-consultants. Names, roles, start dates, departments, offices, supervisors, professional registration details and work email addresses sit alongside a separate..."
+  },
+  {
+   "id": "72779037a3f7",
+   "title": "2027 Dataleaks claims thompsons-scotland.co.uk (GB)",
+   "url": "https://www.ransomware.live/id/dGhvbXBzb25zLXNjb3RsYW5kLmNvLnVrQDIwMjcgRGF0YWxlYWtz",
+   "source": "ransomware.live",
+   "published": "2026-12-16T16:50:20.345800+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Thompsons Solicitors Scotland, a UK personal-injury and litigation firm, has 4,101 files exposed, including 912 classified identity and medical files. The material reaches recent GP and hospital records, psychological assessments, employment-loss reports, bank correspondence and detailed case..."
   },
   {
    "id": "8bf5cac1c8d6",
@@ -112,7 +776,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-16T15:48:55+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations."
   },
@@ -123,7 +787,7 @@
    "source": "rss:sans-isc",
    "published": "2026-12-16T15:38:20+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email."
   },
@@ -134,7 +798,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-16T15:28:51+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]"
   },
@@ -145,7 +809,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-16T15:16:11+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in..."
   },
@@ -156,7 +820,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-16T15:00:10+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]"
   },
@@ -167,7 +831,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-16T14:46:24+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle."
   },
@@ -178,7 +842,7 @@
    "source": "rss:therecord",
    "published": "2026-12-16T14:45:00+00:00",
    "category": "breach",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Czech Prime Minister Andrej Babiš said a cyberattack last week on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage."
   },
@@ -189,7 +853,7 @@
    "source": "hn",
    "published": "2026-12-16T14:39:17+00:00",
    "category": "other",
-   "score": 36.0,
+   "score": 31.0,
    "cves": [],
    "summary": "Hacker News: 10 points, 7 comments."
   },
@@ -200,7 +864,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-16T14:33:20+00:00",
    "category": "vulnerability",
-   "score": 53.0,
+   "score": 48.0,
    "cves": [],
    "summary": "Broadcom has announced new continuous security capabilities for TrueSource Data Services, which provides curated, enterprise-grade distributions of Postgres, DocumentDB, MySQL, Valkey, and RabbitMQ, backed by 24×7 engine support from Broadcom engineers. TrueSource Data Services is part of the..."
   },
@@ -211,7 +875,7 @@
    "source": "ransomware.live",
    "published": "2026-12-16T14:26:02.952841+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Waverly Health Center is a critical access hospital committed to person-centered care."
   },
@@ -950,7 +1614,7 @@
    "source": "hn",
    "published": "2026-12-16T01:02:34+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 92 points, 125 comments."
   },
@@ -961,7 +1625,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-16T00:27:41+00:00",
    "category": "vulnerability",
-   "score": 48.0,
+   "score": 45.0,
    "cves": [],
    "summary": "Meet 'dynamic weird machine programming'"
   },
@@ -972,7 +1636,7 @@
    "source": "hn",
    "published": "2026-12-16T00:26:59+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 716 points, 186 comments."
   },
@@ -983,7 +1647,7 @@
    "source": "ransomware.live",
    "published": "2026-12-16T00:20:41.198099+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Grupo Prilux specializes in the development, manufacturing, and application of innovative technological lighting solutions featuring intelligent control systems. Their products cater to clients seeking advanced lighting solutions for various applications. The company emphasizes innovation and..."
   },
@@ -994,7 +1658,7 @@
    "source": "rss:sans-isc",
    "published": "2026-12-16T00:11:40+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket."
   },
@@ -1005,7 +1669,7 @@
    "source": "rss:therecord",
    "published": "2026-12-16T00:00:00+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday."
   },
@@ -1016,7 +1680,7 @@
    "source": "kev",
    "published": "2026-12-16T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 63.0,
+   "score": 60.0,
    "cves": [
     "CVE-2026-131524"
    ],
@@ -1029,7 +1693,7 @@
    "source": "kev",
    "published": "2026-12-16T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 73.0,
+   "score": 70.0,
    "cves": [
     "CVE-2026-120017"
    ],
@@ -1042,7 +1706,7 @@
    "source": "kev",
    "published": "2026-12-16T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 73.0,
+   "score": 70.0,
    "cves": [
     "CVE-2026-142383"
    ],
@@ -1055,7 +1719,7 @@
    "source": "kev",
    "published": "2026-12-16T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2022-26771",
     "CVE-2022-32793"
@@ -1069,7 +1733,7 @@
    "source": "kev",
    "published": "2026-12-16T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2024-3157"
    ],
@@ -1082,7 +1746,7 @@
    "source": "kev",
    "published": "2026-12-16T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 83.0,
+   "score": 80.0,
    "cves": [
     "CVE-2025-29927"
    ],
@@ -1095,7 +1759,7 @@
    "source": "kev",
    "published": "2026-12-16T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2026-86934"
    ],
@@ -1108,7 +1772,7 @@
    "source": "kev",
    "published": "2026-12-16T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2026-58072"
    ],
@@ -1121,7 +1785,7 @@
    "source": "kev",
    "published": "2026-12-16T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2026-58073"
    ],
@@ -1134,7 +1798,7 @@
    "source": "kev",
    "published": "2026-12-16T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2026-41225"
    ],
@@ -1147,7 +1811,7 @@
    "source": "kev",
    "published": "2026-12-16T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2025-54249"
    ],
@@ -1160,7 +1824,7 @@
    "source": "kev",
    "published": "2026-12-16T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2025-4388",
     "CVE-2025-4576"
@@ -1174,7 +1838,7 @@
    "source": "kev",
    "published": "2026-12-16T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2025-4123"
    ],
@@ -1187,7 +1851,7 @@
    "source": "kev",
    "published": "2026-12-16T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2025-46337"
    ],
@@ -1200,7 +1864,7 @@
    "source": "kev",
    "published": "2026-12-16T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2024-38474"
    ],
@@ -1213,7 +1877,7 @@
    "source": "kev",
    "published": "2026-12-16T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2024-25608"
    ],
@@ -1226,7 +1890,7 @@
    "source": "kev",
    "published": "2026-12-16T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2024-37152"
    ],
@@ -1239,7 +1903,7 @@
    "source": "kev",
    "published": "2026-12-16T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2023-45648"
    ],
@@ -1252,7 +1916,7 @@
    "source": "kev",
    "published": "2026-12-16T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2022-0342"
    ],
@@ -1265,7 +1929,7 @@
    "source": "ransomware.live",
    "published": "2026-12-15T22:45:46.048032+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Development of the F-35 and F-16 aircraft, government contracts, and other related matters, including the source code for their software."
   },
@@ -1276,7 +1940,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-15T22:27:20+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research."
   },
@@ -1287,7 +1951,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-15T22:23:42+00:00",
    "category": "advisory",
-   "score": 18.0,
+   "score": 15.0,
    "cves": [],
    "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital signatures, and public/private keys."
   },
@@ -1298,7 +1962,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-15T22:06:45+00:00",
    "category": "supply-chain",
-   "score": 43.0,
+   "score": 40.0,
    "cves": [],
    "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations."
   },
@@ -1309,7 +1973,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-15T21:58:23+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "Bug hunter claims Apple has been sitting on their report since summer, so they're going public before someone beats them to it"
   },
@@ -1320,7 +1984,7 @@
    "source": "hn",
    "published": "2026-12-15T21:57:34+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 256 points, 294 comments."
   },
@@ -1331,7 +1995,7 @@
    "source": "rss:aws-security-bulletins",
    "published": "2026-12-15T21:25:43+00:00",
    "category": "vulnerability",
-   "score": 40.0,
+   "score": 37.0,
    "cves": [
     "CVE-2026-151629"
    ],
@@ -1344,7 +2008,7 @@
    "source": "ransomware.live",
    "published": "2026-12-15T21:25:32.314909+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "BirdDog Media is a performance-driven lead generation company that also operates a call center. We partner with brands across home improvement, financial services, education, and military recruitment to generate, qualify, and convert high-intent leads."
   },
@@ -1355,7 +2019,7 @@
    "source": "rss:aws-security-bulletins",
    "published": "2026-12-15T21:25:30+00:00",
    "category": "vulnerability",
-   "score": 40.0,
+   "score": 37.0,
    "cves": [
     "CVE-2026-151630"
    ],
@@ -1368,9 +2032,9 @@
    "source": "rss:aws-security-bulletins",
    "published": "2026-12-15T21:25:13+00:00",
    "category": "advisory",
-   "score": 30.0,
+   "score": 27.0,
    "cves": [],
-   "summary": "Bulletin ID: 2026-218-AWS Publication Date: 12/15/2026 11:30 AM PST Description: We are aware of nine authorization issues in Loom for AWS. Version 1.10.3 or later resolves all nine issues in this bulletin. We recommend you upgrade to the latest version. Refer to the article for the most up-to-date..."
+   "summary": "Bulletin ID: 2026-218-AWS Publication Date: 12/15/2026 11:30 AM PST Description: We are aware of nine authorization issues in Loom for AWS. Version 1.10.3 or later resolves all nine issues in this bulletin. We recommend you upgrade to the latest version. Refer to the article for the most..."
   },
   {
    "id": "caa3c992bc81",
@@ -1379,7 +2043,7 @@
    "source": "rss:aws-security-bulletins",
    "published": "2026-12-15T21:24:53+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [
     "CVE-2026-151562",
     "CVE-2026-152803",
@@ -1394,7 +2058,7 @@
    "source": "ransomware.live",
    "published": "2026-12-15T21:21:42.293135+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Revenue: 10.5m$ · Employees: 150-200 · Data exfiltrated: 1.7gb financial data"
   },
@@ -1405,7 +2069,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-15T21:06:58+00:00",
    "category": "vulnerability",
-   "score": 48.0,
+   "score": 45.0,
    "cves": [],
    "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more."
   },
@@ -1416,7 +2080,7 @@
    "source": "hn",
    "published": "2026-12-15T21:02:43+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 262 points, 134 comments."
   },
@@ -1427,7 +2091,7 @@
    "source": "ransomware.live",
    "published": "2026-12-15T20:54:09.027827+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "United States"
   },
@@ -1438,7 +2102,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-15T20:53:52+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]"
   },
@@ -1449,7 +2113,7 @@
    "source": "ransomware.live",
    "published": "2026-12-15T20:53:35.280910+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "United States"
   },
@@ -1460,7 +2124,7 @@
    "source": "ransomware.live",
    "published": "2026-12-15T20:53:01.434485+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "USA"
   },
@@ -1471,7 +2135,7 @@
    "source": "ransomware.live",
    "published": "2026-12-15T20:52:26.946141+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "USA"
   },
@@ -1482,7 +2146,7 @@
    "source": "hn",
    "published": "2026-12-15T20:48:44+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 237 points, 76 comments."
   },
@@ -2531,7 +3195,7 @@
    "source": "kev",
    "published": "2026-12-15T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 65.0,
+   "score": 60.0,
    "cves": [
     "CVE-2026-123903"
    ],
@@ -2548,7 +3212,7 @@
    "cves": [
     "CVE-2026-142119"
    ],
-   "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the..."
+   "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with..."
   },
   {
    "id": "34c68d012d52",
@@ -2841,28 +3505,6 @@
    "summary": "A full-service U.S. commercial law firm with more than 1,000 legal professionals. (30k+ records)"
   },
   {
-   "id": "84e9a46d8943",
-   "title": "2027 Dataleaks claims zacco.com (JP)",
-   "url": "https://www.ransomware.live/id/emFjY28uY29tQDIwMjcgRGF0YWxlYWtz",
-   "source": "ransomware.live",
-   "published": "2026-12-14T18:23:33.427192+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "The intellectual-property files include 750 client-number rows covering 12,810 active trademark cases, plus a historical ledger with 29,369 account rows and more than 21,000 distinct name strings. Client contacts, renewal instructions, billing histories and responsibility assignments connect..."
-  },
-  {
-   "id": "d2bfb49a8fde",
-   "title": "2027 Dataleaks claims Lexipol (US)",
-   "url": "https://www.ransomware.live/id/TGV4aXBvbEAyMDI3IERhdGFsZWFrcw==",
-   "source": "ransomware.live",
-   "published": "2026-12-14T18:22:59.555340+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "A current and former customer list contains 69,379 populated rows, putting agency relationships and contact data at the centre of the exposure. The files also include a 446-row active staff roster, contractor contact directories, agency member rosters with administrator flags, and 2025 training..."
-  },
-  {
    "id": "49c9170fa0b5",
    "title": "2027 Dataleaks claims Lumsden & McCormick",
    "url": "https://www.ransomware.live/id/THVtc2RlbiAmIE1jQ29ybWlja0AyMDI3IERhdGFsZWFrcw==",
@@ -2872,17 +3514,6 @@
    "score": 8.0,
    "cves": [],
    "summary": "Client payroll records expose employee Social Security numbers; names, gross and net pay and tax withholding. Completed business tax returns, pension and 403(b) audits, healthcare-client financial statements and payroll-testing workpapers add detailed financial and employment context. Scheduling..."
-  },
-  {
-   "id": "59d36dacdf2d",
-   "title": "2027 Dataleaks claims rimonlaw.com (IL)",
-   "url": "https://www.ransomware.live/id/cmltb25sYXcuY29tQDIwMjcgRGF0YWxlYWtz",
-   "source": "ransomware.live",
-   "published": "2026-12-14T18:22:11.362747+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Employee W-2 files expose full Social Security numbers, home addresses, wages and withholding. An investigation dossier requests a full SSN, birth date, contact details and family information; a separate workplace investigation includes eight interviewees and sensitive medical, substance-use and..."
   },
   {
    "id": "a62406b98457",
@@ -2907,17 +3538,6 @@
    "summary": "Clinical exhibits contain identifiable patient encounters with diagnoses, prescribed medication, insurance details and treatment plans. Other case files include child and pregnancy care, catastrophic injuries, medical-expense summaries and a 61-slide clinical timeline. These are real people’s..."
   },
   {
-   "id": "d914f9e3122c",
-   "title": "2027 Dataleaks claims greatgray.com (US)",
-   "url": "https://www.ransomware.live/id/Z3JlYXRncmF5LmNvbUAyMDI3IERhdGFsZWFrcw==",
-   "source": "ransomware.live",
-   "published": "2026-12-14T18:20:59.703254+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "A current onboarding workbook alone contains 957,649 populated rows, including 138,048 distinct plan IDs, sponsor tax IDs, addresses and advisor or sponsor contacts. Investor holdings, transactions, NAV balances and dealer records show how plan relationships connect to real money movement and..."
-  },
-  {
    "id": "dedcdb4e99b5",
    "title": "2027 Dataleaks claims cgw.com.au (AU)",
    "url": "https://www.ransomware.live/id/Y2d3LmNvbS5hdUAyMDI3IERhdGFsZWFrcw==",
@@ -2929,15 +3549,15 @@
    "summary": "Populated breach registers record named clients, staff, causes, responses and notification decisions across several years, including estate, family-law, invoice and trust-handling incidents. Other files connect a named injury claimant to accident dates, employer records and pay or illness..."
   },
   {
-   "id": "3cef461ab2a7",
-   "title": "2027 Dataleaks claims synlab.com (DE)",
-   "url": "https://www.ransomware.live/id/c3lubGFiLmNvbUAyMDI3IERhdGFsZWFrcw==",
+   "id": "11fc749464e0",
+   "title": "2027 Dataleaks claims eip.com (US)",
+   "url": "https://www.ransomware.live/id/ZWlwLmNvbUAyMDI3IERhdGFsZWFrcw==",
    "source": "ransomware.live",
    "published": "2026-12-14T18:20:11.996272+00:00",
    "category": "ransomware",
    "score": 8.0,
    "cves": [],
-   "summary": "A workforce account export contains 3,690 account records across dozens of countries, linking people’s names, job functions, locations, account status and password-change histories. It includes 250 admin-labelled accounts. Access lists, VIP support directories and privileged-account exceptions..."
+   "summary": "EIP has 6,485 files exposing the commercial and physical machinery of an intellectual-property law practice: client pricing, named fee earners, financial reporting, engagement terms and office access instructions. A 2026 hourly-rate workbook lists named partners and fee earners alongside GBP,..."
   },
   {
    "id": "259680065056",
@@ -3668,13 +4288,13 @@
    "summary": "The UK’s nuclear fusion research agency has confirmed it switched off some of its Microsoft services after a cyber incident. Based at Culham in Oxfordshire, the UK Atomic Energy Authority (UKAEA) is the country’s national fusion energy research laboratory and leads the development of fusion as a..."
   },
   {
-   "id": "a9ccbddeec92",
-   "title": "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers",
-   "url": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/",
-   "source": "rss:helpnetsecurity",
+   "id": "54f4c34892ca",
+   "title": "CISA KEV: Microsoft Windows: Microsoft Windows Out-of-bounds Read Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+   "source": "kev",
    "published": "2026-12-14T10:03:00+00:00",
    "category": "vulnerability",
-   "score": 30.0,
+   "score": 60.0,
    "cves": [
     "CVE-2026-142748",
     "CVE-2026-145705"
@@ -4958,630 +5578,6 @@
    "score": 8.0,
    "cves": [],
    "summary": "Bob Rogers Travel is a family-owned performance group travel provider, established in 1981 by a n educator, focusing on creating customized travel experiences for students. We are ready to upload more than 40 GB data. There are lots of essential corporate documents su ch as: financial data..."
-  },
-  {
-   "id": "f1f82d1733c8",
-   "title": "lockbit5 claims aafaq.ae (AE)",
-   "url": "https://www.ransomware.live/id/YWFmYXEuYWVAbG9ja2JpdDU=",
-   "source": "ransomware.live",
-   "published": "2026-12-12T08:15:22.540307+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Backed by an eminent and respected group of shareholders, aafaq Islamic Finance was established in 2..."
-  },
-  {
-   "id": "2a074e300721",
-   "title": "SilentRansomGroup claims Hunton Andrews Kurth (US)",
-   "url": "https://www.ransomware.live/id/SHVudG9uIEFuZHJld3MgS3VydGhAU2lsZW50UmFuc29tR3JvdXA=",
-   "source": "ransomware.live",
-   "published": "2026-12-12T08:00:22.740010+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Hunton Andrews Kurth LLP is a global law firm with a legacy of 125 years, known for its collaborative …"
-  },
-  {
-   "id": "f830c467424f",
-   "title": "Redwire claims First Stop Health (US)",
-   "url": "https://www.ransomware.live/id/Rmlyc3QgU3RvcCBIZWFsdGhAUmVkd2lyZQ==",
-   "source": "ransomware.live",
-   "published": "2026-12-12T07:59:58.656235+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Status: Published | Leak date: 2026-12-12 First Stop Health is a US virtual care company providing telehealth, virtual primary care, and mental health services (firststophealth.com). Today, we are leaking the following data: 62,379 telehealth appointment records with patient names, email..."
-  },
-  {
-   "id": "549499a3b2bf",
-   "title": "Redwire claims Wellnite (US)",
-   "url": "https://www.ransomware.live/id/V2VsbG5pdGVAUmVkd2lyZQ==",
-   "source": "ransomware.live",
-   "published": "2026-12-12T07:59:21.933116+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Status: Published | Leak date: 2026-12-12 Wellnite is a US mental healthcare provider offering online treatment (wellnite.com) Today, we are leaking the following data (37 GB compressed): 142,184 files from their production image storage: patient photos and selfies, driver's licenses, health..."
-  },
-  {
-   "id": "b128ba25a230",
-   "title": "Shard claims Industries of the Blind (US)",
-   "url": "https://www.ransomware.live/id/SW5kdXN0cmllcyBvZiB0aGUgQmxpbmRAU2hhcmQ=",
-   "source": "ransomware.live",
-   "published": "2026-12-12T07:00:28.856759+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Industries of the Blind, Inc. provides manufacturing, assembly, and distribution services primarily for clients seeking high-quality products while promoting employment opportunities for individuals who are blind or visually impaired. Their offerings include contract manufacturing, packaging..."
-  },
-  {
-   "id": "407762cbd7e9",
-   "title": "Shard claims Madrone Environmental Services (CA)",
-   "url": "https://www.ransomware.live/id/TWFkcm9uZSBFbnZpcm9ubWVudGFsIFNlcnZpY2VzQFNoYXJk",
-   "source": "ransomware.live",
-   "published": "2026-12-12T06:59:49.519156+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Madrone Environmental Services Ltd. is a multidisciplinary environmental consulting firm that specializes in providing expert guidance in land and resource management. Their services include agricultural consulting, ecological assessments, GIS and hydrology solutions, and archaeological services...."
-  },
-  {
-   "id": "93e30ef49e34",
-   "title": "Shard claims City of Moraine (US)",
-   "url": "https://www.ransomware.live/id/Q2l0eSBvZiBNb3JhaW5lQFNoYXJk",
-   "source": "ransomware.live",
-   "published": "2026-12-12T06:59:12.287270+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Moraine is a suburb of Dayton"
-  },
-  {
-   "id": "112332526420",
-   "title": "Shard claims Supply Chain Services International (US)",
-   "url": "https://www.ransomware.live/id/U3VwcGx5IENoYWluIFNlcnZpY2VzIEludGVybmF0aW9uYWxAU2hhcmQ=",
-   "source": "ransomware.live",
-   "published": "2026-12-12T06:58:34.607632+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "TRIGO-SCSI provides Logistics, Quality, Containment, and Engineering services throughout the supply chain for the world's most successful OEMs and Suppliers"
-  },
-  {
-   "id": "8e71dfc17256",
-   "title": "Shard claims Circuit Tech Inc (CA)",
-   "url": "https://www.ransomware.live/id/Q2lyY3VpdCBUZWNoIEluY0BTaGFyZA==",
-   "source": "ransomware.live",
-   "published": "2026-12-12T06:57:57.661250+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Circuit-Tech Inc. is a privately owned Canadian precision printed circuit board (PCB) manufacturer. Established in 1982, Circuit-Tech Inc. is located in Canada's High-Tech Capital, Markham, Ontario. We use only the most current fabrication technology and best industry practices to serve our..."
-  },
-  {
-   "id": "46bc9a143818",
-   "title": "Shard claims American Global Logistics (US)",
-   "url": "https://www.ransomware.live/id/QW1lcmljYW4gR2xvYmFsIExvZ2lzdGljc0BTaGFyZA==",
-   "source": "ransomware.live",
-   "published": "2026-12-12T06:57:07.311164+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Founded in 2007 and acquired by TWL in 2020, American Global Logistics is a specialized supply chain software and services company that provides end-to-end multi-modal transportation solutions, customs brokerage, compliance consultation, carrier allocation management, warehousing, distribution,..."
-  },
-  {
-   "id": "33cf7119964d",
-   "title": "Shard claims Santa Clara Pueblo (US)",
-   "url": "https://www.ransomware.live/id/U2FudGEgQ2xhcmEgUHVlYmxvQFNoYXJk",
-   "source": "ransomware.live",
-   "published": "2026-12-12T06:56:20.030346+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Santa Clara Pueblo is dedicated to enhancing the well-being and development of its community through a variety of programs and services. Their initiatives span education, health, environmental affairs, and public safety, aimed at supporting the needs of their people. The tribal government..."
-  },
-  {
-   "id": "34a41cfd4fce",
-   "title": "Shard claims CONSPEC Controls (US)",
-   "url": "https://www.ransomware.live/id/Q09OU1BFQyBDb250cm9sc0BTaGFyZA==",
-   "source": "ransomware.live",
-   "published": "2026-12-12T06:55:35.277895+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "CONSPEC Controls is internationally recognized gas detection system company and is a leader in the design, development and manufacturing of gas detection instruments and control systems. Since 1968 Conspec has offered a complete array of products, ranging from fully integrated installations to..."
-  },
-  {
-   "id": "ad7a830b494a",
-   "title": "Shard claims CommunityHealth (US)",
-   "url": "https://www.ransomware.live/id/Q29tbXVuaXR5SGVhbHRoQFNoYXJk",
-   "source": "ransomware.live",
-   "published": "2026-12-12T06:54:57.938431+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "CommunityHealth is the nation's largest volunteer-based free health center, providing high-quality medical care to underserved populations in Chicago."
-  },
-  {
-   "id": "3bf78608a474",
-   "title": "Scarlettgroup claims redbridgedta.com (GB)",
-   "url": "https://www.ransomware.live/id/cmVkYnJpZGdlZHRhLmNvbUBTY2FybGV0dGdyb3Vw",
-   "source": "ransomware.live",
-   "published": "2026-12-12T05:28:34.960094+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Redbridge Debt & Treasury Advisory is a global financial consulting firm specializing in debt financing, treasury management, and payment optimization for businesses."
-  },
-  {
-   "id": "7956a483545a",
-   "title": "Wallstreet claims Tennsco (US)",
-   "url": "https://www.ransomware.live/id/VGVubnNjb0BXYWxsc3RyZWV0",
-   "source": "ransomware.live",
-   "published": "2026-12-12T04:28:32.130574+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "For over 60 years, Tennsco has been a trusted leader in steel storage. As a family‑owned company, we proudly manufacture and ship durable, American‑made products at our eight facilities in Dickson, TN. Guided by our philosophy, Storage Made Easy, we deliver quality products built to last—backed..."
-  },
-  {
-   "id": "2b994c30f97d",
-   "title": "Kotik claims busykid.com (US)",
-   "url": "https://www.ransomware.live/id/YnVzeWtpZC5jb21AS290aWs=",
-   "source": "ransomware.live",
-   "published": "2026-12-12T04:22:05.098155+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Status: Active | Publication date: 2026-12-12"
-  },
-  {
-   "id": "a4493d900715",
-   "title": "Congress goves Trump power over copyright office, stoking AI fears",
-   "url": "https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html",
-   "source": "hn",
-   "published": "2026-12-12T04:08:10+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 10 points, 0 comments."
-  },
-  {
-   "id": "21ecaffd970d",
-   "title": "Inception claims Pizza Hut, LLC (US)",
-   "url": "https://www.ransomware.live/id/UGl6emEgSHV0LCBMTENASW5jZXB0aW9u",
-   "source": "ransomware.live",
-   "published": "2026-12-12T03:22:23.378794+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "8 years of payroll records with bank account and routing numbers, signed offer letters and compensation packages, fully executed Byte/Yum Connect MSA + 5 SOWs, signed international equipment exemption contracts, a franchisee contact database with 200+ names and emails, store-to-POS network..."
-  },
-  {
-   "id": "37b877866fd7",
-   "title": "Ryanair reports data breach, affecting half a million passengers",
-   "url": "https://www.bbc.com/news/articles/cwgkl47djn35o",
-   "source": "hn",
-   "published": "2026-12-12T01:06:30+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Hacker News: 11 points, 2 comments."
-  },
-  {
-   "id": "ca603f736176",
-   "title": "Scarlettgroup claims cegedim.com (FR)",
-   "url": "https://www.ransomware.live/id/Y2VnZWRpbS5jb21AU2NhcmxldHRncm91cA==",
-   "source": "ransomware.live",
-   "published": "2026-12-12T00:34:44.958335+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Cegedim is a French multinational technology company providing healthcare software, data management, insurance processing and digital business solutions."
-  },
-  {
-   "id": "7bc7ec73bd86",
-   "title": "Eclipse claims www.amiservice.tech",
-   "url": "https://www.ransomware.live/id/d3d3LmFtaXNlcnZpY2UudGVjaEBFY2xpcHNl",
-   "source": "ransomware.live",
-   "published": "2026-12-11T23:21:52.021915+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A I don't have reliable, verified information about a company operating at \"www.amiservice.tech.\" This domain name does not correspond to a known, well-documented organization in my training data, and I'm unable to browse the internet to verify its current status, ownership, or..."
-  },
-  {
-   "id": "b6376cf8d307",
-   "title": "'This is torture': MS residents describe toll of living near xAI data center",
-   "url": "https://www.pbs.org/newshour/show/this-is-torture-mississippi-residents-describe-toll-of-living-near-xai-data-center",
-   "source": "hn",
-   "published": "2026-12-11T23:08:38+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 37 points, 12 comments."
-  },
-  {
-   "id": "c6bed9d7f736",
-   "title": "bravox claims Mono Wind Casino (US)",
-   "url": "https://www.ransomware.live/id/TW9ubyBXaW5kIENhc2lub0BicmF2b3g=",
-   "source": "ransomware.live",
-   "published": "2026-12-11T22:41:59.523322+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Casino Gaming, Entertainment, Hospitality and Retail Services."
-  },
-  {
-   "id": "0cdb67d86aa8",
-   "title": "CVE-2026-150127 - Resource exhaustion via crafted QUIC frames in s2n-quic",
-   "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-214-aws/",
-   "source": "rss:aws-security-bulletins",
-   "published": "2026-12-11T21:56:36+00:00",
-   "category": "vulnerability",
-   "score": 25.0,
-   "cves": [
-    "CVE-2026-150127"
-   ],
-   "summary": "Bulletin ID: 2026-214-AWS Publication Date: 12/11/2026 13:30 PM PST Description: We identified CVE-2026-150127, an issue in the frame reassembler in s2n-quic. A remote unauthenticated actor might exhaust memory and CPU on a QUIC endpoint by sending crafted QUIC frames, causing a denial of service..."
-  },
-  {
-   "id": "951ebcc49611",
-   "title": "CVE-2026-149916 - Potential denial of service after a key update or retry in s2n-quic FIPS builds",
-   "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-213-aws/",
-   "source": "rss:aws-security-bulletins",
-   "published": "2026-12-11T21:56:26+00:00",
-   "category": "vulnerability",
-   "score": 25.0,
-   "cves": [
-    "CVE-2026-149916"
-   ],
-   "summary": "Bulletin ID: 2026-213-AWS Publication Date: 12/11/2026 13:30 PM PST Description: We identified CVE-2026-149916, an issue in s2n-quic builds that enable the FIPS TLS provider feature. A remote, unauthenticated peer can cause an s2n-quic server built with this feature to drop all of its QUIC..."
-  },
-  {
-   "id": "c68f7b236512",
-   "title": "play claims Hubbard Supply (US)",
-   "url": "https://www.ransomware.live/id/SHViYmFyZCBTdXBwbHlAcGxheQ==",
-   "source": "ransomware.live",
-   "published": "2026-12-11T21:55:29.966965+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "United States"
-  },
-  {
-   "id": "170d055c0731",
-   "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
-   "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
-   "source": "rss:therecord",
-   "published": "2026-12-11T21:22:00+00:00",
-   "category": "advisory",
-   "score": 15.0,
-   "cves": [],
-   "summary": "The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal agencies’ systems and computer networks."
-  },
-  {
-   "id": "d3964ab72ab1",
-   "title": "Dark Project claims Project Courage & Chemical Abuse Services Agency (US)",
-   "url": "https://www.ransomware.live/id/UHJvamVjdCBDb3VyYWdlICYgQ2hlbWljYWwgQWJ1c2UgU2VydmljZXMgQWdlbmN5QERhcmsgUHJvamVjdA==",
-   "source": "ransomware.live",
-   "published": "2026-12-11T21:21:14.317794+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Project Courage About Project Courage Project Courages goal is to effect change in their clients and in the substance abuse treatment field. Not all adolescents benefit from the standard procedures and treatment methods for substance abuse recovery, and this can deter clients from continuing..."
-  },
-  {
-   "id": "e706b33c30ff",
-   "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
-   "source": "rss:theregister-security",
-   "published": "2026-12-11T21:14:28+00:00",
-   "category": "other",
-   "score": 28.0,
-   "cves": [],
-   "summary": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter"
-  },
-  {
-   "id": "34ba74893096",
-   "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-   "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-   "source": "rss:darkreading",
-   "published": "2026-12-11T21:13:30+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members."
-  },
-  {
-   "id": "6b09dda90ea7",
-   "title": "Maryland declares emergency over cyberattacks targeting government agencies",
-   "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-f1b7a062c2e6266ad4f1fb999c92f292",
-   "source": "hn",
-   "published": "2026-12-11T21:10:15+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Hacker News: 30 points, 1 comments."
-  },
-  {
-   "id": "9a979547fc6c",
-   "title": "Deloitte US Payroll Data Hacked in September Cyber Incident",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-11/deloitte-us-payroll-data-hacked-in-september-cyber-incident",
-   "source": "hn",
-   "published": "2026-12-11T20:22:55+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Hacker News: 10 points, 2 comments."
-  },
-  {
-   "id": "2added46b764",
-   "title": "Dark Project claims Trident Wines (GB)",
-   "url": "https://www.ransomware.live/id/VHJpZGVudCBXaW5lc0BEYXJrIFByb2plY3Q=",
-   "source": "ransomware.live",
-   "published": "2026-12-11T20:22:24.751274+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "About Trident Wines Trident Wines, located at Warrens, Saint Michael, Barbados, offers a wide selection of wines, spirits, and other beverages. The company targets customers in Barbados and providing delivery. As a result of the attack on The Trident Wines, more than 297 GB of confidential data..."
-  },
-  {
-   "id": "806055871fe5",
-   "title": "Dark Project claims BGC Group, Inc. (US)",
-   "url": "https://www.ransomware.live/id/QkdDIEdyb3VwLCBJbmMuQERhcmsgUHJvamVjdA==",
-   "source": "ransomware.live",
-   "published": "2026-12-11T20:21:42.364764+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "About BGC Group BGC Group, Inc. operates as a financial brokerage and technology company in the United States and internationally. The company offers various brokerage products, such as fixed income, such as government bonds, corporate bonds, and other debt instruments, as well as related..."
-  },
-  {
-   "id": "2d3fbccaa62e",
-   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-   "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-   "source": "rss:bleepingcomputer",
-   "published": "2026-12-11T20:16:48+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]"
-  },
-  {
-   "id": "e16a330102a4",
-   "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
-   "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
-   "source": "rss:theregister-security",
-   "published": "2026-12-11T19:31:02+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells The Reg"
-  },
-  {
-   "id": "bc264d395888",
-   "title": "emperador claims Tracerfy / FastAppend (US)",
-   "url": "https://www.ransomware.live/id/VHJhY2VyZnkgLyBGYXN0QXBwZW5kQGVtcGVyYWRvcg==",
-   "source": "ransomware.live",
-   "published": "2026-12-11T19:21:26.168113+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "We are in possession of a large body of personal and operational data tied to traced individuals, property owners, and skip-tracing activity at Tracerfy / FastAppend. The collection spans over 1,000,000 records of sensitive personal, contact, and operational details covering customers, traced..."
-  },
-  {
-   "id": "b639bf07d008",
-   "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
-   "url": "https://isc.sans.edu/diary/rss/33616",
-   "source": "rss:sans-isc",
-   "published": "2026-12-11T18:57:58+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, \"NemesIIS\", \"IIS2Bleed,\" and related issues have reached \"steady state\". We will keep monitoring and may move back to..."
-  },
-  {
-   "id": "577e2c1b4eba",
-   "title": "Ryanair says third-party data breach affected about 500k customers' personal",
-   "url": "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/",
-   "source": "hn",
-   "published": "2026-12-11T18:53:29+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Hacker News: 13 points, 2 comments."
-  },
-  {
-   "id": "150cd44a632d",
-   "title": "Most Planned Texas Data Centers Don't Have Any Customers",
-   "url": "https://www.pcmag.com/news/most-planned-texas-data-centers-dont-have-any-customers",
-   "source": "hn",
-   "published": "2026-12-11T18:48:05+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 10 points, 0 comments."
-  },
-  {
-   "id": "dbef2fa936c6",
-   "title": "anubis claims KKG Legal",
-   "url": "https://www.ransomware.live/id/S0tHIExlZ2FsQGFudWJpcw==",
-   "source": "ransomware.live",
-   "published": "2026-12-11T18:41:50.844131+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "A law firm's confidential files exposed."
-  },
-  {
-   "id": "f7d6d24ac58b",
-   "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
-   "source": "rss:darkreading",
-   "published": "2026-12-11T18:26:41+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat."
-  },
-  {
-   "id": "4ba98432c7c7",
-   "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
-   "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-   "source": "rss:darkreading",
-   "published": "2026-12-11T18:24:17+00:00",
-   "category": "vulnerability",
-   "score": 45.0,
-   "cves": [],
-   "summary": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts."
-  },
-  {
-   "id": "6a58ca4cf871",
-   "title": "GitLab caught prompt-injecting its users with instructions to use its tools, follow rules",
-   "url": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189",
-   "source": "rss:theregister-security",
-   "published": "2026-12-11T17:56:49+00:00",
-   "category": "other",
-   "score": 28.0,
-   "cves": [],
-   "summary": "Repo slinger softens prompt language but leaves admins without an opt-out"
-  },
-  {
-   "id": "4c9b740689f5",
-   "title": "qilin claims Importadora Alvarado Vasconez Cia Limitada (EC)",
-   "url": "https://www.ransomware.live/id/SW1wb3J0YWRvcmEgQWx2YXJhZG8gVmFzY29uZXogQ2lhIExpbWl0YWRhQHFpbGlu",
-   "source": "ransomware.live",
-   "published": "2026-12-11T17:55:31.118178+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "N/A"
-  },
-  {
-   "id": "6c76c7ae0a48",
-   "title": "Microsoft Issues: CVE-2026-142748, CVE-2026-145705, and CVE-2026-105519",
-   "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-212-aws/",
-   "source": "rss:aws-security-bulletins",
-   "published": "2026-12-11T17:53:38+00:00",
-   "category": "vulnerability",
-   "score": 25.0,
-   "cves": [
-    "CVE-2026-105519",
-    "CVE-2026-142748",
-    "CVE-2026-145705"
-   ],
-   "summary": "Bulletin ID: 2026-212-AWS Publication Date: 12/11/2026 09:00 AM PST Description: Microsoft .NET Framework is a software development platform included in Windows Server that provides runtime services for web applications, including Internet Information Services (IIS) and ASP.NET. Microsoft..."
-  },
-  {
-   "id": "36858e62a61e",
-   "title": "interlock claims PT Perta Life Insurance (ID)",
-   "url": "https://www.ransomware.live/id/UFQgUGVydGEgTGlmZSBJbnN1cmFuY2VAaW50ZXJsb2Nr",
-   "source": "ransomware.live",
-   "published": "2026-12-11T17:51:12.311792+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "PT Perta Life Insurance, a national life insurance company in Indonesia formerly known as PT Asuransi Jiwa Tugu Mandiri, had built its reputation on providing comprehensive protection and investment opportunities to individuals and organizations seeking reliable coverage and financial security...."
-  },
-  {
-   "id": "bb23b3f9c021",
-   "title": "iah6477 claims alltech (IE)",
-   "url": "https://www.ransomware.live/id/YWxsdGVjaEBpYWg2NDc3",
-   "source": "ransomware.live",
-   "published": "2026-12-11T17:50:31.746137+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Size: 762.6 GiB"
-  },
-  {
-   "id": "2d9d24c4cf14",
-   "title": "iah6477 claims finishline (US)",
-   "url": "https://www.ransomware.live/id/ZmluaXNobGluZUBpYWg2NDc3",
-   "source": "ransomware.live",
-   "published": "2026-12-11T17:49:59.391888+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Size: 568.6 GiB"
-  },
-  {
-   "id": "7b475d57bb58",
-   "title": "iah6477 claims wisintl",
-   "url": "https://www.ransomware.live/id/d2lzaW50bEBpYWg2NDc3",
-   "source": "ransomware.live",
-   "published": "2026-12-11T17:49:26.948293+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Size: 77.8 GiB"
-  },
-  {
-   "id": "8e4af7e3ee99",
-   "title": "iah6477 claims woodgrain (US)",
-   "url": "https://www.ransomware.live/id/d29vZGdyYWluQGlhaDY0Nzc=",
-   "source": "ransomware.live",
-   "published": "2026-12-11T17:48:54.308456+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Size: 846.7 GiB"
-  },
-  {
-   "id": "188a79615be8",
-   "title": "Unpatched critical orjson Python library flaws allow code execution",
-   "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-   "source": "rss:bleepingcomputer",
-   "published": "2026-12-11T17:48:35+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]"
-  },
-  {
-   "id": "e4a00a27748d",
-   "title": "FL Studio tells users 'please update' to fix code execution flaw",
-   "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-   "source": "rss:bleepingcomputer",
-   "published": "2026-12-11T17:30:58+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file..."
-  },
-  {
-   "id": "88d46dfe3d00",
-   "title": "Critical Windows vulnerability is under mass exploitation by a hacker",
-   "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-   "source": "hn",
-   "published": "2026-12-11T17:01:37+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "Hacker News: 15 points, 1 comments."
-  },
-  {
-   "id": "86d482ace0ae",
-   "title": "thegentlemen claims Law Offices of Brian J Breiter (US)",
-   "url": "https://www.ransomware.live/id/TGF3IE9mZmljZXMgb2YgQnJpYW4gSiBCcmVpdGVyQHRoZWdlbnRsZW1lbg==",
-   "source": "ransomware.live",
-   "published": "2026-12-11T16:56:31.100133+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "brianbreiter.com Law Offices of Brian J. Breiter, LLP — plaintiff-only personal injury and wrongful death trial firm, founded 1995, HQ in Los Angeles with Miami and Fort Lauderdale offices; ~16 attorneys, revenue under $5M.Handles catastrophic injury and wrongful death (TBI, spinal cord,..."
-  },
-  {
-   "id": "b2373190881c",
-   "title": "thegentlemen claims AFC Industries (US)",
-   "url": "https://www.ransomware.live/id/QUZDIEluZHVzdHJpZXNAdGhlZ2VudGxlbWVu",
-   "source": "ransomware.live",
-   "published": "2026-12-11T16:56:24.161146+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "afcind.com A.F.C. Industries, Inc. (College Point, Queens, 13-16 133rd Place; ~95,000 sq ft plant, 1994) makes ergonomic workstations and medical carts; 41 employees per NYC filings, so revenue is ~$15–25M, not ZoomInfo's $61M — its industry, CFO, investors and deals were copied from an unrelated..."
   }
  ]
 }
