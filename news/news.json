@@ -1,7 +1,140 @@
 {
- "generated": "2026-12-18T19:56:44.498600+00:00",
+ "generated": "2026-12-18T23:25:12.031301+00:00",
  "count": 500,
  "items": [
+  {
+   "id": "588c001b9638",
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "source": "rss:bleepingcomputer",
+   "published": "2026-12-18T22:41:27+00:00",
+   "category": "breach",
+   "score": 33.0,
+   "cves": [],
+   "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]"
+  },
+  {
+   "id": "7700386f5fc0",
+   "title": "CVE-2026-144287 - Use after free in the TCP listen handler in FreeRTOS-Plus-TCP",
+   "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-236-aws/",
+   "source": "rss:aws-security-bulletins",
+   "published": "2026-12-18T22:22:05+00:00",
+   "category": "vulnerability",
+   "score": 33.0,
+   "cves": [
+    "CVE-2026-144287"
+   ],
+   "summary": "Bulletin ID: 2026-236-AWS Publication Date: 12/18/2026 12:30 PM PST Description: We are aware of CVE-2026-144287, an issue in the TCP listen handler in FreeRTOS-Plus-TCP. A remote unauthenticated actor who can exhaust the device's heap and then send a TCP connection request might crash the device..."
+  },
+  {
+   "id": "d7391aa80ea3",
+   "title": "Issue with FreeRTOS-Plus-TCP - TCP, NetBIOS and DHCP packet handling issues (CVE-2026-154233, CVE-2026-154234, CVE-2026-154235)",
+   "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-235-aws/",
+   "source": "rss:aws-security-bulletins",
+   "published": "2026-12-18T22:21:56+00:00",
+   "category": "vulnerability",
+   "score": 33.0,
+   "cves": [
+    "CVE-2026-154233",
+    "CVE-2026-154234",
+    "CVE-2026-154235"
+   ],
+   "summary": "Bulletin ID: 2026-235-AWS Publication Date: 12/18/2026 12:30 PM PST Description: We are aware of CVE-2026-154233, an issue in TCP reply option handling in FreeRTOS-Plus-TCP versions 4.0.0 through 4.4.2. On builds with IPv6 support enabled that use buffer allocation scheme 2 with a network driver..."
+  },
+  {
+   "id": "59df1bf5b141",
+   "title": "Issue with AWS Lambda Deploy GitHub Action - Credential disclosure issues in deployment package creation (CVE-2026-155687, CVE-2026-155688)",
+   "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-234-aws/",
+   "source": "rss:aws-security-bulletins",
+   "published": "2026-12-18T22:21:48+00:00",
+   "category": "vulnerability",
+   "score": 70.0,
+   "cves": [
+    "CVE-2026-155687",
+    "CVE-2026-155688"
+   ],
+   "summary": "Bulletin ID: 2026-234-AWS Publication Date: 12/18/2026 12:00 PM PST Description: We are aware of CVE-2026-155687, an issue in the code artifact packaging in the AWS Lambda Deploy GitHub Action before 1.2.0. This issue might allow an actor who can add files to the artifact directory to obtain the..."
+  },
+  {
+   "id": "babdc1aeb26f",
+   "title": "Issue with Deep Java Library (DJL) - Model loading and remote URL loading issues (CVE-2026-155221, CVE-2026-155222)",
+   "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-233-aws/",
+   "source": "rss:aws-security-bulletins",
+   "published": "2026-12-18T22:21:35+00:00",
+   "category": "vulnerability",
+   "score": 33.0,
+   "cves": [
+    "CVE-2026-155221",
+    "CVE-2026-155222"
+   ],
+   "summary": "Bulletin ID: 2026-233-AWS Publication Date: 12/18/2026 11:30 AM PST Description: We are aware of CVE-2026-155221, an issue in model loading in Deep Java Library (DJL) before 0.37.0. Loading a model package that bundles Java source files might allow an actor who controls the package to run arbitrary..."
+  },
+  {
+   "id": "0ababcd0dd47",
+   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+   "source": "rss:darkreading",
+   "published": "2026-12-18T21:36:22+00:00",
+   "category": "advisory",
+   "score": 23.0,
+   "cves": [],
+   "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era."
+  },
+  {
+   "id": "df3b2bb1cd27",
+   "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+   "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+   "source": "hn",
+   "published": "2026-12-18T21:27:37+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 136 points, 159 comments."
+  },
+  {
+   "id": "89e02b3d7736",
+   "title": "FreshBooks takes accounting platform offline after security threat",
+   "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+   "source": "rss:bleepingcomputer",
+   "published": "2026-12-18T21:11:31+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]"
+  },
+  {
+   "id": "ae9b9bd2f787",
+   "title": "Apple convinces US judge to cut $110.7M patent verdict to $2",
+   "url": "https://www.reuters.com/legal/legalindustry/apple-convinces-us-judge-cut-1107-million-patent-verdict-2-2026-12-18/",
+   "source": "hn",
+   "published": "2026-12-18T20:54:51+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 27 points, 3 comments."
+  },
+  {
+   "id": "c7a1fd0f2f1b",
+   "title": "New versions of CockroachDB are going to be closed source",
+   "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+   "source": "hn",
+   "published": "2026-12-18T20:50:26+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 140 points, 94 comments."
+  },
+  {
+   "id": "7fd24f8855e8",
+   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+   "source": "rss:bleepingcomputer",
+   "published": "2026-12-18T20:12:09+00:00",
+   "category": "breach",
+   "score": 33.0,
+   "cves": [],
+   "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]"
+  },
   {
    "id": "483e3e2dca3a",
    "title": "Side-channel attack could leak 1Password vault data to any site",
@@ -12,6 +145,17 @@
    "score": 53.0,
    "cves": [],
    "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]"
+  },
+  {
+   "id": "3bcd4dd3635c",
+   "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+   "source": "hn",
+   "published": "2026-12-18T19:51:41+00:00",
+   "category": "advisory",
+   "score": 23.0,
+   "cves": [],
+   "summary": "Hacker News: 15 points, 1 comments."
   },
   {
    "id": "9cb6324f1d84",
@@ -25,6 +169,17 @@
    "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog."
   },
   {
+   "id": "305c30151fc5",
+   "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+   "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+   "source": "rss:theregister-security",
+   "published": "2026-12-18T18:06:04+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon"
+  },
+  {
    "id": "3f7cfb7c7d37",
    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
    "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
@@ -34,19 +189,6 @@
    "score": 11.0,
    "cves": [],
    "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually..."
-  },
-  {
-   "id": "76687b0fff96",
-   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "source": "rss:thehackernews",
-   "published": "2026-12-18T17:44:35+00:00",
-   "category": "vulnerability",
-   "score": 33.0,
-   "cves": [
-    "CVE-2026-146888"
-   ],
-   "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below -..."
   },
   {
    "id": "e04e416afafe",
@@ -60,13 +202,35 @@
    "summary": "Hacker News: 11 points, 0 comments."
   },
   {
+   "id": "9f6037d323bf",
+   "title": "Formally Verified TypeScript",
+   "url": "https://www.tla-ts.com/blog",
+   "source": "hn",
+   "published": "2026-12-18T17:16:57+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 12 points, 2 comments."
+  },
+  {
+   "id": "fa0aa3d5a0c6",
+   "title": "Shiba claims City And County Of Honolulu (US)",
+   "url": "https://www.ransomware.live/id/Q2l0eSBBbmQgQ291bnR5IE9mIEhvbm9sdWx1QFNoaWJh",
+   "source": "ransomware.live",
+   "published": "2026-12-18T17:15:38.086881+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "City & County of Honolulu, Hawaii is the consolidated city and county government for the State of Hawaii’s capital and the island of Oʻahu, including the City of Honolulu and several outlying islands. It operates as a local government agency with a mayor and council, providing public safety,..."
+  },
+  {
    "id": "1834eeeb5a5b",
    "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
    "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
    "source": "hn",
    "published": "2026-12-18T16:48:29+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 15 points, 10 comments."
   },
@@ -77,7 +241,7 @@
    "source": "hn",
    "published": "2026-12-18T16:40:13+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 12 points, 4 comments."
   },
@@ -88,7 +252,7 @@
    "source": "rss:github-security-blog",
    "published": "2026-12-18T16:00:00+00:00",
    "category": "other",
-   "score": 36.0,
+   "score": 31.0,
    "cves": [],
    "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog ."
   },
@@ -99,7 +263,7 @@
    "source": "rss:therecord",
    "published": "2026-12-18T15:22:00+00:00",
    "category": "breach",
-   "score": 43.0,
+   "score": 38.0,
    "cves": [
     "CVE-2017-10271"
    ],
@@ -112,7 +276,7 @@
    "source": "rss:therecord",
    "published": "2026-12-18T15:21:00+00:00",
    "category": "breach",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach."
   },
@@ -123,7 +287,7 @@
    "source": "hn",
    "published": "2026-12-18T15:06:56+00:00",
    "category": "other",
-   "score": 36.0,
+   "score": 31.0,
    "cves": [],
    "summary": "Hacker News: 11 points, 1 comments."
   },
@@ -134,7 +298,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-18T15:00:10+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]"
   },
@@ -145,7 +309,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-18T15:00:00+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "If your team can't report time to ownership, you need to build that metric."
   },
@@ -156,7 +320,7 @@
    "source": "rss:securityweek",
    "published": "2026-12-18T14:36:17+00:00",
    "category": "breach",
-   "score": 58.0,
+   "score": 53.0,
    "cves": [],
    "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek ."
   },
@@ -167,7 +331,7 @@
    "source": "rss:securityweek",
    "published": "2026-12-18T14:31:09+00:00",
    "category": "breach",
-   "score": 58.0,
+   "score": 53.0,
    "cves": [],
    "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek ."
   },
@@ -178,7 +342,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-18T14:27:00+00:00",
    "category": "breach",
-   "score": 58.0,
+   "score": 53.0,
    "cves": [],
    "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls"
   },
@@ -189,7 +353,7 @@
    "source": "ransomware.live",
    "published": "2026-12-18T14:20:26.766491+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "IQVIA’s archive exposes global workforce, clinical and commercial operations at scale. One employee-migration export contains 56,934 populated personnel rows, with more than 55,000 distinct employee IDs and work-email strings, linking staff to managers, business units, offices and roles...."
   },
@@ -200,7 +364,7 @@
    "source": "hn",
    "published": "2026-12-18T14:16:44+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 10 points, 0 comments."
   },
@@ -211,7 +375,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-18T14:00:00+00:00",
    "category": "supply-chain",
-   "score": 48.0,
+   "score": 43.0,
    "cves": [],
    "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk."
   },
@@ -755,6 +919,17 @@
    "summary": "In this Help Net Security video, Phil Greenwood, founder of CodeIntero, looks at three incidents and what they show about third-party vendor risk. Greenwood says a questionnaire records what a vendor says on one day, but the software keeps changing after that. He covers three controls. The first..."
   },
   {
+   "id": "3c223e17388a",
+   "title": "Montenegro Requires Identity Checks for .me Registrants and 25 Years Retention",
+   "url": "https://circleid.com/posts/montenegro-requires-identity-checks-for-.me-registrants-and-25-years-of-data-retention",
+   "source": "hn",
+   "published": "2026-12-18T05:32:42+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 13 points, 0 comments."
+  },
+  {
    "id": "44188b915f88",
    "title": "Old OT vulnerabilities can stay dangerous for years",
    "url": "https://www.helpnetsecurity.com/2026/12/18/patch-ot-vulnerabilities/",
@@ -948,6 +1123,100 @@
    "summary": "SPONSORED EXPLAINER: More threats, unified protection"
   },
   {
+   "id": "4b399dbff893",
+   "title": "CISA KEV: Mitel MiCollab: Mitel MiCollab OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+   "source": "kev",
+   "published": "2026-12-18T00:00:00+00:00",
+   "category": "vulnerability",
+   "score": 63.0,
+   "cves": [
+    "CVE-2026-146857",
+    "CVE-2026-146859",
+    "CVE-2026-146888",
+    "CVE-2026-155112"
+   ],
+   "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of..."
+  },
+  {
+   "id": "cd6ee4f63cb4",
+   "title": "CISA KEV: Acronis Acronis Backup: Acronis Backup Improper Authorization Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+   "source": "kev",
+   "published": "2026-12-18T00:00:00+00:00",
+   "category": "vulnerability",
+   "score": 58.0,
+   "cves": [
+    "CVE-2026-152070"
+   ],
+   "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation."
+  },
+  {
+   "id": "79661c01de94",
+   "title": "CISA KEV: Acronis Acronis Backup: Acronis Backup OS Command Injection Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+   "source": "kev",
+   "published": "2026-12-18T00:00:00+00:00",
+   "category": "vulnerability",
+   "score": 58.0,
+   "cves": [
+    "CVE-2026-152079"
+   ],
+   "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation."
+  },
+  {
+   "id": "a2c40dd824dc",
+   "title": "CISA KEV: Mitel MiCollab: Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+   "source": "kev",
+   "published": "2026-12-18T00:00:00+00:00",
+   "category": "vulnerability",
+   "score": 58.0,
+   "cves": [
+    "CVE-2026-146879"
+   ],
+   "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful..."
+  },
+  {
+   "id": "4c6312377439",
+   "title": "CISA KEV: Mitel MiCollab and MiVoice: Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+   "source": "kev",
+   "published": "2026-12-18T00:00:00+00:00",
+   "category": "vulnerability",
+   "score": 58.0,
+   "cves": [
+    "CVE-2026-146868"
+   ],
+   "summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient..."
+  },
+  {
+   "id": "c07c7ad7a3f6",
+   "title": "CISA KEV: Mitel MiCollab: Mitel MiCollab Untrusted Search Path Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+   "source": "kev",
+   "published": "2026-12-18T00:00:00+00:00",
+   "category": "vulnerability",
+   "score": 100.0,
+   "cves": [
+    "CVE-2026-155117"
+   ],
+   "summary": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files."
+  },
+  {
+   "id": "815de9216eea",
+   "title": "CISA KEV: Mitel MiCollab: Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+   "source": "kev",
+   "published": "2026-12-18T00:00:00+00:00",
+   "category": "vulnerability",
+   "score": 58.0,
+   "cves": [
+    "CVE-2026-155111"
+   ],
+   "summary": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful..."
+  },
+  {
    "id": "91706a6749a5",
    "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
    "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
@@ -965,7 +1234,7 @@
    "source": "hn",
    "published": "2026-12-17T23:16:25+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 10 points, 2 comments."
   },
@@ -976,7 +1245,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-17T22:55:02+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다."
   },
@@ -987,9 +1256,9 @@
    "source": "rss:aws-security-bulletins",
    "published": "2026-12-17T22:42:51+00:00",
    "category": "vulnerability",
-   "score": 35.0,
+   "score": 32.0,
    "cves": [],
-   "summary": "Bulletin ID: 2026-232-AWS Publication Date: 12/17/2026 14:00 PM PST Description: AWS is aware of security releases that the PHP Foundation published on December 17, 2026. PHP versions 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1 address 15 issues across the PHP 8.2, 8.3, 8.4, 8.5, and 8.6 branches. We..."
+   "summary": "Bulletin ID: 2026-232-AWS Publication Date: 12/17/2026 14:00 PM PST Description: AWS is aware of security releases that the PHP Foundation published on December 17, 2026. PHP versions 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1 address 15 issues across the PHP 8.2, 8.3, 8.4, 8.5, and 8.6 branches...."
   },
   {
    "id": "1936aecf6fe1",
@@ -998,11 +1267,11 @@
    "source": "rss:aws-security-bulletins",
    "published": "2026-12-17T22:42:42+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [
     "CVE-2026-154223"
    ],
-   "summary": "Bulletin ID: 2026-231-AWS Publication Date: 12/17/2026 13:00 PM PST Description: We identified CVE-2026-154223, an issue in the MQTT5 client in aws-c-mqtt versions 0.8.0 through 1.1.1. The client did not check that an acknowledgement packet from the broker matched the type of the pending operation..."
+   "summary": "Bulletin ID: 2026-231-AWS Publication Date: 12/17/2026 13:00 PM PST Description: We identified CVE-2026-154223, an issue in the MQTT5 client in aws-c-mqtt versions 0.8.0 through 1.1.1. The client did not check that an acknowledgement packet from the broker matched the type of the pending..."
   },
   {
    "id": "c70fa2972edd",
@@ -1011,7 +1280,7 @@
    "source": "rss:aws-security-bulletins",
    "published": "2026-12-17T22:42:32+00:00",
    "category": "advisory",
-   "score": 30.0,
+   "score": 27.0,
    "cves": [],
    "summary": "Bulletin ID: 2026-230-AWS Publication Date: 12/17/2026 12:30 PM PST Description: We are aware of five issues in Loom for AWS. These issues involve access controls between users and resource groups, stored credential handling, and the OAuth sign-in flow. Version 1.10.6 or later resolves all five..."
   },
@@ -1022,7 +1291,7 @@
    "source": "rss:aws-security-bulletins",
    "published": "2026-12-17T22:42:23+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [
     "CVE-2026-150292",
     "CVE-2026-150370"
@@ -1036,11 +1305,11 @@
    "source": "rss:aws-security-bulletins",
    "published": "2026-12-17T22:42:06+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [
     "CVE-2026-152764"
    ],
-   "summary": "Bulletin ID: 2026-227-AWS Publication Date: 12/17/2026 09:00 AM PST Description: We are aware of CVE-2026-152764, an issue in the request handling of aws-smithy-http-server before 0.69.0 and aws-smithy-legacy-http-server before 0.68.0. Under specific conditions, a remote unauthenticated actor might..."
+   "summary": "Bulletin ID: 2026-227-AWS Publication Date: 12/17/2026 09:00 AM PST Description: We are aware of CVE-2026-152764, an issue in the request handling of aws-smithy-http-server before 0.69.0 and aws-smithy-legacy-http-server before 0.68.0. Under specific conditions, a remote unauthenticated actor..."
   },
   {
    "id": "ac23dc55b3f5",
@@ -1049,7 +1318,7 @@
    "source": "rss:aws-security-bulletins",
    "published": "2026-12-17T22:41:55+00:00",
    "category": "vulnerability",
-   "score": 40.0,
+   "score": 37.0,
    "cves": [
     "CVE-2026-151627",
     "CVE-2026-151628"
@@ -1063,7 +1332,7 @@
    "source": "rss:aws-security-bulletins",
    "published": "2026-12-17T22:41:44+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [
     "CVE-2026-127506",
     "CVE-2026-127507",
@@ -1078,7 +1347,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-17T22:35:32+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions."
   },
@@ -1089,7 +1358,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-17T22:28:50+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Unit 42 spotted the extortionists using the AI framework to target orgs"
   },
@@ -1100,7 +1369,7 @@
    "source": "ransomware.live",
    "published": "2026-12-17T22:24:00.154758+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "--- Blackstone is the largest alternative asset manager in the world, roughly $1.1tn AUM. We hold 1,156 submissions pulled from behind their document gate: post ID, dates, slug, title, status, type, author, and the originating distributor for each item across 13 distinct distributors. This is not..."
   },
@@ -1111,7 +1380,7 @@
    "source": "ransomware.live",
    "published": "2026-12-17T22:23:24.262388+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "--- eToro is the Israeli retail trading platform, roughly 3 million funded accounts globally. We hold 486,064 named accounts: username, first name, last name, country, verification state, verification level, account status and account type. 115,800 are verified. Limits, stated before you find..."
   },
@@ -1122,7 +1391,7 @@
    "source": "ransomware.live",
    "published": "2026-12-17T22:22:47.826954+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "--- Chainstack is the managed blockchain node provider. IMPORTANT: the API keys in this set no longer work. All 14 were tested against core.chainstack.com - the .dev host has been retired to .com - and every one returns \"access token missing or invalid\". Basic auth with the stored credentials..."
   },
@@ -1133,7 +1402,7 @@
    "source": "ransomware.live",
    "published": "2026-12-17T22:22:09.952277+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "--- Bain Capital is the Boston private-markets firm, roughly $185bn AUM across buyout, credit, ventures and real estate. We hold their CRM estate - nine files, four contact and email tables across two separate CRMs, plus a WordPress community user base and a D9 user table: - 4,435 contacts in the..."
   },
@@ -1144,7 +1413,7 @@
    "source": "ransomware.live",
    "published": "2026-12-17T22:13:37.104922+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Data is being prepared for publication."
   },
@@ -1155,7 +1424,7 @@
    "source": "hn",
    "published": "2026-12-17T22:04:19+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 10 points, 2 comments."
   },
@@ -1166,7 +1435,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-17T22:02:00+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "'First public signal' that spyware companies are using commercial LLMs to develop attack chains"
   },
@@ -1177,7 +1446,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-17T21:30:07+00:00",
    "category": "breach",
-   "score": 53.0,
+   "score": 50.0,
    "cves": [],
    "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety."
   },
@@ -1188,7 +1457,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-17T21:06:00+00:00",
    "category": "other",
-   "score": 31.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Small test hints at shoulder-surfing risks while shredded Epstein documents pieced back together"
   },
@@ -1199,7 +1468,7 @@
    "source": "ransomware.live",
    "published": "2026-12-17T20:50:41.596303+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -1210,7 +1479,7 @@
    "source": "ransomware.live",
    "published": "2026-12-17T20:50:04.297587+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -1221,7 +1490,7 @@
    "source": "ransomware.live",
    "published": "2026-12-17T20:49:25.503485+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "United States"
   },
@@ -1232,7 +1501,7 @@
    "source": "ransomware.live",
    "published": "2026-12-17T20:48:52.072639+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "United States"
   },
@@ -1243,7 +1512,7 @@
    "source": "ransomware.live",
    "published": "2026-12-17T20:48:18.248050+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "United States"
   },
@@ -1254,7 +1523,7 @@
    "source": "ransomware.live",
    "published": "2026-12-17T20:47:44.452889+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "United States"
   },
@@ -1265,7 +1534,7 @@
    "source": "ransomware.live",
    "published": "2026-12-17T20:46:52.887714+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": ""
   },
@@ -1276,7 +1545,7 @@
    "source": "ransomware.live",
    "published": "2026-12-17T20:46:13.686423+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Data is being prepared for publication."
   },
@@ -1287,7 +1556,7 @@
    "source": "hn",
    "published": "2026-12-17T20:44:55+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [
     "CVE-2026-127227"
    ],
@@ -1300,7 +1569,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-17T20:32:23+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Nodle deploys Mutual Contact Discovery protocol to bring contacts together in private"
   },
@@ -1311,7 +1580,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-17T20:19:23+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]"
   },
@@ -4292,7 +4561,7 @@
    "source": "kev",
    "published": "2026-12-16T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 55.0,
+   "score": 60.0,
    "cves": [
     "CVE-2026-131524"
    ],
@@ -5359,248 +5628,6 @@
     "CVE-2026-141110"
    ],
    "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication..."
-  },
-  {
-   "id": "dbf7a98c23ae",
-   "title": "Cloudflare lands $8.6+ billion deal as AI agents drive up CPU demand",
-   "url": "https://www.helpnetsecurity.com/2026/12/15/cloudflare-8-6-billion-agreement/",
-   "source": "rss:helpnetsecurity",
-   "published": "2026-12-15T12:33:13+00:00",
-   "category": "other",
-   "score": 40.0,
-   "cves": [],
-   "summary": "Cloudflare has announced it is entering a seven-year agreement for more than $8.6 billion with a leading U.S.-based AI company. The deal consists of a $7.9 billion contract for CPU compute infrastructure and an expansion of the customer’s commitment with a pool-of-funds agreement for more than..."
-  },
-  {
-   "id": "866fbb085ee1",
-   "title": "Attackers got Microsoft’s own servers to vouch for phishing emails spoofing over 100 brands",
-   "url": "https://www.helpnetsecurity.com/2026/12/15/microsoft-365-softseal-spoofing-phishing/",
-   "source": "rss:helpnetsecurity",
-   "published": "2026-12-15T12:31:29+00:00",
-   "category": "other",
-   "score": 28.0,
-   "cves": [],
-   "summary": "For about two months, attackers abused standard Microsoft 365 features to send phishing emails that impersonated over 100 top-tier brands and passed the email authentication checks meant to catch them, Guardio Labs found. SoftSeal attack chain ( Source: Guardio) Guardio, which has named the..."
-  },
-  {
-   "id": "633d4c36f9af",
-   "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
-   "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
-   "source": "rss:securityweek",
-   "published": "2026-12-15T12:28:46+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek ."
-  },
-  {
-   "id": "e4fb9b9efd27",
-   "title": "medusalocker claims Mineracao Santa Edwiges Extracao E Britamento Ltda (BR)",
-   "url": "https://www.ransomware.live/id/TWluZXJhY2FvIFNhbnRhIEVkd2lnZXMgRXh0cmFjYW8gRSBCcml0YW1lbnRvIEx0ZGFAbWVkdXNhbG9ja2Vy",
-   "source": "ransomware.live",
-   "published": "2026-12-15T12:09:25.516171+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Data is being prepared for publication."
-  },
-  {
-   "id": "97a613db5252",
-   "title": "Webinar Today: Testing and Verifying AI Agents",
-   "url": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/",
-   "source": "rss:securityweek",
-   "published": "2026-12-15T12:00:00+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "From Policy to Proof: Inside Legora’s SOC 2 + AIUC-1 Examination The post Webinar Today: Testing and Verifying AI Agents appeared first on SecurityWeek ."
-  },
-  {
-   "id": "e49f74f0a3f7",
-   "title": "OpenAI’s Skydive brings voice-driven computer control to ChatGPT",
-   "url": "https://www.helpnetsecurity.com/2026/12/15/openai-skydive-chatgpt-feature/",
-   "source": "rss:helpnetsecurity",
-   "published": "2026-12-15T11:41:15+00:00",
-   "category": "other",
-   "score": 28.0,
-   "cves": [],
-   "summary": "OpenAI Skydive is a new computer interface that turns spoken or typed instructions into actions, allowing users to control their computers in real time. How Skydive works First-time users can activate Skydive by clicking its icon in the bottom-left corner of the ChatGPT desktop app. Subsequent..."
-  },
-  {
-   "id": "e1089a486192",
-   "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
-   "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
-   "source": "rss:securityweek",
-   "published": "2026-12-15T11:37:57+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek ."
-  },
-  {
-   "id": "d3cd60fdf9bf",
-   "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
-   "url": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
-   "source": "rss:securityweek",
-   "published": "2026-12-15T11:29:22+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million. The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on SecurityWeek ."
-  },
-  {
-   "id": "62a49de440a9",
-   "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-   "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-   "source": "rss:thehackernews",
-   "published": "2026-12-15T11:00:00+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone..."
-  },
-  {
-   "id": "2c8e670e03bf",
-   "title": "Malware slipped into official Mailbird installers and updates for Windows",
-   "url": "https://www.helpnetsecurity.com/2026/12/15/mailbird-next-windows-4-38-2-malware/",
-   "source": "rss:helpnetsecurity",
-   "published": "2026-12-15T10:38:47+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Some copies of the Windows installer and in-app update for Mailbird Next version 4.38.2 carried malware that could give an attacker access to infected computers. Mailbird is a desktop email client that lets people read and send email from several accounts in one inbox, similar to Mozilla..."
-  },
-  {
-   "id": "52e2fa9f8d3c",
-   "title": "Apple 27.3 updates expand Siri AI’s reach into personal data",
-   "url": "https://www.helpnetsecurity.com/2026/12/15/apple-27-3-software-updates/",
-   "source": "rss:helpnetsecurity",
-   "published": "2026-12-15T10:06:47+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Apple has released its 27.3 software updates, expanding Siri AI’s ability to work with personal information across apps and introducing new device security options. The updates also fix vulnerabilities that could allow malicious apps to bypass privacy restrictions and access sensitive data. Siri..."
-  },
-  {
-   "id": "6b84c6e30605",
-   "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-   "source": "rss:bleepingcomputer",
-   "published": "2026-12-15T09:54:27+00:00",
-   "category": "advisory",
-   "score": 15.0,
-   "cves": [],
-   "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]"
-  },
-  {
-   "id": "830218f7b57b",
-   "title": "takahashi claims Fives Group (FR)",
-   "url": "https://www.ransomware.live/id/Rml2ZXMgR3JvdXBAdGFrYWhhc2hp",
-   "source": "ransomware.live",
-   "published": "2026-12-15T09:45:48.582903+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "9,660 project documents · 2.9 GB · 7,592 marked confidential · 1,893 POs and quotes · EUR 15.78M itemized · sample public | Publication deadline: 2027-01-04T08:35:07Z"
-  },
-  {
-   "id": "6efaa6becc47",
-   "title": "takahashi claims Brillio (US)",
-   "url": "https://www.ransomware.live/id/QnJpbGxpb0B0YWthaGFzaGk=",
-   "source": "ransomware.live",
-   "published": "2026-12-15T09:45:11.238713+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "25,685 employees · 13,862 PAN · 13,961 Aadhaar · 4,496 SSN/ITIN · 13,979 bank records · sample public | Publication deadline: 2027-01-04T08:35:07Z"
-  },
-  {
-   "id": "36a4109b6942",
-   "title": "AJ Bell admits intruder accessed customer account information",
-   "url": "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432",
-   "source": "rss:theregister-security",
-   "published": "2026-12-15T09:28:00+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Another British investment platform falls victim to a security breach in less than a week"
-  },
-  {
-   "id": "6f4ec6e47bad",
-   "title": "Gorgona claims fijisportclub.ru (RU)",
-   "url": "https://www.ransomware.live/id/ZmlqaXNwb3J0Y2x1Yi5ydUBHb3Jnb25h",
-   "source": "ransomware.live",
-   "published": "2026-12-15T09:23:43.676450+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Revenue: 4.8m$ · Employees: 20-50 · Data exfiltrated: 1gb financial data"
-  },
-  {
-   "id": "fde9b5b81605",
-   "title": "Open-weight models are a powerful check on market leaders",
-   "url": "https://www.washingtonpost.com/opinions/2026/12/14/open-weight-ai-models-are-essential-competition-innovation/",
-   "source": "hn",
-   "published": "2026-12-15T09:00:11+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 19 points, 0 comments."
-  },
-  {
-   "id": "c3ab90fb3a92",
-   "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-   "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-   "source": "rss:thehackernews",
-   "published": "2026-12-15T08:46:42+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them,..."
-  },
-  {
-   "id": "059fef0eee00",
-   "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
-   "url": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
-   "source": "rss:securityweek",
-   "published": "2026-12-15T07:56:38+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months. The post Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel appeared first on SecurityWeek ."
-  },
-  {
-   "id": "4ab0e34e5b5e",
-   "title": "Barnes & Noble discloses data breach exposing customer info",
-   "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-   "source": "rss:bleepingcomputer",
-   "published": "2026-12-15T07:29:12+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]"
-  },
-  {
-   "id": "71375ffee09c",
-   "title": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
-   "url": "https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant",
-   "source": "hn",
-   "published": "2026-12-15T07:26:51+00:00",
-   "category": "other",
-   "score": 28.0,
-   "cves": [],
-   "summary": "Hacker News: 42 points, 11 comments."
-  },
-  {
-   "id": "6d4c1d558299",
-   "title": "Handsome Boy Hacking Club claims ConnorGP",
-   "url": "https://www.ransomware.live/id/Q29ubm9yR1BASGFuZHNvbWUgQm95IEhhY2tpbmcgQ2x1Yg==",
-   "source": "ransomware.live",
-   "published": "2026-12-15T05:57:19.587509+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Connor Group is a professional services firm (est. 2006, Santa Clara, CA) with 500+ experts serving the CFO, CIO/CTO, and CHRO. Key strengths: IPO advisory (54% Bay Area market share, 270+ deals), M&A (750+ deals), accounting advisory, financial close, and AI/automation. Industry: IPO advisors..."
   }
  ]
 }
