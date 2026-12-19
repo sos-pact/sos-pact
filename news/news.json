@@ -1,7 +1,40 @@
 {
- "generated": "2026-12-18T23:25:12.031301+00:00",
+ "generated": "2026-12-19T02:27:15.376690+00:00",
  "count": 500,
  "items": [
+  {
+   "id": "be79ef35be40",
+   "title": "U.S. soldier convicted of wire fraud over trades on Maduro raid",
+   "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+   "source": "hn",
+   "published": "2026-12-19T01:11:13+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 12 points, 2 comments."
+  },
+  {
+   "id": "0aac0c93d4c4",
+   "title": "Three bugs in Anthropic's verified Rattle parser",
+   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+   "source": "hn",
+   "published": "2026-12-18T23:17:24+00:00",
+   "category": "other",
+   "score": 36.0,
+   "cves": [],
+   "summary": "Hacker News: 267 points, 67 comments."
+  },
+  {
+   "id": "82d8145ebaed",
+   "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+   "url": "https://arxiv.org/abs/2612.14168",
+   "source": "hn",
+   "published": "2026-12-18T23:14:46+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 18 points, 2 comments."
+  },
   {
    "id": "588c001b9638",
    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
@@ -70,6 +103,17 @@
    "summary": "Bulletin ID: 2026-233-AWS Publication Date: 12/18/2026 11:30 AM PST Description: We are aware of CVE-2026-155221, an issue in model loading in Deep Java Library (DJL) before 0.37.0. Loading a model package that bundles Java source files might allow an actor who controls the package to run arbitrary..."
   },
   {
+   "id": "2b744a3e3dd3",
+   "title": "Tempest claims MERCURY DRUG CORPORATION (PH)",
+   "url": "https://www.ransomware.live/id/TUVSQ1VSWSBEUlVHIENPUlBPUkFUSU9OQFRlbXBlc3Q=",
+   "source": "ransomware.live",
+   "published": "2026-12-18T22:04:28.164690+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "TMPST-012. Philippine pharmacy giant's workforce dossier held — 14.7k employees, government IDs, and payroll. Complete export of the ePortal employee database of the Philippines' dominant drugstore chain: 14,675 fully-populated HR records with legal names, home addresses, birth dates, civil..."
+  },
+  {
    "id": "0ababcd0dd47",
    "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
    "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
@@ -90,6 +134,28 @@
    "score": 11.0,
    "cves": [],
    "summary": "Hacker News: 136 points, 159 comments."
+  },
+  {
+   "id": "aa4d3a5bef37",
+   "title": "rhysida claims AidKit",
+   "url": "https://www.ransomware.live/id/QWlkS2l0QHJoeXNpZGE=",
+   "source": "ransomware.live",
+   "published": "2026-12-18T21:17:30.423141+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "AidKit Profiles of 38,704 applicants: name, date of birth, full address, phone, e-mail,income band, race, ethnicity, pregnancy status and due date. applicantinfo holdsabout 80 million key-value rows, up to 1,552 keys per person.USD 105,349,472 paid out in 87,496 grants across 33..."
+  },
+  {
+   "id": "599ddbcc1e27",
+   "title": "rhysida claims Levitt-Safety (CA)",
+   "url": "https://www.ransomware.live/id/TGV2aXR0LVNhZmV0eUByaHlzaWRh",
+   "source": "ransomware.live",
+   "published": "2026-12-18T21:16:57.678532+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Levitt-Safety 218,954 files, 1,030.8 GB63 department shares (HR, Accounting, Audit, Bids & Tenders,Quality Assurance, Service Record Keeping, Fort McMurray, etc.);IT_Folder: passwords, licences, policies, drivers;~500 employee files: SIN, date of birth, home address, banking details,salary,..."
   },
   {
    "id": "89e02b3d7736",
@@ -114,6 +180,17 @@
    "summary": "Hacker News: 27 points, 3 comments."
   },
   {
+   "id": "374d3d85906a",
+   "title": "Alduin claims Carlsberg Polska (PL)",
+   "url": "https://www.ransomware.live/id/Q2FybHNiZXJnIFBvbHNrYUBBbGR1aW4=",
+   "source": "ransomware.live",
+   "published": "2026-12-18T20:50:45.703168+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Carlsberg Polska, a Polish company specializing in the production and marketing of beer, reportedly had a leaked 78,577 KB JSONL file containing B2B customers data, including names and surnames, email addresses and phone numbers, commercial and administrative information (customer ID, ERP code,..."
+  },
+  {
    "id": "c7a1fd0f2f1b",
    "title": "New versions of CockroachDB are going to be closed source",
    "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
@@ -122,7 +199,18 @@
    "category": "other",
    "score": 11.0,
    "cves": [],
-   "summary": "Hacker News: 140 points, 94 comments."
+   "summary": "Hacker News: 228 points, 148 comments."
+  },
+  {
+   "id": "5691a85abb59",
+   "title": "2027 Dataleaks claims Chiomenti (IT)",
+   "url": "https://www.ransomware.live/id/Q2hpb21lbnRpQDIwMjcgRGF0YWxlYWtz",
+   "source": "ransomware.live",
+   "published": "2026-12-18T20:50:22.105498+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Chiomenti’s archive exposes a live acquisition machine: shopping-centre sale drafts, transitional handover requirements, tenant-contract reviews and tax analysis moving through legal and commercial workstreams into December 2026. The deal papers show how ownership and operations would change..."
   },
   {
    "id": "7fd24f8855e8",
@@ -131,7 +219,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-18T20:12:09+00:00",
    "category": "breach",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]"
   },
@@ -142,7 +230,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-18T19:54:51+00:00",
    "category": "vulnerability",
-   "score": 53.0,
+   "score": 48.0,
    "cves": [],
    "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]"
   },
@@ -153,7 +241,7 @@
    "source": "hn",
    "published": "2026-12-18T19:51:41+00:00",
    "category": "advisory",
-   "score": 23.0,
+   "score": 18.0,
    "cves": [],
    "summary": "Hacker News: 15 points, 1 comments."
   },
@@ -164,7 +252,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-18T18:38:26+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog."
   },
@@ -175,7 +263,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-18T18:06:04+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon"
   },
@@ -186,7 +274,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-18T17:45:31+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually..."
   },
@@ -197,7 +285,7 @@
    "source": "hn",
    "published": "2026-12-18T17:42:37+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 11 points, 0 comments."
   },
@@ -232,7 +320,7 @@
    "category": "other",
    "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 15 points, 10 comments."
+   "summary": "Hacker News: 101 points, 75 comments."
   },
   {
    "id": "5fe17be173f7",
@@ -1030,7 +1118,7 @@
    "source": "ransomware.live",
    "published": "2026-12-18T02:22:01.172692+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Core Organizational Business Documents (Highest Value): FCAS (Spanish Cooperation Fund) 7,724 items, SharePoint (SharePoint Document Library) 2,857 items, CAMINOS RURALES 1,484 items, MINSAL Liquidaciones e Informes (Ministry of Health Settlements) 1,380 items, Calls for Proposals 2010–2014:..."
   },
@@ -1041,7 +1129,7 @@
    "source": "ransomware.live",
    "published": "2026-12-18T01:27:22.843416+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] Wilshire Law Firm is a United States-based personal injury law firm headquartered in Los Angeles, California. It operates within the legal services industry, representing clients in cases involving car accidents, workplace injuries, employment disputes, and other personal injury..."
   },
@@ -1052,7 +1140,7 @@
    "source": "ransomware.live",
    "published": "2026-12-18T01:26:59.677575+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "A Philippine-based Pepsi-Cola Manufacturing and Distribution Company. Sector: Pepsi-Cola Manufacturing and Distribution Company. Location: Muntinlupa City. Revenue: $ 800 Million. Employees: 5000. Deadline: 2026-12-15 14:05 UTC."
   },
@@ -1063,7 +1151,7 @@
    "source": "ransomware.live",
    "published": "2026-12-18T01:10:47.081561+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Data is being prepared for publication."
   },
@@ -1074,7 +1162,7 @@
    "source": "ransomware.live",
    "published": "2026-12-18T01:10:16.157451+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Data is being prepared for publication."
   },
@@ -1085,7 +1173,7 @@
    "source": "rss:sans-isc",
    "published": "2026-12-18T01:04:20+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&#;x26;#;39;s) are..."
   },
@@ -1096,7 +1184,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-18T01:00:00+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "SPONSORED EXPLAINER: Closing the dual exposure window"
   },
@@ -1107,7 +1195,7 @@
    "source": "hn",
    "published": "2026-12-18T00:10:41+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 40 points, 10 comments."
   },
@@ -1118,7 +1206,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-18T00:01:00+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "SPONSORED EXPLAINER: More threats, unified protection"
   },
@@ -1129,7 +1217,7 @@
    "source": "kev",
    "published": "2026-12-18T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 63.0,
+   "score": 60.0,
    "cves": [
     "CVE-2026-146857",
     "CVE-2026-146859",
@@ -1145,7 +1233,7 @@
    "source": "kev",
    "published": "2026-12-18T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2026-152070"
    ],
@@ -1158,7 +1246,7 @@
    "source": "kev",
    "published": "2026-12-18T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2026-152079"
    ],
@@ -1171,7 +1259,7 @@
    "source": "kev",
    "published": "2026-12-18T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2026-146879"
    ],
@@ -1184,7 +1272,7 @@
    "source": "kev",
    "published": "2026-12-18T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2026-146868"
    ],
@@ -1210,7 +1298,7 @@
    "source": "kev",
    "published": "2026-12-18T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2026-155111"
    ],
@@ -1223,7 +1311,7 @@
    "source": "rss:github-security-blog",
    "published": "2026-12-17T23:34:10+00:00",
    "category": "other",
-   "score": 31.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The..."
   },
@@ -2716,7 +2804,7 @@
    "cves": [
     "CVE-2026-133146"
    ],
-   "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service..."
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first..."
   },
   {
    "id": "2b39fa5c5ed5",
@@ -4561,7 +4649,7 @@
    "source": "kev",
    "published": "2026-12-16T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 60.0,
+   "score": 55.0,
    "cves": [
     "CVE-2026-131524"
    ],
@@ -5536,98 +5624,6 @@
    "score": 20.0,
    "cves": [],
    "summary": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited."
-  },
-  {
-   "id": "74434a584cef",
-   "title": "azur claims State of Alberta [UPDATE] (CA)",
-   "url": "https://www.ransomware.live/id/U3RhdGUgb2YgQWxiZXJ0YSBbVVBEQVRFXUBhenVy",
-   "source": "ransomware.live",
-   "published": "2026-12-15T13:28:13.134480+00:00",
-   "category": "ransomware",
-   "score": 20.0,
-   "cves": [],
-   "summary": "Status: leaked | Data size: 523GB State of Alberta Our Twitter : https://x.com/azur1337 LEAKED - Wildfire data (FIRE_PROD): fires, incidents, operations, weather - HR & Finance (PII): employees, earnings, invoices - Azure Storage: 26 accounts, 415 GB - Aviation: aircraft, contracts, vendors -..."
-  },
-  {
-   "id": "d60d89df4933",
-   "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
-   "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
-   "source": "rss:securityweek",
-   "published": "2026-12-15T13:24:51+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores appeared first on SecurityWeek ."
-  },
-  {
-   "id": "2d9fee8052b0",
-   "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
-   "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
-   "source": "rss:securityweek",
-   "published": "2026-12-15T13:19:29+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek ."
-  },
-  {
-   "id": "b6fc770fd430",
-   "title": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
-   "url": "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/",
-   "source": "rss:helpnetsecurity",
-   "published": "2026-12-15T13:14:58+00:00",
-   "category": "vulnerability",
-   "score": 25.0,
-   "cves": [
-    "CVE-2026-140097"
-   ],
-   "summary": "Attackers are looking for publicly-accessible Vite development server instances and exploiting a new(ish) vulnerability (CVE-2026-140097) to deploy implants and steal credentials, threat intelligence firm Lupovis warns. Actively xploited weeks before CISA’s warning CVE-2026-140097, an Improper..."
-  },
-  {
-   "id": "059401a5b89f",
-   "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
-   "source": "rss:darkreading",
-   "published": "2026-12-15T13:00:00+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations."
-  },
-  {
-   "id": "1ac973e1f6fc",
-   "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
-   "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
-   "source": "rss:securityweek",
-   "published": "2026-12-15T12:54:33+00:00",
-   "category": "supply-chain",
-   "score": 40.0,
-   "cves": [],
-   "summary": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek ."
-  },
-  {
-   "id": "d1fe99877d8e",
-   "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-   "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-   "source": "rss:thehackernews",
-   "published": "2026-12-15T12:40:00+00:00",
-   "category": "advisory",
-   "score": 15.0,
-   "cves": [],
-   "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an..."
-  },
-  {
-   "id": "62d3a9ee5217",
-   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-   "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-   "source": "rss:thehackernews",
-   "published": "2026-12-15T12:35:00+00:00",
-   "category": "vulnerability",
-   "score": 25.0,
-   "cves": [
-    "CVE-2026-141110"
-   ],
-   "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication..."
   }
  ]
 }
