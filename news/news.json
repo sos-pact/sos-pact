@@ -1,7 +1,18 @@
 {
- "generated": "2026-12-19T18:41:51.141047+00:00",
+ "generated": "2026-12-19T21:42:41.427468+00:00",
  "count": 500,
  "items": [
+  {
+   "id": "4c85aaa07431",
+   "title": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+   "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
+   "source": "hn",
+   "published": "2026-12-19T18:52:36+00:00",
+   "category": "other",
+   "score": 36.0,
+   "cves": [],
+   "summary": "Hacker News: 14 points, 1 comments."
+  },
   {
    "id": "6d0aa04fdb47",
    "title": "Are we over Electron yet?",
@@ -11,7 +22,7 @@
    "category": "other",
    "score": 11.0,
    "cves": [],
-   "summary": "Hacker News: 24 points, 6 comments."
+   "summary": "Hacker News: 106 points, 67 comments."
   },
   {
    "id": "d608a5b0482f",
@@ -42,9 +53,20 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-19T15:17:34+00:00",
    "category": "breach",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]"
+  },
+  {
+   "id": "d32a33b7494f",
+   "title": "ven0m claims Cens (CH)",
+   "url": "https://www.ransomware.live/id/Q2Vuc0B2ZW4wbQ==",
+   "source": "ransomware.live",
+   "published": "2026-12-19T15:13:53.268569+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Sector: Cantonal Site | Status: FULL | Data size: 1 GB More details about this listing will be provided shortly."
   },
   {
    "id": "92c3c7709d0a",
@@ -53,7 +75,7 @@
    "source": "hn",
    "published": "2026-12-19T13:39:22+00:00",
    "category": "other",
-   "score": 36.0,
+   "score": 31.0,
    "cves": [],
    "summary": "Hacker News: 271 points, 175 comments."
   },
@@ -64,7 +86,7 @@
    "source": "ransomware.live",
    "published": "2026-12-19T13:20:46.434247+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Industrial Louvers, Inc. is an American manufacturer specializing in custom architectural metal products for commercial construction. Its products include: Architectural louvers and vents Decorative metal grilles Equipment screens Sunshades and sun-control devices Column covers Custom..."
   },
@@ -75,7 +97,7 @@
    "source": "ransomware.live",
    "published": "2026-12-19T13:14:48.212016+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -86,7 +108,7 @@
    "source": "rss:securityweek",
    "published": "2026-12-19T12:58:06+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek ."
   },
@@ -406,7 +428,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-18T21:36:22+00:00",
    "category": "advisory",
-   "score": 18.0,
+   "score": 15.0,
    "cves": [],
    "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era."
   },
@@ -417,7 +439,7 @@
    "source": "hn",
    "published": "2026-12-18T21:27:37+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 136 points, 159 comments."
   },
@@ -428,7 +450,7 @@
    "source": "ransomware.live",
    "published": "2026-12-18T21:17:30.423141+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "AidKit Profiles of 38,704 applicants: name, date of birth, full address, phone, e-mail,income band, race, ethnicity, pregnancy status and due date. applicantinfo holdsabout 80 million key-value rows, up to 1,552 keys per person.USD 105,349,472 paid out in 87,496 grants across 33..."
   },
@@ -439,7 +461,7 @@
    "source": "ransomware.live",
    "published": "2026-12-18T21:16:57.678532+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Levitt-Safety 218,954 files, 1,030.8 GB63 department shares (HR, Accounting, Audit, Bids & Tenders,Quality Assurance, Service Record Keeping, Fort McMurray, etc.);IT_Folder: passwords, licences, policies, drivers;~500 employee files: SIN, date of birth, home address, banking details,salary,..."
   },
@@ -450,7 +472,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-18T21:11:31+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]"
   },
@@ -461,7 +483,7 @@
    "source": "hn",
    "published": "2026-12-18T20:54:51+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 51 points, 11 comments."
   },
@@ -472,7 +494,7 @@
    "source": "ransomware.live",
    "published": "2026-12-18T20:50:45.703168+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Carlsberg Polska, a Polish company specializing in the production and marketing of beer, reportedly had a leaked 78,577 KB JSONL file containing B2B customers data, including names and surnames, email addresses and phone numbers, commercial and administrative information (customer ID, ERP code,..."
   },
@@ -483,7 +505,7 @@
    "source": "hn",
    "published": "2026-12-18T20:50:26+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 228 points, 148 comments."
   },
@@ -494,7 +516,7 @@
    "source": "ransomware.live",
    "published": "2026-12-18T20:50:22.105498+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Chiomenti’s archive exposes a live acquisition machine: shopping-centre sale drafts, transitional handover requirements, tenant-contract reviews and tax analysis moving through legal and commercial workstreams into December 2026. The deal papers show how ownership and operations would change..."
   },
@@ -505,7 +527,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-18T20:12:09+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]"
   },
@@ -516,7 +538,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-18T19:54:51+00:00",
    "category": "vulnerability",
-   "score": 48.0,
+   "score": 45.0,
    "cves": [],
    "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]"
   },
@@ -527,7 +549,7 @@
    "source": "hn",
    "published": "2026-12-18T19:51:41+00:00",
    "category": "advisory",
-   "score": 18.0,
+   "score": 15.0,
    "cves": [],
    "summary": "Hacker News: 15 points, 1 comments."
   },
@@ -5602,28 +5624,6 @@
    "score": 8.0,
    "cves": [],
    "summary": "[AI generated] N/A"
-  },
-  {
-   "id": "aee8d8cb07cb",
-   "title": "MacBook jiggles caught on sensors let researchers log keystrokes",
-   "url": "https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780",
-   "source": "rss:theregister-security",
-   "published": "2026-12-15T17:59:00+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Wanna snoop on someone's typing? IMU data accessible without a permission prompt could help"
-  },
-  {
-   "id": "ceaff9ad0e00",
-   "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
-   "source": "rss:darkreading",
-   "published": "2026-12-15T17:46:26+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation."
   }
  ]
 }
