@@ -1,7 +1,62 @@
 {
- "generated": "2026-12-20T04:58:29.334329+00:00",
+ "generated": "2026-12-20T10:41:28.937214+00:00",
  "count": 500,
  "items": [
+  {
+   "id": "1aedd469ff02",
+   "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
+   "url": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-20T09:00:32+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Digital identity bribery is possible with EU wallet credentials, researchers show Signed credentials from digital identity systems like the EU Digital Identity Wallet can be turned into proof for..."
+  },
+  {
+   "id": "eba73b10e74d",
+   "title": "Twenty Pull Requests, Eleven Projects: How One Account Ran Code in gemini-cli's CI and in Vercel and Netlify Preview Builds",
+   "url": "https://www.stepsecurity.io/blog/massimotest2028-pull-request-ci-attack",
+   "source": "rss:stepsecurity",
+   "published": "2026-12-20T07:28:21+00:00",
+   "category": "other",
+   "score": 36.0,
+   "cves": [],
+   "summary": "One GitHub account opened 20 pull requests against 11 projects. Its code ran in gemini-cli and genesis-world CI and in Vercel and Netlify preview builds."
+  },
+  {
+   "id": "e05689e052f0",
+   "title": "Nestlé data breach: 1,048,287 accounts on Have I Been Pwned",
+   "url": "https://haveibeenpwned.com/PwnedWebsites#Nestle",
+   "source": "hibp",
+   "published": "2026-12-20T07:18:08+00:00",
+   "category": "breach",
+   "score": 33.0,
+   "cves": [],
+   "summary": "In December 2026, reports emerged of a data breach at Swiss food and beverage company Nestlé . The extortion group The Cabal subsequently published a copy of Nestlé's Microsoft Entra ID directory containing almost 1M employee and external guest accounts. The data included over 1M unique email..."
+  },
+  {
+   "id": "83c2a0df7b7a",
+   "title": "Syntax claims Bolttech (SG)",
+   "url": "https://www.ransomware.live/id/Qm9sdHRlY2hAU3ludGF4",
+   "source": "ransomware.live",
+   "published": "2026-12-20T06:30:15.030139+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "A global insurtech company that helps businesses offer embedded insurance and protection products. (450k+ records)"
+  },
+  {
+   "id": "8fc8090688ad",
+   "title": "Panzer claims MC Real Estate Investments",
+   "url": "https://www.ransomware.live/id/TUMgUmVhbCBFc3RhdGUgSW52ZXN0bWVudHNAUGFuemVy",
+   "source": "ransomware.live",
+   "published": "2026-12-20T05:55:23.478417+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "MC Inversiones Inmobiliarias was founded in Lima in 2008 by Carlos Manuel Martínez Milón. Since then, the company has specialized in developing residential projects in the city's most established districts, with a strong presence in San Isidro and a diverse portfolio ranging from boutique..."
+  },
   {
    "id": "21c74e1c7af3",
    "title": "AMD's Venice SoC: Navigating the Data Canals",
@@ -9,9 +64,9 @@
    "source": "hn",
    "published": "2026-12-20T03:36:13+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 17 points, 0 comments."
+   "summary": "Hacker News: 66 points, 11 comments."
   },
   {
    "id": "63cf05c9cb3f",
@@ -20,9 +75,20 @@
    "source": "hn",
    "published": "2026-12-20T02:44:21+00:00",
    "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 419 points, 178 comments."
+  },
+  {
+   "id": "10a526c878e5",
+   "title": "emperador claims GoJitsu",
+   "url": "https://www.ransomware.live/id/R29KaXRzdUBlbXBlcmFkb3I=",
+   "source": "ransomware.live",
+   "published": "2026-12-20T02:22:51.310654+00:00",
+   "category": "ransomware",
    "score": 11.0,
    "cves": [],
-   "summary": "Hacker News: 104 points, 40 comments."
+   "summary": "Jitsu (formerly AxleHire) US last-mile delivery carrier rebranded in 2024, running parcels for HelloFresh, EveryPlate, Factor 75 and similar brands out of its own routing and tracking stack. We hold the live tracking database: 3,377,644 shipment records. 1,168,479 with exact street, apartment..."
   },
   {
    "id": "a23db0bd849a",
@@ -31,7 +97,7 @@
    "source": "hn",
    "published": "2026-12-20T02:16:33+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 180 points, 33 comments."
   },
@@ -42,7 +108,7 @@
    "source": "hn",
    "published": "2026-12-20T01:22:26+00:00",
    "category": "other",
-   "score": 36.0,
+   "score": 31.0,
    "cves": [],
    "summary": "Hacker News: 83 points, 1 comments."
   },
@@ -53,7 +119,7 @@
    "source": "hn",
    "published": "2026-12-20T00:59:15+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 148 points, 125 comments."
   },
@@ -64,7 +130,7 @@
    "source": "hn",
    "published": "2026-12-20T00:35:01+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 11 points, 1 comments."
   },
@@ -75,7 +141,7 @@
    "source": "ransomware.live",
    "published": "2026-12-19T23:31:46.184846+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "CASE-14. The maintenance portal for a Saudi contracting group handed back full user rows from its own forgot-password endpoint â MD5 hashes and reset keys included. Resetting without mailbox access produced a portal token, and the token opened every maintenance contract by IDOR. Sector:..."
   },
@@ -86,7 +152,7 @@
    "source": "ransomware.live",
    "published": "2026-12-19T23:31:10.180251+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "CASE-13. An Odoo 8 estate with six production databases fell to a NUL-byte authentication bypass. The result is uid 1 â superuser â across HR, ecommerce, the IT ERP, the live service centre and fleet, with the domain Administrator bind and the SMTP credentials alongside it. The estate is down..."
   },
@@ -97,7 +163,7 @@
    "source": "ransomware.live",
    "published": "2026-12-19T23:30:23.789973+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "CASE-12. The workforce platform behind a multinational gaming group answered to an unsigned SAML assertion. One POST to the production SSO callback returned a SuperAdmin session, and with it the time, absence and organisational record of every employee on the platform. Sector: Gaming / HR ops...."
   },
@@ -108,7 +174,7 @@
    "source": "ransomware.live",
    "published": "2026-12-19T23:16:24.292146+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -220,7 +286,7 @@
    "category": "other",
    "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 56 points, 1 comments."
+   "summary": "Hacker News: 102 points, 8 comments."
   },
   {
    "id": "4c85aaa07431",
@@ -383,7 +449,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-19T10:39:00+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Turntag is the tenth known strain of ICS malware"
   },
@@ -394,7 +460,7 @@
    "source": "hn",
    "published": "2026-12-19T10:11:22+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 29 points, 17 comments."
   },
@@ -405,7 +471,7 @@
    "source": "ransomware.live",
    "published": "2026-12-19T09:24:47.005951+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Energy"
   },
@@ -416,7 +482,7 @@
    "source": "ransomware.live",
    "published": "2026-12-19T09:23:55.975138+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Energy - (NYSE: RIG)"
   },
@@ -427,7 +493,7 @@
    "source": "hn",
    "published": "2026-12-19T07:25:36+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 24 points, 17 comments."
   },
@@ -438,7 +504,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-19T07:23:54+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A..."
   },
@@ -449,7 +515,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-19T06:57:04+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads..."
   },
@@ -460,7 +526,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-19T06:49:06+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active..."
   },
@@ -471,7 +537,7 @@
    "source": "hn",
    "published": "2026-12-19T06:13:36+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 10 points, 1 comments."
   },
@@ -5558,72 +5624,6 @@
    "score": 8.0,
    "cves": [],
    "summary": "Revenue: 10.5m$ · Employees: 150-200 · Data exfiltrated: 1.7gb financial data"
-  },
-  {
-   "id": "fed3f8fdda07",
-   "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
-   "url": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
-   "source": "rss:darkreading",
-   "published": "2026-12-15T21:06:58+00:00",
-   "category": "vulnerability",
-   "score": 45.0,
-   "cves": [],
-   "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more."
-  },
-  {
-   "id": "7ee7c86e8640",
-   "title": "Ask HN: Is Hacker News getting slower?",
-   "url": "https://news.ycombinator.com/item?id=50910683",
-   "source": "hn",
-   "published": "2026-12-15T21:02:43+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 262 points, 134 comments."
-  },
-  {
-   "id": "94f03477c9db",
-   "title": "play claims Assured Storm Protection (US)",
-   "url": "https://www.ransomware.live/id/QXNzdXJlZCBTdG9ybSBQcm90ZWN0aW9uQHBsYXk=",
-   "source": "ransomware.live",
-   "published": "2026-12-15T20:54:09.027827+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "United States"
-  },
-  {
-   "id": "78553c225138",
-   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-   "source": "rss:bleepingcomputer",
-   "published": "2026-12-15T20:53:52+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]"
-  },
-  {
-   "id": "140933df4f00",
-   "title": "play claims Nuso (CL)",
-   "url": "https://www.ransomware.live/id/TnVzb0BwbGF5",
-   "source": "ransomware.live",
-   "published": "2026-12-15T20:53:35.280910+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "United States"
-  },
-  {
-   "id": "51356e4828b9",
-   "title": "play claims Western Water (GB)",
-   "url": "https://www.ransomware.live/id/V2VzdGVybiBXYXRlckBwbGF5",
-   "source": "ransomware.live",
-   "published": "2026-12-15T20:53:01.434485+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "USA"
   }
  ]
 }
