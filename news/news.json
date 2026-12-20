@@ -1,7 +1,117 @@
 {
- "generated": "2026-12-20T00:04:38.021593+00:00",
+ "generated": "2026-12-20T04:58:29.334329+00:00",
  "count": 500,
  "items": [
+  {
+   "id": "21c74e1c7af3",
+   "title": "AMD's Venice SoC: Navigating the Data Canals",
+   "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+   "source": "hn",
+   "published": "2026-12-20T03:36:13+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 17 points, 0 comments."
+  },
+  {
+   "id": "63cf05c9cb3f",
+   "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+   "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+   "source": "hn",
+   "published": "2026-12-20T02:44:21+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 104 points, 40 comments."
+  },
+  {
+   "id": "a23db0bd849a",
+   "title": "Claudnt: A chatbot that refuses every request",
+   "url": "https://www.daniellitt.com/research-preview/",
+   "source": "hn",
+   "published": "2026-12-20T02:16:33+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 180 points, 33 comments."
+  },
+  {
+   "id": "1718d8664132",
+   "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+   "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+   "source": "hn",
+   "published": "2026-12-20T01:22:26+00:00",
+   "category": "other",
+   "score": 36.0,
+   "cves": [],
+   "summary": "Hacker News: 83 points, 1 comments."
+  },
+  {
+   "id": "3148487d40a9",
+   "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+   "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+   "source": "hn",
+   "published": "2026-12-20T00:59:15+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 148 points, 125 comments."
+  },
+  {
+   "id": "4275e6051f3b",
+   "title": "ChatGZIPT – chat, chess, or rock paper scissors with gzip",
+   "url": "https://chatgzipt.dreamstation.systems/",
+   "source": "hn",
+   "published": "2026-12-20T00:35:01+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 11 points, 1 comments."
+  },
+  {
+   "id": "3d4bc8b23262",
+   "title": "Sanguis claims ISCKSA",
+   "url": "https://www.ransomware.live/id/SVNDS1NBQFNhbmd1aXM=",
+   "source": "ransomware.live",
+   "published": "2026-12-19T23:31:46.184846+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "CASE-14. The maintenance portal for a Saudi contracting group handed back full user rows from its own forgot-password endpoint â MD5 hashes and reset keys included. Resetting without mailbox access produced a portal token, and the token opened every maintenance contract by IDOR. Sector:..."
+  },
+  {
+   "id": "11929b0f00dd",
+   "title": "Sanguis claims NAZIH GROUP",
+   "url": "https://www.ransomware.live/id/TkFaSUggR1JPVVBAU2FuZ3Vpcw==",
+   "source": "ransomware.live",
+   "published": "2026-12-19T23:31:10.180251+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "CASE-13. An Odoo 8 estate with six production databases fell to a NUL-byte authentication bypass. The result is uid 1 â superuser â across HR, ecommerce, the IT ERP, the live service centre and fleet, with the domain Administrator bind and the SMTP credentials alongside it. The estate is down..."
+  },
+  {
+   "id": "94ab74cdd71f",
+   "title": "Sanguis claims CIRSA (ES)",
+   "url": "https://www.ransomware.live/id/Q0lSU0FAU2FuZ3Vpcw==",
+   "source": "ransomware.live",
+   "published": "2026-12-19T23:30:23.789973+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "CASE-12. The workforce platform behind a multinational gaming group answered to an unsigned SAML assertion. One POST to the production SSO callback returned a SuperAdmin session, and with it the time, absence and organisational record of every employee on the platform. Sector: Gaming / HR ops...."
+  },
+  {
+   "id": "7b9feccd7386",
+   "title": "qilin claims Office Public de l'Habitat d'Aubervilliers (FR)",
+   "url": "https://www.ransomware.live/id/T2ZmaWNlIFB1YmxpYyBkZSBsJ0hhYml0YXQgZCdBdWJlcnZpbGxpZXJzQHFpbGlu",
+   "source": "ransomware.live",
+   "published": "2026-12-19T23:16:24.292146+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "N/A"
+  },
   {
    "id": "0e7e1fb9b78d",
    "title": "SSHush – a policy-aware SSH agent",
@@ -9,9 +119,97 @@
    "source": "hn",
    "published": "2026-12-19T22:27:57+00:00",
    "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 45 points, 13 comments."
+  },
+  {
+   "id": "3ef1aa3dd9c6",
+   "title": "Shiba claims Brady (US)",
+   "url": "https://www.ransomware.live/id/QnJhZHlAU2hpYmE=",
+   "source": "ransomware.live",
+   "published": "2026-12-19T22:27:06.273886+00:00",
+   "category": "ransomware",
    "score": 11.0,
    "cves": [],
-   "summary": "Hacker News: 15 points, 4 comments."
+   "summary": "Brady Corporation, founded in 1914 and headquartered in Milwaukee, manufactures and supplies identification solutions, specialty materials, and workplace safety products globally. The company operates through two main segments: Identification Solutions and Workplace Safety. The Identification..."
+  },
+  {
+   "id": "44e5982eab4f",
+   "title": "ven0m claims Kimai Valais (CH)",
+   "url": "https://www.ransomware.live/id/S2ltYWkgVmFsYWlzQHZlbjBt",
+   "source": "ransomware.live",
+   "published": "2026-12-19T22:15:26.923845+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Sector: Misc | Status: FULL | Data size: 2 MB WHO EARNS WHAT — STAFF TIME & EARNINGS DATABASES (6 companies, 2 municipalities, a tunnel) Part of the JMCO.ch leak — the hosted time-tracking system of a web agency's entire client base: rates, hours, leave records, who worked on what, for whom, and..."
+  },
+  {
+   "id": "1be395875300",
+   "title": "ven0m claims BTEE Airport Leak (CH)",
+   "url": "https://www.ransomware.live/id/QlRFRSBBaXJwb3J0IExlYWtAdmVuMG0=",
+   "source": "ransomware.live",
+   "published": "2026-12-19T21:18:59.169741+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Sector: Airports Full leak | Status: FULL | Data size: 14 GB BTEE SA — AIRPORT WILDLIFE SAFETY, WEAPONS & TRAINING (full leak) The complete database of 62 airports — aircraft-wildlife collisions, firearms registers, 955 named trainees — plus the vendor's own CRM This archive is the full leak of..."
+  },
+  {
+   "id": "0c983479328b",
+   "title": "ven0m claims Letunnel.com (CH)",
+   "url": "https://www.ransomware.live/id/TGV0dW5uZWwuY29tQHZlbjBt",
+   "source": "ransomware.live",
+   "published": "2026-12-19T21:18:38.998821+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Sector: Tunnel Operator | Status: FULL | Data size: 30 MB GRAND-SAINT-BERNARD TUNNEL — CONTROL-ROOM SYSTEM LEAK (TGSB/SISEX, letunnel.com) Part of the JMCO.ch leak — the maintenance system of a binational alpine road tunnel, with the control room's own credentials This archive is part of our..."
+  },
+  {
+   "id": "8c633c6314ff",
+   "title": "ven0m claims City of Liddes (CH)",
+   "url": "https://www.ransomware.live/id/Q2l0eSBvZiBMaWRkZXNAdmVuMG0=",
+   "source": "ransomware.live",
+   "published": "2026-12-19T21:18:18.773983+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Sector: City | Status: FULL | Data size: 2.9 GB SWISS MUNICIPALITY — CITIZEN REGISTER LEAK (Commune de Liddes, Valais) Part of the JMCO.ch leak — a full village registry: every resident, every landowner, every child, with filiation This archive is part of our JMCO.ch leak: the complete data of a..."
+  },
+  {
+   "id": "2e153cb34391",
+   "title": "ven0m claims Valais State Employee Union (CH)",
+   "url": "https://www.ransomware.live/id/VmFsYWlzIFN0YXRlIEVtcGxveWVlIFVuaW9uQHZlbjBt",
+   "source": "ransomware.live",
+   "published": "2026-12-19T21:17:58.189661+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Sector: State Organization | Status: FULL | Data size: 180 MB VALAIS STATE EMPLOYEES' UNION — FULL MEMBER DATABASE LEAK (FMEP) Part of the JMCO.ch leak — the membership rolls of a cantonal employees' federation: magistrates, teachers, police, state administration This archive is part of our..."
+  },
+  {
+   "id": "41bde5c3e782",
+   "title": "ven0m claims JMCO Full Festivals (CH)",
+   "url": "https://www.ransomware.live/id/Sk1DTyBGdWxsIEZlc3RpdmFsc0B2ZW4wbQ==",
+   "source": "ransomware.live",
+   "published": "2026-12-19T20:36:27.950606+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Sector: Events and Festivals | Status: FULL | Data size: 4 GB SWISS EVENT PLATFORM + FESTIVAL AD-BOOKET (JMCO + Carnet) Part of the JMCO.ch leak — the cashless event platform and its festival advertising system This archive is part of our JMCO.ch leak: the full data of a Swiss cashless event..."
+  },
+  {
+   "id": "ed1ad1931d62",
+   "title": "Sub-Rosa claims W_______ Law Firm",
+   "url": "https://www.ransomware.live/id/V19fX19fX18gTGF3IEZpcm1AU3ViLVJvc2E=",
+   "source": "ransomware.live",
+   "published": "2026-12-19T20:16:16.264024+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "[AI generated] N/A I don't have verified, factual information about a specific company called \"W_______ Law Firm\" since the name is partially redacted/anonymized and doesn't correspond to a specific, identifiable organization I can confirm details about. Providing a description would risk..."
   },
   {
    "id": "5b078142736e",
@@ -20,7 +218,7 @@
    "source": "hn",
    "published": "2026-12-19T20:02:01+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 56 points, 1 comments."
   },
@@ -31,7 +229,7 @@
    "source": "hn",
    "published": "2026-12-19T18:52:36+00:00",
    "category": "other",
-   "score": 36.0,
+   "score": 31.0,
    "cves": [],
    "summary": "Hacker News: 14 points, 1 comments."
   },
@@ -44,7 +242,7 @@
    "category": "other",
    "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 106 points, 67 comments."
+   "summary": "Hacker News: 119 points, 102 comments."
   },
   {
    "id": "d608a5b0482f",
@@ -284,7 +482,7 @@
    "source": "ransomware.live",
    "published": "2026-12-19T04:02:11.375310+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Status: Pending | Data size: 7.7 MB"
   },
@@ -295,7 +493,7 @@
    "source": "ransomware.live",
    "published": "2026-12-19T02:52:18.566684+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Revenue: $27.8 Million Banlaw.com is an Australian headquartered industrial technology and manufacturing company specializing in fluid management and liquid asset intelligence. They design hardware, software, and site infrastructure to help heavy industries safely transfer, store, monitor, and..."
   },
@@ -306,7 +504,7 @@
    "source": "ransomware.live",
    "published": "2026-12-19T02:51:58.334828+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Revenue: $30M UCA General Insurance Services, Inc. is a privately held regional insurance program manager and managing general agency (MGA), specializing in commercial property and casualty insurance. We have exfiltrated over 250GB of very sensitive information and have encrypted files on the..."
   },
@@ -317,7 +515,7 @@
    "source": "hn",
    "published": "2026-12-19T01:11:13+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 12 points, 2 comments."
   },
@@ -328,7 +526,7 @@
    "source": "ransomware.live",
    "published": "2026-12-19T00:24:18.189063+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Redacted Industry: Redacted Status: Leaked"
   },
@@ -5426,204 +5624,6 @@
    "score": 8.0,
    "cves": [],
    "summary": "USA"
-  },
-  {
-   "id": "7aff83a50a2e",
-   "title": "play claims A la mode (US)",
-   "url": "https://www.ransomware.live/id/QSBsYSBtb2RlQHBsYXk=",
-   "source": "ransomware.live",
-   "published": "2026-12-15T20:52:26.946141+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "USA"
-  },
-  {
-   "id": "05971fa5c778",
-   "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
-   "url": "https://www.health100.com/phr_privacy_policy",
-   "source": "hn",
-   "published": "2026-12-15T20:48:44+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 237 points, 76 comments."
-  },
-  {
-   "id": "ef66d8a51fbc",
-   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-   "source": "rss:bleepingcomputer",
-   "published": "2026-12-15T20:00:03+00:00",
-   "category": "supply-chain",
-   "score": 40.0,
-   "cves": [],
-   "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]"
-  },
-  {
-   "id": "4201b53cf095",
-   "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
-   "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
-   "source": "rss:theregister-security",
-   "published": "2026-12-15T19:44:59+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "Crims put victim discovery on autopilot"
-  },
-  {
-   "id": "e5852c56ef91",
-   "title": "BrainCipher claims nshealth.ca (CA)",
-   "url": "https://www.ransomware.live/id/bnNoZWFsdGguY2FAQnJhaW5DaXBoZXI=",
-   "source": "ransomware.live",
-   "published": "2026-12-15T19:26:24.247496+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] Nova Scotia Health (nshealth.ca) is the primary public healthcare delivery organization for the province of Nova Scotia, Canada. It operates hospitals, clinics, and community health services, providing medical care, emergency services, mental health support, and public health..."
-  },
-  {
-   "id": "d6eed2be5cae",
-   "title": "BrainCipher claims pelotongroup.com (GB)",
-   "url": "https://www.ransomware.live/id/cGVsb3Rvbmdyb3VwLmNvbUBCcmFpbkNpcGhlcg==",
-   "source": "ransomware.live",
-   "published": "2026-12-15T19:25:49.329631+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A"
-  },
-  {
-   "id": "fe0e74470db8",
-   "title": "BrainCipher claims winona.edu (US)",
-   "url": "https://www.ransomware.live/id/d2lub25hLmVkdUBCcmFpbkNpcGhlcg==",
-   "source": "ransomware.live",
-   "published": "2026-12-15T19:23:24.656296+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] Winona State University (winona.edu) is a public university located in Winona, Minnesota, United States. It operates in the higher education industry, offering undergraduate and graduate degree programs across fields such as business, education, nursing, engineering, and liberal..."
-  },
-  {
-   "id": "0a053bb6dc97",
-   "title": "BrainCipher claims yp.ca (CA)",
-   "url": "https://www.ransomware.live/id/eXAuY2FAQnJhaW5DaXBoZXI=",
-   "source": "ransomware.live",
-   "published": "2026-12-15T19:22:49.935164+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] YP.ca is the online business directory and search platform for Yellow Pages Canada, operating in the information services and local search/advertising industry. It allows users to search for businesses, services, products, and contact information across Canada, and provides digital..."
-  },
-  {
-   "id": "6170c4d9dffc",
-   "title": "BrainCipher claims montereyfinancial.com (US)",
-   "url": "https://www.ransomware.live/id/bW9udGVyZXlmaW5hbmNpYWwuY29tQEJyYWluQ2lwaGVy",
-   "source": "ransomware.live",
-   "published": "2026-12-15T19:22:13.335077+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A"
-  },
-  {
-   "id": "af4fdd45e3b9",
-   "title": "BrainCipher claims sperohealth.com (US)",
-   "url": "https://www.ransomware.live/id/c3Blcm9oZWFsdGguY29tQEJyYWluQ2lwaGVy",
-   "source": "ransomware.live",
-   "published": "2026-12-15T19:21:40.058482+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A I don't have reliable, verified information about a specific company operating at \"sperohealth.com.\" Rather than risk providing inaccurate details about its operations, industry specifics, or country of operation, I'm flagging this as unverified. If you have additional context..."
-  },
-  {
-   "id": "be09c7e6c7f5",
-   "title": "BrainCipher claims uslawshield.com (US)",
-   "url": "https://www.ransomware.live/id/dXNsYXdzaGllbGQuY29tQEJyYWluQ2lwaGVy",
-   "source": "ransomware.live",
-   "published": "2026-12-15T19:21:04.982638+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A I don't have verified, reliable information about a company at \"uslawshield.com\" that I can confirm with confidence. Providing fabricated details about its operations, industry specifics, or corporate structure would risk inaccuracy. If you have additional context or source..."
-  },
-  {
-   "id": "937d21524b62",
-   "title": "Scarlettgroup claims welspun.com (IN)",
-   "url": "https://www.ransomware.live/id/d2Vsc3B1bi5jb21AU2NhcmxldHRncm91cA==",
-   "source": "ransomware.live",
-   "published": "2026-12-15T18:32:56.323484+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Welspun World is a multinational conglomerate operating in over 50 countries, with businesses in textiles, steel pipes, infrastructure, flooring, logistics and renewable energy."
-  },
-  {
-   "id": "0c50de552cfb",
-   "title": "BrainCipher claims atlashp.com (BR)",
-   "url": "https://www.ransomware.live/id/YXRsYXNocC5jb21AQnJhaW5DaXBoZXI=",
-   "source": "ransomware.live",
-   "published": "2026-12-15T18:26:18.814545+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A"
-  },
-  {
-   "id": "5707298eb35a",
-   "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
-   "url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
-   "source": "rss:therecord",
-   "published": "2026-12-15T18:26:00+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "The New York City-based insurance giant told the Securities and Exchange Commission Tuesday that it took certain systems offline for several hours after discovering the incident, but those systems are now “operational and stable.”"
-  },
-  {
-   "id": "16e20ac705e3",
-   "title": "BrainCipher claims cantexcc.com (MX)",
-   "url": "https://www.ransomware.live/id/Y2FudGV4Y2MuY29tQEJyYWluQ2lwaGVy",
-   "source": "ransomware.live",
-   "published": "2026-12-15T18:25:45.358684+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A"
-  },
-  {
-   "id": "c828a31aec4c",
-   "title": "BrainCipher claims careoptionsforkids.com (US)",
-   "url": "https://www.ransomware.live/id/Y2FyZW9wdGlvbnNmb3JraWRzLmNvbUBCcmFpbkNpcGhlcg==",
-   "source": "ransomware.live",
-   "published": "2026-12-15T18:25:11.494445+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A I don't have verified, reliable information about a company specifically operating under \"careoptionsforkids.com.\" Rather than speculate or provide potentially inaccurate details about its business activities, industry classification, or country of operation, I'm flagging this..."
-  },
-  {
-   "id": "a03d247a2df3",
-   "title": "BrainCipher claims ceenta.com (US)",
-   "url": "https://www.ransomware.live/id/Y2VlbnRhLmNvbUBCcmFpbkNpcGhlcg==",
-   "source": "ransomware.live",
-   "published": "2026-12-15T18:23:54.661929+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A I don't have reliable, verified information about a company specifically operating at \"ceenta.com\" to provide an accurate factual description. Rather than risk providing inaccurate details about its operations, industry classification, or country of origin, I'd recommend..."
-  },
-  {
-   "id": "1751c7d685e0",
-   "title": "BrainCipher claims flastergreenberg.com (US)",
-   "url": "https://www.ransomware.live/id/Zmxhc3RlcmdyZWVuYmVyZy5jb21AQnJhaW5DaXBoZXI=",
-   "source": "ransomware.live",
-   "published": "2026-12-15T18:22:43.224414+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] Flaster Greenberg PC is a United States-based law firm providing legal services across multiple practice areas, including business and corporate law, litigation, intellectual property, real estate, bankruptcy, employment law, and family law. Headquartered in New Jersey with..."
   }
  ]
 }
