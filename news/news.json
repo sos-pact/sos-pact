@@ -1,7 +1,40 @@
 {
- "generated": "2026-12-20T15:51:51.164444+00:00",
+ "generated": "2026-12-20T19:47:37.564536+00:00",
  "count": 500,
  "items": [
+  {
+   "id": "2efcd35deea7",
+   "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+   "url": "https://luxir.org/",
+   "source": "hn",
+   "published": "2026-12-20T17:54:24+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 26 points, 3 comments."
+  },
+  {
+   "id": "de014c18a075",
+   "title": "NY Gov. vetoes balcony solar and surveillance pricing bills",
+   "url": "https://gothamist.com/news/ny-gov-hochul-vetoes-balcony-solar-and-surveillance-pricing-bills",
+   "source": "hn",
+   "published": "2026-12-20T15:35:01+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 17 points, 1 comments."
+  },
+  {
+   "id": "70d5f92583f7",
+   "title": "MonetLaundering: Where has every $10M+ artwork gone since 1987?",
+   "url": "https://monetlaundering.com/",
+   "source": "hn",
+   "published": "2026-12-20T15:34:20+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 12 points, 6 comments."
+  },
   {
    "id": "8969c2a95be7",
    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
@@ -14,15 +47,114 @@
    "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]"
   },
   {
+   "id": "afd420f2b3f7",
+   "title": "rhysida claims Neptune Marine",
+   "url": "https://www.ransomware.live/id/TmVwdHVuZSBNYXJpbmVAcmh5c2lkYQ==",
+   "source": "ransomware.live",
+   "published": "2026-12-20T15:16:39.295641+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Neptune Marine 315,097 files, 867 GBStructure: complete project archive, complete HR archive, completemanagement reporting, financial administration of 15+ legal entities,e-mail archive of the Co-CEO.393 personnel folders (243 current + 150 former employees).About 900 scanned identity documents..."
+  },
+  {
+   "id": "e3773fca963b",
+   "title": "qilin claims Greater Augusta Utility District (US)",
+   "url": "https://www.ransomware.live/id/R3JlYXRlciBBdWd1c3RhIFV0aWxpdHkgRGlzdHJpY3RAcWlsaW4=",
+   "source": "ransomware.live",
+   "published": "2026-12-20T15:15:43.086340+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "N/A"
+  },
+  {
+   "id": "3fe71179b835",
+   "title": "rhysida claims First Community Credit Union (US)",
+   "url": "https://www.ransomware.live/id/Rmlyc3QgQ29tbXVuaXR5IENyZWRpdCBVbmlvbkByaHlzaWRh",
+   "source": "ransomware.live",
+   "published": "2026-12-20T14:19:16.154049+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "First Community Credit Union 73,476 files. 1,176 GB.First Community Credit Union is the largest credit union in North Dakota: 27 offices in North Dakota and western Minnesota, 1.53 billion dollars in assets and 46,875 members on the NCUA register. Its charter, number 60103, dates from 1939; the..."
+  },
+  {
+   "id": "fd0087e2f95f",
+   "title": "FDA clears trial to inject 2% bleach solution into tumors in up to 100 patients",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
+   "source": "hn",
+   "published": "2026-12-20T14:09:45+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 15 points, 3 comments."
+  },
+  {
+   "id": "3d00bf756a0b",
+   "title": "Barracuda claims Rocky View County (CA)",
+   "url": "https://www.ransomware.live/id/Um9ja3kgVmlldyBDb3VudHlAQmFycmFjdWRh",
+   "source": "ransomware.live",
+   "published": "2026-12-20T13:51:57.905543+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Neglect of cybersecurity within the municipal administration of Rocky View County, Canada, has resulted in a massive data breach and a complete shutdown of infrastructure. The administration has refused to engage in negotiations with us, choosing to completely ignore the leak of sensitive..."
+  },
+  {
+   "id": "5fe53359d37f",
+   "title": "Barracuda claims Standish-Sterling Community Schools (US)",
+   "url": "https://www.ransomware.live/id/U3RhbmRpc2gtU3RlcmxpbmcgQ29tbXVuaXR5IFNjaG9vbHNAQmFycmFjdWRh",
+   "source": "ransomware.live",
+   "published": "2026-12-20T13:51:25.923506+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "In a data breach at Standish-Sterling Community Schools, student data, grants, financial records and employee records were stolen. Management refused to resolve the incident. Available for purchase. List of files: SSC.txt | Status: selling | $100,000"
+  },
+  {
+   "id": "dbf9a1164fa7",
+   "title": "Barracuda claims Barton Kramer Inc. (US)",
+   "url": "https://www.ransomware.live/id/QmFydG9uIEtyYW1lciBJbmMuQEJhcnJhY3VkYQ==",
+   "source": "ransomware.live",
+   "published": "2026-12-20T13:50:54.519266+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Internal Barton Kramer databases, information on sales, purchasing and production. 153,258 Files Target website: https://bartonkramer.com/ SCREENTECH.txt | Status: selling | $30,000"
+  },
+  {
+   "id": "49c630173dd2",
+   "title": "kazu claims HOY-VOY: Driving Education Platform (ES)",
+   "url": "https://www.ransomware.live/id/SE9ZLVZPWTogRHJpdmluZyBFZHVjYXRpb24gUGxhdGZvcm1Aa2F6dQ==",
+   "source": "ransomware.live",
+   "published": "2026-12-20T13:39:05.684010+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Spanish driving school company that provides flexible and innovative driver education. It offers theoretical and practical driving lessons for cars and motorcycles, refresher driving courses, and professional driver training The company combines in-person instruction with online learning tools,..."
+  },
+  {
    "id": "c8c822eef02a",
    "title": "Anthropic cofounder: get some sleep over Christmas, '27 will be 10 times as hard",
    "url": "https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/",
    "source": "hn",
    "published": "2026-12-20T11:57:53+00:00",
    "category": "other",
-   "score": 36.0,
+   "score": 31.0,
    "cves": [],
    "summary": "Hacker News: 15 points, 4 comments."
+  },
+  {
+   "id": "1d90f9c4cfa1",
+   "title": "lockbit5 claims catalyst.com",
+   "url": "https://www.ransomware.live/id/Y2F0YWx5c3QuY29tQGxvY2tiaXQ1",
+   "source": "ransomware.live",
+   "published": "2026-12-20T11:46:59.375735+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "We partner with B2B companies at the inflection point from startup to expansion."
   },
   {
    "id": "1a53d63b9ec0",
@@ -31,7 +163,7 @@
    "source": "ransomware.live",
    "published": "2026-12-20T11:14:37.894827+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Leading law firm with over 50 years of experience in bankruptcy law"
   },
@@ -42,7 +174,7 @@
    "source": "rss:securityweek",
    "published": "2026-12-20T11:00:00+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek ."
   },
@@ -53,7 +185,7 @@
    "source": "hn",
    "published": "2026-12-20T10:44:11+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 192 points, 102 comments."
   },
@@ -64,7 +196,7 @@
    "source": "ransomware.live",
    "published": "2026-12-20T10:09:50.406573+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Hotel Central GmbH Passports and ID cards of the whole family: Martin (1961), Anita (1960),Jil (1997), Mark (1991), Daniel (Serbia), Peter (1999); plus the childIda's medical record.Staff passports (Bosnia, Hungary, Slovakia, Romania) and contracts.Guest database: 19,504 records (name, e-mail,..."
   },
@@ -372,7 +504,7 @@
    "source": "hn",
    "published": "2026-12-19T18:52:36+00:00",
    "category": "other",
-   "score": 31.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Hacker News: 14 points, 1 comments."
   },
@@ -383,7 +515,7 @@
    "source": "hn",
    "published": "2026-12-19T17:52:01+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 119 points, 102 comments."
   },
@@ -394,7 +526,7 @@
    "source": "hn",
    "published": "2026-12-19T16:14:51+00:00",
    "category": "other",
-   "score": 31.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Hacker News: 690 points, 210 comments."
   },
@@ -405,7 +537,7 @@
    "source": "hn",
    "published": "2026-12-19T15:53:34+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 42 points, 58 comments."
   },
@@ -5470,152 +5602,6 @@
     "CVE-2025-4576"
    ],
    "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser."
-  },
-  {
-   "id": "7da3b9434a82",
-   "title": "CISA KEV: Grafana Grafana: Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
-   "source": "kev",
-   "published": "2026-12-16T00:00:00+00:00",
-   "category": "vulnerability",
-   "score": 55.0,
-   "cves": [
-    "CVE-2025-4123"
-   ],
-   "summary": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer..."
-  },
-  {
-   "id": "00ffb54b3673",
-   "title": "CISA KEV: ADOdb ADOdb: ADOdb SQL Injection Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
-   "source": "kev",
-   "published": "2026-12-16T00:00:00+00:00",
-   "category": "vulnerability",
-   "score": 55.0,
-   "cves": [
-    "CVE-2025-46337"
-   ],
-   "summary": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method."
-  },
-  {
-   "id": "7359311e6545",
-   "title": "CISA KEV: Apache HTTP Server: Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
-   "source": "kev",
-   "published": "2026-12-16T00:00:00+00:00",
-   "category": "vulnerability",
-   "score": 55.0,
-   "cves": [
-    "CVE-2024-38474"
-   ],
-   "summary": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as..."
-  },
-  {
-   "id": "499025077024",
-   "title": "CISA KEV: Liferay Portal and DXP: Liferay Portal and DXP Open Redirect Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
-   "source": "kev",
-   "published": "2026-12-16T00:00:00+00:00",
-   "category": "vulnerability",
-   "score": 55.0,
-   "cves": [
-    "CVE-2024-25608"
-   ],
-   "summary": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL."
-  },
-  {
-   "id": "14fef82b5667",
-   "title": "CISA KEV: Argo Project Argo CD: Argo Project Argo CD Improper Authentication Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
-   "source": "kev",
-   "published": "2026-12-16T00:00:00+00:00",
-   "category": "vulnerability",
-   "score": 55.0,
-   "cves": [
-    "CVE-2024-37152"
-   ],
-   "summary": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting."
-  },
-  {
-   "id": "07d9ece68d60",
-   "title": "CISA KEV: Apache Tomcat: Apache Tomcat Improper Input Validation Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
-   "source": "kev",
-   "published": "2026-12-16T00:00:00+00:00",
-   "category": "vulnerability",
-   "score": 55.0,
-   "cves": [
-    "CVE-2023-45648"
-   ],
-   "summary": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP..."
-  },
-  {
-   "id": "a530433f1d74",
-   "title": "CISA KEV: Zyxel Multiple Firewalls: Zyxel Multiple Firewalls Improper Authentication Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
-   "source": "kev",
-   "published": "2026-12-16T00:00:00+00:00",
-   "category": "vulnerability",
-   "score": 55.0,
-   "cves": [
-    "CVE-2022-0342"
-   ],
-   "summary": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain..."
-  },
-  {
-   "id": "76a2f2b00133",
-   "title": "incransom claims Avionics Test & Analysis Corporation (US)",
-   "url": "https://www.ransomware.live/id/QXZpb25pY3MgVGVzdCAmIEFuYWx5c2lzIENvcnBvcmF0aW9uQGluY3JhbnNvbQ==",
-   "source": "ransomware.live",
-   "published": "2026-12-15T22:45:46.048032+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Development of the F-35 and F-16 aircraft, government contracts, and other related matters, including the source code for their software."
-  },
-  {
-   "id": "2074abebab78",
-   "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-   "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-   "source": "rss:darkreading",
-   "published": "2026-12-15T22:27:20+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research."
-  },
-  {
-   "id": "0e104ae640ed",
-   "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-   "url": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-   "source": "rss:darkreading",
-   "published": "2026-12-15T22:23:42+00:00",
-   "category": "advisory",
-   "score": 15.0,
-   "cves": [],
-   "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital signatures, and public/private keys."
-  },
-  {
-   "id": "9dd23986e10e",
-   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-   "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-   "source": "rss:darkreading",
-   "published": "2026-12-15T22:06:45+00:00",
-   "category": "supply-chain",
-   "score": 40.0,
-   "cves": [],
-   "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations."
-  },
-  {
-   "id": "66151266980e",
-   "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
-   "url": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
-   "source": "rss:theregister-security",
-   "published": "2026-12-15T21:58:23+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "Bug hunter claims Apple has been sitting on their report since summer, so they're going public before someone beats them to it"
   }
  ]
 }
