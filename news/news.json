@@ -1,7 +1,51 @@
 {
- "generated": "2026-12-20T19:47:37.564536+00:00",
+ "generated": "2026-12-20T23:03:51.381929+00:00",
  "count": 500,
  "items": [
+  {
+   "id": "a0e914825c36",
+   "title": "I got a live feed of everyone's Gemini chat titles",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "source": "hn",
+   "published": "2026-12-20T19:52:05+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 231 points, 63 comments."
+  },
+  {
+   "id": "297e76e557ec",
+   "title": "Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone",
+   "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
+   "source": "hn",
+   "published": "2026-12-20T19:22:00+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 19 points, 1 comments."
+  },
+  {
+   "id": "73721fd22c61",
+   "title": "Beyond Meat ousts CEO and cuts 7% of workforce",
+   "url": "https://www.fooddive.com/news/beyond-meat-ceo-founder-exit-corporate-layoffs/886358/",
+   "source": "hn",
+   "published": "2026-12-20T18:46:26+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 11 points, 10 comments."
+  },
+  {
+   "id": "8d54059a85b4",
+   "title": "Wallstreet claims Nan Jen Natural Gas Co., Ltd (TW)",
+   "url": "https://www.ransomware.live/id/TmFuIEplbiBOYXR1cmFsIEdhcyBDby4sIEx0ZEBXYWxsc3RyZWV0",
+   "source": "ransomware.live",
+   "published": "2026-12-20T18:29:40.699542+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Description: NAN JEHN NATURAL GAS CO., LTD is part of the Natural Gas Distribution industry and is located in Kaohsiung City Kaohsiung Taiwan. Key Principal: Jing Yu Li"
+  },
   {
    "id": "2efcd35deea7",
    "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
@@ -11,7 +55,29 @@
    "category": "other",
    "score": 11.0,
    "cves": [],
-   "summary": "Hacker News: 26 points, 3 comments."
+   "summary": "Hacker News: 83 points, 16 comments."
+  },
+  {
+   "id": "a0c2bf5812f5",
+   "title": "Alduin claims Auto Contrôle Savoyard (FR)",
+   "url": "https://www.ransomware.live/id/QXV0byBDb250csO0bGUgU2F2b3lhcmRAQWxkdWlu",
+   "source": "ransomware.live",
+   "published": "2026-12-20T17:50:19.777081+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Auto Contrôle Savoyard, a specialized vehicle inspection facility located in Aix-les-Bains, in Savoie, reportedly had a leaked 371,040 KB and 26,881 KB JSONL file containing customers/vehicles data, including customer names and surnames, email addresses, phone numbers, vehicle registration..."
+  },
+  {
+   "id": "473e39d27b95",
+   "title": "Show HN: Vespin – a Slack style workspace for coding agents",
+   "url": "https://vespin.dev/",
+   "source": "hn",
+   "published": "2026-12-20T16:06:19+00:00",
+   "category": "other",
+   "score": 31.0,
+   "cves": [],
+   "summary": "Hacker News: 10 points, 15 comments."
   },
   {
    "id": "de014c18a075",
@@ -20,7 +86,7 @@
    "source": "hn",
    "published": "2026-12-20T15:35:01+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 17 points, 1 comments."
   },
@@ -31,7 +97,7 @@
    "source": "hn",
    "published": "2026-12-20T15:34:20+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 12 points, 6 comments."
   },
@@ -42,7 +108,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-20T15:26:44+00:00",
    "category": "breach",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [],
    "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]"
   },
@@ -53,7 +119,7 @@
    "source": "ransomware.live",
    "published": "2026-12-20T15:16:39.295641+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Neptune Marine 315,097 files, 867 GBStructure: complete project archive, complete HR archive, completemanagement reporting, financial administration of 15+ legal entities,e-mail archive of the Co-CEO.393 personnel folders (243 current + 150 former employees).About 900 scanned identity documents..."
   },
@@ -64,7 +130,7 @@
    "source": "ransomware.live",
    "published": "2026-12-20T15:15:43.086340+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -75,7 +141,7 @@
    "source": "ransomware.live",
    "published": "2026-12-20T14:19:16.154049+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "First Community Credit Union 73,476 files. 1,176 GB.First Community Credit Union is the largest credit union in North Dakota: 27 offices in North Dakota and western Minnesota, 1.53 billion dollars in assets and 46,875 members on the NCUA register. Its charter, number 60103, dates from 1939; the..."
   },
@@ -86,7 +152,7 @@
    "source": "hn",
    "published": "2026-12-20T14:09:45+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 15 points, 3 comments."
   },
@@ -97,7 +163,7 @@
    "source": "ransomware.live",
    "published": "2026-12-20T13:51:57.905543+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Neglect of cybersecurity within the municipal administration of Rocky View County, Canada, has resulted in a massive data breach and a complete shutdown of infrastructure. The administration has refused to engage in negotiations with us, choosing to completely ignore the leak of sensitive..."
   },
@@ -108,7 +174,7 @@
    "source": "ransomware.live",
    "published": "2026-12-20T13:51:25.923506+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "In a data breach at Standish-Sterling Community Schools, student data, grants, financial records and employee records were stolen. Management refused to resolve the incident. Available for purchase. List of files: SSC.txt | Status: selling | $100,000"
   },
@@ -119,7 +185,7 @@
    "source": "ransomware.live",
    "published": "2026-12-20T13:50:54.519266+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Internal Barton Kramer databases, information on sales, purchasing and production. 153,258 Files Target website: https://bartonkramer.com/ SCREENTECH.txt | Status: selling | $30,000"
   },
@@ -394,7 +460,7 @@
    "source": "hn",
    "published": "2026-12-19T22:27:57+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 45 points, 13 comments."
   },
@@ -405,7 +471,7 @@
    "source": "ransomware.live",
    "published": "2026-12-19T22:27:06.273886+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Brady Corporation, founded in 1914 and headquartered in Milwaukee, manufactures and supplies identification solutions, specialty materials, and workplace safety products globally. The company operates through two main segments: Identification Solutions and Workplace Safety. The Identification..."
   },
@@ -416,7 +482,7 @@
    "source": "ransomware.live",
    "published": "2026-12-19T22:15:26.923845+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Sector: Misc | Status: FULL | Data size: 2 MB WHO EARNS WHAT — STAFF TIME & EARNINGS DATABASES (6 companies, 2 municipalities, a tunnel) Part of the JMCO.ch leak — the hosted time-tracking system of a web agency's entire client base: rates, hours, leave records, who worked on what, for whom, and..."
   },
@@ -427,7 +493,7 @@
    "source": "ransomware.live",
    "published": "2026-12-19T21:18:59.169741+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Sector: Airports Full leak | Status: FULL | Data size: 14 GB BTEE SA — AIRPORT WILDLIFE SAFETY, WEAPONS & TRAINING (full leak) The complete database of 62 airports — aircraft-wildlife collisions, firearms registers, 955 named trainees — plus the vendor's own CRM This archive is the full leak of..."
   },
@@ -438,7 +504,7 @@
    "source": "ransomware.live",
    "published": "2026-12-19T21:18:38.998821+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Sector: Tunnel Operator | Status: FULL | Data size: 30 MB GRAND-SAINT-BERNARD TUNNEL — CONTROL-ROOM SYSTEM LEAK (TGSB/SISEX, letunnel.com) Part of the JMCO.ch leak — the maintenance system of a binational alpine road tunnel, with the control room's own credentials This archive is part of our..."
   },
@@ -449,7 +515,7 @@
    "source": "ransomware.live",
    "published": "2026-12-19T21:18:18.773983+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Sector: City | Status: FULL | Data size: 2.9 GB SWISS MUNICIPALITY — CITIZEN REGISTER LEAK (Commune de Liddes, Valais) Part of the JMCO.ch leak — a full village registry: every resident, every landowner, every child, with filiation This archive is part of our JMCO.ch leak: the complete data of a..."
   },
@@ -460,7 +526,7 @@
    "source": "ransomware.live",
    "published": "2026-12-19T21:17:58.189661+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Sector: State Organization | Status: FULL | Data size: 180 MB VALAIS STATE EMPLOYEES' UNION — FULL MEMBER DATABASE LEAK (FMEP) Part of the JMCO.ch leak — the membership rolls of a cantonal employees' federation: magistrates, teachers, police, state administration This archive is part of our..."
   },
@@ -471,7 +537,7 @@
    "source": "ransomware.live",
    "published": "2026-12-19T20:36:27.950606+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Sector: Events and Festivals | Status: FULL | Data size: 4 GB SWISS EVENT PLATFORM + FESTIVAL AD-BOOKET (JMCO + Carnet) Part of the JMCO.ch leak — the cashless event platform and its festival advertising system This archive is part of our JMCO.ch leak: the full data of a Swiss cashless event..."
   },
@@ -482,7 +548,7 @@
    "source": "ransomware.live",
    "published": "2026-12-19T20:16:16.264024+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] N/A I don't have verified, factual information about a specific company called \"W_______ Law Firm\" since the name is partially redacted/anonymized and doesn't correspond to a specific, identifiable organization I can confirm details about. Providing a description would risk..."
   },
@@ -493,7 +559,7 @@
    "source": "hn",
    "published": "2026-12-19T20:02:01+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 102 points, 8 comments."
   },
@@ -5523,85 +5589,6 @@
     "CVE-2025-29927"
    ],
    "summary": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources."
-  },
-  {
-   "id": "5427cf537344",
-   "title": "CISA KEV: Claris FileMaker Server: Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
-   "source": "kev",
-   "published": "2026-12-16T00:00:00+00:00",
-   "category": "vulnerability",
-   "score": 55.0,
-   "cves": [
-    "CVE-2026-86934"
-   ],
-   "summary": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface."
-  },
-  {
-   "id": "83019e2e573b",
-   "title": "CISA KEV: Veeam Service Provider Console: Veeam Service Provider Console Path Traversal Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
-   "source": "kev",
-   "published": "2026-12-16T00:00:00+00:00",
-   "category": "vulnerability",
-   "score": 55.0,
-   "cves": [
-    "CVE-2026-58072"
-   ],
-   "summary": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution."
-  },
-  {
-   "id": "4838910f9160",
-   "title": "CISA KEV: Veeam Service Provider Console: Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
-   "source": "kev",
-   "published": "2026-12-16T00:00:00+00:00",
-   "category": "vulnerability",
-   "score": 55.0,
-   "cves": [
-    "CVE-2026-58073"
-   ],
-   "summary": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials."
-  },
-  {
-   "id": "6a299b07c710",
-   "title": "CISA KEV: F5 BIG-IP: F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
-   "source": "kev",
-   "published": "2026-12-16T00:00:00+00:00",
-   "category": "vulnerability",
-   "score": 55.0,
-   "cves": [
-    "CVE-2026-41225"
-   ],
-   "summary": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands."
-  },
-  {
-   "id": "87e85b57a739",
-   "title": "CISA KEV: Adobe Experience Manager: Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
-   "source": "kev",
-   "published": "2026-12-16T00:00:00+00:00",
-   "category": "vulnerability",
-   "score": 55.0,
-   "cves": [
-    "CVE-2025-54249"
-   ],
-   "summary": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access"
-  },
-  {
-   "id": "3d7fd68f46cc",
-   "title": "CISA KEV: Liferay Portal and DXP: Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
-   "source": "kev",
-   "published": "2026-12-16T00:00:00+00:00",
-   "category": "vulnerability",
-   "score": 55.0,
-   "cves": [
-    "CVE-2025-4388",
-    "CVE-2025-4576"
-   ],
-   "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser."
   }
  ]
 }
