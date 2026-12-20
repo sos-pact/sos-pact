@@ -1,7 +1,29 @@
 {
- "generated": "2026-12-19T21:42:41.427468+00:00",
+ "generated": "2026-12-20T00:04:38.021593+00:00",
  "count": 500,
  "items": [
+  {
+   "id": "0e7e1fb9b78d",
+   "title": "SSHush – a policy-aware SSH agent",
+   "url": "https://sshu.sh/",
+   "source": "hn",
+   "published": "2026-12-19T22:27:57+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 15 points, 4 comments."
+  },
+  {
+   "id": "5b078142736e",
+   "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+   "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+   "source": "hn",
+   "published": "2026-12-19T20:02:01+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 56 points, 1 comments."
+  },
   {
    "id": "4c85aaa07431",
    "title": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
@@ -20,7 +42,7 @@
    "source": "hn",
    "published": "2026-12-19T17:52:01+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 106 points, 67 comments."
   },
@@ -31,7 +53,7 @@
    "source": "hn",
    "published": "2026-12-19T16:14:51+00:00",
    "category": "other",
-   "score": 36.0,
+   "score": 31.0,
    "cves": [],
    "summary": "Hacker News: 690 points, 210 comments."
   },
@@ -42,7 +64,7 @@
    "source": "hn",
    "published": "2026-12-19T15:53:34+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 42 points, 58 comments."
   },
@@ -317,7 +339,7 @@
    "source": "hn",
    "published": "2026-12-18T23:17:24+00:00",
    "category": "other",
-   "score": 31.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Hacker News: 448 points, 105 comments."
   },
@@ -328,7 +350,7 @@
    "source": "hn",
    "published": "2026-12-18T23:14:46+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 18 points, 2 comments."
   },
@@ -339,7 +361,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-18T22:41:27+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]"
   },
@@ -350,7 +372,7 @@
    "source": "rss:aws-security-bulletins",
    "published": "2026-12-18T22:22:05+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [
     "CVE-2026-144287"
    ],
@@ -363,7 +385,7 @@
    "source": "rss:aws-security-bulletins",
    "published": "2026-12-18T22:21:56+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [
     "CVE-2026-154233",
     "CVE-2026-154234",
@@ -378,7 +400,7 @@
    "source": "rss:aws-security-bulletins",
    "published": "2026-12-18T22:21:48+00:00",
    "category": "vulnerability",
-   "score": 65.0,
+   "score": 62.0,
    "cves": [
     "CVE-2026-155687",
     "CVE-2026-155688"
@@ -392,12 +414,12 @@
    "source": "rss:aws-security-bulletins",
    "published": "2026-12-18T22:21:35+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [
     "CVE-2026-155221",
     "CVE-2026-155222"
    ],
-   "summary": "Bulletin ID: 2026-233-AWS Publication Date: 12/18/2026 11:30 AM PST Description: We are aware of CVE-2026-155221, an issue in model loading in Deep Java Library (DJL) before 0.37.0. Loading a model package that bundles Java source files might allow an actor who controls the package to run arbitrary..."
+   "summary": "Bulletin ID: 2026-233-AWS Publication Date: 12/18/2026 11:30 AM PST Description: We are aware of CVE-2026-155221, an issue in model loading in Deep Java Library (DJL) before 0.37.0. Loading a model package that bundles Java source files might allow an actor who controls the package to run..."
   },
   {
    "id": "2b744a3e3dd3",
@@ -406,7 +428,7 @@
    "source": "ransomware.live",
    "published": "2026-12-18T22:04:28.164690+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "TMPST-012. Philippine pharmacy giant's workforce dossier held — 14.7k employees, government IDs, and payroll. Complete export of the ePortal employee database of the Philippines' dominant drugstore chain: 14,675 fully-populated HR records with legal names, home addresses, birth dates, civil..."
   },
@@ -417,7 +439,7 @@
    "source": "hn",
    "published": "2026-12-18T21:42:52+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 10 points, 1 comments."
   },
@@ -5602,28 +5624,6 @@
    "score": 8.0,
    "cves": [],
    "summary": "[AI generated] Flaster Greenberg PC is a United States-based law firm providing legal services across multiple practice areas, including business and corporate law, litigation, intellectual property, real estate, bankruptcy, employment law, and family law. Headquartered in New Jersey with..."
-  },
-  {
-   "id": "2fbe3b358488",
-   "title": "BrainCipher claims liveops.com (US)",
-   "url": "https://www.ransomware.live/id/bGl2ZW9wcy5jb21AQnJhaW5DaXBoZXI=",
-   "source": "ransomware.live",
-   "published": "2026-12-15T18:21:35.018888+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] LiveOps is a U.S.-based company providing cloud contact center technology and virtual customer service solutions. It operates in the business process outsourcing and customer experience management industry, connecting businesses with a distributed network of independent, home-based..."
-  },
-  {
-   "id": "ad3e0a1e5351",
-   "title": "BrainCipher claims hhfamily.com",
-   "url": "https://www.ransomware.live/id/aGhmYW1pbHkuY29tQEJyYWluQ2lwaGVy",
-   "source": "ransomware.live",
-   "published": "2026-12-15T18:21:01.325989+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A"
   }
  ]
 }
