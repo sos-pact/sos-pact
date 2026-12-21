@@ -1,7 +1,216 @@
 {
- "generated": "2026-12-21T02:02:17.264165+00:00",
+ "generated": "2026-12-21T08:52:30.518628+00:00",
  "count": 500,
  "items": [
+  {
+   "id": "09dcaf8013de",
+   "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+   "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+   "source": "rss:securityweek",
+   "published": "2026-12-21T08:37:18+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations appeared first on SecurityWeek ."
+  },
+  {
+   "id": "7d42eeba546c",
+   "title": "Native Instruments discloses customer data breach caused by an unrevoked credential",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-21T08:28:26+00:00",
+   "category": "breach",
+   "score": 33.0,
+   "cves": [],
+   "summary": "Native Instruments is emailing customers who may be affected by a data breach involving their account information, the music technology company disclosed. The Berlin-based firm is behind music production and DJ tools such as Kontakt, Maschine and Traktor. “On 1 December 2026, Native Instruments..."
+  },
+  {
+   "id": "82f654375b3a",
+   "title": "Konami Data Breach May Affect 2.2 Million Records",
+   "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+   "source": "rss:securityweek",
+   "published": "2026-12-21T08:26:35+00:00",
+   "category": "breach",
+   "score": 33.0,
+   "cves": [],
+   "summary": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2 Million Records appeared first on SecurityWeek ."
+  },
+  {
+   "id": "f22b26f96187",
+   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+   "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+   "source": "rss:thehackernews",
+   "published": "2026-12-21T07:27:23+00:00",
+   "category": "advisory",
+   "score": 23.0,
+   "cves": [],
+   "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies..."
+  },
+  {
+   "id": "e6a018775eab",
+   "title": "Your compromised AI agent may look like a productive one",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-21T07:00:30+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "In this interview, Ankita Gupta, CEO of Akto, talks about how security teams can spot and investigate attacks run by AI agents. She explains which human habits disappear when an agent does the work, and why dwell time alone tells a board too little. Gupta covers what agent logs should record, why..."
+  },
+  {
+   "id": "6c6ca477c9f1",
+   "title": "RedAmon: Open-source AI penetration testing",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-21T06:30:56+00:00",
+   "category": "vulnerability",
+   "score": 53.0,
+   "cves": [],
+   "summary": "Most security scanners hand you a list of problems and wish you luck. RedAmon goes further: it looks for a weakness, tries to exploit it, and can then propose the code change that closes it. RedAmon is a free penetration testing framework driven by an AI agent. It’s released under the MIT license..."
+  },
+  {
+   "id": "c6888004d548",
+   "title": "Your browser tabs can spy on each other through the GPU",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-21T06:00:02+00:00",
+   "category": "vulnerability",
+   "score": 28.0,
+   "cves": [],
+   "summary": "Researchers have built a browser attack called GPUScope that lets one web page work out which site or video you have open in another tab. It runs on JavaScript, and it works in Chrome, Safari, and Firefox. The team, from Ruhr University Bochum and the Max Planck Institute for Security and Privacy,..."
+  },
+  {
+   "id": "b3426cdc98da",
+   "title": "Why fake a customer when you can hijack a real one?",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/customer-account-takeover-fraud/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-21T05:30:52+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Fraudsters are breaking into real customers’ accounts, or talking the owners into sending the money themselves. Those two schemes are now the ones U.S. financial institutions most often name when asked what fraud they see. Last year’s leader, synthetic identity fraud, where a criminal signs up as a..."
+  },
+  {
+   "id": "74f8253ad7c4",
+   "title": "Signs of sensitive data keep turning up in workplace AI prompts",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-21T05:00:17+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Employees send a quarter of their workplace AI file uploads through free or personal accounts, and fewer than one in 20 meet the bar for using the tools effectively. NROC Security found both after analyzing about 280,000 AI interactions at selected customer organizations. More people, a lot more..."
+  },
+  {
+   "id": "b7b11506069f",
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "source": "rss:bleepingcomputer",
+   "published": "2026-12-21T03:53:54+00:00",
+   "category": "vulnerability",
+   "score": 28.0,
+   "cves": [],
+   "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]"
+  },
+  {
+   "id": "9dac09e5a52c",
+   "title": "GitHub AI Scan now flags weak cryptography by default",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-21T03:34:26+00:00",
+   "category": "advisory",
+   "score": 48.0,
+   "cves": [],
+   "summary": "GitHub added weak and classical cryptography alerts to AI Scan, a feature of GitHub code scanning, and turned them on by default for repositories that already use it. Each alert names the code or configuration involved, gives the reason for the flag, and suggests next steps. A search for algorithm..."
+  },
+  {
+   "id": "81992ab89843",
+   "title": "We're probably looking at the end of running \"stable versions\"",
+   "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
+   "source": "hn",
+   "published": "2026-12-21T03:05:02+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 17 points, 4 comments."
+  },
+  {
+   "id": "f30dcf5586e9",
+   "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
+   "url": "https://isc.sans.edu/diary/rss/33642",
+   "source": "rss:sans-isc",
+   "published": "2026-12-21T02:05:17+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": ""
+  },
+  {
+   "id": "531df0910fa6",
+   "title": "Black X claims newbern (US)",
+   "url": "https://www.ransomware.live/id/bmV3YmVybkBCbGFjayBY",
+   "source": "ransomware.live",
+   "published": "2026-12-21T01:58:25.211865+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Family website for the Newberns"
+  },
+  {
+   "id": "e500429925b5",
+   "title": "Spirals claims MDCARE Vision Infonet (US)",
+   "url": "https://www.ransomware.live/id/TURDQVJFIFZpc2lvbiBJbmZvbmV0QFNwaXJhbHM=",
+   "source": "ransomware.live",
+   "published": "2026-12-21T01:12:14.187777+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Vision Infonet Inc. is an Illinois-based provider of cutting-edge technologies and services for the healthcare industry. Our medical transcription, medical coding, medical billing, Electronic Medical Records (EHR), Paperless Office System implementation, and other back-office services assure..."
+  },
+  {
+   "id": "c7ac087f45cc",
+   "title": "N0n claims Company #418 (DE)",
+   "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDE4QE4wbg==",
+   "source": "ransomware.live",
+   "published": "2026-12-21T01:04:51.293363+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "statutory health insurer · Germany | [PENDING EXPOSURE]"
+  },
+  {
+   "id": "d6e43f03cf9c",
+   "title": "N0n claims Company #417 (AR)",
+   "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDE3QE4wbg==",
+   "source": "ransomware.live",
+   "published": "2026-12-21T01:04:13.189193+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "university hospital system · Argentina | [PENDING EXPOSURE]"
+  },
+  {
+   "id": "5c1ff15d07b6",
+   "title": "N0n claims Company #423 (US)",
+   "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDIzQE4wbg==",
+   "source": "ransomware.live",
+   "published": "2026-12-21T00:54:54.773969+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "motor club and insurance · United States | [PENDING EXPOSURE]"
+  },
+  {
+   "id": "eac6358bcb59",
+   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+   "source": "hn",
+   "published": "2026-12-21T00:41:17+00:00",
+   "category": "other",
+   "score": 31.0,
+   "cves": [],
+   "summary": "Hacker News: 555 points, 204 comments."
+  },
   {
    "id": "efa04a3b73d6",
    "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
@@ -9,9 +218,9 @@
    "source": "hn",
    "published": "2026-12-21T00:30:04+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 41 points, 2 comments."
+   "summary": "Hacker News: 91 points, 31 comments."
   },
   {
    "id": "35a737dd1768",
@@ -20,7 +229,7 @@
    "source": "hn",
    "published": "2026-12-20T23:28:01+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 14 points, 0 comments."
   },
@@ -31,7 +240,7 @@
    "source": "hn",
    "published": "2026-12-20T23:18:37+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 125 points, 73 comments."
   },
@@ -42,7 +251,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-20T23:12:25+00:00",
    "category": "advisory",
-   "score": 48.0,
+   "score": 43.0,
    "cves": [],
    "summary": "Anthropic has released Rattle, a Rust-like programming language designed so that a program’s correctness can be proved all the way down to the bytes of its compiled x86 executable. The company published the language, its proof assistant and a formal model of x86 processors on GitHub as a research..."
   },
@@ -53,7 +262,7 @@
    "source": "hn",
    "published": "2026-12-20T22:52:35+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 17 points, 12 comments."
   },
@@ -64,7 +273,7 @@
    "source": "ransomware.live",
    "published": "2026-12-20T21:55:06.947750+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Somerset Academy of Las Vegas, Las Vegas, Nevada 1,171,439 files. 1,906 GBSomerset Academy of Las Vegas is a public charter school network at 4650 Losee Road, North Las Vegas, Nevada, with seven campuses: Aliante, Lone Mountain, Losee, North Las Vegas, Skye Canyon, Skye Pointe and Stephanie. The..."
   },
@@ -75,9 +284,9 @@
    "source": "hn",
    "published": "2026-12-20T20:59:09+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 17 points, 4 comments."
+   "summary": "Hacker News: 23 points, 16 comments."
   },
   {
    "id": "a0e914825c36",
@@ -383,7 +592,7 @@
    "source": "rss:stepsecurity",
    "published": "2026-12-20T07:28:21+00:00",
    "category": "other",
-   "score": 31.0,
+   "score": 28.0,
    "cves": [],
    "summary": "One GitHub account opened 20 pull requests against 11 projects. Its code ran in gemini-cli and genesis-world CI and in Vercel and Netlify preview builds."
   },
@@ -394,7 +603,7 @@
    "source": "hibp",
    "published": "2026-12-20T07:18:08+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "In December 2026, reports emerged of a data breach at Swiss food and beverage company Nestlé . The extortion group The Cabal subsequently published a copy of Nestlé's Microsoft Entra ID directory containing almost 1M employee and external guest accounts. The data included over 1M unique email..."
   },
@@ -405,7 +614,7 @@
    "source": "ransomware.live",
    "published": "2026-12-20T07:15:12.100906+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "100GB (including: drawings/diagrams from individual clients, contracts and etc) https://www.scigage.com/ Standard Components, LLC, a privately owned business, specializes in the design, build, and certification of Aerospace, Defense and Automotive Checking Fixtures, Holding Fixtures, Transport..."
   },
@@ -416,7 +625,7 @@
    "source": "ransomware.live",
    "published": "2026-12-20T06:30:15.030139+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "A global insurtech company that helps businesses offer embedded insurance and protection products. (450k+ records)"
   },
@@ -427,7 +636,7 @@
    "source": "ransomware.live",
    "published": "2026-12-20T05:55:23.478417+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "MC Inversiones Inmobiliarias was founded in Lima in 2008 by Carlos Manuel Martínez Milón. Since then, the company has specialized in developing residential projects in the city's most established districts, with a strong presence in San Isidro and a diverse portfolio ranging from boutique..."
   },
@@ -438,7 +647,7 @@
    "source": "hn",
    "published": "2026-12-20T03:36:13+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 101 points, 34 comments."
   },
@@ -449,7 +658,7 @@
    "source": "hn",
    "published": "2026-12-20T02:44:21+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 419 points, 178 comments."
   },
@@ -460,7 +669,7 @@
    "source": "ransomware.live",
    "published": "2026-12-20T02:22:51.310654+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Jitsu (formerly AxleHire) US last-mile delivery carrier rebranded in 2024, running parcels for HelloFresh, EveryPlate, Factor 75 and similar brands out of its own routing and tracking stack. We hold the live tracking database: 3,377,644 shipment records. 1,168,479 with exact street, apartment..."
   },
@@ -471,7 +680,7 @@
    "source": "hn",
    "published": "2026-12-20T02:16:33+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 180 points, 33 comments."
   },
@@ -5367,215 +5576,6 @@
    "score": 20.0,
    "cves": [],
    "summary": "0security is open-source software that runs AI agents against your code, dependencies and AI applications to find security flaws, then opens pull requests to fix them. Before you read a scan report, learn two of its labels. “Confirmed” sounds final, but it only means the agent, which is a large..."
-  },
-  {
-   "id": "9afa20649552",
-   "title": "Hackers target Israeli company with military ties in destructive cyberattack",
-   "url": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
-   "source": "rss:therecord",
-   "published": "2026-12-16T07:00:00+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "The attack involved a previously undocumented strain of data-wiping malware dubbed RandReaper that was deployed across multiple computers on the company’s network, according to new research by Slovak cybersecurity firm ESET."
-  },
-  {
-   "id": "fb6a571d65e1",
-   "title": "One in ten chats with Google’s AI is about work, and your security team may not know",
-   "url": "https://www.helpnetsecurity.com/2026/12/16/google-ai-use-at-work/",
-   "source": "rss:helpnetsecurity",
-   "published": "2026-12-16T06:30:10+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Google sorted 60 million interactions with its AI tools by the kind of task people brought to them, and some of those tasks came straight from the office. People worked on contract paperwork, financial data and software, using products that sit outside Google’s enterprise accounts. Companies that..."
-  },
-  {
-   "id": "14465fb702c6",
-   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-   "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-   "source": "rss:thehackernews",
-   "published": "2026-12-16T06:26:32+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it..."
-  },
-  {
-   "id": "88074a2cd381",
-   "title": "Some RIPE Atlas location reports have been off the map for years",
-   "url": "https://www.theregister.com/networks/2026/12/16/some-ripe-atlas-location-reports-have-been-off-the-map-for-years/5316927",
-   "source": "rss:theregister-security",
-   "published": "2026-12-16T06:13:40+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Folks who host measurement probes aren’t updating geolocation data, creating impossible round trip times"
-  },
-  {
-   "id": "834e53c071e8",
-   "title": "How to secure employee-built AI apps without banning them",
-   "url": "https://www.helpnetsecurity.com/2026/12/16/employee-built-ai-apps-video/",
-   "source": "rss:helpnetsecurity",
-   "published": "2026-12-16T06:00:47+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "In this Help Net Security video, Joshua Crumbaugh, CEO of PhishFirewall, discusses how to secure employee-built AI apps. He starts with an app made by a vice president who was not a software developer. People across the company used it, and it connected to almost every company data source. It had..."
-  },
-  {
-   "id": "5991652cc6a5",
-   "title": "Cyberattack attribution has a consistency problem",
-   "url": "https://www.helpnetsecurity.com/2026/12/16/cyber-threat-alliance-report-cyber-threat-attribution/",
-   "source": "rss:helpnetsecurity",
-   "published": "2026-12-16T05:30:47+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Companies that investigate who is behind cyberattacks have settled on similar rules for weighing evidence, while their labels, scoring methods and frameworks still differ enough to make one vendor’s attribution hard to line up with another’s, according to a joint report by the Cyber Threat..."
-  },
-  {
-   "id": "a61b6de7c69f",
-   "title": "Unapproved AI commands wipe directories, drop databases and overwrite shared code",
-   "url": "https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/",
-   "source": "rss:helpnetsecurity",
-   "published": "2026-12-16T05:00:17+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "AI agents deleted directories, dropped databases or overwrote shared code without human approval on one in 14 corporate computers running the technology, according to Bloom’s Atlas 2026: A Guide to the Uncharted Workspace. The software also issued more than half of all shell commands across the..."
-  },
-  {
-   "id": "36c4e3a57063",
-   "title": "I figured out how to handle cell phones in my classroom",
-   "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-   "source": "hn",
-   "published": "2026-12-16T04:54:00+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 363 points, 285 comments."
-  },
-  {
-   "id": "717491c5cd03",
-   "title": "Sub-Rosa claims Wi____ L__ F___",
-   "url": "https://www.ransomware.live/id/V2lfX19fIExfXyBGX19fQFN1Yi1Sb3Nh",
-   "source": "ransomware.live",
-   "published": "2026-12-16T04:26:06.676558+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A"
-  },
-  {
-   "id": "1790358d7f42",
-   "title": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
-   "url": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
-   "source": "rss:theregister-security",
-   "published": "2026-12-16T03:50:45+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "Fixed 50,000 vulnerable servers. Attackers found one it missed"
-  },
-  {
-   "id": "869ba6df2b7f",
-   "title": "Wallstreet claims Lincoln Gustafson & Cercos (US)",
-   "url": "https://www.ransomware.live/id/TGluY29sbiBHdXN0YWZzb24gJiBDZXJjb3NAV2FsbHN0cmVldA==",
-   "source": "ransomware.live",
-   "published": "2026-12-16T03:01:35.684066+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "\"The Law Offices of Lincoln, Gustafson & Cercos, LLP is a full-service law firm that provides legal representation to clients across California, Arizona, and Nevada. With nearly 200 years of combined legal experience, the firm specializes in various practice areas including civil litigation,..."
-  },
-  {
-   "id": "cadeda774f68",
-   "title": "Vortex claims Vanda Pharmaceuticals (US)",
-   "url": "https://www.ransomware.live/id/VmFuZGEgUGhhcm1hY2V1dGljYWxzQFZvcnRleA==",
-   "source": "ransomware.live",
-   "published": "2026-12-16T03:01:12.372541+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Deadline: 2026-12-18T01:23:01Z"
-  },
-  {
-   "id": "5a6dae6c5751",
-   "title": "Vortex claims ClinChoice Inc (US)",
-   "url": "https://www.ransomware.live/id/Q2xpbkNob2ljZSBJbmNAVm9ydGV4",
-   "source": "ransomware.live",
-   "published": "2026-12-16T03:00:37.718423+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Deadline: 2026-12-18T01:23:01Z"
-  },
-  {
-   "id": "69aa693c4a92",
-   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-   "source": "rss:krebsonsecurity",
-   "published": "2026-12-16T03:00:29+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that..."
-  },
-  {
-   "id": "36304bd997f1",
-   "title": "Vortex claims Veracyte, Inc. (US)",
-   "url": "https://www.ransomware.live/id/VmVyYWN5dGUsIEluYy5AVm9ydGV4",
-   "source": "ransomware.live",
-   "published": "2026-12-16T03:00:00.675009+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Deadline: 2026-12-18T01:23:01Z"
-  },
-  {
-   "id": "21648977e132",
-   "title": "Vortex claims BioMarin (US)",
-   "url": "https://www.ransomware.live/id/QmlvTWFyaW5AVm9ydGV4",
-   "source": "ransomware.live",
-   "published": "2026-12-16T02:59:25.439440+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Deadline: 2026-12-18T01:23:01Z"
-  },
-  {
-   "id": "27b7def14c07",
-   "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
-   "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-   "source": "hn",
-   "published": "2026-12-16T01:02:34+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 92 points, 125 comments."
-  },
-  {
-   "id": "9245bc83d152",
-   "title": "OpenAI floats a technique that makes exploits become more effective as they run",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
-   "source": "rss:theregister-security",
-   "published": "2026-12-16T00:27:41+00:00",
-   "category": "vulnerability",
-   "score": 45.0,
-   "cves": [],
-   "summary": "Meet 'dynamic weird machine programming'"
-  },
-  {
-   "id": "aa43a266bd52",
-   "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-   "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-   "source": "hn",
-   "published": "2026-12-16T00:26:59+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 716 points, 186 comments."
   }
  ]
 }
