@@ -1,10 +1,10 @@
 # Security news, last 24 hours
 
-Generated 2026-12-20 23:03 UTC. 20 top items by relevance. Machine-readable: [news.json](news.json).
+Generated 2026-12-21 02:02 UTC. 20 top items by relevance. Machine-readable: [news.json](news.json).
 
-1. **[OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ](https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026)**  
-   other | score 31 | hn | 2026-12-20 01:22 UTC
-   Hacker News: 83 points, 1 comments.
+1. **[Anthropic releases Rattle, a Rust-like language, for when AI writes most code](https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/)**  
+   advisory | score 48 | rss:helpnetsecurity | 2026-12-20 23:12 UTC
+   Anthropic has released Rattle, a Rust-like programming language designed so that a program’s correctness can be proved all the way down to the bytes of its compiled x86 executable. The company...
 2. **[Twenty Pull Requests, Eleven Projects: How One Account Ran Code in gemini-cli's CI and in Vercel and Netlify Preview Builds](https://www.stepsecurity.io/blog/massimotest2028-pull-request-ci-attack)**  
    other | score 31 | rss:stepsecurity | 2026-12-20 07:28 UTC
    One GitHub account opened 20 pull requests against 11 projects. Its code ran in gemini-cli and genesis-world CI and in Vercel and Netlify preview builds.
@@ -23,42 +23,42 @@ Generated 2026-12-20 23:03 UTC. 20 top items by relevance. Machine-readable: [ne
 7. **[Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm](https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/)**  
    vulnerability | score 23 | rss:securityweek | 2026-12-20 11:00 UTC
    CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm...
-8. **[Alduin claims Auto Contrôle Savoyard (FR)](https://www.ransomware.live/id/QXV0byBDb250csO0bGUgU2F2b3lhcmRAQWxkdWlu)**  
-   ransomware | score 16 | ransomware.live | 2026-12-20 17:50 UTC
-   Auto Contrôle Savoyard, a specialized vehicle inspection facility located in Aix-les-Bains, in Savoie, reportedly had a leaked 371,040 KB and 26,881 KB JSONL file containing customers/vehicles data,...
-9. **[Wallstreet claims Nan Jen Natural Gas Co., Ltd (TW)](https://www.ransomware.live/id/TmFuIEplbiBOYXR1cmFsIEdhcyBDby4sIEx0ZEBXYWxsc3RyZWV0)**  
-   ransomware | score 16 | ransomware.live | 2026-12-20 18:29 UTC
-   Description: NAN JEHN NATURAL GAS CO., LTD is part of the Natural Gas Distribution industry and is located in Kaohsiung City Kaohsiung Taiwan. Key Principal: Jing Yu Li
-10. **[qilin claims Office Public de l'Habitat d'Aubervilliers (FR)](https://www.ransomware.live/id/T2ZmaWNlIFB1YmxpYyBkZSBsJ0hhYml0YXQgZCdBdWJlcnZpbGxpZXJzQHFpbGlu)**  
-   ransomware | score 11 | ransomware.live | 2026-12-19 23:16 UTC
-   N/A
-11. **[Sanguis claims CIRSA (ES)](https://www.ransomware.live/id/Q0lSU0FAU2FuZ3Vpcw==)**  
-   ransomware | score 11 | ransomware.live | 2026-12-19 23:30 UTC
-   CASE-12. The workforce platform behind a multinational gaming group answered to an unsigned SAML assertion. One POST to the production SSO callback returned a SuperAdmin session, and with it the...
-12. **[Sanguis claims NAZIH GROUP](https://www.ransomware.live/id/TkFaSUggR1JPVVBAU2FuZ3Vpcw==)**  
-   ransomware | score 11 | ransomware.live | 2026-12-19 23:31 UTC
-   CASE-13. An Odoo 8 estate with six production databases fell to a NUL-byte authentication bypass. The result is uid 1 â superuser â across HR, ecommerce, the IT ERP, the live service centre and...
-13. **[Sanguis claims ISCKSA](https://www.ransomware.live/id/SVNDS1NBQFNhbmd1aXM=)**  
-   ransomware | score 11 | ransomware.live | 2026-12-19 23:31 UTC
-   CASE-14. The maintenance portal for a Saudi contracting group handed back full user rows from its own forgot-password endpoint â MD5 hashes and reset keys included. Resetting without mailbox access...
-14. **[emperador claims GoJitsu](https://www.ransomware.live/id/R29KaXRzdUBlbXBlcmFkb3I=)**  
+8. **[rhysida claims Somerset Academy of Las Vegas, Las Vegas, Nevada (US)](https://www.ransomware.live/id/U29tZXJzZXQgQWNhZGVteSBvZiBMYXMgVmVnYXMsIExhcyBWZWdhcywgTmV2YWRhQHJoeXNpZGE=)**  
+   ransomware | score 16 | ransomware.live | 2026-12-20 21:55 UTC
+   Somerset Academy of Las Vegas, Las Vegas, Nevada 1,171,439 files. 1,906 GBSomerset Academy of Las Vegas is a public charter school network at 4650 Losee Road, North Las Vegas, Nevada, with seven...
+9. **[emperador claims GoJitsu](https://www.ransomware.live/id/R29KaXRzdUBlbXBlcmFkb3I=)**  
    ransomware | score 11 | ransomware.live | 2026-12-20 02:22 UTC
    Jitsu (formerly AxleHire) US last-mile delivery carrier rebranded in 2024, running parcels for HelloFresh, EveryPlate, Factor 75 and similar brands out of its own routing and tracking stack. We hold...
-15. **[Panzer claims MC Real Estate Investments](https://www.ransomware.live/id/TUMgUmVhbCBFc3RhdGUgSW52ZXN0bWVudHNAUGFuemVy)**  
+10. **[Panzer claims MC Real Estate Investments](https://www.ransomware.live/id/TUMgUmVhbCBFc3RhdGUgSW52ZXN0bWVudHNAUGFuemVy)**  
    ransomware | score 11 | ransomware.live | 2026-12-20 05:55 UTC
    MC Inversiones Inmobiliarias was founded in Lima in 2008 by Carlos Manuel Martínez Milón. Since then, the company has specialized in developing residential projects in the city's most established...
-16. **[Syntax claims Bolttech (SG)](https://www.ransomware.live/id/Qm9sdHRlY2hAU3ludGF4)**  
+11. **[Syntax claims Bolttech (SG)](https://www.ransomware.live/id/Qm9sdHRlY2hAU3ludGF4)**  
    ransomware | score 11 | ransomware.live | 2026-12-20 06:30 UTC
    A global insurtech company that helps businesses offer embedded insurance and protection products. (450k+ records)
-17. **[incransom claims scigage (US)](https://www.ransomware.live/id/c2NpZ2FnZUBpbmNyYW5zb20=)**  
+12. **[incransom claims scigage (US)](https://www.ransomware.live/id/c2NpZ2FnZUBpbmNyYW5zb20=)**  
    ransomware | score 11 | ransomware.live | 2026-12-20 07:15 UTC
    100GB (including: drawings/diagrams from individual clients, contracts and etc) https://www.scigage.com/ Standard Components, LLC, a privately owned business, specializes in the design, build, and...
-18. **[Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware](https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/)**  
+13. **[Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware](https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/)**  
    ransomware | score 11 | rss:helpnetsecurity | 2026-12-20 09:00 UTC
    Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Digital identity bribery is possible with EU wallet credentials, researchers show Signed credentials...
-19. **[rhysida claims Hotel Central GmbH (AT)](https://www.ransomware.live/id/SG90ZWwgQ2VudHJhbCBHbWJIQHJoeXNpZGE=)**  
+14. **[rhysida claims Hotel Central GmbH (AT)](https://www.ransomware.live/id/SG90ZWwgQ2VudHJhbCBHbWJIQHJoeXNpZGE=)**  
    ransomware | score 11 | ransomware.live | 2026-12-20 10:09 UTC
    Hotel Central GmbH Passports and ID cards of the whole family: Martin (1961), Anita (1960),Jil (1997), Mark (1991), Daniel (Serbia), Peter (1999); plus the childIda's medical record.Staff passports...
-20. **[pear claims Zalutsky & Pinski, Ltd (US)](https://www.ransomware.live/id/WmFsdXRza3kgJiBQaW5za2ksIEx0ZEBwZWFy)**  
+15. **[pear claims Zalutsky & Pinski, Ltd (US)](https://www.ransomware.live/id/WmFsdXRza3kgJiBQaW5za2ksIEx0ZEBwZWFy)**  
    ransomware | score 11 | ransomware.live | 2026-12-20 11:14 UTC
    Leading law firm with over 50 years of experience in bankruptcy law
+16. **[lockbit5 claims catalyst.com](https://www.ransomware.live/id/Y2F0YWx5c3QuY29tQGxvY2tiaXQ1)**  
+   ransomware | score 11 | ransomware.live | 2026-12-20 11:46 UTC
+   We partner with B2B companies at the inflection point from startup to expansion.
+17. **[kazu claims HOY-VOY: Driving Education Platform (ES)](https://www.ransomware.live/id/SE9ZLVZPWTogRHJpdmluZyBFZHVjYXRpb24gUGxhdGZvcm1Aa2F6dQ==)**  
+   ransomware | score 11 | ransomware.live | 2026-12-20 13:39 UTC
+   Spanish driving school company that provides flexible and innovative driver education. It offers theoretical and practical driving lessons for cars and motorcycles, refresher driving courses, and...
+18. **[Barracuda claims Barton Kramer Inc. (US)](https://www.ransomware.live/id/QmFydG9uIEtyYW1lciBJbmMuQEJhcnJhY3VkYQ==)**  
+   ransomware | score 11 | ransomware.live | 2026-12-20 13:50 UTC
+   Internal Barton Kramer databases, information on sales, purchasing and production. 153,258 Files Target website: https://bartonkramer.com/ SCREENTECH.txt | Status: selling | $30,000
+19. **[Barracuda claims Standish-Sterling Community Schools (US)](https://www.ransomware.live/id/U3RhbmRpc2gtU3RlcmxpbmcgQ29tbXVuaXR5IFNjaG9vbHNAQmFycmFjdWRh)**  
+   ransomware | score 11 | ransomware.live | 2026-12-20 13:51 UTC
+   In a data breach at Standish-Sterling Community Schools, student data, grants, financial records and employee records were stolen. Management refused to resolve the incident. Available for purchase....
+20. **[Barracuda claims Rocky View County (CA)](https://www.ransomware.live/id/Um9ja3kgVmlldyBDb3VudHlAQmFycmFjdWRh)**  
+   ransomware | score 11 | ransomware.live | 2026-12-20 13:51 UTC
+   Neglect of cybersecurity within the municipal administration of Rocky View County, Canada, has resulted in a massive data breach and a complete shutdown of infrastructure. The administration has...

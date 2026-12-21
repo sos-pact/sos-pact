@@ -1,7 +1,84 @@
 {
- "generated": "2026-12-20T23:03:51.381929+00:00",
+ "generated": "2026-12-21T02:02:17.264165+00:00",
  "count": 500,
  "items": [
+  {
+   "id": "efa04a3b73d6",
+   "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+   "url": "https://news.ycombinator.com/item?id=50983558",
+   "source": "hn",
+   "published": "2026-12-21T00:30:04+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 41 points, 2 comments."
+  },
+  {
+   "id": "35a737dd1768",
+   "title": "A $0.60 open Nvidia model beat every paid API at who spoke when",
+   "url": "https://peoplemakethings.com/diarize",
+   "source": "hn",
+   "published": "2026-12-20T23:28:01+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 14 points, 0 comments."
+  },
+  {
+   "id": "3d5e55a53af5",
+   "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+   "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+   "source": "hn",
+   "published": "2026-12-20T23:18:37+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 125 points, 73 comments."
+  },
+  {
+   "id": "585349c5a3c6",
+   "title": "Anthropic releases Rattle, a Rust-like language, for when AI writes most code",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-20T23:12:25+00:00",
+   "category": "advisory",
+   "score": 48.0,
+   "cves": [],
+   "summary": "Anthropic has released Rattle, a Rust-like programming language designed so that a program’s correctness can be proved all the way down to the bytes of its compiled x86 executable. The company published the language, its proof assistant and a formal model of x86 processors on GitHub as a research..."
+  },
+  {
+   "id": "39966123ba47",
+   "title": "FAA Officials Privately Push for A.I. To Take over Some Air Traffic Duties",
+   "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
+   "source": "hn",
+   "published": "2026-12-20T22:52:35+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 17 points, 12 comments."
+  },
+  {
+   "id": "6cbd8e22b449",
+   "title": "rhysida claims Somerset Academy of Las Vegas, Las Vegas, Nevada (US)",
+   "url": "https://www.ransomware.live/id/U29tZXJzZXQgQWNhZGVteSBvZiBMYXMgVmVnYXMsIExhcyBWZWdhcywgTmV2YWRhQHJoeXNpZGE=",
+   "source": "ransomware.live",
+   "published": "2026-12-20T21:55:06.947750+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Somerset Academy of Las Vegas, Las Vegas, Nevada 1,171,439 files. 1,906 GBSomerset Academy of Las Vegas is a public charter school network at 4650 Losee Road, North Las Vegas, Nevada, with seven campuses: Aliante, Lone Mountain, Losee, North Las Vegas, Skye Canyon, Skye Pointe and Stephanie. The..."
+  },
+  {
+   "id": "b70b272e832f",
+   "title": "The Chefs Won: Why AI Made Generalists the Winners in Engineering",
+   "url": "https://tangenteffect.com/posts/the-chefs-won/",
+   "source": "hn",
+   "published": "2026-12-20T20:59:09+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 17 points, 4 comments."
+  },
   {
    "id": "a0e914825c36",
    "title": "I got a live feed of everyone's Gemini chat titles",
@@ -9,9 +86,9 @@
    "source": "hn",
    "published": "2026-12-20T19:52:05+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 231 points, 63 comments."
+   "summary": "Hacker News: 479 points, 151 comments."
   },
   {
    "id": "297e76e557ec",
@@ -20,9 +97,31 @@
    "source": "hn",
    "published": "2026-12-20T19:22:00+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 19 points, 1 comments."
+  },
+  {
+   "id": "1add21975dae",
+   "title": "Wallstreet claims QSR24h (PL)",
+   "url": "https://www.ransomware.live/id/UVNSMjRoQFdhbGxzdHJlZXQ=",
+   "source": "ransomware.live",
+   "published": "2026-12-20T18:58:21.436625+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "QSR24h specializes in quality assurance and rework services for the automobile industry, operating 24 hours a day, 365 days a year. Their offerings include sorting, reworking, end-of-line checks, and material logistics, among others, aimed at enhancing supplier quality and process optimization...."
+  },
+  {
+   "id": "3e5dd31da5f6",
+   "title": "Eclipse claims Procurement Processing LLC (US)",
+   "url": "https://www.ransomware.live/id/UHJvY3VyZW1lbnQgUHJvY2Vzc2luZyBMTENARWNsaXBzZQ==",
+   "source": "ransomware.live",
+   "published": "2026-12-20T18:52:54.754544+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Procurement Processing LLC (procurementprocessing.com) is a Delaware-registered entity operating out of New Orleans, Louisiana. Tied to global tax firm Ryan, LLC, it functions primarily as a private B2B software and transaction portal rather than a public-facing business, supporting specialized..."
   },
   {
    "id": "73721fd22c61",
@@ -31,7 +130,7 @@
    "source": "hn",
    "published": "2026-12-20T18:46:26+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 11 points, 10 comments."
   },
@@ -42,7 +141,7 @@
    "source": "ransomware.live",
    "published": "2026-12-20T18:29:40.699542+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Description: NAN JEHN NATURAL GAS CO., LTD is part of the Natural Gas Distribution industry and is located in Kaohsiung City Kaohsiung Taiwan. Key Principal: Jing Yu Li"
   },
@@ -53,9 +152,9 @@
    "source": "hn",
    "published": "2026-12-20T17:54:24+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 83 points, 16 comments."
+   "summary": "Hacker News: 115 points, 19 comments."
   },
   {
    "id": "a0c2bf5812f5",
@@ -64,7 +163,7 @@
    "source": "ransomware.live",
    "published": "2026-12-20T17:50:19.777081+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Auto Contrôle Savoyard, a specialized vehicle inspection facility located in Aix-les-Bains, in Savoie, reportedly had a leaked 371,040 KB and 26,881 KB JSONL file containing customers/vehicles data, including customer names and surnames, email addresses, phone numbers, vehicle registration..."
   },
@@ -341,7 +440,7 @@
    "category": "other",
    "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 66 points, 11 comments."
+   "summary": "Hacker News: 101 points, 34 comments."
   },
   {
    "id": "63cf05c9cb3f",
@@ -383,7 +482,7 @@
    "source": "hn",
    "published": "2026-12-20T01:22:26+00:00",
    "category": "other",
-   "score": 31.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Hacker News: 83 points, 1 comments."
   },
@@ -394,7 +493,7 @@
    "source": "hn",
    "published": "2026-12-20T00:59:15+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 148 points, 125 comments."
   },
@@ -405,7 +504,7 @@
    "source": "hn",
    "published": "2026-12-20T00:35:01+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 11 points, 1 comments."
   },
@@ -416,7 +515,7 @@
    "source": "ransomware.live",
    "published": "2026-12-19T23:31:46.184846+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "CASE-14. The maintenance portal for a Saudi contracting group handed back full user rows from its own forgot-password endpoint â MD5 hashes and reset keys included. Resetting without mailbox access produced a portal token, and the token opened every maintenance contract by IDOR. Sector:..."
   },
@@ -427,7 +526,7 @@
    "source": "ransomware.live",
    "published": "2026-12-19T23:31:10.180251+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "CASE-13. An Odoo 8 estate with six production databases fell to a NUL-byte authentication bypass. The result is uid 1 â superuser â across HR, ecommerce, the IT ERP, the live service centre and fleet, with the domain Administrator bind and the SMTP credentials alongside it. The estate is down..."
   },
@@ -438,7 +537,7 @@
    "source": "ransomware.live",
    "published": "2026-12-19T23:30:23.789973+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "CASE-12. The workforce platform behind a multinational gaming group answered to an unsigned SAML assertion. One POST to the production SSO callback returned a SuperAdmin session, and with it the time, absence and organisational record of every employee on the platform. Sector: Gaming / HR ops...."
   },
@@ -449,7 +548,7 @@
    "source": "ransomware.live",
    "published": "2026-12-19T23:16:24.292146+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -900,7 +999,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-18T22:41:27+00:00",
    "category": "breach",
-   "score": 25.0,
+   "score": 30.0,
    "cves": [],
    "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]"
   },
@@ -5477,118 +5576,6 @@
    "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 716 points, 186 comments."
-  },
-  {
-   "id": "ea7dbb4d744f",
-   "title": "Aoqin claims Grupo Prilux (ES)",
-   "url": "https://www.ransomware.live/id/R3J1cG8gUHJpbHV4QEFvcWlu",
-   "source": "ransomware.live",
-   "published": "2026-12-16T00:20:41.198099+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Grupo Prilux specializes in the development, manufacturing, and application of innovative technological lighting solutions featuring intelligent control systems. Their products cater to clients seeking advanced lighting solutions for various applications. The company emphasizes innovation and..."
-  },
-  {
-   "id": "0a626900c90a",
-   "title": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
-   "url": "https://isc.sans.edu/diary/rss/33628",
-   "source": "rss:sans-isc",
-   "published": "2026-12-16T00:11:40+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket."
-  },
-  {
-   "id": "3749dfefdf53",
-   "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
-   "url": "https://therecord.media/trend-micro-nemesiis-breach",
-   "source": "rss:therecord",
-   "published": "2026-12-16T00:00:00+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday."
-  },
-  {
-   "id": "d4855f4b064e",
-   "title": "CISA KEV: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
-   "source": "kev",
-   "published": "2026-12-16T00:00:00+00:00",
-   "category": "vulnerability",
-   "score": 55.0,
-   "cves": [
-    "CVE-2026-131524"
-   ],
-   "summary": "Attackers are exploiting CVE-2026-131524, a remote code execution vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) software, Cisco warned on Wednesday. “This vulnerability is due to improper handling of an..."
-  },
-  {
-   "id": "520c88bbbf9d",
-   "title": "CISA KEV: SAP NetWeaver AS ABAP and ABAP Platform: SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
-   "source": "kev",
-   "published": "2026-12-16T00:00:00+00:00",
-   "category": "vulnerability",
-   "score": 55.0,
-   "cves": [
-    "CVE-2026-120017"
-   ],
-   "summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation..."
-  },
-  {
-   "id": "acb8aa587192",
-   "title": "CISA KEV: Fortinet FortiWeb: Fortinet FortiWeb Path Traversal Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
-   "source": "kev",
-   "published": "2026-12-16T00:00:00+00:00",
-   "category": "vulnerability",
-   "score": 55.0,
-   "cves": [
-    "CVE-2026-142383"
-   ],
-   "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker..."
-  },
-  {
-   "id": "0f731787a29b",
-   "title": "CISA KEV: Apple Multiple Products: Apple Multiple Products Out-of-Bounds Write Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
-   "source": "kev",
-   "published": "2026-12-16T00:00:00+00:00",
-   "category": "vulnerability",
-   "score": 55.0,
-   "cves": [
-    "CVE-2022-26771",
-    "CVE-2022-32793"
-   ],
-   "summary": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator."
-  },
-  {
-   "id": "846f3acb0d10",
-   "title": "CISA KEV: Google Chromium: Google Chromium Out-of-Bounds Write Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
-   "source": "kev",
-   "published": "2026-12-16T00:00:00+00:00",
-   "category": "vulnerability",
-   "score": 55.0,
-   "cves": [
-    "CVE-2024-3157"
-   ],
-   "summary": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize..."
-  },
-  {
-   "id": "bb4f55c437f4",
-   "title": "CISA KEV: Vercel Next.js: Vercel Next.js Improper Authorization Vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
-   "source": "kev",
-   "published": "2026-12-16T00:00:00+00:00",
-   "category": "vulnerability",
-   "score": 80.0,
-   "cves": [
-    "CVE-2025-29927"
-   ],
-   "summary": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources."
   }
  ]
 }
