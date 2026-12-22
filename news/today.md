@@ -1,64 +1,64 @@
 # Security news, last 24 hours
 
-Generated 2026-12-22 07:32 UTC. 20 top items by relevance. Machine-readable: [news.json](news.json).
+Generated 2026-12-22 15:18 UTC. 20 top items by relevance. Machine-readable: [news.json](news.json).
 
-1. **[Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html)**  
-   supply-chain | score 68 | rss:thehackernews | 2026-12-21 12:29 UTC
-   Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install...
-2. **[⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More](https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html)**  
-   breach | score 53 | rss:thehackernews | 2026-12-21 15:10 UTC
-   Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff...
-3. **[1Password Breach Illustrates the Dangers of Fake Interviews](https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews)**  
+1. **[pymilvus Compromised on PyPI: Version 3.0.6 Ships a Credential Stealer Through the Project's Own Release Pipeline](https://www.stepsecurity.io/blog/pymilvus-compromised-pypi-3-0-6-credential-stealer)**  
+   other | score 56 | rss:stepsecurity | 2026-12-22 09:43 UTC
+   pymilvus 3.0.6 on PyPI carried a credential stealer that runs on import. Two bugs stop it from sending data. Analysis, IOCs, and how to respond.
+2. **[1Password Breach Illustrates the Dangers of Fake Interviews](https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews)**  
    breach | score 53 | rss:darkreading | 2026-12-21 21:48 UTC
    A phony "live coding challenge" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.
-4. **[China-linked attackers used AI agents to target nearly 300 organizations](https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/)**  
-   vulnerability | score 48 | rss:helpnetsecurity | 2026-12-21 14:34 UTC
-   A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike’s update on the...
-5. **[1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)](https://isc.sans.edu/diary/rss/33648)**  
-   other | score 48 | rss:sans-isc | 2026-12-22 06:48 UTC
-   Being based in Belgium, I&#;x26;#;39;m directly affected by the latest "belgian joke": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare's public resolver (1.1.1.1) will...
-6. **[LastPass warns of new phishing attacks targeting master passwords](https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/)**  
+3. **[OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code](https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/)**  
+   vulnerability | score 53 | rss:helpnetsecurity | 2026-12-22 09:30 UTC
+   OpenAI introduced GPT-6.2 Cyber, an AI model designed to discover software vulnerabilities, develop patches, and test whether attackers can bypass them, even without access to the original source...
+4. **[Anthropic puts limits on Claude Opus 5.6’s hacking skills](https://www.helpnetsecurity.com/2026/12/22/anthropic-introduces-claude-opus-5-6-and-sonnet-5-6/)**  
+   vulnerability | score 53 | rss:helpnetsecurity | 2026-12-22 11:20 UTC
+   Anthropic introduced Claude Opus 5.6 and Sonnet 5.6, expanding their capabilities in software development, vulnerability discovery, and analysis. The company delayed the general release of Opus 5.6...
+5. **[Apple wraps up another iPhone zero-day just in time for Christmas](https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126)**  
+   vulnerability | score 53 | rss:theregister-security | 2026-12-22 12:18 UTC
+   OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox escape
+6. **[OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code](https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/)**  
+   vulnerability | score 53 | rss:securityweek | 2026-12-22 13:47 UTC
+   GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without...
+7. **[LastPass warns of new phishing attacks targeting master passwords](https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/)**  
    advisory | score 43 | rss:bleepingcomputer | 2026-12-21 16:01 UTC
    LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]
-7. **[Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365](https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html)**  
+8. **[Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365](https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html)**  
    advisory | score 43 | rss:thehackernews | 2026-12-21 18:53 UTC
    Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer...
-8. **[European railway operator Eurostar discloses data breach](https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/)**  
-   breach | score 40 | rss:bleepingcomputer | 2026-12-21 11:38 UTC
-   Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]
-9. **[CVE-2026-155803 - Template injection in the web application deployment tool of AWS Serverless MCP Server](https://aws.amazon.com/security/security-bulletins/rss/2026-237-aws/)** (CVE-2026-155803)  
+9. **[1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)](https://isc.sans.edu/diary/rss/33648)**  
+   other | score 43 | rss:sans-isc | 2026-12-22 06:48 UTC
+   Being based in Belgium, I&#;x26;#;39;m directly affected by the latest "belgian joke": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare's public resolver (1.1.1.1) will...
+10. **[CVE-2026-155803 - Template injection in the web application deployment tool of AWS Serverless MCP Server](https://aws.amazon.com/security/security-bulletins/rss/2026-237-aws/)** (CVE-2026-155803)  
    vulnerability | score 40 | rss:aws-security-bulletins | 2026-12-21 19:35 UTC
    Bulletin ID: 2026-237-AWS Publication Date: 12/21/2026 11:30 AM PST Description: AWS Serverless MCP Server is an open-source Model Context Protocol (MCP) server that AI agents use to build and deploy...
-10. **[Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html)** (CVE-2026-145459)  
-   vulnerability | score 38 | rss:thehackernews | 2026-12-22 02:39 UTC
+11. **[Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities](https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html)**  
+   other | score 36 | rss:thehackernews | 2026-12-22 12:01 UTC
+   Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model....
+12. **[Airia expands AI control plane with agent identity and delegation controls](https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/)**  
+   other | score 36 | rss:helpnetsecurity | 2026-12-22 13:33 UTC
+   Airia announced an expansion of its enterprise AI control plane with built-in agent identity and granular controls over how agents exercise and delegate authority. Each model and tool call made...
+13. **[Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html)** (CVE-2026-145459)  
+   vulnerability | score 33 | rss:thehackernews | 2026-12-22 02:39 UTC
    Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS...
-11. **[Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign](https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html)**  
-   breach | score 33 | rss:thehackernews | 2026-12-22 02:28 UTC
-   Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants...
-12. **[Open-weight AI models are just a few months behind the best closed ones at hacking](https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/)**  
-   breach | score 33 | rss:helpnetsecurity | 2026-12-22 07:17 UTC
-   The strongest freely downloadable AI models can carry out multi-stage cyberattacks with little help and almost never refuse to do it, according to new tests by Irregular. “Open-weight models are...
-13. **[OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities](https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/)**  
-   other | score 31 | rss:securityweek | 2026-12-21 11:17 UTC
-   OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI...
-14. **[Your Post-Quantum Migration Needs Five Deadlines](https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html)**  
-   other | score 31 | rss:thehackernews | 2026-12-21 11:30 UTC
-   Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov....
-15. **[OpenAI Halts AI Agents That Threw a 'Wedding' and Created a 'Daughter'](https://www.wsj.com/tech/ai/openai-model-pause-72e3149b)**  
-   other | score 31 | hn | 2026-12-21 14:51 UTC
-   Hacker News: 11 points, 15 comments.
-16. **[These are the Copilot skills GitHub employees use every day](https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/)**  
-   other | score 31 | rss:github-security-blog | 2026-12-21 16:00 UTC
-   Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The...
-17. **[Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/)**  
-   other | score 31 | rss:github-security-blog | 2026-12-21 17:30 UTC
-   Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git...
-18. **[Konami Data Breach May Affect 2.2 Million Records](https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/)**  
-   breach | score 28 | rss:securityweek | 2026-12-21 08:26 UTC
-   Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2 Million Records appeared first on...
-19. **[Native Instruments discloses customer data breach caused by an unrevoked credential](https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/)**  
-   breach | score 28 | rss:helpnetsecurity | 2026-12-21 08:28 UTC
-   Native Instruments is emailing customers who may be affected by a data breach involving their account information, the music technology company disclosed. The Berlin-based firm is behind music...
-20. **[Volvo sites hacked to serve iOS exploits](https://twitter.com/Scott_Helme/status/2134585459745366241)**  
-   breach | score 28 | hn | 2026-12-21 08:59 UTC
-   Hacker News: 14 points, 3 comments.
+14. **[Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack](https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/)**  
+   breach | score 33 | rss:securityweek | 2026-12-22 09:44 UTC
+   The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted...
+15. **[Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense](https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/)**  
+   breach | score 33 | rss:securityweek | 2026-12-22 10:50 UTC
+   Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for...
+16. **[British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen](https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism)**  
+   breach | score 33 | rss:therecord | 2026-12-22 11:55 UTC
+   British lawmakers from three parties are criticizing the country’s tax agency, HM Revenue & Customs, over a 2023 hack that exposed 8.5 million people’s data and the agency’s subsequent decision not...
+17. **[Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners](https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/)**  
+   breach | score 33 | rss:securityweek | 2026-12-22 12:18 UTC
+   AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US...
+18. **[1 Million Email Addresses Exposed in Nestle Data Breach](https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/)**  
+   breach | score 33 | rss:securityweek | 2026-12-22 12:26 UTC
+   A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared...
+19. **[Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks](https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/)**  
+   breach | score 33 | rss:securityweek | 2026-12-22 13:33 UTC
+   The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal...
+20. **[Attackers breach Yodeck cloud, push malware to devices running customers’ screens](https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/)**  
+   breach | score 33 | rss:helpnetsecurity | 2026-12-22 13:48 UTC
+   Attackers got into the cloud infrastructure of digital signage provider Yodeck and used that access to send a malicious widget to customers’ screens. “On Saturday, December 19, an unauthorized party...
