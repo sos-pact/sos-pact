@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T00:42:36.837959+00:00",
+ "generated": "2026-12-24T06:47:04.236669+00:00",
  "count": 500,
  "items": [
   {
@@ -14,13 +14,255 @@
    "summary": "Know_Your_Attack_EL.jpg"
   },
   {
+   "id": "595cd2c0e438",
+   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+   "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+   "source": "rss:securityweek",
+   "published": "2026-12-24T06:29:15+00:00",
+   "category": "vulnerability",
+   "score": 53.0,
+   "cves": [],
+   "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek ."
+  },
+  {
+   "id": "feec25f089da",
+   "title": "Cybercriminals find new ways to weaponize AI in Android malware",
+   "url": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-24T06:00:09+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report. Nearly 22 million Android malware transactions were blocked through the company’s cloud..."
+  },
+  {
+   "id": "7abb5988d721",
+   "title": "Healthcare has the worst record on identity recovery testing",
+   "url": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-24T05:30:29+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Non-human identities are the most difficult part of identity infrastructure to monitor or secure for 65% of organizations, up from 51% a year ago, according to Quest’s The State of ITDR 2027 report. Service accounts complicate identity management Service accounts, application identities, API keys..."
+  },
+  {
+   "id": "e835cf63345b",
+   "title": "Mobile phishing on employee devices is up 380%",
+   "url": "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-24T05:00:27+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "A text about an unpaid toll, a message from a recruiter or a QR code can all give attackers a way into corporate systems, Zimperium warned in a list of 12 mobile scams organizations should prepare for in 2027. The company’s 2026 Global Mobile Threat Report puts the rise in phishing events detected..."
+  },
+  {
+   "id": "97be6caa0788",
+   "title": "everest claims CNC Catastrophe & National Claims",
+   "url": "https://www.ransomware.live/id/Q05DIENhdGFzdHJvcGhlICYgTmF0aW9uYWwgQ2xhaW1zQGV2ZXJlc3Q=",
+   "source": "ransomware.live",
+   "published": "2026-12-24T01:47:42.909345+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] N/A I don't have reliable, verified information about a company specifically named \"CNC Catastrophe & National Claims.\" I don't want to fabricate details about its operations, industry specifics, or country of operation, as this could provide inaccurate threat intelligence. If you..."
+  },
+  {
+   "id": "2d896735c080",
+   "title": "everest claims COMPEX",
+   "url": "https://www.ransomware.live/id/Q09NUEVYQGV2ZXJlc3Q=",
+   "source": "ransomware.live",
+   "published": "2026-12-24T01:47:06.174309+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] N/A I don't have reliable, verifiable information about a specific company named \"COMPEX\" that would allow me to confidently identify which organization you're referring to, as this name could correspond to multiple distinct companies across different countries and industries (such..."
+  },
+  {
+   "id": "9311a106d3dc",
+   "title": "everest claims MCMC (MY)",
+   "url": "https://www.ransomware.live/id/TUNNQ0BldmVyZXN0",
+   "source": "ransomware.live",
+   "published": "2026-12-24T01:46:29.118586+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] N/A \"MCMC\" is an ambiguous identifier that could refer to multiple distinct entities, such as the Malaysian Communications and Multimedia Commission (a government regulatory body), or various smaller private companies using this acronym. Without additional context (such as a..."
+  },
+  {
+   "id": "2b682e796b3a",
+   "title": "everest claims Bordas & Bordas",
+   "url": "https://www.ransomware.live/id/Qm9yZGFzICYgQm9yZGFzQGV2ZXJlc3Q=",
+   "source": "ransomware.live",
+   "published": "2026-12-24T01:45:52.656483+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] N/A"
+  },
+  {
+   "id": "d5d557a83253",
+   "title": "everest claims Reddy Neumann Brown PC",
+   "url": "https://www.ransomware.live/id/UmVkZHkgTmV1bWFubiBCcm93biBQQ0BldmVyZXN0",
+   "source": "ransomware.live",
+   "published": "2026-12-24T01:45:16.803561+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] Reddy Neumann Brown PC is a U.S.-based law firm specializing in business immigration law. Headquartered in Houston, Texas, the firm assists companies and individuals with employment-based visas, including H-1B, L-1, PERM labor certification, and green card processes. It primarily..."
+  },
+  {
+   "id": "74754a25cbd2",
+   "title": "everest claims Pacific Coast Title Company",
+   "url": "https://www.ransomware.live/id/UGFjaWZpYyBDb2FzdCBUaXRsZSBDb21wYW55QGV2ZXJlc3Q=",
+   "source": "ransomware.live",
+   "published": "2026-12-24T01:44:39.447539+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] Pacific Coast Title Company is a title insurance and escrow services provider operating in the United States, primarily serving California and surrounding western states. It belongs to the real estate and financial services industry, offering title searches, title insurance..."
+  },
+  {
+   "id": "18289ef364b5",
+   "title": "everest claims Southern Oak Insurance",
+   "url": "https://www.ransomware.live/id/U291dGhlcm4gT2FrIEluc3VyYW5jZUBldmVyZXN0",
+   "source": "ransomware.live",
+   "published": "2026-12-24T01:44:02.407920+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] Southern Oak Insurance is a property and casualty insurance company based in the United States, specifically headquartered in Florida. It primarily provides homeowners insurance coverage to residential customers, focusing on property insurance within the Florida market. The company..."
+  },
+  {
+   "id": "66f4436b2074",
+   "title": "everest claims Column Case Management",
+   "url": "https://www.ransomware.live/id/Q29sdW1uIENhc2UgTWFuYWdlbWVudEBldmVyZXN0",
+   "source": "ransomware.live",
+   "published": "2026-12-24T01:43:24.796033+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] N/A"
+  },
+  {
+   "id": "b95aeada8563",
+   "title": "everest claims Answering Legal",
+   "url": "https://www.ransomware.live/id/QW5zd2VyaW5nIExlZ2FsQGV2ZXJlc3Q=",
+   "source": "ransomware.live",
+   "published": "2026-12-24T01:42:48.784194+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] Answering Legal is a U.S.-based company providing telephone answering and call handling services specifically tailored for law firms and legal professionals. It operates in the business process outsourcing and legal support services industry, offering live virtual receptionist..."
+  },
+  {
+   "id": "6b416a7258d3",
+   "title": "everest claims Benincasa Law Firm",
+   "url": "https://www.ransomware.live/id/QmVuaW5jYXNhIExhdyBGaXJtQGV2ZXJlc3Q=",
+   "source": "ransomware.live",
+   "published": "2026-12-24T01:42:11.658746+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] N/A I don't have reliable, verified information about a specific company called \"Benincasa Law Firm\" in my knowledge base. There may be multiple small or regional law firms with similar names, and I cannot confirm specific details such as practice areas, industry focus, or country..."
+  },
+  {
+   "id": "716ea567fea4",
+   "title": "everest claims Hankins Eastup Deaton Tonn Seay & Scarborough",
+   "url": "https://www.ransomware.live/id/SGFua2lucyBFYXN0dXAgRGVhdG9uIFRvbm4gU2VheSAmIFNjYXJib3JvdWdoQGV2ZXJlc3Q=",
+   "source": "ransomware.live",
+   "published": "2026-12-24T01:41:34.804633+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] N/A"
+  },
+  {
+   "id": "c46a87ac44bb",
+   "title": "everest claims Esquire Deposition Solutions (US)",
+   "url": "https://www.ransomware.live/id/RXNxdWlyZSBEZXBvc2l0aW9uIFNvbHV0aW9uc0BldmVyZXN0",
+   "source": "ransomware.live",
+   "published": "2026-12-24T01:40:58.570521+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] Esquire Deposition Solutions is a U.S.-based legal services company specializing in court reporting and deposition support for the legal industry. It provides services such as deposition scheduling, court reporting, videography, transcription, interpretation/translation, and..."
+  },
+  {
+   "id": "13b2f80ba36a",
+   "title": "everest claims Biomedical Equipment",
+   "url": "https://www.ransomware.live/id/QmlvbWVkaWNhbCBFcXVpcG1lbnRAZXZlcmVzdA==",
+   "source": "ransomware.live",
+   "published": "2026-12-24T01:40:21.635183+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] N/A The name \"Biomedical Equipment\" is too generic and lacks sufficient distinguishing details (such as a specific legal entity name, headquarters location, or registration information) to identify a verifiable, specific company. Many firms worldwide use similar descriptive names..."
+  },
+  {
+   "id": "93972741162c",
+   "title": "everest claims Raines Feldman Littrell LLP",
+   "url": "https://www.ransomware.live/id/UmFpbmVzIEZlbGRtYW4gTGl0dHJlbGwgTExQQGV2ZXJlc3Q=",
+   "source": "ransomware.live",
+   "published": "2026-12-24T01:39:43.998150+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] Raines Feldman Littrell LLP is a full-service law firm based in the United States, headquartered in Los Angeles, California, with additional offices in several U.S. cities. It operates in the legal services industry, providing counsel across practice areas including corporate law,..."
+  },
+  {
+   "id": "5d4902a40720",
+   "title": "qilin claims SUN Automation Group (US)",
+   "url": "https://www.ransomware.live/id/U1VOIEF1dG9tYXRpb24gR3JvdXBAcWlsaW4=",
+   "source": "ransomware.live",
+   "published": "2026-12-24T00:46:09.858453+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "N/A"
+  },
+  {
+   "id": "a40bf6c5c04f",
+   "title": "Sanguis claims ISCC / JAROUDI GROUP",
+   "url": "https://www.ransomware.live/id/SVNDQyAvIEpBUk9VREkgR1JPVVBAU2FuZ3Vpcw==",
+   "source": "ransomware.live",
+   "published": "2026-12-23T22:56:03.317518+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "CASE-15. 2,772 customers Â· 4,222 contacts Â· 10,683 phone numbers Â· 4,493 emails Â· 80 maintenance contracts (19 Aramco) Â· 11,137 maintenance records Â· 17,509 service lines Â· 881 persons Â· 197 portal accounts Â· 16,245 files Sector: Contracting / Aramco supply chain. Records: 52,212. Ransom..."
+  },
+  {
+   "id": "ba41444b046a",
+   "title": "metaencryptor claims Detego Global (GB)",
+   "url": "https://www.ransomware.live/id/RGV0ZWdvIEdsb2JhbEBtZXRhZW5jcnlwdG9y",
+   "source": "ransomware.live",
+   "published": "2026-12-23T21:42:13.844686+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "We are Detego Global, the company behind award-winning digital forensics and case management solutions trusted by military, law enforcement, intelligence, and enterprise organisations around the world. With the ever-increasing use of digital devices and the corresponding mass of data that’s..."
+  },
+  {
+   "id": "e03233afd5f0",
+   "title": "direwolf claims Audio-Digest Foundation (US)",
+   "url": "https://www.ransomware.live/id/QXVkaW8tRGlnZXN0IEZvdW5kYXRpb25AZGlyZXdvbGY=",
+   "source": "ransomware.live",
+   "published": "2026-12-23T21:36:03.411214+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Education"
+  },
+  {
    "id": "bbafc4e6bd92",
    "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
    "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
    "source": "rss:therecord",
    "published": "2026-12-23T21:25:00+00:00",
    "category": "breach",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [],
    "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit."
   },
@@ -31,7 +273,7 @@
    "source": "hn",
    "published": "2026-12-23T21:21:03+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 13 points, 1 comments."
   },
@@ -42,7 +284,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-23T20:56:29+00:00",
    "category": "breach",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]"
   },
@@ -53,7 +295,7 @@
    "source": "ransomware.live",
    "published": "2026-12-23T20:31:33.697673+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Canada"
   },
@@ -64,7 +306,7 @@
    "source": "ransomware.live",
    "published": "2026-12-23T20:30:59.828340+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "United States"
   },
@@ -75,7 +317,7 @@
    "source": "ransomware.live",
    "published": "2026-12-23T20:30:22.654051+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "United States"
   },
@@ -86,7 +328,7 @@
    "source": "ransomware.live",
    "published": "2026-12-23T20:29:48.883988+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Canada"
   },
@@ -97,7 +339,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-23T20:19:22+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]"
   },
@@ -108,7 +350,7 @@
    "source": "ransomware.live",
    "published": "2026-12-23T20:18:26.399827+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "One of Spain's largest mutual insurers. We hold the production payment engine ( MUTUA_SINIES ), the customer/CRM master, the policy and claims tables, the document archive index and the employee directory — 2,015,927 unique Spanish NIF/DNI, 6.95 million payments worth €11.57 billion, 219,210 bank..."
   },
@@ -119,7 +361,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-23T20:00:16+00:00",
    "category": "breach",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [],
    "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come."
   },
@@ -130,7 +372,7 @@
    "source": "rss:therecord",
    "published": "2026-12-23T20:00:00+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S."
   },
@@ -141,7 +383,7 @@
    "source": "hn",
    "published": "2026-12-23T19:44:54+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 14 points, 2 comments."
   },
@@ -152,7 +394,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-23T19:36:16+00:00",
    "category": "vulnerability",
-   "score": 53.0,
+   "score": 48.0,
    "cves": [],
    "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports..."
   },
@@ -163,7 +405,7 @@
    "source": "ransomware.live",
    "published": "2026-12-23T19:32:27.946718+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "ATICO Fakhreldin Group neglected critical cybersecurity measures and was negligent in protecting customer, partner, and employee data. As a result, the personal data of customers, suppliers, and employees was compromised and stolen. The company had the opportunity to negotiate, but chose not to..."
   },
@@ -174,7 +416,7 @@
    "source": "hn",
    "published": "2026-12-23T19:26:21+00:00",
    "category": "other",
-   "score": 36.0,
+   "score": 31.0,
    "cves": [],
    "summary": "Hacker News: 377 points, 165 comments."
   },
@@ -185,7 +427,7 @@
    "source": "ransomware.live",
    "published": "2026-12-23T19:22:23.202032+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Nanfeng Group is a privately owned diversified conglomerate based in Dongguan, China, founded in 1995. The company primarily focuses on real estate development, construction, and property management, with additional business activities in environmental protection, passenger transportation,..."
   },
@@ -196,7 +438,7 @@
    "source": "ransomware.live",
    "published": "2026-12-23T19:22:01.931232+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "A small, privately operated photography business based in Yeongdeungpo-gu, Seoul, South Korea, specializing in wedding photography, wedding snap photography, and portrait studio services. The company operates two photography brands from the same location, offering professional photo shoots,..."
   },
@@ -207,7 +449,7 @@
    "source": "ransomware.live",
    "published": "2026-12-23T19:21:41.759334+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Data that is not linked or affiliated with any company, organization, or entity."
   },
@@ -218,7 +460,7 @@
    "source": "ransomware.live",
    "published": "2026-12-23T19:21:21.938062+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Data that is not linked or affiliated with any company, organization, or entity."
   },
@@ -421,6 +663,17 @@
    "score": 23.0,
    "cves": [],
    "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]"
+  },
+  {
+   "id": "a467693f9521",
+   "title": "Where Elon Musk Wants to Put the Next SpaceX Data Center",
+   "url": "https://www.404media.co/willcox-playa-arizona-sandhill-cranes-spacex-data-center-colossus-3/",
+   "source": "hn",
+   "published": "2026-12-23T14:50:56+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 10 points, 1 comments."
   },
   {
    "id": "8c4c5aa2f1cf",
@@ -858,7 +1111,7 @@
    "source": "hn",
    "published": "2026-12-23T06:41:55+00:00",
    "category": "other",
-   "score": 31.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Hacker News: 14 points, 10 comments."
   },
@@ -869,7 +1122,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-23T06:30:17+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "GHOSTS (General Human-Oriented Synthetic Teammates and Systems) is a free, open-source framework that fills a computer network with simulated people. Carnegie Mellon University’s Software Engineering Institute built it for cyber training, exercises, and research. Its fake users work in Office..."
   },
@@ -880,7 +1133,7 @@
    "source": "hn",
    "published": "2026-12-23T06:05:09+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 17 points, 16 comments."
   },
@@ -891,7 +1144,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-23T06:00:30+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "In this Help Net Security video, Ben Pietrabella, President of AI-Z Group, talks about securing enterprise AI already in use. Employees use chat assistants, developers use coding assistants, and teams connect agents to company systems, often before anyone asks security. Pietrabella covers four..."
   },
@@ -902,7 +1155,7 @@
    "source": "hn",
    "published": "2026-12-23T05:40:16+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 10 points, 0 comments."
   },
@@ -913,7 +1166,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-23T05:30:12+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "More than half of organizations running AI agents dealt with a confirmed or suspected security or privacy incident involving one of them in the past year, and only about a quarter of those went on to hold a named person formally responsible, according to a Gravitee survey. The company polled 900..."
   },
@@ -924,7 +1177,7 @@
    "source": "hn",
    "published": "2026-12-23T05:18:20+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 10 points, 1 comments."
   },
@@ -935,7 +1188,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-23T05:00:01+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Backups let down 60% of the U.S. organizations Apricorn surveyed this year. When they went to restore their data, some or all of it didn’t come back. Last year, that figure was 21%. Apricorn, which sells encrypted external drives, questioned 400 IT security decision makers across the U.S. and UK...."
   },
@@ -946,7 +1199,7 @@
    "source": "ransomware.live",
    "published": "2026-12-23T04:54:01.471558+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "MDFlow systems empower healthcare providers, payers and care partners to work and communicate more efficiently and collaboratively."
   },
@@ -957,7 +1210,7 @@
    "source": "hn",
    "published": "2026-12-23T04:44:20+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "Hacker News: 10 points, 2 comments."
   },
@@ -968,7 +1221,7 @@
    "source": "ransomware.live",
    "published": "2026-12-23T04:22:54.103761+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Bridgeway, Inc. (Galesburg, IL) is a behavioral health, medical, and social services provider offering mental health, behavioral health, housing (FHA), and residential services in Illinois. Over 500 GB of data was obtained; below are the high-value files (Medical PHI + Core Financial Data) 1...."
   },
@@ -979,7 +1232,7 @@
    "source": "hn",
    "published": "2026-12-23T02:22:43+00:00",
    "category": "other",
-   "score": 31.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Hacker News: 10 points, 3 comments."
   },
@@ -990,7 +1243,7 @@
    "source": "hn",
    "published": "2026-12-23T01:25:21+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 10 points, 1 comments."
   },
@@ -1001,7 +1254,7 @@
    "source": "hn",
    "published": "2026-12-23T00:52:28+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 14 points, 2 comments."
   },
@@ -1025,11 +1278,11 @@
    "source": "kev",
    "published": "2026-12-23T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 55.0,
+   "score": 60.0,
    "cves": [
     "CVE-2026-156441"
    ],
-   "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application."
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -..."
   },
   {
    "id": "2a20004da432",
@@ -5280,259 +5533,6 @@
    "score": 20.0,
    "cves": [],
    "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access..."
-  },
-  {
-   "id": "ccc598d6fc97",
-   "title": "Persona introduces spoken authorization to defend against phishing and injection attacks",
-   "url": "https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/",
-   "source": "rss:helpnetsecurity",
-   "published": "2026-12-18T11:05:52+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Persona has introduced automated Voice Attestation, a new capability built on its existing identity verification and liveness detection. In a short video selfie, users read randomized digits aloud and say what they’re authorizing, such as opening an account or approving a transfer. This helps..."
-  },
-  {
-   "id": "abc19927fd33",
-   "title": "Red Hat offers free readiness review to kick-start post-quantum migration",
-   "url": "https://www.helpnetsecurity.com/2026/12/18/red-hat-pqc-readiness-review/",
-   "source": "rss:helpnetsecurity",
-   "published": "2026-12-18T10:56:09+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Red Hat has announced the global availability of the Post-Quantum Cryptography (PQC) Readiness Review from Red Hat Consulting. This no-cost, expert-led engagement is designed to help organizations evaluate current Red Hat infrastructure and establish a practical path to quantum readiness. While..."
-  },
-  {
-   "id": "9e22b5ea472f",
-   "title": "Russian cybercriminal who funded SCADA attacks on oil and gas sites gets 100 months behind bars",
-   "url": "https://www.helpnetsecurity.com/2026/12/18/russian-cybercriminal-scada-attacks/",
-   "source": "rss:helpnetsecurity",
-   "published": "2026-12-18T10:55:29+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "A Russian cybercriminal who paid a state-backed hacking group to break into the control systems of oil and gas facilities, and then tried to sell one of its attacks to buyers that included the Russian government, will spend 100 months in a US federal prison. Artem Vladimirovich Revenskii, 31, of..."
-  },
-  {
-   "id": "f81de25fd18d",
-   "title": "Fiorano AI Shield detects malicious requests before they reach critical business systems",
-   "url": "https://www.helpnetsecurity.com/2026/12/18/fiorano-ai-shield/",
-   "source": "rss:helpnetsecurity",
-   "published": "2026-12-18T10:49:58+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Fiorano Software has announced Fiorano AI Shield, an on-premise AI cybersecurity threat protection product that can sit beside API gateways, AI agents and applications. Enterprises are adopting agentic digital transformation faster than they can secure it. Prompt injection, jailbreaks, data..."
-  },
-  {
-   "id": "5362478a91b4",
-   "title": "GitLab 19.7 adds safeguards for agent-driven software development",
-   "url": "https://www.helpnetsecurity.com/2026/12/18/gitlab-19-7-new-capabilities/",
-   "source": "rss:helpnetsecurity",
-   "published": "2026-12-18T10:40:22+00:00",
-   "category": "other",
-   "score": 28.0,
-   "cves": [],
-   "summary": "GitLab has announced GitLab 19.7, which delivers more than 270 new capabilities that improve how teams build, secure, and release software at agent scale. New capabilities let teams govern the skills coding agents follow, catch breaking changes before they merge, find more leaked secrets with a..."
-  },
-  {
-   "id": "b122073c47e5",
-   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-   "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-   "source": "rss:bleepingcomputer",
-   "published": "2026-12-18T10:20:40+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]"
-  },
-  {
-   "id": "37f42e8e7c3a",
-   "title": "Cloaked phishing kit built for live vishing calls targets customers of some 40 banks",
-   "url": "https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/",
-   "source": "rss:helpnetsecurity",
-   "published": "2026-12-18T10:12:36+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Customers of some 40 US and UK banks are being targeted by a phishing kit that serves its pages only when a human operator approves the visitor. The kit has been spotted impersonating Chase, Wells Fargo, Bank of America, USAA, Navy Federal Credit Union, Charles Schwab, TD Bank, Barclays,..."
-  },
-  {
-   "id": "4af9112fce81",
-   "title": "Avengers, Dune and Harry Potter Got a Pirate Site Blockade Before Their Release",
-   "url": "https://torrentfreak.com/avengers-dune-and-harry-potter-got-a-pirate-site-blockade-before-their-release/",
-   "source": "hn",
-   "published": "2026-12-18T10:02:28+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 18 points, 0 comments."
-  },
-  {
-   "id": "ba0a02dfca82",
-   "title": "NIST wants forensic labs’ deepfake findings to stand up in court",
-   "url": "https://www.helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework/",
-   "source": "rss:helpnetsecurity",
-   "published": "2026-12-18T10:01:21+00:00",
-   "category": "advisory",
-   "score": 15.0,
-   "cves": [],
-   "summary": "The U.S. National Institute of Standards and Technology (NIST) has announced a new effort to strengthen deepfake detection in digital forensics, addressing growing concerns over the authenticity of digital evidence. Through its Guardians of Forensic Evidence initiative, the agency aims to develop..."
-  },
-  {
-   "id": "91abcafebd22",
-   "title": "Upwind positions itself for the next phase of AI security as the market consolidates",
-   "url": "https://www.helpnetsecurity.com/2026/12/18/upwind-ai-security/",
-   "source": "rss:helpnetsecurity",
-   "published": "2026-12-18T09:50:34+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "The proposed acquisitions of Zenity and Noma are raising an important question for CISOs: As AI security becomes a priority for enterprises, which platforms can keep pace with the technology’s rapid development? While established technology companies are acquiring specialized vendors to..."
-  },
-  {
-   "id": "9691628168ad",
-   "title": "Booking.com discloses second breach this year, customers’ ID verification data exposed",
-   "url": "https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/",
-   "source": "rss:helpnetsecurity",
-   "published": "2026-12-18T09:46:05+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Data that Booking.com customers handed over to verify their identity may have been accessed by unauthorized third parties, the travel platform has warned some users. The incident happened at “an independent identity verification service provider used by Booking.com,” the company said in a data..."
-  },
-  {
-   "id": "f7db8bc12d83",
-   "title": "Blue Badge holders' personal details exposed in parking supplier breach",
-   "url": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
-   "source": "rss:theregister-security",
-   "published": "2026-12-18T09:30:00+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "APCOA warns customers addresses, vehicle registrations, and transaction histories affected, but payment data untouched"
-  },
-  {
-   "id": "62e27db281c9",
-   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-   "source": "rss:bleepingcomputer",
-   "published": "2026-12-18T09:16:32+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]"
-  },
-  {
-   "id": "c8eee09e11aa",
-   "title": "rhysida claims Shelby County, Indiana (US)",
-   "url": "https://www.ransomware.live/id/U2hlbGJ5IENvdW50eSwgSW5kaWFuYUByaHlzaWRh",
-   "source": "ransomware.live",
-   "published": "2026-12-18T09:10:27.169697+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Shelby County, Indiana 837,489 files. 978 GB.Shelby County sits in central Indiana; its county seat is Shelbyville. The archive comes from the county's own servers: the Circuit Court and Superior courts, the Prosecutor's Office, the Sheriff's Department and its jail, the 911 centre, probation and..."
-  },
-  {
-   "id": "2ba1a615d8ec",
-   "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-   "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-   "source": "rss:securityweek",
-   "published": "2026-12-18T09:06:31+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek ."
-  },
-  {
-   "id": "8e5290d85a14",
-   "title": "I almost got banned from Hacker News (2022)",
-   "url": "https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/",
-   "source": "hn",
-   "published": "2026-12-18T08:39:28+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 41 points, 64 comments."
-  },
-  {
-   "id": "3b75b76bddf1",
-   "title": "rhysida claims Nanc Contabilidade (BR)",
-   "url": "https://www.ransomware.live/id/TmFuYyBDb250YWJpbGlkYWRlQHJoeXNpZGE=",
-   "source": "ransomware.live",
-   "published": "2026-12-18T08:14:04.363648+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Nanc Contabilidade 3,438,660 files, 613.9 GB.78 Outlook archives (.pst) - 199.0 GB; tens of thousands of e-mails with allclients and staff (rh@nanc.com.br alone: 45,566 messages);148,259 PDF files (90.3 GB): RG/ID cards, driver licences, articles ofassociation, powers of attorney, income-tax..."
-  },
-  {
-   "id": "8d546a62a97e",
-   "title": "1password links November security breach to fake job interview",
-   "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-   "source": "rss:bleepingcomputer",
-   "published": "2026-12-18T08:13:51+00:00",
-   "category": "breach",
-   "score": 50.0,
-   "cves": [],
-   "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]"
-  },
-  {
-   "id": "8b034f6ca224",
-   "title": "incransom claims issep.be (BE)",
-   "url": "https://www.ransomware.live/id/aXNzZXAuYmVAaW5jcmFuc29t",
-   "source": "ransomware.live",
-   "published": "2026-12-18T08:11:06.002049+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "About ISSeP ISSeP (Scientific Institute of Public Service) is a public scientific and technical research institute based in Liège, Wallonia, Belgium. Established in 1990, ISSeP is a leading regional reference laboratory specialising in environmental monitoring, scientific research, risk..."
-  },
-  {
-   "id": "2fc1b78e136f",
-   "title": "Canadians charged for helping Americans buy cheaper prescription drugs",
-   "url": "https://www.cbc.ca/news/investigates/cross-border-pharmacy-arrests-9.7462312",
-   "source": "hn",
-   "published": "2026-12-18T07:54:17+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 13 points, 7 comments."
-  },
-  {
-   "id": "2d671970813a",
-   "title": "medusalocker claims Hawaii Real Estate Loan Document Archive (US)",
-   "url": "https://www.ransomware.live/id/SGF3YWlpIFJlYWwgRXN0YXRlIExvYW4gRG9jdW1lbnQgQXJjaGl2ZUBtZWR1c2Fsb2NrZXI=",
-   "source": "ransomware.live",
-   "published": "2026-12-18T07:43:14.008451+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "A collection of real estate lending and mortgage documents including lease agreements, bank statements, tax returns, appraisals, and loan-related correspondence, primarily for properties and borrowers in Hawaii."
-  },
-  {
-   "id": "0fb97c5a4566",
-   "title": "medusalocker claims BSP Equity Trade Documents",
-   "url": "https://www.ransomware.live/id/QlNQIEVxdWl0eSBUcmFkZSBEb2N1bWVudHNAbWVkdXNhbG9ja2Vy",
-   "source": "ransomware.live",
-   "published": "2026-12-18T07:42:39.709154+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Archive of equity trading documents including BSP settlement account statements, BhavCopy NSE cash market files, approved securities lists, deal histories, and interest rate records, organized by client names and date ranges."
-  },
-  {
-   "id": "4377aba8761f",
-   "title": "medusalocker claims IT Infrastructure Monitoring Archive",
-   "url": "https://www.ransomware.live/id/SVQgSW5mcmFzdHJ1Y3R1cmUgTW9uaXRvcmluZyBBcmNoaXZlQG1lZHVzYWxvY2tlcg==",
-   "source": "ransomware.live",
-   "published": "2026-12-18T07:42:09.074746+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Archive containing technical configuration and metadata XML files, system status reports, and periodic quality and scoring statistics (ZIP archives) for an IT infrastructure or network management system identified by the prefix 152."
   }
  ]
 }
