@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T00:32:31.210095+00:00",
+ "generated": "2026-12-25T06:59:44.944804+00:00",
  "count": 500,
  "items": [
   {
@@ -14,15 +14,70 @@
    "summary": "Know_Your_Attack_EL.jpg"
   },
   {
+   "id": "352d4106f9cb",
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "source": "rss:thehackernews",
+   "published": "2026-12-25T06:09:38+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify..."
+  },
+  {
+   "id": "ed64ef5091a0",
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "source": "rss:thehackernews",
+   "published": "2026-12-25T05:46:28+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher..."
+  },
+  {
    "id": "3792e04468ae",
    "title": "AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import",
    "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
    "source": "rss:stepsecurity",
    "published": "2026-12-25T00:26:55+00:00",
    "category": "other",
-   "score": 56.0,
+   "score": 51.0,
    "cves": [],
    "summary": "StepSecurity detected a malicious release of AdalFlow, a Python framework for building LLM applications, within minutes of publication. The attacker went on to publish nine backdoored versions, 1.1.5 to 1.1.13. Importing any of them downloads and runs a credential stealer that targets AI API keys,..."
+  },
+  {
+   "id": "3512ce91e0fe",
+   "title": "Vexy Ransomware claims UniNet (ID)",
+   "url": "https://www.ransomware.live/id/VW5pTmV0QFZleHkgUmFuc29td2FyZQ==",
+   "source": "ransomware.live",
+   "published": "2026-12-24T23:29:25.393408+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Thai government office that runs the national education and research network for universities and colleges."
+  },
+  {
+   "id": "5e4aed4dc247",
+   "title": "Falcon claims AAR CORP (US)",
+   "url": "https://www.ransomware.live/id/QUFSIENPUlBARmFsY29u",
+   "source": "ransomware.live",
+   "published": "2026-12-24T23:22:42.999081+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Aerospace & Defense - (NYSE: AIR) - You have now been given a final deadline to reach out to our Tox. Failure to respond will result in the publication of your data.Consider this your final warning."
+  },
+  {
+   "id": "b81365b8f0a6",
+   "title": "Whitearmor claims Erotikk1.no (NO)",
+   "url": "https://www.ransomware.live/id/RXJvdGlrazEubm9AV2hpdGVhcm1vcg==",
+   "source": "ransomware.live",
+   "published": "2026-12-24T21:04:01.485400+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "In December 2026, threat actors from the SystemInvaders x WhiteArmor collaboration gained full access to the cPanel and database of erotikk1.no, a sex toy retailer based in Norway. You were contacted on December 17 with deadline December 24. You have 7 days before we dump your full cPanel backup..."
   },
   {
    "id": "163607e2c682",
@@ -31,7 +86,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-24T20:35:45+00:00",
    "category": "breach",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]"
   },
@@ -42,7 +97,7 @@
    "source": "hn",
    "published": "2026-12-24T20:32:29+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 14 points, 4 comments."
   },
@@ -53,7 +108,7 @@
    "source": "ransomware.live",
    "published": "2026-12-24T20:14:05.728802+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -64,7 +119,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-24T19:24:22+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests"
   },
@@ -583,7 +638,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-24T06:32:03+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read,..."
   },
@@ -594,7 +649,7 @@
    "source": "rss:securityweek",
    "published": "2026-12-24T06:29:15+00:00",
    "category": "vulnerability",
-   "score": 48.0,
+   "score": 45.0,
    "cves": [],
    "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek ."
   },
@@ -605,7 +660,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-24T06:00:09+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report. Nearly 22 million Android malware transactions were blocked through the company’s cloud..."
   },
@@ -616,7 +671,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-24T05:30:29+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Non-human identities are the most difficult part of identity infrastructure to monitor or secure for 65% of organizations, up from 51% a year ago, according to Quest’s The State of ITDR 2027 report. Service accounts complicate identity management Service accounts, application identities, API keys..."
   },
@@ -627,9 +682,9 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-24T05:00:27+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
-   "summary": "A text about an unpaid toll, a message from a recruiter or a QR code can all give attackers a way into corporate systems, Zimperium warned in a list of 12 mobile scams organizations should prepare for in 2027. The company’s 2026 Global Mobile Threat Report puts the rise in phishing events detected..."
+   "summary": "A text about an unpaid toll, a message from a recruiter or a QR code can all give attackers a way into corporate systems, Zimperium warned in a list of 12 mobile scams organizations should prepare for in 2027. The company’s 2026 Global Mobile Threat Report puts the rise in phishing events..."
   },
   {
    "id": "96699b18aea7",
@@ -638,7 +693,7 @@
    "source": "ransomware.live",
    "published": "2026-12-24T03:35:28.302195+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] Lancer Insurance Company is a U.S.-based specialty insurance provider headquartered in Long Beach, New York. It operates within the insurance industry, focusing primarily on commercial transportation coverage, including limousine, livery, bus, and motorcoach operators. The company..."
   },
@@ -649,7 +704,7 @@
    "source": "ransomware.live",
    "published": "2026-12-24T03:34:52.842617+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] N/A"
   },
@@ -660,7 +715,7 @@
    "source": "ransomware.live",
    "published": "2026-12-24T01:47:42.909345+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] N/A I don't have reliable, verified information about a company specifically named \"CNC Catastrophe & National Claims.\" I don't want to fabricate details about its operations, industry specifics, or country of operation, as this could provide inaccurate threat intelligence. If you..."
   },
@@ -671,7 +726,7 @@
    "source": "ransomware.live",
    "published": "2026-12-24T01:47:06.174309+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] N/A I don't have reliable, verifiable information about a specific company named \"COMPEX\" that would allow me to confidently identify which organization you're referring to, as this name could correspond to multiple distinct companies across different countries and industries (such..."
   },
@@ -682,7 +737,7 @@
    "source": "ransomware.live",
    "published": "2026-12-24T01:46:29.118586+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] N/A \"MCMC\" is an ambiguous identifier that could refer to multiple distinct entities, such as the Malaysian Communications and Multimedia Commission (a government regulatory body), or various smaller private companies using this acronym. Without additional context (such as a..."
   },
@@ -693,7 +748,7 @@
    "source": "ransomware.live",
    "published": "2026-12-24T01:45:52.656483+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] N/A"
   },
@@ -704,7 +759,7 @@
    "source": "ransomware.live",
    "published": "2026-12-24T01:45:16.803561+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] Reddy Neumann Brown PC is a U.S.-based law firm specializing in business immigration law. Headquartered in Houston, Texas, the firm assists companies and individuals with employment-based visas, including H-1B, L-1, PERM labor certification, and green card processes. It primarily..."
   },
@@ -715,7 +770,7 @@
    "source": "ransomware.live",
    "published": "2026-12-24T01:44:39.447539+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] Pacific Coast Title Company is a title insurance and escrow services provider operating in the United States, primarily serving California and surrounding western states. It belongs to the real estate and financial services industry, offering title searches, title insurance..."
   },
@@ -726,7 +781,7 @@
    "source": "ransomware.live",
    "published": "2026-12-24T01:44:02.407920+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] Southern Oak Insurance is a property and casualty insurance company based in the United States, specifically headquartered in Florida. It primarily provides homeowners insurance coverage to residential customers, focusing on property insurance within the Florida market. The company..."
   },
@@ -737,7 +792,7 @@
    "source": "ransomware.live",
    "published": "2026-12-24T01:43:24.796033+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] N/A"
   },
@@ -748,7 +803,7 @@
    "source": "ransomware.live",
    "published": "2026-12-24T01:42:48.784194+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] Answering Legal is a U.S.-based company providing telephone answering and call handling services specifically tailored for law firms and legal professionals. It operates in the business process outsourcing and legal support services industry, offering live virtual receptionist..."
   },
@@ -759,7 +814,7 @@
    "source": "ransomware.live",
    "published": "2026-12-24T01:42:11.658746+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] N/A I don't have reliable, verified information about a specific company called \"Benincasa Law Firm\" in my knowledge base. There may be multiple small or regional law firms with similar names, and I cannot confirm specific details such as practice areas, industry focus, or country..."
   },
@@ -770,7 +825,7 @@
    "source": "ransomware.live",
    "published": "2026-12-24T01:41:34.804633+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] N/A"
   },
@@ -781,7 +836,7 @@
    "source": "ransomware.live",
    "published": "2026-12-24T01:40:58.570521+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] Esquire Deposition Solutions is a U.S.-based legal services company specializing in court reporting and deposition support for the legal industry. It provides services such as deposition scheduling, court reporting, videography, transcription, interpretation/translation, and..."
   },
@@ -792,7 +847,7 @@
    "source": "ransomware.live",
    "published": "2026-12-24T01:40:21.635183+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] N/A The name \"Biomedical Equipment\" is too generic and lacks sufficient distinguishing details (such as a specific legal entity name, headquarters location, or registration information) to identify a verifiable, specific company. Many firms worldwide use similar descriptive names..."
   },
@@ -803,7 +858,7 @@
    "source": "ransomware.live",
    "published": "2026-12-24T01:39:43.998150+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] Raines Feldman Littrell LLP is a full-service law firm based in the United States, headquartered in Los Angeles, California, with additional offices in several U.S. cities. It operates in the legal services industry, providing counsel across practice areas including corporate law,..."
   },
@@ -814,7 +869,7 @@
    "source": "ransomware.live",
    "published": "2026-12-24T00:46:09.858453+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -1885,7 +1940,7 @@
    "source": "kev",
    "published": "2026-12-23T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 60.0,
+   "score": 55.0,
    "cves": [
     "CVE-2026-156441"
    ],
@@ -5466,61 +5521,6 @@
    "score": 8.0,
    "cves": [],
    "summary": "Status: Pending | Data size: 7.7 MB"
-  },
-  {
-   "id": "2c2a909078a8",
-   "title": "EndZone claims Banlaw.com (AU)",
-   "url": "https://www.ransomware.live/id/QmFubGF3LmNvbUBFbmRab25l",
-   "source": "ransomware.live",
-   "published": "2026-12-19T02:52:18.566684+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Revenue: $27.8 Million Banlaw.com is an Australian headquartered industrial technology and manufacturing company specializing in fluid management and liquid asset intelligence. They design hardware, software, and site infrastructure to help heavy industries safely transfer, store, monitor, and..."
-  },
-  {
-   "id": "e0a0ad33c194",
-   "title": "EndZone claims UCA General Insurance Services, Inc. (PH)",
-   "url": "https://www.ransomware.live/id/VUNBIEdlbmVyYWwgSW5zdXJhbmNlIFNlcnZpY2VzLCBJbmMuQEVuZFpvbmU=",
-   "source": "ransomware.live",
-   "published": "2026-12-19T02:51:58.334828+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Revenue: $30M UCA General Insurance Services, Inc. is a privately held regional insurance program manager and managing general agency (MGA), specializing in commercial property and casualty insurance. We have exfiltrated over 250GB of very sensitive information and have encrypted files on the..."
-  },
-  {
-   "id": "be79ef35be40",
-   "title": "U.S. soldier convicted of wire fraud over trades on Maduro raid",
-   "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-   "source": "hn",
-   "published": "2026-12-19T01:11:13+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 12 points, 2 comments."
-  },
-  {
-   "id": "debe3a5ea60b",
-   "title": "Handsome Boy Hacking Club claims Redacted",
-   "url": "https://www.ransomware.live/id/UmVkYWN0ZWRASGFuZHNvbWUgQm95IEhhY2tpbmcgQ2x1Yg==",
-   "source": "ransomware.live",
-   "published": "2026-12-19T00:24:18.189063+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Redacted Industry: Redacted Status: Leaked"
-  },
-  {
-   "id": "0aac0c93d4c4",
-   "title": "Three bugs in Anthropic's verified Rattle parser",
-   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-   "source": "hn",
-   "published": "2026-12-18T23:17:24+00:00",
-   "category": "other",
-   "score": 28.0,
-   "cves": [],
-   "summary": "Hacker News: 448 points, 105 comments."
   }
  ]
 }
