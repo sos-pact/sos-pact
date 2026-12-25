@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T06:59:44.944804+00:00",
+ "generated": "2026-12-25T14:39:22.881806+00:00",
  "count": 500,
  "items": [
   {
@@ -14,15 +14,138 @@
    "summary": "Know_Your_Attack_EL.jpg"
   },
   {
+   "id": "ea32e068b242",
+   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+   "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+   "source": "rss:securityweek",
+   "published": "2026-12-25T12:33:46+00:00",
+   "category": "breach",
+   "score": 33.0,
+   "cves": [],
+   "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on..."
+  },
+  {
+   "id": "cde9df20e81e",
+   "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+   "url": "https://isc.sans.edu/diary/rss/33654",
+   "source": "rss:sans-isc",
+   "published": "2026-12-25T10:15:10+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Wireshark has a new, nifty feature: distribution statistics."
+  },
+  {
+   "id": "ae09608f5ff7",
+   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+   "source": "rss:thehackernews",
+   "published": "2026-12-25T10:01:01+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its..."
+  },
+  {
+   "id": "97f72a19083b",
+   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+   "source": "rss:thehackernews",
+   "published": "2026-12-25T09:15:38+00:00",
+   "category": "vulnerability",
+   "score": 28.0,
+   "cves": [],
+   "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get..."
+  },
+  {
+   "id": "7d544f1cbb77",
+   "title": "TheCabal claims Comcast (US)",
+   "url": "https://www.ransomware.live/id/Q29tY2FzdEBUaGVDYWJhbA==",
+   "source": "ransomware.live",
+   "published": "2026-12-25T08:29:21.532874+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Sample data published | Status: Pending | Data size: 422.1 MB"
+  },
+  {
+   "id": "11bb0f758bd8",
+   "title": "Doommageddon claims L** T**** L**************",
+   "url": "https://www.ransomware.live/id/TCoqIFQqKioqIEwqKioqKioqKioqKioqKkBEb29tbWFnZWRkb24=",
+   "source": "ransomware.live",
+   "published": "2026-12-25T08:21:55.394067+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Status: upcoming | Deadline: 2027-01-01T00:00:00Z"
+  },
+  {
+   "id": "39ed27c1f7de",
+   "title": "incransom claims Mantina Quarries and Mantina Concrete (AU)",
+   "url": "https://www.ransomware.live/id/TWFudGluYSBRdWFycmllcyBhbmQgTWFudGluYSBDb25jcmV0ZUBpbmNyYW5zb20=",
+   "source": "ransomware.live",
+   "published": "2026-12-25T08:10:05.929163+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Mantina Earthmovers & Constructions Pty Ltd / Mantina Quarries & Concrete WE HAS COLLECTED SUCH DATA AS: - Confidential documents - Clients Data - NDA - Financial data - Operations - Corporate data - Business Agreements - Development"
+  },
+  {
+   "id": "62ccc068040d",
+   "title": "emperador claims Instacart (US)",
+   "url": "https://www.ransomware.live/id/SW5zdGFjYXJ0QGVtcGVyYWRvcg==",
+   "source": "ransomware.live",
+   "published": "2026-12-25T07:22:10.174301+00:00",
+   "category": "ransomware",
+   "score": 36.0,
+   "cves": [],
+   "summary": "Instacart is the US grocery delivery marketplace - 10.6k corporate staff and a shopper network across the US and Canada. We hold an internal data pack pulled from Instacart's corporate estate: 63 files, 74 MB zipped (~255 MB unpacked), spanning Slack, Salesforce, retail partner exports, catalog..."
+  },
+  {
+   "id": "7c882282404a",
+   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "source": "rss:thehackernews",
+   "published": "2026-12-25T06:53:34+00:00",
+   "category": "vulnerability",
+   "score": 28.0,
+   "cves": [
+    "CVE-2026-114015"
+   ],
+   "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The..."
+  },
+  {
+   "id": "c5ef52599538",
+   "title": "Masayoshi Son's $500B Ohio Data Center Bet Tested by SB Energy IPO Pause",
+   "url": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause",
+   "source": "hn",
+   "published": "2026-12-25T06:23:40+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 10 points, 2 comments."
+  },
+  {
    "id": "352d4106f9cb",
    "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
    "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
    "source": "rss:thehackernews",
    "published": "2026-12-25T06:09:38+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify..."
+  },
+  {
+   "id": "c1912720b9ea",
+   "title": "Evenlab, a new color space",
+   "url": "https://meetevenlab.vercel.app/",
+   "source": "hn",
+   "published": "2026-12-25T05:54:30+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 84 points, 25 comments."
   },
   {
    "id": "ed64ef5091a0",
@@ -31,9 +154,20 @@
    "source": "rss:thehackernews",
    "published": "2026-12-25T05:46:28+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher..."
+  },
+  {
+   "id": "b5aaab722ccc",
+   "title": "Whitearmor claims CSX Group (US)",
+   "url": "https://www.ransomware.live/id/Q1NYIEdyb3VwQFdoaXRlYXJtb3I=",
+   "source": "ransomware.live",
+   "published": "2026-12-25T04:29:26.445410+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "CSX Corporation is one of North America's largest Class I railroads, running some 20,000 route miles across 23 states, the District of Columbia and two Canadian provinces, ... The following data was compromised : Roughly about 180,154 rows containing employee, visitor, vendor, fleet and payroll..."
   },
   {
    "id": "3792e04468ae",
@@ -405,7 +539,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-24T14:30:00+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do."
   },
@@ -416,9 +550,9 @@
    "source": "rss:thehackernews",
    "published": "2026-12-24T14:09:37+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
-   "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead..."
+   "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News..."
   },
   {
    "id": "97fbaa993e4c",
@@ -427,7 +561,7 @@
    "source": "ransomware.live",
    "published": "2026-12-24T14:08:08.443105+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "**************************************************** 215,421 Files, 25,907 Folders 257 GB (276,467..."
   },
@@ -438,7 +572,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-24T14:06:20+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea..."
   },
@@ -449,7 +583,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-24T14:00:43+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]"
   },
@@ -460,7 +594,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-24T14:00:33+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate."
   },
@@ -471,7 +605,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-24T13:30:00+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "The carrier didn’t ask for a PIN"
   },
@@ -482,7 +616,7 @@
    "source": "ransomware.live",
    "published": "2026-12-24T13:12:26.759444+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "University Hospitals Health System 653,891 files, 362 GB, 8 departments, documents 2011-2026TOP FILES pack: 112 files, 42.2 MBUniversity Hospitals Health System is breached. We gained access to its research, survey and project systems on 21-22 October 2026 and took the complete research archive...."
   },
@@ -493,7 +627,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-24T13:02:50+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]"
   },
@@ -504,7 +638,7 @@
    "source": "rss:securityweek",
    "published": "2026-12-24T12:34:14+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek ."
   },
@@ -515,7 +649,7 @@
    "source": "rss:securityweek",
    "published": "2026-12-24T12:25:47+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek ."
   },
@@ -526,7 +660,7 @@
    "source": "hn",
    "published": "2026-12-24T12:21:50+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 11 points, 5 comments."
   },
@@ -537,7 +671,7 @@
    "source": "rss:securityweek",
    "published": "2026-12-24T12:19:04+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek ."
   },
@@ -548,7 +682,7 @@
    "source": "hn",
    "published": "2026-12-24T12:13:57+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 72 points, 102 comments."
   },
@@ -559,7 +693,7 @@
    "source": "ransomware.live",
    "published": "2026-12-24T10:27:59.142791+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Community Resource Project, Inc. provides essential services to families and individuals in need across Sacramento, San Joaquin, Sutter, and Yuba Counties. Their offerings include health services, utility assistance, and energy efficiency programs aimed at improving the quality of life for..."
   },
@@ -570,7 +704,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-24T09:49:51+00:00",
    "category": "vulnerability",
-   "score": 48.0,
+   "score": 45.0,
    "cves": [],
    "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]"
   },
@@ -581,9 +715,9 @@
    "source": "rss:thehackernews",
    "published": "2026-12-24T09:24:19+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
-   "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring..."
+   "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories..."
   },
   {
    "id": "d888781c5acc",
@@ -592,7 +726,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-24T09:24:16+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [
     "CVE-2026-107101"
    ],
@@ -605,7 +739,7 @@
    "source": "hn",
    "published": "2026-12-24T09:19:02+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 10 points, 1 comments."
   },
@@ -616,7 +750,7 @@
    "source": "rss:securityweek",
    "published": "2026-12-24T08:59:53+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek ."
   },
@@ -627,7 +761,7 @@
    "source": "ransomware.live",
    "published": "2026-12-24T08:53:07.126407+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Status: Pending Deadline: 2026-12-26T21:00:00.000Z"
   },
@@ -3042,15 +3176,15 @@
    "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt..."
   },
   {
-   "id": "abc5caada76b",
-   "title": "rhysida claims DOMAR Construction & Development Ltd, Yehud, Israel (IL)",
-   "url": "https://www.ransomware.live/id/RE9NQVIgQ29uc3RydWN0aW9uICYgRGV2ZWxvcG1lbnQgTHRkLCBZZWh1ZCwgSXNyYWVsQHJoeXNpZGE=",
+   "id": "5b58c4f517b2",
+   "title": "rhysida claims DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad (IL)",
+   "url": "https://www.ransomware.live/id/RE9NQVIgQ29uc3RydWN0aW9uICYgRGV2ZWxvcG1lbnQgTHRkIGFuZCBJbmJhciBIb3RlbCwgWWVodWQgYW5kIEFyYWRAcmh5c2lkYQ==",
    "source": "ransomware.live",
    "published": "2026-12-22T08:44:25.099853+00:00",
    "category": "ransomware",
    "score": 8.0,
    "cves": [],
-   "summary": "DOMAR Construction & Development Ltd, Yehud, Israel DOMAR Construction & Development Ltd is a construction and investment company at 11 AltalefAvraham Street, industrial zone of Yehud, Israel. Registration 51-063728-3, DUNS 60-028-8955.Founded in February 1973. Twenty employees. David Merari..."
+   "summary": "DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad DOMAR Construction & Development Ltd is a construction and investment company at 11 AltalefAvraham Street, industrial zone of Yehud, Israel. Registration 51-063728-3, DUNS 60-028-8955.Founded in February 1973. Twenty employees...."
   },
   {
    "id": "29e024b38ddc",
@@ -5389,138 +5523,6 @@
    "score": 8.0,
    "cves": [],
    "summary": "Data size: 231 Gb Revenue: $3.4B"
-  },
-  {
-   "id": "cbdf759bc318",
-   "title": "metaencryptor claims MSU Billings Foundation (US)",
-   "url": "https://www.ransomware.live/id/TVNVIEJpbGxpbmdzIEZvdW5kYXRpb25AbWV0YWVuY3J5cHRvcg==",
-   "source": "ransomware.live",
-   "published": "2026-12-19T12:10:25.474007+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Established in 1968, the MSU Billings Foundation & Alumni is committed to advancing the goals of Montana State University Billings. Through strategic solicitation, investment, and stewardship of financial support, the Foundation fosters opportunities that benefit students, the university, and the..."
-  },
-  {
-   "id": "5b2b255f58d0",
-   "title": "metaencryptor claims Beetmann (MX)",
-   "url": "https://www.ransomware.live/id/QmVldG1hbm5AbWV0YWVuY3J5cHRvcg==",
-   "source": "ransomware.live",
-   "published": "2026-12-19T12:09:53.503172+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "At BEETMANN we transform how companies manage energy with innovative, sustainable solutions tailored to their needs. We combine technology, expertise and strategy to optimise resources and create value."
-  },
-  {
-   "id": "81e372b33c5f",
-   "title": "Never-before-seen cyberweapon used in US water system attacks",
-   "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
-   "source": "rss:theregister-security",
-   "published": "2026-12-19T10:39:00+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Turntag is the tenth known strain of ICS malware"
-  },
-  {
-   "id": "532a6c183c51",
-   "title": "Linux Kernel contributor claims hack of his phone by state hackers",
-   "url": "https://lwn.net/Articles/1105942/",
-   "source": "hn",
-   "published": "2026-12-19T10:11:22+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 29 points, 17 comments."
-  },
-  {
-   "id": "eb98961a0f72",
-   "title": "Falcon claims Hilcorp Energy Company (US)",
-   "url": "https://www.ransomware.live/id/SGlsY29ycCBFbmVyZ3kgQ29tcGFueUBGYWxjb24=",
-   "source": "ransomware.live",
-   "published": "2026-12-19T09:24:47.005951+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Energy"
-  },
-  {
-   "id": "9769c85f7682",
-   "title": "Falcon claims Transocean Ltd (CH)",
-   "url": "https://www.ransomware.live/id/VHJhbnNvY2VhbiBMdGRARmFsY29u",
-   "source": "ransomware.live",
-   "published": "2026-12-19T09:23:55.975138+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Energy - (NYSE: RIG)"
-  },
-  {
-   "id": "2dd145746863",
-   "title": "Show HN: ML News – Hacker News for machine learning related content",
-   "url": "https://mlnews.fyi/",
-   "source": "hn",
-   "published": "2026-12-19T07:25:36+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 24 points, 17 comments."
-  },
-  {
-   "id": "a325a7c33da2",
-   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-   "source": "rss:thehackernews",
-   "published": "2026-12-19T07:23:54+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A..."
-  },
-  {
-   "id": "2bccd7938749",
-   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-   "source": "rss:thehackernews",
-   "published": "2026-12-19T06:57:04+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads..."
-  },
-  {
-   "id": "fb7a1aeafc60",
-   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-   "source": "rss:thehackernews",
-   "published": "2026-12-19T06:49:06+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active..."
-  },
-  {
-   "id": "b049b191f27d",
-   "title": "One hard-coded secret in the Govee Home app signed everyone's session",
-   "url": "https://github.com/xn0tsa/make-yourself-at-home",
-   "source": "hn",
-   "published": "2026-12-19T06:13:36+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 10 points, 1 comments."
-  },
-  {
-   "id": "77d2856bd018",
-   "title": "TheCabal claims USPS — Sample Pack (10 datasets) (US)",
-   "url": "https://www.ransomware.live/id/VVNQUyDigJQgU2FtcGxlIFBhY2sgKDEwIGRhdGFzZXRzKUBUaGVDYWJhbA==",
-   "source": "ransomware.live",
-   "published": "2026-12-19T04:02:11.375310+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Status: Pending | Data size: 7.7 MB"
   }
  ]
 }
