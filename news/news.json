@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T11:56:51.445026+00:00",
+ "generated": "2026-12-26T17:29:04.466434+00:00",
  "count": 500,
  "items": [
   {
@@ -14,15 +14,235 @@
    "summary": "Know_Your_Attack_EL.jpg"
   },
   {
+   "id": "55b0486606ad",
+   "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+   "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+   "source": "hn",
+   "published": "2026-12-26T15:33:02+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 196 points, 59 comments."
+  },
+  {
+   "id": "9b2c4d7d0ff5",
+   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "source": "rss:bleepingcomputer",
+   "published": "2026-12-26T15:32:34+00:00",
+   "category": "vulnerability",
+   "score": 28.0,
+   "cves": [],
+   "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]"
+  },
+  {
+   "id": "b22f0f4dfc6c",
+   "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "source": "hn",
+   "published": "2026-12-26T15:20:23+00:00",
+   "category": "other",
+   "score": 36.0,
+   "cves": [],
+   "summary": "Hacker News: 180 points, 78 comments."
+  },
+  {
+   "id": "76ae0a6247fe",
+   "title": "Everyone is building something and no one is using anything",
+   "url": "https://news.ycombinator.com/item?id=51061881",
+   "source": "hn",
+   "published": "2026-12-26T15:10:46+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 347 points, 262 comments."
+  },
+  {
+   "id": "a9693e80f52c",
+   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+   "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+   "source": "rss:bleepingcomputer",
+   "published": "2026-12-26T14:31:40+00:00",
+   "category": "vulnerability",
+   "score": 28.0,
+   "cves": [],
+   "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]"
+  },
+  {
+   "id": "dcbc9ddfd9c7",
+   "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+   "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
+   "source": "hn",
+   "published": "2026-12-26T14:19:02+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 93 points, 40 comments."
+  },
+  {
+   "id": "c67a303c9e96",
+   "title": "How lab-made lightning is creating cleaner fertiliser",
+   "url": "https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels",
+   "source": "hn",
+   "published": "2026-12-26T13:49:38+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 10 points, 0 comments."
+  },
+  {
+   "id": "9d4c2af1e8bf",
+   "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+   "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+   "source": "hn",
+   "published": "2026-12-26T13:43:39+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 72 points, 48 comments."
+  },
+  {
+   "id": "885238e4d948",
+   "title": "Lost our home in Georgia to eminent domain for a data center",
+   "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+   "source": "hn",
+   "published": "2026-12-26T13:05:59+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 256 points, 254 comments."
+  },
+  {
+   "id": "e1c687170a84",
+   "title": "takahashi claims Cognex Corporation (US)",
+   "url": "https://www.ransomware.live/id/Q29nbmV4IENvcnBvcmF0aW9uQHRha2FoYXNoaQ==",
+   "source": "ransomware.live",
+   "published": "2026-12-26T11:12:24.521028+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "462 partners · 1,257 employees · 108,198 end-user companies · 15,474 buyer contacts · 129,957 orders · 5,978-SKU price book · sample public | Publication deadline: 2027-01-16T23:59:59Z"
+  },
+  {
+   "id": "b0ba9775e6fb",
+   "title": "takahashi claims Rheem Manufacturing Company (US)",
+   "url": "https://www.ransomware.live/id/UmhlZW0gTWFudWZhY3R1cmluZyBDb21wYW55QHRha2FoYXNoaQ==",
+   "source": "ransomware.live",
+   "published": "2026-12-26T11:11:48.477940+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "7,965,139 homeowner registrations · 81,958 contractor organizations · 18,962 user accounts · sample public | Publication deadline: 2027-01-16T23:59:59Z"
+  },
+  {
+   "id": "61a8533818eb",
+   "title": "HYFLOCK claims Bệnh viện Đa khoa Khánh Hòa (VN)",
+   "url": "https://www.ransomware.live/id/QuG7h25oIHZp4buHbiDEkGEga2hvYSBLaMOhbmggSMOyYUBIWUZMT0NL",
+   "source": "ransomware.live",
+   "published": "2026-12-26T09:54:05.474592+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Full Name: Bệnh viện Đa khoa tỉnh Khánh Hòa (Khanh Hoa General Hospital) Type: The largest public general hospital in Khanh Hoa Province (provincial hospital) Address: 19 Yersin, Loc Tho, Nha Trang Phone: 0258 3822 175 Website: https://benhvienkhanhhoa.org.vn/ Brief Introduction: Founded in 1975,..."
+  },
+  {
+   "id": "e322f595c269",
+   "title": "lockbit5 claims akgun.com.tr (TR)",
+   "url": "https://www.ransomware.live/id/YWtndW4uY29tLnRyQGxvY2tiaXQ1",
+   "source": "ransomware.live",
+   "published": "2026-12-26T09:07:09.372673+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "AKGÜN provides end-to-end next-generation technologies in the fields of health, telecommunications,..."
+  },
+  {
+   "id": "471b00398054",
+   "title": "lockbit5 claims edkmonline.com (PK)",
+   "url": "https://www.ransomware.live/id/ZWRrbW9ubGluZS5jb21AbG9ja2JpdDU=",
+   "source": "ransomware.live",
+   "published": "2026-12-26T09:06:28.665236+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "DKM Online is a leading payroll outsourcing and HR compliance partner with over 38 years of experien..."
+  },
+  {
+   "id": "d2cc655c1b83",
+   "title": "lockbit5 claims partexstargroup.com (AE)",
+   "url": "https://www.ransomware.live/id/cGFydGV4c3Rhcmdyb3VwLmNvbUBsb2NrYml0NQ==",
+   "source": "ransomware.live",
+   "published": "2026-12-26T09:04:27.486291+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Partex Star Group is a diversified conglomerate that offers a wide range of products and services, i..."
+  },
+  {
+   "id": "ec4b2c1f3599",
+   "title": "lockbit5 claims ctrg.co.mz (MZ)",
+   "url": "https://www.ransomware.live/id/Y3RyZy5jby5tekBsb2NrYml0NQ==",
+   "source": "ransomware.live",
+   "published": "2026-12-26T09:02:23.287182+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "CTRG is a Mozambican joint venture company that operates a 175 MW gas-fired power plant located in R..."
+  },
+  {
+   "id": "bfcb85630c78",
+   "title": "lockbit5 claims amparomercadogourmet.com (BR)",
+   "url": "https://www.ransomware.live/id/YW1wYXJvbWVyY2Fkb2dvdXJtZXQuY29tQGxvY2tiaXQ1",
+   "source": "ransomware.live",
+   "published": "2026-12-26T09:00:22.311941+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Amparo Mercado Gourmet es un sueño familiar hecho realidad que nació hace 44 años. Una historia que..."
+  },
+  {
+   "id": "26b9b3af76d2",
+   "title": "lockbit5 claims durq.com.tw (TW)",
+   "url": "https://www.ransomware.live/id/ZHVycS5jb20udHdAbG9ja2JpdDU=",
+   "source": "ransomware.live",
+   "published": "2026-12-26T08:58:43.024549+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Founded in 1989, 聖傑機器工業股份有限公司 is one of the top five DIY power tool manufacturers in Taiwan, special..."
+  },
+  {
+   "id": "bb4ec6a9626c",
+   "title": "lockbit5 claims southhills.edu (US)",
+   "url": "https://www.ransomware.live/id/c291dGhoaWxscy5lZHVAbG9ja2JpdDU=",
+   "source": "ransomware.live",
+   "published": "2026-12-26T08:58:00.749225+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "South Hills School of Business & Technology is a Central Pennsylvania trade school that offers caree..."
+  },
+  {
    "id": "b9394972bca7",
    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
    "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
    "source": "rss:thehackernews",
    "published": "2026-12-26T08:47:44+00:00",
    "category": "breach",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain..."
+  },
+  {
+   "id": "ba19ec48006b",
+   "title": "blackout claims arkade.in (IN)",
+   "url": "https://www.ransomware.live/id/YXJrYWRlLmluQGJsYWNrb3V0",
+   "source": "ransomware.live",
+   "published": "2026-12-26T08:46:52.395684+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Arkade Developers Limited is an Indian real estate developer founded in 1... Leak deadline: 2027-01-15 23:00:00 UTC"
   },
   {
    "id": "6d72715a6d97",
@@ -31,7 +251,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T06:55:59.191378+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "CASE-16. 56 employee contacts · 246 named client and partner references · 64 service pages · 212 open postings · 95 media files · 563 employee name slugs Sector: Strategy consulting. Records: 1,236. Ransom ask: $150,000 (XMR). Status: open. Claimed data: content system: Directus CMS — public..."
   },
@@ -42,7 +262,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-26T06:46:11+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November..."
   },
@@ -56,6 +276,17 @@
    "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 45 points, 5 comments."
+  },
+  {
+   "id": "e446f7b5328f",
+   "title": "OpenPOL: An open project to build an AI that belongs to everyone",
+   "url": "https://github.com/openpol-world/openpol",
+   "source": "hn",
+   "published": "2026-12-26T05:06:00+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 13 points, 3 comments."
   },
   {
    "id": "2d635312ecab",
@@ -198,7 +429,7 @@
    "category": "other",
    "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 105 points, 54 comments."
+   "summary": "Hacker News: 241 points, 114 comments."
   },
   {
    "id": "1b717d2664bb",
@@ -242,9 +473,9 @@
    "source": "rss:thehackernews",
    "published": "2026-12-25T17:19:21+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
-   "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds..."
+   "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer..."
   },
   {
    "id": "3b0ccd350d0e",
@@ -253,7 +484,7 @@
    "source": "hn",
    "published": "2026-12-25T16:38:48+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "Hacker News: 11 points, 0 comments."
   },
@@ -264,7 +495,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-25T15:53:47+00:00",
    "category": "vulnerability",
-   "score": 48.0,
+   "score": 45.0,
    "cves": [],
    "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security..."
   },
@@ -275,7 +506,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T15:51:06.234429+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Ventec Life Systems 1,267 files. 161 GB.Ventec Life Systems makes portable ventilators, including the VOCSN and Trilogy, and now trades as React Health.In November 2026 a complete copy of the company's systems was taken: 1,267 files, 161 GB. Folder structure, file names and dates are..."
   },
@@ -286,7 +517,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T15:49:51.139842+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -297,7 +528,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-25T15:21:32+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]"
   },
@@ -308,7 +539,7 @@
    "source": "hn",
    "published": "2026-12-25T15:19:36+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "Hacker News: 114 points, 85 comments."
   },
@@ -319,7 +550,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T14:48:28.648441+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Founded in 1874 and headquartered in Seneca, South Carolina, Greenfield Industries Inc manufactures and sells drills, taps, end mills, and other cutting tools for a variety of industrial, maintenance, commercial, and construction applications"
   },
@@ -330,7 +561,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T14:11:53.212570+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -341,7 +572,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T14:11:04.618523+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -352,7 +583,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T14:10:14.727580+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -363,7 +594,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T14:09:19.020147+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -374,7 +605,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T14:04:54.773279+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "dnasllc.com D&A Services, LLC, an Illinois collection agency registered in 2006 and renamed in 2015, works from Des Plaines with offices in Houston and Clearwater. Anthony Crews, president and managing member, and Michael Prowicz, SVP of operations, lead it; Jeff Hasenmiller became CEO in July..."
   },
@@ -385,7 +616,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T14:04:34.154423+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "maimarkt.de MAG Mannheimer Ausstellungs-GmbH, registered in 1966 as Mannheimer Ausstellungsgesellschaft mbH in Mannheim (HRB 892, share capital €62,000), has run the Mannheimer Maimarkt since 1962 as its commercial operator. Jan Goschmann, managing director since 2009, owns the company through..."
   },
@@ -396,7 +627,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T14:04:23.517402+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "sunayyildirim.com.tr Sunay Yildirim Sigorta Aracilik Hizmetleri Ltd. Şti. operates from Erzurum, where founder and general manager Sunay Yıldırım started the agency in 2001, and runs a second, company-owned office in Nurol Park, Bağcılar, Istanbul since 2018. TOBB registry T08519-EATC dates from..."
   },
@@ -407,7 +638,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T14:04:02.981039+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "miriam.com.br Miriam Minas Rio Automóveis e Máquinas S/A, an acronym for Minas Rio Automóveis e Máquinas, has sold and serviced Mercedes-Benz trucks and buses in Rio de Janeiro since 1959 and operates from Avenida Brasil 7600 in Ramos. The Lavouras family controls the closed corporation: Armando..."
   },
@@ -418,7 +649,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T14:03:42.462036+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "imlgroup.co.uk 250GB. 157 365 of your most sensitive files. IML Group Ltd, a family-owned B2B publisher based at Blair House in Tonbridge, Kent, has produced trade magazines and events since 1978 through its operating arm Industrial Media Ltd. Peter Norman Jago, born in 1947, controls 75–100% of..."
   },
@@ -429,7 +660,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T14:03:21.470467+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "airswift.com ntglobal.com New Tech Global, founded in Houston by Larry Cress in 1998, grew from New Tech Engineering into a five-unit energy services group: Ventures, Rig Personnel, Auburn Energy Management, Environmental and Staffing. In September 2026 Airswift, backed by Gemspring Capital,..."
   },
@@ -440,7 +671,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T14:03:00.704174+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "biz.binfinite.com.my BInfinite (formerly BCard), launched in 2010 by Vincent Tan's Berjaya group and run by BLoyalty Sdn Bhd from Menara Cosway in Kuala Lumpur, operates Malaysia's multi-partner loyalty programme. A consortium led by 7-Eleven Malaysia bought 85% in May 2025 for RM2.55m: 7-Eleven..."
   },
@@ -451,7 +682,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T14:02:39.970824+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "neurologie-psychiatrie-velbert.de Neurologie & Psychiatrie Gemeinschaftspraxis, the Velbert Berufsausübungsgemeinschaft of Siquet, Vocke and Huhn-Doll at Blumenstraße 3, treats neurological and psychiatric patients under KV Nordrhein. The team comprises Dominik Siquet, who holds the..."
   },
@@ -462,7 +693,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T14:02:19.186139+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "opk-info.de The Ostdeutsche Psychotherapeutenkammer, a public-law body seated at Goyastraße 2d in Leipzig, represents and supervises about 7,500 psychotherapists across Brandenburg, Mecklenburg-Western Pomerania, Saxony, Saxony-Anhalt and Thuringia, the only cross-state chamber among Germany's..."
   },
@@ -473,7 +704,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T14:01:58.236868+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "rexelusa.com Rexel USA, the Dallas-based US arm of Paris-listed Rexel, runs about 460 branches and eight regions under the Rexel, Gexpro, Mayer, Platt, Talley, Capitol Light and Parts Super Center banners, with roughly 7,500 employees serving some 160,000 customers. CEO Roger Little, in post..."
   },
@@ -484,7 +715,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T14:01:34.375689+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "carient.com Carient Heart & Vascular, a Manassas, Virginia cardiology group wholly owned by US Health Virginia, was formed in 2013 when Virginia Cardiovascular Care (1997) and Virginia Cardiovascular Associates (1999) merged. President Merdod Ghafouri leads 19 physicians and roughly 19 advanced..."
   },
@@ -495,7 +726,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T14:01:13.680340+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "santehealth.net Santé Health System, a Fresno management services organization incorporated in 1994, runs Santé Physicians IPA, Santé Foundation Medical Group, Advantek Benefit Administrators and Santé Health Foundation. Psychiatrist Mateo De Soto, founder of Bio-Behavioral Medical Clinics, is..."
   },
@@ -506,7 +737,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T14:00:53.000668+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "oakwoodcommunitiesinc.com Oakwood Communities, Inc. builds and manages housing in Southern California from Irvine, where owner-president Carl Renezeder started his own homebuilding company in 1996 and incorporated the current entity in 2012. The flagship, Wagon Wheel, covers 62 acres in Oxnard..."
   },
@@ -517,7 +748,7 @@
    "source": "rss:securityweek",
    "published": "2026-12-25T12:33:46+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on..."
   },
@@ -5294,237 +5525,6 @@
    "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 11 points, 1 comments."
-  },
-  {
-   "id": "6cbd8e22b449",
-   "title": "rhysida claims Somerset Academy of Las Vegas, Las Vegas, Nevada (US)",
-   "url": "https://www.ransomware.live/id/U29tZXJzZXQgQWNhZGVteSBvZiBMYXMgVmVnYXMsIExhcyBWZWdhcywgTmV2YWRhQHJoeXNpZGE=",
-   "source": "ransomware.live",
-   "published": "2026-12-20T21:55:06.947750+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Somerset Academy of Las Vegas, Las Vegas, Nevada 1,171,439 files. 1,906 GBSomerset Academy of Las Vegas is a public charter school network at 4650 Losee Road, North Las Vegas, Nevada, with seven campuses: Aliante, Lone Mountain, Losee, North Las Vegas, Skye Canyon, Skye Pointe and Stephanie. The..."
-  },
-  {
-   "id": "b70b272e832f",
-   "title": "The Chefs Won: Why AI Made Generalists the Winners in Engineering",
-   "url": "https://tangenteffect.com/posts/the-chefs-won/",
-   "source": "hn",
-   "published": "2026-12-20T20:59:09+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 23 points, 16 comments."
-  },
-  {
-   "id": "a0e914825c36",
-   "title": "I got a live feed of everyone's Gemini chat titles",
-   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-   "source": "hn",
-   "published": "2026-12-20T19:52:05+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 479 points, 151 comments."
-  },
-  {
-   "id": "297e76e557ec",
-   "title": "Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone",
-   "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
-   "source": "hn",
-   "published": "2026-12-20T19:22:00+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 19 points, 1 comments."
-  },
-  {
-   "id": "1add21975dae",
-   "title": "Wallstreet claims QSR24h (PL)",
-   "url": "https://www.ransomware.live/id/UVNSMjRoQFdhbGxzdHJlZXQ=",
-   "source": "ransomware.live",
-   "published": "2026-12-20T18:58:21.436625+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "QSR24h specializes in quality assurance and rework services for the automobile industry, operating 24 hours a day, 365 days a year. Their offerings include sorting, reworking, end-of-line checks, and material logistics, among others, aimed at enhancing supplier quality and process optimization...."
-  },
-  {
-   "id": "3e5dd31da5f6",
-   "title": "Eclipse claims Procurement Processing LLC (US)",
-   "url": "https://www.ransomware.live/id/UHJvY3VyZW1lbnQgUHJvY2Vzc2luZyBMTENARWNsaXBzZQ==",
-   "source": "ransomware.live",
-   "published": "2026-12-20T18:52:54.754544+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Procurement Processing LLC (procurementprocessing.com) is a Delaware-registered entity operating out of New Orleans, Louisiana. Tied to global tax firm Ryan, LLC, it functions primarily as a private B2B software and transaction portal rather than a public-facing business, supporting specialized..."
-  },
-  {
-   "id": "73721fd22c61",
-   "title": "Beyond Meat ousts CEO and cuts 7% of workforce",
-   "url": "https://www.fooddive.com/news/beyond-meat-ceo-founder-exit-corporate-layoffs/886358/",
-   "source": "hn",
-   "published": "2026-12-20T18:46:26+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 11 points, 10 comments."
-  },
-  {
-   "id": "8d54059a85b4",
-   "title": "Wallstreet claims Nan Jen Natural Gas Co., Ltd (TW)",
-   "url": "https://www.ransomware.live/id/TmFuIEplbiBOYXR1cmFsIEdhcyBDby4sIEx0ZEBXYWxsc3RyZWV0",
-   "source": "ransomware.live",
-   "published": "2026-12-20T18:29:40.699542+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Description: NAN JEHN NATURAL GAS CO., LTD is part of the Natural Gas Distribution industry and is located in Kaohsiung City Kaohsiung Taiwan. Key Principal: Jing Yu Li"
-  },
-  {
-   "id": "2efcd35deea7",
-   "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-   "url": "https://luxir.org/",
-   "source": "hn",
-   "published": "2026-12-20T17:54:24+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 115 points, 19 comments."
-  },
-  {
-   "id": "a0c2bf5812f5",
-   "title": "Alduin claims Auto Contrôle Savoyard (FR)",
-   "url": "https://www.ransomware.live/id/QXV0byBDb250csO0bGUgU2F2b3lhcmRAQWxkdWlu",
-   "source": "ransomware.live",
-   "published": "2026-12-20T17:50:19.777081+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Auto Contrôle Savoyard, a specialized vehicle inspection facility located in Aix-les-Bains, in Savoie, reportedly had a leaked 371,040 KB and 26,881 KB JSONL file containing customers/vehicles data, including customer names and surnames, email addresses, phone numbers, vehicle registration..."
-  },
-  {
-   "id": "473e39d27b95",
-   "title": "Show HN: Vespin – a Slack style workspace for coding agents",
-   "url": "https://vespin.dev/",
-   "source": "hn",
-   "published": "2026-12-20T16:06:19+00:00",
-   "category": "other",
-   "score": 28.0,
-   "cves": [],
-   "summary": "Hacker News: 10 points, 15 comments."
-  },
-  {
-   "id": "de014c18a075",
-   "title": "NY Gov. vetoes balcony solar and surveillance pricing bills",
-   "url": "https://gothamist.com/news/ny-gov-hochul-vetoes-balcony-solar-and-surveillance-pricing-bills",
-   "source": "hn",
-   "published": "2026-12-20T15:35:01+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 17 points, 1 comments."
-  },
-  {
-   "id": "70d5f92583f7",
-   "title": "MonetLaundering: Where has every $10M+ artwork gone since 1987?",
-   "url": "https://monetlaundering.com/",
-   "source": "hn",
-   "published": "2026-12-20T15:34:20+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 12 points, 6 comments."
-  },
-  {
-   "id": "8969c2a95be7",
-   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-   "source": "rss:bleepingcomputer",
-   "published": "2026-12-20T15:26:44+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]"
-  },
-  {
-   "id": "afd420f2b3f7",
-   "title": "rhysida claims Neptune Marine",
-   "url": "https://www.ransomware.live/id/TmVwdHVuZSBNYXJpbmVAcmh5c2lkYQ==",
-   "source": "ransomware.live",
-   "published": "2026-12-20T15:16:39.295641+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Neptune Marine 315,097 files, 867 GBStructure: complete project archive, complete HR archive, completemanagement reporting, financial administration of 15+ legal entities,e-mail archive of the Co-CEO.393 personnel folders (243 current + 150 former employees).About 900 scanned identity documents..."
-  },
-  {
-   "id": "e3773fca963b",
-   "title": "qilin claims Greater Augusta Utility District (US)",
-   "url": "https://www.ransomware.live/id/R3JlYXRlciBBdWd1c3RhIFV0aWxpdHkgRGlzdHJpY3RAcWlsaW4=",
-   "source": "ransomware.live",
-   "published": "2026-12-20T15:15:43.086340+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "N/A"
-  },
-  {
-   "id": "3fe71179b835",
-   "title": "rhysida claims First Community Credit Union (US)",
-   "url": "https://www.ransomware.live/id/Rmlyc3QgQ29tbXVuaXR5IENyZWRpdCBVbmlvbkByaHlzaWRh",
-   "source": "ransomware.live",
-   "published": "2026-12-20T14:19:16.154049+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "First Community Credit Union 73,476 files. 1,176 GB.First Community Credit Union is the largest credit union in North Dakota: 27 offices in North Dakota and western Minnesota, 1.53 billion dollars in assets and 46,875 members on the NCUA register. Its charter, number 60103, dates from 1939; the..."
-  },
-  {
-   "id": "fd0087e2f95f",
-   "title": "FDA clears trial to inject 2% bleach solution into tumors in up to 100 patients",
-   "url": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
-   "source": "hn",
-   "published": "2026-12-20T14:09:45+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 15 points, 3 comments."
-  },
-  {
-   "id": "3d00bf756a0b",
-   "title": "Barracuda claims Rocky View County (CA)",
-   "url": "https://www.ransomware.live/id/Um9ja3kgVmlldyBDb3VudHlAQmFycmFjdWRh",
-   "source": "ransomware.live",
-   "published": "2026-12-20T13:51:57.905543+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Neglect of cybersecurity within the municipal administration of Rocky View County, Canada, has resulted in a massive data breach and a complete shutdown of infrastructure. The administration has refused to engage in negotiations with us, choosing to completely ignore the leak of sensitive..."
-  },
-  {
-   "id": "5fe53359d37f",
-   "title": "Barracuda claims Standish-Sterling Community Schools (US)",
-   "url": "https://www.ransomware.live/id/U3RhbmRpc2gtU3RlcmxpbmcgQ29tbXVuaXR5IFNjaG9vbHNAQmFycmFjdWRh",
-   "source": "ransomware.live",
-   "published": "2026-12-20T13:51:25.923506+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "In a data breach at Standish-Sterling Community Schools, student data, grants, financial records and employee records were stolen. Management refused to resolve the incident. Available for purchase. List of files: SSC.txt | Status: selling | $100,000"
-  },
-  {
-   "id": "dbf9a1164fa7",
-   "title": "Barracuda claims Barton Kramer Inc. (US)",
-   "url": "https://www.ransomware.live/id/QmFydG9uIEtyYW1lciBJbmMuQEJhcnJhY3VkYQ==",
-   "source": "ransomware.live",
-   "published": "2026-12-20T13:50:54.519266+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Internal Barton Kramer databases, information on sales, purchasing and production. 153,258 Files Target website: https://bartonkramer.com/ SCREENTECH.txt | Status: selling | $30,000"
   }
  ]
 }
