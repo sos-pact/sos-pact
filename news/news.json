@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T05:37:54.245121+00:00",
+ "generated": "2026-12-26T11:56:51.445026+00:00",
  "count": 500,
  "items": [
   {
@@ -14,15 +14,70 @@
    "summary": "Know_Your_Attack_EL.jpg"
   },
   {
+   "id": "b9394972bca7",
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "source": "rss:thehackernews",
+   "published": "2026-12-26T08:47:44+00:00",
+   "category": "breach",
+   "score": 33.0,
+   "cves": [],
+   "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain..."
+  },
+  {
+   "id": "6d72715a6d97",
+   "title": "Sanguis claims ROLAND BERGER (DE)",
+   "url": "https://www.ransomware.live/id/Uk9MQU5EIEJFUkdFUkBTYW5ndWlz",
+   "source": "ransomware.live",
+   "published": "2026-12-26T06:55:59.191378+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "CASE-16. 56 employee contacts · 246 named client and partner references · 64 service pages · 212 open postings · 95 media files · 563 employee name slugs Sector: Strategy consulting. Records: 1,236. Ransom ask: $150,000 (XMR). Status: open. Claimed data: content system: Directus CMS — public..."
+  },
+  {
+   "id": "90da9cebf1c7",
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "source": "rss:thehackernews",
+   "published": "2026-12-26T06:46:11+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November..."
+  },
+  {
+   "id": "3d964ab7de62",
+   "title": "Are You a Verified Human?",
+   "url": "https://www.fsf.org/blogs/community/2026-verified-human",
+   "source": "hn",
+   "published": "2026-12-26T05:33:15+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 45 points, 5 comments."
+  },
+  {
    "id": "2d635312ecab",
    "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
    "url": "https://mindstalk.net/vinge/vinge-sing.html",
    "source": "hn",
    "published": "2026-12-26T02:23:44+00:00",
    "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 40 points, 14 comments."
+  },
+  {
+   "id": "0237972d01bd",
+   "title": "everest claims Hamilton Insurance Group (US)",
+   "url": "https://www.ransomware.live/id/SGFtaWx0b24gSW5zdXJhbmNlIEdyb3VwQGV2ZXJlc3Q=",
+   "source": "ransomware.live",
+   "published": "2026-12-26T01:34:28.642047+00:00",
+   "category": "ransomware",
    "score": 11.0,
    "cves": [],
-   "summary": "Hacker News: 26 points, 4 comments."
+   "summary": "[AI generated] Hamilton Insurance Group is a Bermuda-based insurance and reinsurance company operating in the global property, casualty, and specialty insurance industry. Founded in 2013, it underwrites risks through its Bermuda, International, and US platforms, offering products across specialty..."
   },
   {
    "id": "c06d636c3c66",
@@ -31,7 +86,7 @@
    "source": "hn",
    "published": "2026-12-26T01:26:01+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 30 points, 1 comments."
   },
@@ -42,7 +97,7 @@
    "source": "hn",
    "published": "2026-12-25T23:52:41+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 12 points, 5 comments."
   },
@@ -473,7 +528,7 @@
    "source": "rss:sans-isc",
    "published": "2026-12-25T10:15:10+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Wireshark has a new, nifty feature: distribution statistics."
   },
@@ -484,7 +539,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-25T10:01:01+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its..."
   },
@@ -495,7 +550,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-25T09:15:38+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get..."
   },
@@ -506,7 +561,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T08:29:21.532874+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Sample data published | Status: Pending | Data size: 422.1 MB"
   },
@@ -517,7 +572,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T08:21:55.394067+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Status: upcoming | Deadline: 2027-01-01T00:00:00Z"
   },
@@ -528,7 +583,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T08:10:05.929163+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Mantina Earthmovers & Constructions Pty Ltd / Mantina Quarries & Concrete WE HAS COLLECTED SUCH DATA AS: - Confidential documents - Clients Data - NDA - Financial data - Operations - Corporate data - Business Agreements - Development"
   },
@@ -539,7 +594,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T07:22:10.174301+00:00",
    "category": "ransomware",
-   "score": 36.0,
+   "score": 33.0,
    "cves": [],
    "summary": "Instacart is the US grocery delivery marketplace - 10.6k corporate staff and a shopper network across the US and Canada. We hold an internal data pack pulled from Instacart's corporate estate: 63 files, 74 MB zipped (~255 MB unpacked), spanning Slack, Salesforce, retail partner exports, catalog..."
   },
@@ -550,7 +605,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-25T06:53:34+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [
     "CVE-2026-114015"
    ],
@@ -563,7 +618,7 @@
    "source": "hn",
    "published": "2026-12-25T06:23:40+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 10 points, 2 comments."
   },
@@ -574,7 +629,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-25T06:09:38+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify..."
   },
@@ -585,7 +640,7 @@
    "source": "hn",
    "published": "2026-12-25T05:54:30+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 110 points, 41 comments."
   },
@@ -596,9 +651,9 @@
    "source": "rss:thehackernews",
    "published": "2026-12-25T05:46:28+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
-   "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher..."
+   "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security..."
   },
   {
    "id": "b5aaab722ccc",
@@ -983,7 +1038,7 @@
    "category": "other",
    "score": 3.0,
    "cves": [],
-   "summary": "Hacker News: 13 points, 2 comments."
+   "summary": "Hacker News: 19 points, 10 comments."
   },
   {
    "id": "ea9d3328b50b",
@@ -5470,61 +5525,6 @@
    "score": 8.0,
    "cves": [],
    "summary": "Internal Barton Kramer databases, information on sales, purchasing and production. 153,258 Files Target website: https://bartonkramer.com/ SCREENTECH.txt | Status: selling | $30,000"
-  },
-  {
-   "id": "49c630173dd2",
-   "title": "kazu claims HOY-VOY: Driving Education Platform (ES)",
-   "url": "https://www.ransomware.live/id/SE9ZLVZPWTogRHJpdmluZyBFZHVjYXRpb24gUGxhdGZvcm1Aa2F6dQ==",
-   "source": "ransomware.live",
-   "published": "2026-12-20T13:39:05.684010+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Spanish driving school company that provides flexible and innovative driver education. It offers theoretical and practical driving lessons for cars and motorcycles, refresher driving courses, and professional driver training The company combines in-person instruction with online learning tools,..."
-  },
-  {
-   "id": "c8c822eef02a",
-   "title": "Anthropic cofounder: get some sleep over Christmas, '27 will be 10 times as hard",
-   "url": "https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/",
-   "source": "hn",
-   "published": "2026-12-20T11:57:53+00:00",
-   "category": "other",
-   "score": 28.0,
-   "cves": [],
-   "summary": "Hacker News: 15 points, 4 comments."
-  },
-  {
-   "id": "1d90f9c4cfa1",
-   "title": "lockbit5 claims catalyst.com",
-   "url": "https://www.ransomware.live/id/Y2F0YWx5c3QuY29tQGxvY2tiaXQ1",
-   "source": "ransomware.live",
-   "published": "2026-12-20T11:46:59.375735+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "We partner with B2B companies at the inflection point from startup to expansion."
-  },
-  {
-   "id": "1a53d63b9ec0",
-   "title": "pear claims Zalutsky & Pinski, Ltd (US)",
-   "url": "https://www.ransomware.live/id/WmFsdXRza3kgJiBQaW5za2ksIEx0ZEBwZWFy",
-   "source": "ransomware.live",
-   "published": "2026-12-20T11:14:37.894827+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Leading law firm with over 50 years of experience in bankruptcy law"
-  },
-  {
-   "id": "1284d3d05bca",
-   "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
-   "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
-   "source": "rss:securityweek",
-   "published": "2026-12-20T11:00:00+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek ."
   }
  ]
 }
