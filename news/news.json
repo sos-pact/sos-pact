@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T23:59:04.754913+00:00",
+ "generated": "2026-12-26T05:37:54.245121+00:00",
  "count": 500,
  "items": [
   {
@@ -14,15 +14,70 @@
    "summary": "Know_Your_Attack_EL.jpg"
   },
   {
+   "id": "2d635312ecab",
+   "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+   "url": "https://mindstalk.net/vinge/vinge-sing.html",
+   "source": "hn",
+   "published": "2026-12-26T02:23:44+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 26 points, 4 comments."
+  },
+  {
+   "id": "c06d636c3c66",
+   "title": "DOJ Refuses to Hand over Unredacted Epstein Files to Congress",
+   "url": "https://www.ibtimes.co.uk/doj-rejects-garcia-request-unredacted-epstein-records-1840874",
+   "source": "hn",
+   "published": "2026-12-26T01:26:01+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 30 points, 1 comments."
+  },
+  {
+   "id": "412f2cc09df3",
+   "title": "Musk Blasts House Democrat as Traitor to the United States over Starlink Probe",
+   "url": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/",
+   "source": "hn",
+   "published": "2026-12-25T23:52:41+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 12 points, 5 comments."
+  },
+  {
    "id": "c160a64b505c",
    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
    "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
    "source": "rss:thehackernews",
    "published": "2026-12-25T22:10:54+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026..."
+  },
+  {
+   "id": "bd0f706c690c",
+   "title": "The internet depends on unpaid work and it's a gift to hackers",
+   "url": "https://theconversation.com/the-internet-depends-on-unpaid-work-and-its-a-gift-to-hackers-how-to-solve-the-problem-298536",
+   "source": "hn",
+   "published": "2026-12-25T21:32:07+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 10 points, 4 comments."
+  },
+  {
+   "id": "1baccbadb264",
+   "title": "qilin claims ESMT (https://www.esmt.com.tw/en) (TW)",
+   "url": "https://www.ransomware.live/id/RVNNVCAoaHR0cHM6Ly93d3cuZXNtdC5jb20udHcvZW4pQHFpbGlu",
+   "source": "ransomware.live",
+   "published": "2026-12-25T21:08:02.943816+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "N/A"
   },
   {
    "id": "10f1a0bf5879",
@@ -31,9 +86,9 @@
    "source": "hn",
    "published": "2026-12-25T19:42:37+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 14 points, 7 comments."
+   "summary": "Hacker News: 28 points, 19 comments."
   },
   {
    "id": "e5e6cae313a1",
@@ -42,7 +97,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T18:32:39.330407+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Krypton Chemists Sales database ZZESBI - 653 customers, 6,696 delivery notes, 33,522 lines, 402 unique e-mails, 40 countries. The whole customer base with contact persons.ERP EQGEST - 10.7 million text rows extracted: customers, orders, e-mail addresses, technical data. Shows who buys what and..."
   },
@@ -53,9 +108,9 @@
    "source": "hn",
    "published": "2026-12-25T18:32:19+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 21 points, 0 comments."
+   "summary": "Hacker News: 150 points, 15 comments."
   },
   {
    "id": "e24ba72ff7ed",
@@ -64,7 +119,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-25T18:28:52+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian..."
   },
@@ -75,7 +130,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T18:28:32.437706+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Provider of civil engineering services intended to support infrastructure project delivery. The company offers roadway design, site design, grading design, drainage design, traffic signal design, and construction management, thereby enabling public and private agencies to utilize subsurface..."
   },
@@ -86,7 +141,7 @@
    "source": "hn",
    "published": "2026-12-25T18:26:27+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 105 points, 54 comments."
   },
@@ -105,14 +160,14 @@
   },
   {
    "id": "43919d176085",
-   "title": "Show HN: Rogue edits open-weight language models without using a refusal vector",
+   "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
    "url": "https://github.com/italianconcerto/roguelm",
    "source": "hn",
    "published": "2026-12-25T17:48:18+00:00",
    "category": "other",
    "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 20 points, 2 comments."
+   "summary": "Hacker News: 76 points, 10 comments."
   },
   {
    "id": "9148e31342dd",
@@ -200,7 +255,7 @@
    "category": "breach",
    "score": 28.0,
    "cves": [],
-   "summary": "Hacker News: 68 points, 55 comments."
+   "summary": "Hacker News: 114 points, 85 comments."
   },
   {
    "id": "d070bc6da9aa",
@@ -552,7 +607,7 @@
    "source": "ransomware.live",
    "published": "2026-12-25T04:29:26.445410+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "CSX Corporation is one of North America's largest Class I railroads, running some 20,000 route miles across 23 states, the District of Columbia and two Canadian provinces, ... The following data was compromised : Roughly about 180,154 rows containing employee, visitor, vendor, fleet and payroll..."
   },
@@ -563,7 +618,7 @@
    "source": "hn",
    "published": "2026-12-25T00:50:44+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 11 points, 18 comments."
   },
@@ -574,9 +629,9 @@
    "source": "rss:stepsecurity",
    "published": "2026-12-25T00:26:55+00:00",
    "category": "other",
-   "score": 51.0,
+   "score": 48.0,
    "cves": [],
-   "summary": "StepSecurity detected a malicious release of AdalFlow, a Python framework for building LLM applications, within minutes of publication. The attacker went on to publish nine backdoored versions, 1.1.5 to 1.1.13. Importing any of them downloads and runs a credential stealer that targets AI API keys,..."
+   "summary": "StepSecurity detected a malicious release of AdalFlow, a Python framework for building LLM applications, within minutes of publication. The attacker went on to publish nine backdoored versions, 1.1.5 to 1.1.13. Importing any of them downloads and runs a credential stealer that targets AI API..."
   },
   {
    "id": "3512ce91e0fe",
@@ -5470,61 +5525,6 @@
    "score": 20.0,
    "cves": [],
    "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek ."
-  },
-  {
-   "id": "446ec20471af",
-   "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-   "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
-   "source": "hn",
-   "published": "2026-12-20T10:44:11+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 192 points, 102 comments."
-  },
-  {
-   "id": "c3750812eefe",
-   "title": "rhysida claims Hotel Central GmbH (AT)",
-   "url": "https://www.ransomware.live/id/SG90ZWwgQ2VudHJhbCBHbWJIQHJoeXNpZGE=",
-   "source": "ransomware.live",
-   "published": "2026-12-20T10:09:50.406573+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Hotel Central GmbH Passports and ID cards of the whole family: Martin (1961), Anita (1960),Jil (1997), Mark (1991), Daniel (Serbia), Peter (1999); plus the childIda's medical record.Staff passports (Bosnia, Hungary, Slovakia, Romania) and contracts.Guest database: 19,504 records (name, e-mail,..."
-  },
-  {
-   "id": "1aedd469ff02",
-   "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
-   "url": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/",
-   "source": "rss:helpnetsecurity",
-   "published": "2026-12-20T09:00:32+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Digital identity bribery is possible with EU wallet credentials, researchers show Signed credentials from digital identity systems like the EU Digital Identity Wallet can be turned into proof for..."
-  },
-  {
-   "id": "eba73b10e74d",
-   "title": "Twenty Pull Requests, Eleven Projects: How One Account Ran Code in gemini-cli's CI and in Vercel and Netlify Preview Builds",
-   "url": "https://www.stepsecurity.io/blog/massimotest2028-pull-request-ci-attack",
-   "source": "rss:stepsecurity",
-   "published": "2026-12-20T07:28:21+00:00",
-   "category": "other",
-   "score": 28.0,
-   "cves": [],
-   "summary": "One GitHub account opened 20 pull requests against 11 projects. Its code ran in gemini-cli and genesis-world CI and in Vercel and Netlify preview builds."
-  },
-  {
-   "id": "e05689e052f0",
-   "title": "Nestlé data breach: 1,048,287 accounts on Have I Been Pwned",
-   "url": "https://haveibeenpwned.com/PwnedWebsites#Nestle",
-   "source": "hibp",
-   "published": "2026-12-20T07:18:08+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "In December 2026, reports emerged of a data breach at Swiss food and beverage company Nestlé . The extortion group The Cabal subsequently published a copy of Nestlé's Microsoft Entra ID directory containing almost 1M employee and external guest accounts. The data included over 1M unique email..."
   }
  ]
 }
