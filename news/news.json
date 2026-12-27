@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T18:54:54.118226+00:00",
+ "generated": "2026-12-27T22:46:17.130925+00:00",
  "count": 500,
  "items": [
   {
@@ -14,13 +14,24 @@
    "summary": "Know_Your_Attack_EL.jpg"
   },
   {
+   "id": "4e2292d456db",
+   "title": "bravox claims All K Dental Group of Menifee (US)",
+   "url": "https://www.ransomware.live/id/QWxsIEsgRGVudGFsIEdyb3VwIG9mIE1lbmlmZWVAYnJhdm94",
+   "source": "ransomware.live",
+   "published": "2026-12-27T18:45:00.817977+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Dentistry, Orthodontics and Preventive Dental Care Services."
+  },
+  {
    "id": "7838044629c9",
    "title": "Vodafone data breach exposes banking details of some UK customers",
    "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
    "source": "rss:bleepingcomputer",
    "published": "2026-12-27T16:40:59+00:00",
    "category": "breach",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]"
   },
@@ -31,9 +42,20 @@
    "source": "hn",
    "published": "2026-12-27T16:16:26+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 17 points, 2 comments."
+  },
+  {
+   "id": "a6d1593282c1",
+   "title": "rhysida claims Bedford Swan Hotel and Thermal Spa (GB)",
+   "url": "https://www.ransomware.live/id/QmVkZm9yZCBTd2FuIEhvdGVsIGFuZCBUaGVybWFsIFNwYUByaHlzaWRh",
+   "source": "ransomware.live",
+   "published": "2026-12-27T16:13:24.326181+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Bedford Swan Hotel and Thermal Spa Bedford Swan Hotel and Thermal Spa is a 4-star, Grade II* listed riverside hotel on The Embankment overlooking the Great Ouse River in Bedford, England, pairing 1794 coaching-inn roots with an on-site thermal spa and British dining. More"
   },
   {
    "id": "4668cf3b6457",
@@ -42,9 +64,20 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-27T15:37:46+00:00",
    "category": "breach",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]"
+  },
+  {
+   "id": "c1be032ecd17",
+   "title": "emperador claims DBESL (NG)",
+   "url": "https://www.ransomware.live/id/REJFU0xAZW1wZXJhZG9y",
+   "source": "ransomware.live",
+   "published": "2026-12-27T15:21:40.916227+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Deep Blue Energy Services Limited (DBESL) Nigeria, Lagos The company declares the following areas of activity: - Engineering services for the oil and gas industry. - Project management. - Equipment supply and procurement. - Selection and provision of technical personnel. - IT and data management...."
   },
   {
    "id": "4381a287b5d7",
@@ -53,7 +86,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-27T14:28:00+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong"
   },
@@ -64,7 +97,7 @@
    "source": "ransomware.live",
    "published": "2026-12-27T14:08:10.397244+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "+1(650) 308-9669 , Aeonsemi specializes in high-performance mixed-signal and DSP-centric communication integrated circuits, focusing on innovations in Ethernet networking and timing solutions. Their product offerings include multi-gigabit Ethernet PHYs, silicon oscillators, and advanced..."
   },
@@ -75,7 +108,7 @@
    "source": "ransomware.live",
    "published": "2026-12-27T13:19:47.826502+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Carlisle High School Carlisle Indians is an educational institution that provides a range of services including food services, nursing, and fine arts programs. More"
   },
@@ -86,7 +119,7 @@
    "source": "ransomware.live",
    "published": "2026-12-27T13:18:56.600104+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -97,7 +130,7 @@
    "source": "ransomware.live",
    "published": "2026-12-27T13:17:34.337363+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -449,7 +482,7 @@
    "source": "hn",
    "published": "2026-12-26T21:18:28+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 108 points, 20 comments."
   },
@@ -460,7 +493,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T21:17:12.002843+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Status: Countdown (publication 2027-01-02T19:55:24+00:00) | Country: United States | Revenue: $33,800,000 | Employees: 201-500"
   },
@@ -471,7 +504,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T20:29:19.072191+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Status: Pending | Leak date: 2026-12-28 20:03 UTC Blue Cross Blue Shield of North Dakota is the state's largest health insurer and its Blue Cross Blue Shield licensee (bcbsnd.com, $1.7B revenue) We hold 3M+ of their records: 500k+ contact records with names, birthdates, and home addresses, 1.7M+..."
   },
@@ -482,7 +515,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T20:28:43.937650+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Status: Pending | Leak date: 2026-12-28 20:03 UTC Eating Recovery Center is the nation's leading eating-disorder treatment network, operating more than 30 centers nationwide (eatingrecovery.com, $183M revenue) We hold 3.8M+ of their records on patients treated for eating disorders, including..."
   },
@@ -493,7 +526,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T20:28:08.132390+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Status: Pending | Leak date: 2026-12-28 20:03 UTC Blue KC is the largest not-for-profit health insurer in the Kansas City region (bluekc.com, $3.3B revenue) We hold 880k+ of their records: 710k+ member records with names, dates of birth, and plan details covering every plan they offer, 680k+ of..."
   },
@@ -504,7 +537,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T20:22:55.144977+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Status: Exposed University Yonsei University Yonsei University is one of South Korea’s most prestigious private research universities, located in Seoul and renowned for its academic excellence, innovative research, and global outlook. Deadline: 2026-12-30T09:00:00.000Z Initially listed..."
   },
@@ -515,7 +548,7 @@
    "source": "hn",
    "published": "2026-12-26T20:01:22+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 179 points, 10 comments."
   },
@@ -526,7 +559,7 @@
    "source": "hn",
    "published": "2026-12-26T18:58:43+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 22 points, 11 comments."
   },
@@ -5492,39 +5525,6 @@
    "score": 40.0,
    "cves": [],
    "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]"
-  },
-  {
-   "id": "5ee45df49d7e",
-   "title": "These are the Copilot skills GitHub employees use every day",
-   "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
-   "source": "rss:github-security-blog",
-   "published": "2026-12-21T16:00:00+00:00",
-   "category": "other",
-   "score": 28.0,
-   "cves": [],
-   "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog ."
-  },
-  {
-   "id": "f1c3a14a0824",
-   "title": "Global Secret Group claims Palomar Technologies (US)",
-   "url": "https://www.ransomware.live/id/UGFsb21hciBUZWNobm9sb2dpZXNAR2xvYmFsIFNlY3JldCBHcm91cA==",
-   "source": "ransomware.live",
-   "published": "2026-12-21T15:56:47.963598+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Country: California 92009, US | Website: www.palomartechnologies.com | Revenue: $74 Million | Industry: Electronics, Manufacturing, Semiconductors | Employees: 100-150 | Properties: 1.52 TB (604,894 Files, 81,429 Folders)"
-  },
-  {
-   "id": "30af7cac1c7a",
-   "title": "2027 Dataleaks claims adpconsulting.com (US)",
-   "url": "https://www.ransomware.live/id/YWRwY29uc3VsdGluZy5jb21AMjAyNyBEYXRhbGVha3M=",
-   "source": "ransomware.live",
-   "published": "2026-12-21T15:52:40.726144+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "ADP Consulting’s internal files expose the people behind its engineering business. Current staff rosters record names, roles, disciplines, offices and start dates, while recruitment files contain detailed career histories, personal contact and birth information, salary expectations and..."
   }
  ]
 }
