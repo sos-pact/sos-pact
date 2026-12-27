@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T00:47:05.310195+00:00",
+ "generated": "2026-12-27T06:51:21.213331+00:00",
  "count": 500,
  "items": [
   {
@@ -14,15 +14,103 @@
    "summary": "Know_Your_Attack_EL.jpg"
   },
   {
+   "id": "c15c34ef0fca",
+   "title": "Dither is a programming language for creative coding",
+   "url": "https://dither-lang.netlify.app/",
+   "source": "hn",
+   "published": "2026-12-27T03:57:34+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 46 points, 4 comments."
+  },
+  {
+   "id": "c5022472f441",
+   "title": "RX00RX claims Dentons Sirote (US)",
+   "url": "https://www.ransomware.live/id/RGVudG9ucyBTaXJvdGVAUlgwMFJY",
+   "source": "ransomware.live",
+   "published": "2026-12-27T01:50:13.334604+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Dentons Sirote is a US law firm based in Birmingham, Alabama. The group claims to hold 95 GB of its data and to have released 13.26 GB (3,881 files) as a first part."
+  },
+  {
+   "id": "be38ae3e45b8",
+   "title": "EXFS claims 법무법인(유한) 현 (KR)",
+   "url": "https://www.ransomware.live/id/67KV66y067KV7J24KOycoO2VnCkg7ZiEQEVYRlM=",
+   "source": "ransomware.live",
+   "published": "2026-12-27T01:39:44.157412+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "The group claims to have stolen 247GB of data from www.hyunlaw.co.kr."
+  },
+  {
+   "id": "d742b5c38c8b",
+   "title": "Open Mercato CI Incident: A Compromised Maintainer Account Targeted Six Repositories and Exposed 32 Stored CI Secrets, Including npm and Signing Keys",
+   "url": "https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm",
+   "source": "rss:stepsecurity",
+   "published": "2026-12-27T01:22:41+00:00",
+   "category": "supply-chain",
+   "score": 93.0,
+   "cves": [],
+   "summary": "Short-lived pull requests in six Open Mercato repositories printed 32 stored CI secrets, including npm tokens and signing keys, into public GitHub Actions logs. Who is exposed and what to do."
+  },
+  {
+   "id": "0ba2310afcb1",
+   "title": "Team13 claims ORIX Asia Capital Limited (HK)",
+   "url": "https://www.ransomware.live/id/T1JJWCBBc2lhIENhcGl0YWwgTGltaXRlZEBUZWFtMTM=",
+   "source": "ransomware.live",
+   "published": "2026-12-27T01:14:53.595374+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "ORIX Asia Capital is a leading global strategic investment institution and the principal investment platform of Japan’s ORIX Group in the Asian region. Backed by a global conglomerate managing over USD 500 billion in assets, with more than 33,000 employees and 1,200 branches worldwide, the..."
+  },
+  {
+   "id": "e629502cfa2c",
+   "title": "Team13 claims Shanghai EZI Information System (CN)",
+   "url": "https://www.ransomware.live/id/U2hhbmdoYWkgRVpJIEluZm9ybWF0aW9uIFN5c3RlbUBUZWFtMTM=",
+   "source": "ransomware.live",
+   "published": "2026-12-27T01:14:16.671000+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Shanghai EZI Information Systems Co. Ltd operates as a professional IT infrastructure and enterprise application integration services provider based in Shanghai, China. The company specializes in delivering comprehensive, one-stop IT solutions encompassing system design, installation, and ongoing..."
+  },
+  {
+   "id": "fdaf6839cd95",
+   "title": "Team13 claims HBN (CN)",
+   "url": "https://www.ransomware.live/id/SEJOQFRlYW0xMw==",
+   "source": "ransomware.live",
+   "published": "2026-12-27T01:13:38.391936+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Shenzhen Hujia Technology is a major Chinese beauty technology group based in Shenzhen, China, best known as the creator and owner of the popular functional skincare brand HBN (Honeymate Beauty Naturalism). Founded in 2019, the company operates as a direct-to-consumer (D2C) business specializing..."
+  },
+  {
+   "id": "2e33f6a591d2",
+   "title": "Team13 claims ChemPartner (CN)",
+   "url": "https://www.ransomware.live/id/Q2hlbVBhcnRuZXJAVGVhbTEz",
+   "source": "ransomware.live",
+   "published": "2026-12-27T01:13:03.972275+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "ChemPartner PharmaTech Co., Ltd. is a China-based biotechnology company specializing in end-to-end pharmaceutical research, development, and manufacturing outsourcing (CRO/CDMO) alongside microbiome-based healthcare. Serving over 4,300 cumulative clients worldwide—including all 20 of the largest..."
+  },
+  {
    "id": "f98d86d7c1b4",
    "title": "Moved from Vercel to Cloudflare, went from $1000 to $49",
    "url": "https://twitter.com/johnrush/status/2136498056757473583",
    "source": "hn",
    "published": "2026-12-26T23:42:34+00:00",
    "category": "other",
-   "score": 48.0,
+   "score": 43.0,
    "cves": [],
-   "summary": "Hacker News: 13 points, 2 comments."
+   "summary": "Hacker News: 27 points, 10 comments."
   },
   {
    "id": "6b145269f384",
@@ -31,9 +119,9 @@
    "source": "hn",
    "published": "2026-12-26T23:38:35+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 12 points, 1 comments."
+   "summary": "Hacker News: 118 points, 60 comments."
   },
   {
    "id": "18dc87c001e9",
@@ -42,9 +130,20 @@
    "source": "hn",
    "published": "2026-12-26T21:18:28+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 108 points, 20 comments."
+  },
+  {
+   "id": "f4c4063ae487",
+   "title": "osiris claims Dosher Memorial Hospital (US)",
+   "url": "https://www.ransomware.live/id/RG9zaGVyIE1lbW9yaWFsIEhvc3BpdGFsQG9zaXJpcw==",
+   "source": "ransomware.live",
+   "published": "2026-12-26T21:17:12.002843+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Status: Countdown (publication 2027-01-02T19:55:24+00:00) | Country: United States | Revenue: $33,800,000 | Employees: 201-500"
   },
   {
    "id": "763f347fb65f",
@@ -53,7 +152,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T20:29:19.072191+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Status: Pending | Leak date: 2026-12-28 20:03 UTC Blue Cross Blue Shield of North Dakota is the state's largest health insurer and its Blue Cross Blue Shield licensee (bcbsnd.com, $1.7B revenue) We hold 3M+ of their records: 500k+ contact records with names, birthdates, and home addresses, 1.7M+..."
   },
@@ -64,7 +163,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T20:28:43.937650+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Status: Pending | Leak date: 2026-12-28 20:03 UTC Eating Recovery Center is the nation's leading eating-disorder treatment network, operating more than 30 centers nationwide (eatingrecovery.com, $183M revenue) We hold 3.8M+ of their records on patients treated for eating disorders, including..."
   },
@@ -75,7 +174,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T20:28:08.132390+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Status: Pending | Leak date: 2026-12-28 20:03 UTC Blue KC is the largest not-for-profit health insurer in the Kansas City region (bluekc.com, $3.3B revenue) We hold 880k+ of their records: 710k+ member records with names, dates of birth, and plan details covering every plan they offer, 680k+ of..."
   },
@@ -86,9 +185,20 @@
    "source": "ransomware.live",
    "published": "2026-12-26T20:22:55.144977+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Status: Exposed University Yonsei University Yonsei University is one of South Korea’s most prestigious private research universities, located in Seoul and renowned for its academic excellence, innovative research, and global outlook. Deadline: 2026-12-30T09:00:00.000Z Initially listed..."
+  },
+  {
+   "id": "e2180f204ad3",
+   "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+   "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+   "source": "hn",
+   "published": "2026-12-26T20:01:22+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 179 points, 10 comments."
   },
   {
    "id": "8e967abcce09",
@@ -97,7 +207,7 @@
    "source": "hn",
    "published": "2026-12-26T18:58:43+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 11 points, 4 comments."
   },
@@ -319,7 +429,7 @@
    "category": "other",
    "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 1234 points, 907 comments."
+   "summary": "Hacker News: 1577 points, 1111 comments."
   },
   {
    "id": "a9693e80f52c",
@@ -559,7 +669,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-26T06:46:11+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November..."
   },
@@ -570,7 +680,7 @@
    "source": "hn",
    "published": "2026-12-26T05:33:15+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 51 points, 10 comments."
   },
@@ -581,7 +691,7 @@
    "source": "hn",
    "published": "2026-12-26T05:06:00+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 13 points, 3 comments."
   },
@@ -592,7 +702,7 @@
    "source": "hn",
    "published": "2026-12-26T02:23:44+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 40 points, 14 comments."
   },
@@ -603,7 +713,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T01:34:28.642047+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] Hamilton Insurance Group is a Bermuda-based insurance and reinsurance company operating in the global property, casualty, and specialty insurance industry. Founded in 2013, it underwrites risks through its Bermuda, International, and US platforms, offering products across specialty..."
   },
@@ -614,7 +724,7 @@
    "source": "hn",
    "published": "2026-12-26T01:26:01+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 30 points, 1 comments."
   },
@@ -5415,116 +5525,6 @@
    "score": 3.0,
    "cves": [],
    "summary": "Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how AI, weak visibility and slow identity management adoption widen security gaps."
-  },
-  {
-   "id": "993e626fc65e",
-   "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-   "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-   "source": "rss:thehackernews",
-   "published": "2026-12-21T11:30:25+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET...."
-  },
-  {
-   "id": "5d21b2cf1a70",
-   "title": "Your Post-Quantum Migration Needs Five Deadlines",
-   "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-   "source": "rss:thehackernews",
-   "published": "2026-12-21T11:30:00+00:00",
-   "category": "other",
-   "score": 28.0,
-   "cves": [],
-   "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does..."
-  },
-  {
-   "id": "1fa91f3576ba",
-   "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
-   "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
-   "source": "rss:securityweek",
-   "published": "2026-12-21T11:17:50+00:00",
-   "category": "other",
-   "score": 28.0,
-   "cves": [],
-   "summary": "OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities appeared first on SecurityWeek ."
-  },
-  {
-   "id": "70218235729c",
-   "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
-   "url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
-   "source": "rss:darkreading",
-   "published": "2026-12-21T11:14:11+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience."
-  },
-  {
-   "id": "b88e6503bb2d",
-   "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
-   "url": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
-   "source": "rss:darkreading",
-   "published": "2026-12-21T11:05:15+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027."
-  },
-  {
-   "id": "39960ed6310c",
-   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
-   "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
-   "source": "rss:securityweek",
-   "published": "2026-12-21T10:40:10+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek ."
-  },
-  {
-   "id": "a780e1519ea2",
-   "title": "Konami data breach may have exposed up to 2.24 million accounts dating back to 2003",
-   "url": "https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts/",
-   "source": "rss:helpnetsecurity",
-   "published": "2026-12-21T10:38:11+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "A cyberattack on Konami Style, the Japanese game publisher’s online store, may have exposed customer records going back to 2003. Konami Digital Entertainment, maker of the Metal Gear and Silent Hill video games and the Yu-Gi-Oh! trading card game, said the intrusion happened on December 16 and..."
-  },
-  {
-   "id": "3f0cc0246ea7",
-   "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
-   "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
-   "source": "rss:securityweek",
-   "published": "2026-12-21T09:50:31+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits Nearly 4.4 Million People appeared first on SecurityWeek ."
-  },
-  {
-   "id": "dc72f6f5cde0",
-   "title": "Working on Servo and improving the web platform for everyone",
-   "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-   "source": "hn",
-   "published": "2026-12-21T09:47:28+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 359 points, 112 comments."
-  },
-  {
-   "id": "4faa93202a49",
-   "title": "rhysida claims Running Creek Casino",
-   "url": "https://www.ransomware.live/id/UnVubmluZyBDcmVlayBDYXNpbm9Acmh5c2lkYQ==",
-   "source": "ransomware.live",
-   "published": "2026-12-21T09:44:45.851961+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Running Creek Casino 249,507 files, 1.20 TB33,502 scanned identity documents of players: California driver licences, state and tribalID cards, passports. Each scan shows the face, full name, address, date of birth, documentnumber and expiry date.7,419 IRS Form W-2G jackpot forms (winnings of..."
   }
  ]
 }
