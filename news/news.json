@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T06:51:21.213331+00:00",
+ "generated": "2026-12-27T14:14:07.900134+00:00",
  "count": 500,
  "items": [
   {
@@ -14,15 +14,92 @@
    "summary": "Know_Your_Attack_EL.jpg"
   },
   {
+   "id": "cde7fa85a52c",
+   "title": "anubis claims Conrad, Burnett, Norris, & Gordon, LLC (US)",
+   "url": "https://www.ransomware.live/id/Q29ucmFkLCBCdXJuZXR0LCBOb3JyaXMsICYgR29yZG9uLCBMTENAYW51Ymlz",
+   "source": "ransomware.live",
+   "published": "2026-12-27T09:40:06.801996+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Years of financial history exposed."
+  },
+  {
+   "id": "086acaa5b2c4",
+   "title": "anubis claims Darrois Villey Maillot Brochier (FR)",
+   "url": "https://www.ransomware.live/id/RGFycm9pcyBWaWxsZXkgTWFpbGxvdCBCcm9jaGllckBhbnViaXM=",
+   "source": "ransomware.live",
+   "published": "2026-12-27T09:39:18.512854+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "France's legal elite has a data breach."
+  },
+  {
+   "id": "4e6c566bfdcc",
+   "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+   "url": "https://isc.sans.edu/diary/rss/33656",
+   "source": "rss:sans-isc",
+   "published": "2026-12-27T09:37:43+00:00",
+   "category": "vulnerability",
+   "score": 28.0,
+   "cves": [],
+   "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs."
+  },
+  {
+   "id": "1287f0cc1220",
+   "title": "Popular Torrent Site EZTV Hacked, TV Shows Replaced with Windows Malware",
+   "url": "https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/",
+   "source": "hn",
+   "published": "2026-12-27T07:51:08+00:00",
+   "category": "breach",
+   "score": 28.0,
+   "cves": [],
+   "summary": "Hacker News: 47 points, 1 comments."
+  },
+  {
+   "id": "897eeb905670",
+   "title": "Show HN: Hacker News with the missing slop button",
+   "url": "https://sloppy.news",
+   "source": "hn",
+   "published": "2026-12-27T07:18:43+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 12 points, 10 comments."
+  },
+  {
+   "id": "e0829c7ceb40",
+   "title": "Paradox claims T** G****",
+   "url": "https://www.ransomware.live/id/VCoqIEcqKioqQFBhcmFkb3g=",
+   "source": "ransomware.live",
+   "published": "2026-12-27T04:56:32.249476+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Final strike."
+  },
+  {
    "id": "c15c34ef0fca",
    "title": "Dither is a programming language for creative coding",
    "url": "https://dither-lang.netlify.app/",
    "source": "hn",
    "published": "2026-12-27T03:57:34+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 46 points, 4 comments."
+   "summary": "Hacker News: 126 points, 27 comments."
+  },
+  {
+   "id": "08d77bf38c2e",
+   "title": "Security through obscurity is over: All software must now be open source",
+   "url": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
+   "source": "hn",
+   "published": "2026-12-27T01:51:09+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 11 points, 2 comments."
   },
   {
    "id": "c5022472f441",
@@ -31,7 +108,7 @@
    "source": "ransomware.live",
    "published": "2026-12-27T01:50:13.334604+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Dentons Sirote is a US law firm based in Birmingham, Alabama. The group claims to hold 95 GB of its data and to have released 13.26 GB (3,881 files) as a first part."
   },
@@ -42,7 +119,7 @@
    "source": "ransomware.live",
    "published": "2026-12-27T01:39:44.157412+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "The group claims to have stolen 247GB of data from www.hyunlaw.co.kr."
   },
@@ -53,7 +130,7 @@
    "source": "rss:stepsecurity",
    "published": "2026-12-27T01:22:41+00:00",
    "category": "supply-chain",
-   "score": 93.0,
+   "score": 88.0,
    "cves": [],
    "summary": "Short-lived pull requests in six Open Mercato repositories printed 32 stored CI secrets, including npm tokens and signing keys, into public GitHub Actions logs. Who is exposed and what to do."
   },
@@ -64,7 +141,7 @@
    "source": "ransomware.live",
    "published": "2026-12-27T01:14:53.595374+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "ORIX Asia Capital is a leading global strategic investment institution and the principal investment platform of Japan’s ORIX Group in the Asian region. Backed by a global conglomerate managing over USD 500 billion in assets, with more than 33,000 employees and 1,200 branches worldwide, the..."
   },
@@ -75,7 +152,7 @@
    "source": "ransomware.live",
    "published": "2026-12-27T01:14:16.671000+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Shanghai EZI Information Systems Co. Ltd operates as a professional IT infrastructure and enterprise application integration services provider based in Shanghai, China. The company specializes in delivering comprehensive, one-stop IT solutions encompassing system design, installation, and ongoing..."
   },
@@ -86,7 +163,7 @@
    "source": "ransomware.live",
    "published": "2026-12-27T01:13:38.391936+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Shenzhen Hujia Technology is a major Chinese beauty technology group based in Shenzhen, China, best known as the creator and owner of the popular functional skincare brand HBN (Honeymate Beauty Naturalism). Founded in 2019, the company operates as a direct-to-consumer (D2C) business specializing..."
   },
@@ -97,7 +174,7 @@
    "source": "ransomware.live",
    "published": "2026-12-27T01:13:03.972275+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "ChemPartner PharmaTech Co., Ltd. is a China-based biotechnology company specializing in end-to-end pharmaceutical research, development, and manufacturing outsourcing (CRO/CDMO) alongside microbiome-based healthcare. Serving over 4,300 cumulative clients worldwide—including all 20 of the largest..."
   },
@@ -460,7 +537,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T14:13:16.038414+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -471,7 +548,7 @@
    "source": "hn",
    "published": "2026-12-26T13:49:38+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 10 points, 0 comments."
   },
@@ -482,7 +559,7 @@
    "source": "hn",
    "published": "2026-12-26T13:43:39+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 72 points, 48 comments."
   },
@@ -493,7 +570,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T13:36:47.337593+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Domicilio: calle, número, código postal, zona y localidad. Identificadores: número de cliente, folio y NIA. Servicio: tipo de uso y giro comercial. Ubicación operativa: ruta y sección de suministro. Consumo: historial gráfico de consumos facturados. Infraestructura: número de medidor, lectura..."
   },
@@ -504,7 +581,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T13:36:08.293421+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "hemos accedido a los servidores de el poder judicial de baja california,descargando todas sus bases de datos y documentos,incluyen documentos judiciales y tramites. feliz noche buena!!"
   },
@@ -515,7 +592,7 @@
    "source": "hn",
    "published": "2026-12-26T13:05:59+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 256 points, 254 comments."
   },
@@ -526,7 +603,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T11:12:24.521028+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "462 partners · 1,257 employees · 108,198 end-user companies · 15,474 buyer contacts · 129,957 orders · 5,978-SKU price book · sample public | Publication deadline: 2027-01-16T23:59:59Z"
   },
@@ -537,7 +614,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T11:11:48.477940+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "7,965,139 homeowner registrations · 81,958 contractor organizations · 18,962 user accounts · sample public | Publication deadline: 2027-01-16T23:59:59Z"
   },
@@ -548,7 +625,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T09:54:05.474592+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Full Name: Bệnh viện Đa khoa tỉnh Khánh Hòa (Khanh Hoa General Hospital) Type: The largest public general hospital in Khanh Hoa Province (provincial hospital) Address: 19 Yersin, Loc Tho, Nha Trang Phone: 0258 3822 175 Website: https://benhvienkhanhhoa.org.vn/ Brief Introduction: Founded in 1975,..."
   },
@@ -559,7 +636,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T09:07:09.372673+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "AKGÜN provides end-to-end next-generation technologies in the fields of health, telecommunications,..."
   },
@@ -570,7 +647,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T09:06:28.665236+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "DKM Online is a leading payroll outsourcing and HR compliance partner with over 38 years of experien..."
   },
@@ -581,7 +658,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T09:04:27.486291+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Partex Star Group is a diversified conglomerate that offers a wide range of products and services, i..."
   },
@@ -592,7 +669,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T09:02:23.287182+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "CTRG is a Mozambican joint venture company that operates a 175 MW gas-fired power plant located in R..."
   },
@@ -603,7 +680,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T09:00:22.311941+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Amparo Mercado Gourmet es un sueño familiar hecho realidad que nació hace 44 años. Una historia que..."
   },
@@ -614,7 +691,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T08:58:43.024549+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Founded in 1989, 聖傑機器工業股份有限公司 is one of the top five DIY power tool manufacturers in Taiwan, special..."
   },
@@ -625,7 +702,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T08:58:00.749225+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "South Hills School of Business & Technology is a Central Pennsylvania trade school that offers caree..."
   },
@@ -636,9 +713,9 @@
    "source": "rss:thehackernews",
    "published": "2026-12-26T08:47:44+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
-   "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain..."
+   "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal..."
   },
   {
    "id": "ba19ec48006b",
@@ -647,7 +724,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T08:46:52.395684+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Arkade Developers Limited is an Indian real estate developer founded in 1... Leak deadline: 2027-01-15 23:00:00 UTC"
   },
@@ -658,7 +735,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T06:55:59.191378+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "CASE-16. 56 employee contacts · 246 named client and partner references · 64 service pages · 212 open postings · 95 media files · 563 employee name slugs Sector: Strategy consulting. Records: 1,236. Ransom ask: $150,000 (XMR). Status: open. Claimed data: content system: Directus CMS — public..."
   },
@@ -5448,83 +5525,6 @@
    "score": 65.0,
    "cves": [],
    "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install..."
-  },
-  {
-   "id": "d331defda58f",
-   "title": "Eclipse claims Happy_seed (Cayman) Limited (KY)",
-   "url": "https://www.ransomware.live/id/SGFwcHlfc2VlZCAoQ2F5bWFuKSBMaW1pdGVkQEVjbGlwc2U=",
-   "source": "ransomware.live",
-   "published": "2026-12-21T12:22:27.891884+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "The entity is Happy_seed (Cayman) Limited (PeaThink / Hualala / Magic Ears / Happy Childhood / June 1st Education). June 2026 Special Share Repurchase Term Sheet: Total price of US$30,000,000; repurchase of 182,317,060 shares (divided into 3 tranches: 15M / 7M / 8M); QIPO deadline extended to..."
-  },
-  {
-   "id": "b23e895d85b3",
-   "title": "Eclipse claims Spanische Agentur für internationale Entwicklung (ES)",
-   "url": "https://www.ransomware.live/id/U3BhbmlzY2hlIEFnZW50dXIgZsO8ciBpbnRlcm5hdGlvbmFsZSBFbnR3aWNrbHVuZ0BFY2xpcHNl",
-   "source": "ransomware.live",
-   "published": "2026-12-21T12:21:54.388194+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Headquarters: Av. de los Reyes Católicos 4, Madrid; established in 1988; Annual budget: €707.2 million (2023 PGE); 877 staff (31 December 2025); Local office: Technical Cooperation Office in San Salvador (OTC San Salvador) → Domain aecid.local: 64 users / 48 computer devices / 1.38 TB of backup..."
-  },
-  {
-   "id": "448dec40e642",
-   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-   "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-   "source": "rss:thehackernews",
-   "published": "2026-12-21T12:21:36+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script..."
-  },
-  {
-   "id": "73b9f095e256",
-   "title": "ZeroSSL says free ACME is unsustainable, caps free plan at 3 certs",
-   "url": "https://zerossl.com/p/plans-2027",
-   "source": "hn",
-   "published": "2026-12-21T12:17:31+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 39 points, 34 comments."
-  },
-  {
-   "id": "637136b0e6fe",
-   "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
-   "url": "https://isc.sans.edu/diary/rss/33644",
-   "source": "rss:sans-isc",
-   "published": "2026-12-21T12:07:47+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "[This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program]"
-  },
-  {
-   "id": "4817596680dc",
-   "title": "European railway operator Eurostar discloses data breach",
-   "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-   "source": "rss:bleepingcomputer",
-   "published": "2026-12-21T11:38:02+00:00",
-   "category": "breach",
-   "score": 37.0,
-   "cves": [],
-   "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]"
-  },
-  {
-   "id": "4bfd2a572d3e",
-   "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
-   "url": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
-   "source": "rss:darkreading",
-   "published": "2026-12-21T11:30:35+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how AI, weak visibility and slow identity management adoption widen security gaps."
   }
  ]
 }

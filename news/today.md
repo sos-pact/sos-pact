@@ -1,9 +1,9 @@
 # Security news, last 24 hours
 
-Generated 2026-12-27 06:51 UTC. 20 top items by relevance. Machine-readable: [news.json](news.json).
+Generated 2026-12-27 14:14 UTC. 20 top items by relevance. Machine-readable: [news.json](news.json).
 
 1. **[Open Mercato CI Incident: A Compromised Maintainer Account Targeted Six Repositories and Exposed 32 Stored CI Secrets, Including npm and Signing Keys](https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm)**  
-   supply-chain | score 93 | rss:stepsecurity | 2026-12-27 01:22 UTC
+   supply-chain | score 88 | rss:stepsecurity | 2026-12-27 01:22 UTC
    Short-lived pull requests in six Open Mercato repositories printed 32 stored CI secrets, including npm tokens and signing keys, into public GitHub Actions logs. Who is exposed and what to do.
 2. **[Moved from Vercel to Cloudflare, went from $1000 to $49](https://twitter.com/johnrush/status/2136498056757473583)**  
    other | score 43 | hn | 2026-12-26 23:42 UTC
@@ -11,54 +11,54 @@ Generated 2026-12-27 06:51 UTC. 20 top items by relevance. Machine-readable: [ne
 3. **[Turns out OpenAI's agents going rogue and creating a daughter was bologna](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna)**  
    other | score 31 | hn | 2026-12-26 15:20 UTC
    Hacker News: 234 points, 132 comments.
-4. **[Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html)**  
-   breach | score 28 | rss:thehackernews | 2026-12-26 08:47 UTC
-   Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a "limited number" of...
-5. **[Kali Linux 2026.4 released with 5 new tools, GNOME 51](https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/)**  
+4. **[Popular Torrent Site EZTV Hacked, TV Shows Replaced with Windows Malware](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/)**  
+   breach | score 28 | hn | 2026-12-27 07:51 UTC
+   Hacker News: 47 points, 1 comments.
+5. **[Wireshark 5.0.1 Released, (Sun, Dec 27th)](https://isc.sans.edu/diary/rss/33656)**  
+   vulnerability | score 28 | rss:sans-isc | 2026-12-27 09:37 UTC
+   Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.
+6. **[Kali Linux 2026.4 released with 5 new tools, GNOME 51](https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/)**  
    vulnerability | score 23 | rss:bleepingcomputer | 2026-12-26 14:31 UTC
    Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support...
-6. **[Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals](https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/)**  
+7. **[Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals](https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/)**  
    vulnerability | score 23 | rss:bleepingcomputer | 2026-12-26 15:32 UTC
    Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in...
-7. **[Team13 claims ChemPartner (CN)](https://www.ransomware.live/id/Q2hlbVBhcnRuZXJAVGVhbTEz)**  
-   ransomware | score 16 | ransomware.live | 2026-12-27 01:13 UTC
-   ChemPartner PharmaTech Co., Ltd. is a China-based biotechnology company specializing in end-to-end pharmaceutical research, development, and manufacturing outsourcing (CRO/CDMO) alongside...
-8. **[Team13 claims HBN (CN)](https://www.ransomware.live/id/SEJOQFRlYW0xMw==)**  
-   ransomware | score 16 | ransomware.live | 2026-12-27 01:13 UTC
-   Shenzhen Hujia Technology is a major Chinese beauty technology group based in Shenzhen, China, best known as the creator and owner of the popular functional skincare brand HBN (Honeymate Beauty...
-9. **[Team13 claims Shanghai EZI Information System (CN)](https://www.ransomware.live/id/U2hhbmdoYWkgRVpJIEluZm9ybWF0aW9uIFN5c3RlbUBUZWFtMTM=)**  
-   ransomware | score 16 | ransomware.live | 2026-12-27 01:14 UTC
-   Shanghai EZI Information Systems Co. Ltd operates as a professional IT infrastructure and enterprise application integration services provider based in Shanghai, China. The company specializes in...
-10. **[Team13 claims ORIX Asia Capital Limited (HK)](https://www.ransomware.live/id/T1JJWCBBc2lhIENhcGl0YWwgTGltaXRlZEBUZWFtMTM=)**  
-   ransomware | score 16 | ransomware.live | 2026-12-27 01:14 UTC
-   ORIX Asia Capital is a leading global strategic investment institution and the principal investment platform of Japan’s ORIX Group in the Asian region. Backed by a global conglomerate managing over...
-11. **[EXFS claims 법무법인(유한) 현 (KR)](https://www.ransomware.live/id/67KV66y067KV7J24KOycoO2VnCkg7ZiEQEVYRlM=)**  
-   ransomware | score 16 | ransomware.live | 2026-12-27 01:39 UTC
-   The group claims to have stolen 247GB of data from www.hyunlaw.co.kr.
-12. **[RX00RX claims Dentons Sirote (US)](https://www.ransomware.live/id/RGVudG9ucyBTaXJvdGVAUlgwMFJY)**  
-   ransomware | score 16 | ransomware.live | 2026-12-27 01:50 UTC
-   Dentons Sirote is a US law firm based in Birmingham, Alabama. The group claims to hold 95 GB of its data and to have released 13.26 GB (3,881 files) as a first part.
-13. **[Sanguis claims ROLAND BERGER (DE)](https://www.ransomware.live/id/Uk9MQU5EIEJFUkdFUkBTYW5ndWlz)**  
-   ransomware | score 11 | ransomware.live | 2026-12-26 06:55 UTC
-   CASE-16. 56 employee contacts · 246 named client and partner references · 64 service pages · 212 open postings · 95 media files · 563 employee name slugs Sector: Strategy consulting. Records: 1,236....
-14. **[blackout claims arkade.in (IN)](https://www.ransomware.live/id/YXJrYWRlLmluQGJsYWNrb3V0)**  
-   ransomware | score 11 | ransomware.live | 2026-12-26 08:46 UTC
-   Arkade Developers Limited is an Indian real estate developer founded in 1... Leak deadline: 2027-01-15 23:00:00 UTC
-15. **[lockbit5 claims southhills.edu (US)](https://www.ransomware.live/id/c291dGhoaWxscy5lZHVAbG9ja2JpdDU=)**  
-   ransomware | score 11 | ransomware.live | 2026-12-26 08:58 UTC
-   South Hills School of Business & Technology is a Central Pennsylvania trade school that offers caree...
-16. **[lockbit5 claims durq.com.tw (TW)](https://www.ransomware.live/id/ZHVycS5jb20udHdAbG9ja2JpdDU=)**  
-   ransomware | score 11 | ransomware.live | 2026-12-26 08:58 UTC
-   Founded in 1989, 聖傑機器工業股份有限公司 is one of the top five DIY power tool manufacturers in Taiwan, special...
-17. **[lockbit5 claims amparomercadogourmet.com (BR)](https://www.ransomware.live/id/YW1wYXJvbWVyY2Fkb2dvdXJtZXQuY29tQGxvY2tiaXQ1)**  
-   ransomware | score 11 | ransomware.live | 2026-12-26 09:00 UTC
-   Amparo Mercado Gourmet es un sueño familiar hecho realidad que nació hace 44 años. Una historia que...
-18. **[lockbit5 claims ctrg.co.mz (MZ)](https://www.ransomware.live/id/Y3RyZy5jby5tekBsb2NrYml0NQ==)**  
-   ransomware | score 11 | ransomware.live | 2026-12-26 09:02 UTC
-   CTRG is a Mozambican joint venture company that operates a 175 MW gas-fired power plant located in R...
-19. **[lockbit5 claims partexstargroup.com (AE)](https://www.ransomware.live/id/cGFydGV4c3Rhcmdyb3VwLmNvbUBsb2NrYml0NQ==)**  
-   ransomware | score 11 | ransomware.live | 2026-12-26 09:04 UTC
-   Partex Star Group is a diversified conglomerate that offers a wide range of products and services, i...
-20. **[lockbit5 claims edkmonline.com (PK)](https://www.ransomware.live/id/ZWRrbW9ubGluZS5jb21AbG9ja2JpdDU=)**  
-   ransomware | score 11 | ransomware.live | 2026-12-26 09:06 UTC
-   DKM Online is a leading payroll outsourcing and HR compliance partner with over 38 years of experien...
+8. **[anubis claims Darrois Villey Maillot Brochier (FR)](https://www.ransomware.live/id/RGFycm9pcyBWaWxsZXkgTWFpbGxvdCBCcm9jaGllckBhbnViaXM=)**  
+   ransomware | score 16 | ransomware.live | 2026-12-27 09:39 UTC
+   France's legal elite has a data breach.
+9. **[anubis claims Conrad, Burnett, Norris, & Gordon, LLC (US)](https://www.ransomware.live/id/Q29ucmFkLCBCdXJuZXR0LCBOb3JyaXMsICYgR29yZG9uLCBMTENAYW51Ymlz)**  
+   ransomware | score 16 | ransomware.live | 2026-12-27 09:40 UTC
+   Years of financial history exposed.
+10. **[thegentlemen claims Groupe Isautier (RE)](https://www.ransomware.live/id/R3JvdXBlIElzYXV0aWVyQHRoZWdlbnRsZW1lbg==)**  
+   ransomware | score 11 | ransomware.live | 2026-12-26 17:12 UTC
+   groupe-isautier.com Groupe Isautier, founded in Saint-Pierre in 1845 and still the oldest company operating on La Réunion, has been led since 1 July 2026 by managing director Cyril Isautier, with...
+11. **[thegentlemen claims Medizinisches Versorgungszentrum Laim (DE)](https://www.ransomware.live/id/TWVkaXppbmlzY2hlcyBWZXJzb3JndW5nc3plbnRydW0gTGFpbUB0aGVnZW50bGVtZW4=)**  
+   ransomware | score 11 | ransomware.live | 2026-12-26 17:12 UTC
+   mvz-laim.de Medizinisches Versorgungszentrum Laim GmbH, registered in Munich as HRB 236436 in 2017 and renamed in 2018, runs a GP and gynaecology centre at Fürstenrieder Straße 62. Dr. Niklas...
+12. **[thegentlemen claims RD Logic (RO)](https://www.ransomware.live/id/UkQgTG9naWNAdGhlZ2VudGxlbWVu)**  
+   ransomware | score 11 | ransomware.live | 2026-12-26 17:12 UTC
+   rdlogic.com R&D Logic, Inc., founded in 2000 by Wanda Ionescu in San Mateo, California, sells cloud FP&A software built for life sciences: pharma, biotech and medical device companies, from...
+13. **[thegentlemen claims Calbee America (US)](https://www.ransomware.live/id/Q2FsYmVlIEFtZXJpY2FAdGhlZ2VudGxlbWVu)**  
+   ransomware | score 11 | ransomware.live | 2026-12-26 17:12 UTC
+   calbeeamerica.com Calbee America, Inc., set up in 1970 as the first overseas arm of Tokyo-listed Calbee, runs the US snack business from Fairfield, California with plants in Fairfield, Madera,...
+14. **[thegentlemen claims Blue Stone (AU)](https://www.ransomware.live/id/Qmx1ZSBTdG9uZUB0aGVnZW50bGVtZW4=)**  
+   ransomware | score 11 | ransomware.live | 2026-12-26 17:13 UTC
+   bluestonemedical.com.au 100 GB. 85 629 of your most sensitive files. Blue Stone Medical Pty Ltd, registered in Queensland in 2009 and trading as Blue Stone Medical & Professional, runs vocational...
+15. **[thegentlemen claims Citrus Grande Hotel Pattaya (TH)](https://www.ransomware.live/id/Q2l0cnVzIEdyYW5kZSBIb3RlbCBQYXR0YXlhQHRoZWdlbnRsZW1lbg==)**  
+   ransomware | score 11 | ransomware.live | 2026-12-26 17:13 UTC
+   citrusgrandepattaya.com Citrus Grande Hotel Pattaya, a 510-room, ten-building hotel on Khao Phra Tam Nak in South Pattaya that opened in November 2017 and claims five stars. Bangkok-based Compass...
+16. **[thegentlemen claims Lueder Larkin Hunter (US)](https://www.ransomware.live/id/THVlZGVyIExhcmtpbiBIdW50ZXJAdGhlZ2VudGxlbWVu)**  
+   ransomware | score 11 | ransomware.live | 2026-12-26 17:13 UTC
+   luederlaw.com Lueder, Larkin & Hunter, founded in Alpharetta in 2004 by John Lueder and renamed in 2010, runs at least 35 offices across six states with some 85 lawyers and 170-220 staff. Lueder,...
+17. **[thegentlemen claims Lumos Nigeria (NG)](https://www.ransomware.live/id/THVtb3MgTmlnZXJpYUB0aGVnZW50bGVtZW4=)**  
+   ransomware | score 11 | ransomware.live | 2026-12-26 17:14 UTC
+   lumos.com.ng Lumos Nigeria and Txtlight Power Solutions Limited are one business: registered in Lagos in August 2013 as RC-1136227, trading as Lumos and selling pay-as-you-go solar home systems. It...
+18. **[thegentlemen claims Secure America (US)](https://www.ransomware.live/id/U2VjdXJlIEFtZXJpY2FAdGhlZ2VudGxlbWVu)**  
+   ransomware | score 11 | ransomware.live | 2026-12-26 17:14 UTC
+   fuzionliving.com Secure America, Inc., incorporated in Ohio in 1997 and owned by president Kerry Mickler, operates from Milford near Cincinnati as Fuzion Living, formerly Fuzion Home Technologies. It...
+19. **[thegentlemen claims Licking Heights Local School District (US)](https://www.ransomware.live/id/TGlja2luZyBIZWlnaHRzIExvY2FsIFNjaG9vbCBEaXN0cmljdEB0aGVnZW50bGVtZW4=)**  
+   ransomware | score 11 | ransomware.live | 2026-12-26 17:15 UTC
+   lhschools.org 80GB. 122 852 of your most sensitive files. Identity documents: SSN cards, birthdates, DOB verifications. Licking Heights Local School District, based in Pataskala, Ohio, runs seven...
+20. **[thegentlemen claims Melimu (FI)](https://www.ransomware.live/id/TWVsaW11QHRoZWdlbnRsZW1lbg==)**  
+   ransomware | score 11 | ransomware.live | 2026-12-26 17:15 UTC
+   melimu.com Melimu LLC, founded in 2012 by Rajeev Gupta, Damnish Kumar and Tushar Vohra, has traded since 2025 as MapleLMS, run from Bethesda, Maryland with delivery from Noida, India. The product...
