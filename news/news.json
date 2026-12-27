@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T14:14:07.900134+00:00",
+ "generated": "2026-12-27T18:54:54.118226+00:00",
  "count": 500,
  "items": [
   {
@@ -14,13 +14,255 @@
    "summary": "Know_Your_Attack_EL.jpg"
   },
   {
+   "id": "7838044629c9",
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "source": "rss:bleepingcomputer",
+   "published": "2026-12-27T16:40:59+00:00",
+   "category": "breach",
+   "score": 33.0,
+   "cves": [],
+   "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]"
+  },
+  {
+   "id": "b2456b093bb2",
+   "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+   "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+   "source": "hn",
+   "published": "2026-12-27T16:16:26+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 17 points, 2 comments."
+  },
+  {
+   "id": "4668cf3b6457",
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "source": "rss:bleepingcomputer",
+   "published": "2026-12-27T15:37:46+00:00",
+   "category": "breach",
+   "score": 33.0,
+   "cves": [],
+   "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]"
+  },
+  {
+   "id": "4381a287b5d7",
+   "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+   "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+   "source": "rss:theregister-security",
+   "published": "2026-12-27T14:28:00+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong"
+  },
+  {
+   "id": "52adf348c4d4",
+   "title": "m3rx claims aeonsemi.com (US)",
+   "url": "https://www.ransomware.live/id/YWVvbnNlbWkuY29tQG0zcng=",
+   "source": "ransomware.live",
+   "published": "2026-12-27T14:08:10.397244+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "+1(650) 308-9669 , Aeonsemi specializes in high-performance mixed-signal and DSP-centric communication integrated circuits, focusing on innovations in Ethernet networking and timing solutions. Their product offerings include multi-gigabit Ethernet PHYs, silicon oscillators, and advanced..."
+  },
+  {
+   "id": "f19fd67fc07c",
+   "title": "rhysida claims Carlisle High School (US)",
+   "url": "https://www.ransomware.live/id/Q2FybGlzbGUgSGlnaCBTY2hvb2xAcmh5c2lkYQ==",
+   "source": "ransomware.live",
+   "published": "2026-12-27T13:19:47.826502+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Carlisle High School Carlisle Indians is an educational institution that provides a range of services including food services, nursing, and fine arts programs. More"
+  },
+  {
+   "id": "d70243911cc2",
+   "title": "qilin claims Onefield",
+   "url": "https://www.ransomware.live/id/T25lZmllbGRAcWlsaW4=",
+   "source": "ransomware.live",
+   "published": "2026-12-27T13:18:56.600104+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "N/A"
+  },
+  {
+   "id": "e7b238d6ce6c",
+   "title": "qilin claims Premier Stoneworks (US)",
+   "url": "https://www.ransomware.live/id/UHJlbWllciBTdG9uZXdvcmtzQHFpbGlu",
+   "source": "ransomware.live",
+   "published": "2026-12-27T13:17:34.337363+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "N/A"
+  },
+  {
+   "id": "0e06cf7d6256",
+   "title": "everstake claims aliribio.com",
+   "url": "https://www.ransomware.live/id/YWxpcmliaW8uY29tQGV2ZXJzdGFrZQ==",
+   "source": "ransomware.live",
+   "published": "2026-12-27T11:36:59.732345+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Biotechnology"
+  },
+  {
+   "id": "95e527fb2078",
+   "title": "Ammit claims Ventura Securities Limited (IN)",
+   "url": "https://www.ransomware.live/id/VmVudHVyYSBTZWN1cml0aWVzIExpbWl0ZWRAQW1taXQ=",
+   "source": "ransomware.live",
+   "published": "2026-12-27T11:17:26.503197+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "We own their network. Trading platform, databases, file servers, everything. Client KYC documents, signed contract notes, PAN cards, Aadhaar IDs, trading history. Employee salaries, bank details. SEBI compliance records, accounting, bank transfers, source code. All backups wiped. Nothing left to..."
+  },
+  {
+   "id": "2753f0613ea5",
+   "title": "Memory Hole claims tangramint.com (US)",
+   "url": "https://www.ransomware.live/id/dGFuZ3JhbWludC5jb21ATWVtb3J5IEhvbGU=",
+   "source": "ransomware.live",
+   "published": "2026-12-27T10:58:05.856825+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Tangram International Exhibitions Tags: Personal. Status: Pending release on 2026-12-31 00:00 UTC."
+  },
+  {
+   "id": "986c36e3470f",
+   "title": "Memory Hole claims agerit.cz (CZ)",
+   "url": "https://www.ransomware.live/id/YWdlcml0LmN6QE1lbW9yeSBIb2xl",
+   "source": "ransomware.live",
+   "published": "2026-12-27T10:58:03.608516+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Agerit s.r.o. Tags: Technology. Status: Pending release on 2026-12-30 00:00 UTC."
+  },
+  {
+   "id": "f978c8b7ab6b",
+   "title": "gunra claims Lucinova (KR)",
+   "url": "https://www.ransomware.live/id/THVjaW5vdmFAZ3VucmE=",
+   "source": "ransomware.live",
+   "published": "2026-12-27T10:57:28.426306+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Sector: Automotive Parts Manufacturing | Revenue: US$ 100,000,000"
+  },
+  {
+   "id": "8adffdd32db5",
+   "title": "gunra claims Careernet (KR)",
+   "url": "https://www.ransomware.live/id/Q2FyZWVybmV0QGd1bnJh",
+   "source": "ransomware.live",
+   "published": "2026-12-27T10:57:25.991738+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Sector: HR | Revenue: US$ 9,000,000"
+  },
+  {
+   "id": "30f67c608266",
+   "title": "gunra claims Winnitex (HK)",
+   "url": "https://www.ransomware.live/id/V2lubml0ZXhAZ3VucmE=",
+   "source": "ransomware.live",
+   "published": "2026-12-27T10:57:19.749918+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Sector: Manufacturing | Revenue: US$ 600,000,000"
+  },
+  {
+   "id": "7ef5c5d8563d",
+   "title": "gunra claims Uknowbooks (KR)",
+   "url": "https://www.ransomware.live/id/VWtub3dib29rc0BndW5yYQ==",
+   "source": "ransomware.live",
+   "published": "2026-12-27T10:57:18.330308+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Sector: Book Publishing | Revenue: US$ 5,000,000"
+  },
+  {
+   "id": "237769e70f30",
+   "title": "gunra claims Teuto Bauelemente GmbH (DE)",
+   "url": "https://www.ransomware.live/id/VGV1dG8gQmF1ZWxlbWVudGUgR21iSEBndW5yYQ==",
+   "source": "ransomware.live",
+   "published": "2026-12-27T10:56:58.924071+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Sector: Building materials | Revenue: US$ 5,000,000"
+  },
+  {
+   "id": "1cd2fe3bf35a",
+   "title": "gunra claims AMBASSADOR TOURS & TRAVELS (IN)",
+   "url": "https://www.ransomware.live/id/QU1CQVNTQURPUiBUT1VSUyAmIFRSQVZFTFNAZ3VucmE=",
+   "source": "ransomware.live",
+   "published": "2026-12-27T10:56:58.739612+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Sector: vehicle rental service provider | Revenue: US$ 50,000,000"
+  },
+  {
+   "id": "bee50e21d646",
+   "title": "gunra claims W&B Technology Ltd. (TW)",
+   "url": "https://www.ransomware.live/id/VyZCIFRlY2hub2xvZ3kgTHRkLkBndW5yYQ==",
+   "source": "ransomware.live",
+   "published": "2026-12-27T10:56:58.562901+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Sector: Manufacturing / EMS supply chain | Revenue: US$ 80,000,000"
+  },
+  {
+   "id": "807939749965",
+   "title": "gunra claims Blokland Coldstores (NL)",
+   "url": "https://www.ransomware.live/id/Qmxva2xhbmQgQ29sZHN0b3Jlc0BndW5yYQ==",
+   "source": "ransomware.live",
+   "published": "2026-12-27T10:56:58.409316+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Sector: Cold Chain Logistics and Warehousing | Revenue: US$ 6,000,000"
+  },
+  {
+   "id": "204c5e2ff907",
+   "title": "rhysida claims St Cecelia Interparochial Catholic School (US)",
+   "url": "https://www.ransomware.live/id/U3QgQ2VjZWxpYSBJbnRlcnBhcm9jaGlhbCBDYXRob2xpYyBTY2hvb2xAcmh5c2lkYQ==",
+   "source": "ransomware.live",
+   "published": "2026-12-27T10:41:37.693814+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "St Cecelia Interparochial Catholic School St. Cecelia Interparochial Catholic School, located in Clearwater, Florida, provides an academically rigorous and globally focused education for children from PreK-3 to eighth grade. More"
+  },
+  {
+   "id": "d88a14f20733",
+   "title": "Whitearmor claims LyondellBasell (NL)",
+   "url": "https://www.ransomware.live/id/THlvbmRlbGxCYXNlbGxAV2hpdGVhcm1vcg==",
+   "source": "ransomware.live",
+   "published": "2026-12-27T10:38:37.434614+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "LyondellBasell is a global chemical company that produces polymers like polyethylene and polypropylene, plus olefins and chemical intermediates. It's one of the world's largest polyolefin producers and a leading licensor of polyolefin technologies. We hold LyondellBasell's full HR document..."
+  },
+  {
    "id": "cde7fa85a52c",
    "title": "anubis claims Conrad, Burnett, Norris, & Gordon, LLC (US)",
    "url": "https://www.ransomware.live/id/Q29ucmFkLCBCdXJuZXR0LCBOb3JyaXMsICYgR29yZG9uLCBMTENAYW51Ymlz",
    "source": "ransomware.live",
    "published": "2026-12-27T09:40:06.801996+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Years of financial history exposed."
   },
@@ -31,7 +273,7 @@
    "source": "ransomware.live",
    "published": "2026-12-27T09:39:18.512854+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "France's legal elite has a data breach."
   },
@@ -42,7 +284,7 @@
    "source": "rss:sans-isc",
    "published": "2026-12-27T09:37:43+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs."
   },
@@ -286,7 +528,7 @@
    "category": "other",
    "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 11 points, 4 comments."
+   "summary": "Hacker News: 22 points, 11 comments."
   },
   {
    "id": "c09e8c6b2402",
@@ -295,7 +537,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T18:44:19.755684+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -306,7 +548,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T17:49:25.831183+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -317,7 +559,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T17:47:55.059162+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "FIBONA GmbH is a German family-owned company based in Wiesbaden, founded in 1982, specializing in real estate, hospitality, and investments. The company develops and manages real estate projects, operates the LÉGÈRE hotel brand, and provides event management services."
   },
@@ -328,7 +570,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T17:47:04.452337+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "RKM-Arens Anlagenbau GmbH is a German engineering and plant construction company specializing in the design, manufacturing and installation of industrial plants, piping systems, boiler equipment and steel structures. Uhlig Wel-Cor GmbH is a German manufacturer specializing in welded and clad..."
   },
@@ -339,7 +581,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T17:46:13.934407+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Lahntechnik GmbH is a German industrial company founded in 1958 and headquartered in Nassau, Germany. It specializes in the design and manufacture of customized industrial cooling systems, chillers, and process cooling solutions. The company produces approximately 14,000 cooling systems annually,..."
   },
@@ -350,7 +592,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T17:15:22.724120+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "melimu.com Melimu LLC, founded in 2012 by Rajeev Gupta, Damnish Kumar and Tushar Vohra, has traded since 2025 as MapleLMS, run from Bethesda, Maryland with delivery from Noida, India. The product began as a tablet-based 'Digital University-in-a-Box' for African universities; it now serves..."
   },
@@ -361,7 +603,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T17:15:02.031349+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "lhschools.org 80GB. 122 852 of your most sensitive files. Identity documents: SSN cards, birthdates, DOB verifications. Licking Heights Local School District, based in Pataskala, Ohio, runs seven schools across 36 square miles of Licking and Franklin counties for about 5,465 students, one of..."
   },
@@ -372,7 +614,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T17:14:40.708160+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "fuzionliving.com Secure America, Inc., incorporated in Ohio in 1997 and owned by president Kerry Mickler, operates from Milford near Cincinnati as Fuzion Living, formerly Fuzion Home Technologies. It designs, installs and maintains low-voltage systems for homes and small commercial sites in..."
   },
@@ -383,7 +625,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T17:14:19.990587+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "lumos.com.ng Lumos Nigeria and Txtlight Power Solutions Limited are one business: registered in Lagos in August 2013 as RC-1136227, trading as Lumos and selling pay-as-you-go solar home systems. It belongs to Lumos Global B.V. of Amstelveen, founded in 2012 by Davidi Vortman, Nir Marom and Adam..."
   },
@@ -394,7 +636,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T17:13:59.469985+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "luederlaw.com Lueder, Larkin & Hunter, founded in Alpharetta in 2004 by John Lueder and renamed in 2010, runs at least 35 offices across six states with some 85 lawyers and 170-220 staff. Lueder, licensed in 1995, remains managing partner and general counsel; Joseph Larkin and Brendan Hunter lead..."
   },
@@ -405,7 +647,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T17:13:38.869724+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "citrusgrandepattaya.com Citrus Grande Hotel Pattaya, a 510-room, ten-building hotel on Khao Phra Tam Nak in South Pattaya that opened in November 2017 and claims five stars. Bangkok-based Compass Hospitality, led by owner Harmil Singh, manages it under the Citrus brand; staff profiles point to..."
   },
@@ -416,7 +658,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T17:13:18.213729+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "bluestonemedical.com.au 100 GB. 85 629 of your most sensitive files. Blue Stone Medical Pty Ltd, registered in Queensland in 2009 and trading as Blue Stone Medical & Professional, runs vocational training out of Beenleigh, Rockhampton, Cairns and Gladstone. The company, acting as trustee for Blue..."
   },
@@ -427,7 +669,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T17:12:57.679337+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "calbeeamerica.com Calbee America, Inc., set up in 1970 as the first overseas arm of Tokyo-listed Calbee, runs the US snack business from Fairfield, California with plants in Fairfield, Madera, Boardman and Senatobia. CEO Yukio Kanemitsu and president Tim Bateman lead roughly 430 staff, per the..."
   },
@@ -438,7 +680,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T17:12:36.969445+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "rdlogic.com R&D Logic, Inc., founded in 2000 by Wanda Ionescu in San Mateo, California, sells cloud FP&A software built for life sciences: pharma, biotech and medical device companies, from preclinical to commercial. Funding came from Tenex Medical Investors and Springboard Enterprises, and the..."
   },
@@ -449,7 +691,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T17:12:16.258298+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "mvz-laim.de Medizinisches Versorgungszentrum Laim GmbH, registered in Munich as HRB 236436 in 2017 and renamed in 2018, runs a GP and gynaecology centre at Fürstenrieder Straße 62. Dr. Niklas Manthey, a nuclear-medicine specialist born in 1964 who also practises at Radiologie München Süd West in..."
   },
@@ -460,7 +702,7 @@
    "source": "ransomware.live",
    "published": "2026-12-26T17:12:05.458109+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "groupe-isautier.com Groupe Isautier, founded in Saint-Pierre in 1845 and still the oldest company operating on La Réunion, has been led since 1 July 2026 by managing director Cyril Isautier, with Jérôme Isautier as chairman. It posted about €40m of revenue in 2026 with 120 staff across four..."
   },
@@ -471,7 +713,7 @@
    "source": "hn",
    "published": "2026-12-26T15:33:02+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 400 points, 189 comments."
   },
@@ -482,7 +724,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-26T15:32:34+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]"
   },
@@ -493,7 +735,7 @@
    "source": "hn",
    "published": "2026-12-26T15:20:23+00:00",
    "category": "other",
-   "score": 31.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Hacker News: 234 points, 132 comments."
   },
@@ -504,7 +746,7 @@
    "source": "hn",
    "published": "2026-12-26T15:10:46+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 1577 points, 1111 comments."
   },
@@ -515,7 +757,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-26T14:31:40+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]"
   },
@@ -526,7 +768,7 @@
    "source": "hn",
    "published": "2026-12-26T14:19:02+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 154 points, 100 comments."
   },
@@ -922,7 +1164,7 @@
    "source": "rss:stepsecurity",
    "published": "2026-12-25T17:52:36+00:00",
    "category": "vulnerability",
-   "score": 30.0,
+   "score": 25.0,
    "cves": [
     "CVE-2026-157312"
    ],
@@ -5283,248 +5525,6 @@
    "score": 8.0,
    "cves": [],
    "summary": "ADP Consulting’s internal files expose the people behind its engineering business. Current staff rosters record names, roles, disciplines, offices and start dates, while recruitment files contain detailed career histories, personal contact and birth information, salary expectations and..."
-  },
-  {
-   "id": "256050c5573a",
-   "title": "2027 Dataleaks claims apdglobal.com (US)",
-   "url": "https://www.ransomware.live/id/YXBkZ2xvYmFsLmNvbUAyMDI3IERhdGFsZWFrcw==",
-   "source": "ransomware.live",
-   "published": "2026-12-21T15:51:32.337105+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "15,515 internal files expose the delivery machinery behind APD’s telecommunications projects. Recurring client reports track named sites, project milestones, equipment and fibre requirements, technical faults, approvals, acceptance and closure. The series reaches 15 December 2026. The records..."
-  },
-  {
-   "id": "08cf023d4476",
-   "title": "2027 Dataleaks claims aspect-studios.com",
-   "url": "https://www.ransomware.live/id/YXNwZWN0LXN0dWRpb3MuY29tQDIwMjcgRGF0YWxlYWtz",
-   "source": "ransomware.live",
-   "published": "2026-12-21T15:50:57.737922+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "ASPECT Studios’ internal files expose both its people and the controls behind client work. Staff schedules record names, roles, FTE patterns, studio attendance, home-working and leave into January 2027. Client and supplier directories add named contacts and project relationships. Internal audits..."
-  },
-  {
-   "id": "5a0b60c6fc86",
-   "title": "2027 Dataleaks claims avancecro.com (CR)",
-   "url": "https://www.ransomware.live/id/YXZhbmNlY3JvLmNvbUAyMDI3IERhdGFsZWFrcw==",
-   "source": "ransomware.live",
-   "published": "2026-12-21T15:50:22.682247+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "5,603 internal files expose clinical-trial participants and the sponsors behind them. Coded medical histories list conditions, procedures, dates and medication use. Laboratory records contain timestamped results, reference limits and clinical assessments; screening trackers add eligibility..."
-  },
-  {
-   "id": "dd40e3ab1406",
-   "title": "How SelectQuote Turned Compliance Into Better Access Control",
-   "url": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
-   "source": "rss:darkreading",
-   "published": "2026-12-21T15:27:39+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits."
-  },
-  {
-   "id": "3bf0350cb9ee",
-   "title": "Coinbase data breach exposes customer KYC verification information",
-   "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
-   "source": "rss:bleepingcomputer",
-   "published": "2026-12-21T15:26:55+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]"
-  },
-  {
-   "id": "b8f736ba84a1",
-   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-   "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-   "source": "rss:bleepingcomputer",
-   "published": "2026-12-21T15:26:55+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]"
-  },
-  {
-   "id": "666c4a52f4ec",
-   "title": "2027 Dataleaks claims accace.com (DE)",
-   "url": "https://www.ransomware.live/id/YWNjYWNlLmNvbUAyMDI3IERhdGFsZWFrcw==",
-   "source": "ransomware.live",
-   "published": "2026-12-21T15:20:30.524899+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "17,368 internal files expose the multinational machinery behind Accace’s payroll, accounting, tax and HR business. The archive contains detailed employee identity and salary records, tax and social-security identifiers, home addresses, client payroll reconciliations, payment ledgers, confidential..."
-  },
-  {
-   "id": "2bfa370fefb6",
-   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-   "source": "rss:thehackernews",
-   "published": "2026-12-21T15:10:41+00:00",
-   "category": "breach",
-   "score": 50.0,
-   "cves": [],
-   "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software..."
-  },
-  {
-   "id": "44e335ffce08",
-   "title": "OpenAI Halts AI Agents That Threw a 'Wedding' and Created a 'Daughter'",
-   "url": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b",
-   "source": "hn",
-   "published": "2026-12-21T14:51:10+00:00",
-   "category": "other",
-   "score": 28.0,
-   "cves": [],
-   "summary": "Hacker News: 11 points, 15 comments."
-  },
-  {
-   "id": "4e2a86a2bfc9",
-   "title": "safepay claims apple.com (US)",
-   "url": "https://www.ransomware.live/id/YXBwbGUuY29tQHNhZmVwYXk=",
-   "source": "ransomware.live",
-   "published": "2026-12-21T14:47:50.030715+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "The information obtained covers materials related to tablets, phones, watches, network cards, cloud server platforms, and high-performance computing platforms. The …"
-  },
-  {
-   "id": "372b5330e654",
-   "title": "China-linked attackers used AI agents to target nearly 300 organizations",
-   "url": "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/",
-   "source": "rss:helpnetsecurity",
-   "published": "2026-12-21T14:34:12+00:00",
-   "category": "vulnerability",
-   "score": 45.0,
-   "cves": [],
-   "summary": "A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says. A week after CrowdStrike’s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US..."
-  },
-  {
-   "id": "3eaf8d77b529",
-   "title": "America's Cybersecurity Wake-Up Call",
-   "url": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
-   "source": "rss:darkreading",
-   "published": "2026-12-21T14:00:24+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "How the US cybersecurity community can put its expertise and know-how behind solutions to today's mounting risk."
-  },
-  {
-   "id": "b72223bc0a61",
-   "title": "2026: The Year Cybersecurity Changed Speed",
-   "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
-   "source": "rss:securityweek",
-   "published": "2026-12-21T14:00:00+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026: The Year Cybersecurity Changed Speed appeared first on SecurityWeek ."
-  },
-  {
-   "id": "e86dec660cf7",
-   "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
-   "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
-   "source": "rss:securityweek",
-   "published": "2026-12-21T13:45:35+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on SecurityWeek ."
-  },
-  {
-   "id": "af365f949bbc",
-   "title": "moneymessage claims Punjab Milk Foods (IN)",
-   "url": "https://www.ransomware.live/id/UHVuamFiIE1pbGsgRm9vZHNAbW9uZXltZXNzYWdl",
-   "source": "ransomware.live",
-   "published": "2026-12-21T13:41:35.592288+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A I don't have reliable, verified information about a specific company named \"Punjab Milk Foods.\" While this name suggests a dairy or food processing company likely based in Punjab, India or Punjab, Pakistan, I cannot confirm details about its operations, founding, products, or..."
-  },
-  {
-   "id": "5bbf0aaa23d0",
-   "title": "moneymessage claims m5 Marketing Communications",
-   "url": "https://www.ransomware.live/id/bTUgTWFya2V0aW5nIENvbW11bmljYXRpb25zQG1vbmV5bWVzc2FnZQ==",
-   "source": "ransomware.live",
-   "published": "2026-12-21T13:41:00.793379+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A I don't have reliable, verified information about a specific company called \"m5 Marketing Communications\" in my knowledge base. There may be multiple small or regional companies using similar names, and I don't want to provide fabricated or unreliable details about ownership,..."
-  },
-  {
-   "id": "4607a28f0db9",
-   "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
-   "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
-   "source": "rss:therecord",
-   "published": "2026-12-21T13:15:00+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "European high-speed rail operator Eurostar disclosed that some customers’ personal and travel information may have been compromised in a cybersecurity incident involving a third-party software provider."
-  },
-  {
-   "id": "b882573885c2",
-   "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
-   "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
-   "source": "rss:securityweek",
-   "published": "2026-12-21T13:10:55+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low. The post Max-Severity Vulnerabilities Patched in Apache Traffic Server appeared first on SecurityWeek ."
-  },
-  {
-   "id": "5c84dfc991b8",
-   "title": "Cyberattacks hit two Polish energy firms, causing service disruptions and possible data theft",
-   "url": "https://www.helpnetsecurity.com/2026/12/21/poland-energy-companies-cyberattacks-orlen-tauron/",
-   "source": "rss:helpnetsecurity",
-   "published": "2026-12-21T12:59:31+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Two Polish energy companies, Orlen and Tauron, experienced cyber incidents that disrupted operations and may have exposed customer data. Orlen fuel deliveries and card payments disrupted Orlen, an oil and fuel company with refineries in Poland, Lithuania and Czechia and some 3,500 fuel stations..."
-  },
-  {
-   "id": "cee0994cfa65",
-   "title": "Nestlé data breach exposed information of 1 million accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-   "source": "rss:bleepingcomputer",
-   "published": "2026-12-21T12:56:24+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]"
-  },
-  {
-   "id": "151d69df0f06",
-   "title": "ransomhouse claims Momentum Textiles & Wallcovering (US)",
-   "url": "https://www.ransomware.live/id/TW9tZW50dW0gVGV4dGlsZXMgJiBXYWxsY292ZXJpbmdAcmFuc29taG91c2U=",
-   "source": "ransomware.live",
-   "published": "2026-12-21T12:44:35.396173+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Momentum Textiles & Wallcovering is the leading supplier of textiles and wallcoverings for the commercial interiors market, headquartered in Irvine, California. The company provides comprehensive design solutions across the hospitality, workplace, healthcare, and education sectors, with a strong..."
-  },
-  {
-   "id": "e28c0645ad00",
-   "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-   "source": "rss:thehackernews",
-   "published": "2026-12-21T12:29:54+00:00",
-   "category": "supply-chain",
-   "score": 65.0,
-   "cves": [],
-   "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install..."
   }
  ]
 }
