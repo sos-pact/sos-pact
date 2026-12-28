@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T22:46:17.130925+00:00",
+ "generated": "2026-12-28T02:40:18.351124+00:00",
  "count": 500,
  "items": [
   {
@@ -14,13 +14,200 @@
    "summary": "Know_Your_Attack_EL.jpg"
   },
   {
+   "id": "ca62b21c918e",
+   "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+   "url": "https://status.ansible.community",
+   "source": "hn",
+   "published": "2026-12-28T00:46:43+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 54 points, 14 comments."
+  },
+  {
+   "id": "776e5623c75e",
+   "title": "Everything Wrong With Anubis's default configuration",
+   "url": "https://hackerdude.tech/vault/Anubis/",
+   "source": "hn",
+   "published": "2026-12-27T21:31:43+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 64 points, 44 comments."
+  },
+  {
+   "id": "23a96989de5c",
+   "title": "Serbia elected a professor with PhD in Chemistry for president",
+   "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+   "source": "hn",
+   "published": "2026-12-27T21:13:20+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 21 points, 11 comments."
+  },
+  {
+   "id": "97ea672405ba",
+   "title": "Wasp claims Craig Hospital (US)",
+   "url": "https://www.ransomware.live/id/Q3JhaWcgSG9zcGl0YWxAV2FzcA==",
+   "source": "ransomware.live",
+   "published": "2026-12-27T21:11:52.821803+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] Craig Hospital is a nonprofit, private hospital located in Englewood, Colorado, United States, specializing in rehabilitative care for patients with spinal cord injuries and traumatic brain injuries. It operates within the healthcare industry, offering specialized medical..."
+  },
+  {
+   "id": "ff05140d0145",
+   "title": "Wasp claims Spectrum Insurance Group (US)",
+   "url": "https://www.ransomware.live/id/U3BlY3RydW0gSW5zdXJhbmNlIEdyb3VwQFdhc3A=",
+   "source": "ransomware.live",
+   "published": "2026-12-27T21:11:29.409447+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] N/A I don't have verified information about a company called \"Spectrum Insurance Group\" in my knowledge base. There may be multiple small or regional companies using this name, and I don't want to provide fabricated details about industry specifics, operations, or country of..."
+  },
+  {
+   "id": "9bbf89cc6ebb",
+   "title": "Wasp claims Care New England Health System (US)",
+   "url": "https://www.ransomware.live/id/Q2FyZSBOZXcgRW5nbGFuZCBIZWFsdGggU3lzdGVtQFdhc3A=",
+   "source": "ransomware.live",
+   "published": "2026-12-27T21:11:06.393496+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] Care New England Health System is a nonprofit healthcare network based in Providence, Rhode Island, United States. It operates hospitals and medical facilities including Women & Infants Hospital, Butler Hospital, Kent Hospital, and Integra Community Care Network. The organization..."
+  },
+  {
+   "id": "7f6f88b1917d",
+   "title": "Wasp claims Franklin County Municipal Court Clerk (US)",
+   "url": "https://www.ransomware.live/id/RnJhbmtsaW4gQ291bnR5IE11bmljaXBhbCBDb3VydCBDbGVya0BXYXNw",
+   "source": "ransomware.live",
+   "published": "2026-12-27T21:10:43.995759+00:00",
+   "category": "ransomware",
+   "score": 41.0,
+   "cves": [],
+   "summary": "[AI generated] The Franklin County Municipal Court Clerk is a government office serving Franklin County, Ohio, United States. It operates within the judicial/public administration sector, managing court records, case filings, docketing, traffic and criminal case documentation, and processing..."
+  },
+  {
+   "id": "1b9fd26c43a8",
+   "title": "Wasp claims City of Waterloo (CA)",
+   "url": "https://www.ransomware.live/id/Q2l0eSBvZiBXYXRlcmxvb0BXYXNw",
+   "source": "ransomware.live",
+   "published": "2026-12-27T21:10:21.212850+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] The City of Waterloo is a municipal government entity located in Ontario, Canada. It operates within the public sector/government administration industry, providing local governance and public services to residents, including infrastructure management, urban planning, utilities..."
+  },
+  {
+   "id": "a2a4510b5171",
+   "title": "Wasp claims Washoe County (US)",
+   "url": "https://www.ransomware.live/id/V2FzaG9lIENvdW50eUBXYXNw",
+   "source": "ransomware.live",
+   "published": "2026-12-27T21:09:58.646835+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] Washoe County is a local government entity located in the state of Nevada, United States. It operates in the public sector/government administration industry, providing municipal services to residents including law enforcement, health and human services, elections administration,..."
+  },
+  {
+   "id": "285a534ab7b5",
+   "title": "Wasp claims XEFI Grand Lyon SAS (FR)",
+   "url": "https://www.ransomware.live/id/WEVGSSBHcmFuZCBMeW9uIFNBU0BXYXNw",
+   "source": "ransomware.live",
+   "published": "2026-12-27T21:09:36.130070+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] N/A"
+  },
+  {
+   "id": "e7cadb7b0654",
+   "title": "Wasp claims Montgomery County (US)",
+   "url": "https://www.ransomware.live/id/TW9udGdvbWVyeSBDb3VudHlAV2FzcA==",
+   "source": "ransomware.live",
+   "published": "2026-12-27T21:09:01.960833+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] Montgomery County is a government jurisdiction (a county-level administrative division), not a company, so I cannot provide the requested business/industry profile. There are multiple counties named Montgomery in the United States (e.g., in Maryland, Pennsylvania, Ohio, Texas),..."
+  },
+  {
+   "id": "2276e62e63e8",
+   "title": "Wasp claims Circle Health Group (GB)",
+   "url": "https://www.ransomware.live/id/Q2lyY2xlIEhlYWx0aCBHcm91cEBXYXNw",
+   "source": "ransomware.live",
+   "published": "2026-12-27T21:08:26.409546+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] Circle Health Group is the largest independent provider of private hospitals and healthcare services in the United Kingdom. It operates a network of private hospitals and clinics offering surgical procedures, diagnostics, oncology, orthopedics, and other medical treatments...."
+  },
+  {
+   "id": "2b275575a355",
+   "title": "Wasp claims Il Sole 24 Ore (IT)",
+   "url": "https://www.ransomware.live/id/SWwgU29sZSAyNCBPcmVAV2FzcA==",
+   "source": "ransomware.live",
+   "published": "2026-12-27T21:07:51.024913+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] Il Sole 24 Ore is an Italian media company headquartered in Milan, Italy. It is best known for publishing Italy's leading financial and business newspaper of the same name, focused on economics, finance, and markets. The group operates in the publishing and media industry, offering..."
+  },
+  {
+   "id": "35e495bde769",
+   "title": "Wasp claims Tennessee Aquarium (US)",
+   "url": "https://www.ransomware.live/id/VGVubmVzc2VlIEFxdWFyaXVtQFdhc3A=",
+   "source": "ransomware.live",
+   "published": "2026-12-27T21:07:14.923973+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] The Tennessee Aquarium is a nonprofit public aquarium located in Chattanooga, Tennessee, United States. It operates within the tourism, entertainment, and conservation education industry, showcasing diverse aquatic and wildlife exhibits including freshwater and saltwater species,..."
+  },
+  {
+   "id": "f444259be558",
+   "title": "Wasp claims Workers Compensation Board of Manitoba (CA)",
+   "url": "https://www.ransomware.live/id/V29ya2VycyBDb21wZW5zYXRpb24gQm9hcmQgb2YgTWFuaXRvYmFAV2FzcA==",
+   "source": "ransomware.live",
+   "published": "2026-12-27T21:06:37.178724+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] The Workers Compensation Board of Manitoba (WCB Manitoba) is a statutory provincial agency providing no-fault workplace injury insurance for employers and workers. It administers compensation claims, rehabilitation services, and injury prevention programs, funded through employer..."
+  },
+  {
+   "id": "86cbc7d05e5a",
+   "title": "Wasp claims Planned Parenthood of Indiana and Kentucky (US)",
+   "url": "https://www.ransomware.live/id/UGxhbm5lZCBQYXJlbnRob29kIG9mIEluZGlhbmEgYW5kIEtlbnR1Y2t5QFdhc3A=",
+   "source": "ransomware.live",
+   "published": "2026-12-27T21:06:01.286907+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] Planned Parenthood of Indiana and Kentucky (PPINK) is a nonprofit healthcare organization operating in the United States, specifically serving the states of Indiana and Kentucky. It provides reproductive health services, including contraception, STI testing and treatment, cancer..."
+  },
+  {
+   "id": "fd91c4c960a3",
+   "title": "Wasp claims Ville de Lausanne (CH)",
+   "url": "https://www.ransomware.live/id/VmlsbGUgZGUgTGF1c2FubmVAV2FzcA==",
+   "source": "ransomware.live",
+   "published": "2026-12-27T21:05:25.548084+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] Ville de Lausanne is the municipal government administration of Lausanne, the fifth-largest city in Switzerland, located in the canton of Vaud. It operates within the public sector, providing local governance and civic services including urban planning, education, utilities, public..."
+  },
+  {
    "id": "4e2292d456db",
    "title": "bravox claims All K Dental Group of Menifee (US)",
    "url": "https://www.ransomware.live/id/QWxsIEsgRGVudGFsIEdyb3VwIG9mIE1lbmlmZWVAYnJhdm94",
    "source": "ransomware.live",
    "published": "2026-12-27T18:45:00.817977+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Dentistry, Orthodontics and Preventive Dental Care Services."
   },
@@ -44,7 +231,7 @@
    "category": "other",
    "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 17 points, 2 comments."
+   "summary": "Hacker News: 82 points, 12 comments."
   },
   {
    "id": "a6d1593282c1",
@@ -372,7 +559,7 @@
    "source": "hn",
    "published": "2026-12-27T01:51:09+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 11 points, 2 comments."
   },
@@ -383,7 +570,7 @@
    "source": "ransomware.live",
    "published": "2026-12-27T01:50:13.334604+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Dentons Sirote is a US law firm based in Birmingham, Alabama. The group claims to hold 95 GB of its data and to have released 13.26 GB (3,881 files) as a first part."
   },
@@ -394,20 +581,20 @@
    "source": "ransomware.live",
    "published": "2026-12-27T01:39:44.157412+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "The group claims to have stolen 247GB of data from www.hyunlaw.co.kr."
   },
   {
    "id": "d742b5c38c8b",
-   "title": "Open Mercato CI Incident: A Compromised Maintainer Account Targeted Six Repositories and Exposed 32 Stored CI Secrets, Including npm and Signing Keys",
+   "title": "Open Mercato CI Incident: A Compromised Maintainer Account and a GitHub App Targeted Seven Repositories, Exposing npm and Signing Secrets",
    "url": "https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm",
    "source": "rss:stepsecurity",
    "published": "2026-12-27T01:22:41+00:00",
    "category": "supply-chain",
-   "score": 88.0,
+   "score": 85.0,
    "cves": [],
-   "summary": "Short-lived pull requests in six Open Mercato repositories printed 32 stored CI secrets, including npm tokens and signing keys, into public GitHub Actions logs. Who is exposed and what to do."
+   "summary": "A compromised maintainer account and an Open Mercato GitHub App printed CI secrets, including npm tokens and signing keys, into public GitHub Actions logs across seven repositories. Who is exposed and what to do."
   },
   {
    "id": "0ba2310afcb1",
@@ -416,7 +603,7 @@
    "source": "ransomware.live",
    "published": "2026-12-27T01:14:53.595374+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "ORIX Asia Capital is a leading global strategic investment institution and the principal investment platform of Japan’s ORIX Group in the Asian region. Backed by a global conglomerate managing over USD 500 billion in assets, with more than 33,000 employees and 1,200 branches worldwide, the..."
   },
@@ -427,7 +614,7 @@
    "source": "ransomware.live",
    "published": "2026-12-27T01:14:16.671000+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Shanghai EZI Information Systems Co. Ltd operates as a professional IT infrastructure and enterprise application integration services provider based in Shanghai, China. The company specializes in delivering comprehensive, one-stop IT solutions encompassing system design, installation, and ongoing..."
   },
@@ -438,7 +625,7 @@
    "source": "ransomware.live",
    "published": "2026-12-27T01:13:38.391936+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Shenzhen Hujia Technology is a major Chinese beauty technology group based in Shenzhen, China, best known as the creator and owner of the popular functional skincare brand HBN (Honeymate Beauty Naturalism). Founded in 2019, the company operates as a direct-to-consumer (D2C) business specializing..."
   },
@@ -449,7 +636,7 @@
    "source": "ransomware.live",
    "published": "2026-12-27T01:13:03.972275+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "ChemPartner PharmaTech Co., Ltd. is a China-based biotechnology company specializing in end-to-end pharmaceutical research, development, and manufacturing outsourcing (CRO/CDMO) alongside microbiome-based healthcare. Serving over 4,300 cumulative clients worldwide—including all 20 of the largest..."
   },
@@ -460,7 +647,7 @@
    "source": "hn",
    "published": "2026-12-26T23:42:34+00:00",
    "category": "other",
-   "score": 43.0,
+   "score": 40.0,
    "cves": [],
    "summary": "Hacker News: 27 points, 10 comments."
   },
@@ -471,7 +658,7 @@
    "source": "hn",
    "published": "2026-12-26T23:38:35+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 118 points, 60 comments."
   },
@@ -5338,193 +5525,6 @@
    "score": 3.0,
    "cves": [],
    "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in..."
-  },
-  {
-   "id": "20ec4d977c77",
-   "title": "spacebears claims Huber-Recht (DE)",
-   "url": "https://www.ransomware.live/id/SHViZXItUmVjaHRAc3BhY2ViZWFycw==",
-   "source": "ransomware.live",
-   "published": "2026-12-21T18:22:08.643394+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Huber & Collegen is a law firm located in Dinkelsbühl (Germany), on the border between Bavaria and Baden-Württemberg, founded in 1996. The firm specializes in providing comprehensive legal services, particularly in the areas of commercial and corporate law, construction and architectural law, as..."
-  },
-  {
-   "id": "9559a4de8ece",
-   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-   "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-   "source": "rss:thehackernews",
-   "published": "2026-12-21T18:09:44+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments,..."
-  },
-  {
-   "id": "98f3299501ff",
-   "title": "2027 Dataleaks claims bureauplattner.com (CH)",
-   "url": "https://www.ransomware.live/id/YnVyZWF1cGxhdHRuZXIuY29tQDIwMjcgRGF0YWxlYWtz",
-   "source": "ransomware.live",
-   "published": "2026-12-21T17:57:07.346257+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "7,527 files expose the confidential work behind Bureau Plattner: clients’ tax and debt records, payroll and accounting ledgers, identity and estate documents, and sensitive financial correspondence. Acquisition reviews and legal-tax due diligence sit beside property, inheritance, financing and..."
-  },
-  {
-   "id": "31472bf1e922",
-   "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-   "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-   "source": "rss:thehackernews",
-   "published": "2026-12-21T17:56:57+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka..."
-  },
-  {
-   "id": "f4d86e683b99",
-   "title": "2027 Dataleaks claims craigsip.com (US)",
-   "url": "https://www.ransomware.live/id/Y3JhaWdzaXAuY29tQDIwMjcgRGF0YWxlYWtz",
-   "source": "ransomware.live",
-   "published": "2026-12-21T17:56:34.245701+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "18,665 files expose the inner workings of an investment business: client-linked trust diagnostics, custodial account structures, foreign-currency bank details, payment records and financial journals tied to adviser codes and cost centres. The material reaches beyond internal administration...."
-  },
-  {
-   "id": "044d80a03470",
-   "title": "2027 Dataleaks claims eos.info",
-   "url": "https://www.ransomware.live/id/ZW9zLmluZm9AMjAyNyBEYXRhbGVha3M=",
-   "source": "ransomware.live",
-   "published": "2026-12-21T17:55:59.396002+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "22,820 files expose EOS’s engineering and commercial core: machine parameters, calibration limits, service adjustments, material-process readiness and part-tolerance evaluations. This is practical production know-how, not product marketing. Profitability workbooks combine regional prices,..."
-  },
-  {
-   "id": "5acdf9612180",
-   "title": "2027 Dataleaks claims finconsgroup.com",
-   "url": "https://www.ransomware.live/id/ZmluY29uc2dyb3VwLmNvbUAyMDI3IERhdGFsZWFrcw==",
-   "source": "ransomware.live",
-   "published": "2026-12-21T17:55:25.892981+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "17,619 files expose software source code, database export instructions and credential strings. Client customer records connect names, addresses and contact details with orders, payment values and card-debit dates. Staffing plans and confidential commercial agreements add another layer of internal..."
-  },
-  {
-   "id": "fde3e5a2efa5",
-   "title": "2027 Dataleaks claims ioncor-batteries.com (DE)",
-   "url": "https://www.ransomware.live/id/aW9uY29yLWJhdHRlcmllcy5jb21AMjAyNyBEYXRhbGVha3M=",
-   "source": "ransomware.live",
-   "published": "2026-12-21T17:54:17.345109+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "18,716 files from IONCOR expose employee identity documents, multi-year headcount planning and the internal structure behind battery operations. Staff records combine names, roles, managers, sites and vacancies, while personal-information material includes national identity, citizenship, contact..."
-  },
-  {
-   "id": "4f315d7c5024",
-   "title": "2027 Dataleaks claims julhiet-sterwen.com (DE)",
-   "url": "https://www.ransomware.live/id/anVsaGlldC1zdGVyd2VuLmNvbUAyMDI3IERhdGFsZWFrcw==",
-   "source": "ransomware.live",
-   "published": "2026-12-21T17:53:44.639220+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "8,745 files expose the consulting firm’s client work, commercial strategy and people. Client audits map supplier administration, payment-site controls, staffing gaps and accounting processes. A separate client-support register links hundreds of client-labelled entries to internal managers...."
-  },
-  {
-   "id": "4ee1d25d331f",
-   "title": "2027 Dataleaks claims niwa.co.nz (NZ)",
-   "url": "https://www.ransomware.live/id/bml3YS5jby5uekAyMDI3IERhdGFsZWFrcw==",
-   "source": "ransomware.live",
-   "published": "2026-12-21T17:52:06.985070+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "812 internal files expose staff injury and medical-treatment narratives beside personnel contact details. Supplier banking and tax records, cardholder transactions and payment reports extend the exposure to employees, researchers and commercial counterparties. Privileged legal material discusses..."
-  },
-  {
-   "id": "6170604d57dd",
-   "title": "2027 Dataleaks claims oceaniahealthcare.co.nz (NZ)",
-   "url": "https://www.ransomware.live/id/b2NlYW5pYWhlYWx0aGNhcmUuY28ubnpAMjAyNyBEYXRhbGVha3M=",
-   "source": "ransomware.live",
-   "published": "2026-12-21T17:51:34.185207+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "7,118 internal files expose residents’ most private information: hospital and rest-home admission narratives, doctor-rounds notes, medication instructions and detailed personal-care needs. Resident emergency-contact lists also expose relatives’ names and contact details. Recruitment records..."
-  },
-  {
-   "id": "167b540de5ee",
-   "title": "2027 Dataleaks claims opisresearch.com (US)",
-   "url": "https://www.ransomware.live/id/b3Bpc3Jlc2VhcmNoLmNvbUAyMDI3IERhdGFsZWFrcw==",
-   "source": "ransomware.live",
-   "published": "2026-12-21T17:51:01.357925+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "15,619 files expose the administration behind OPIS clinical trials. Study-access records identify investigators and staff, their contact details and their rights to activate accounts, manage data and sign eCRF or eSAE records. Protocol approvals, training sign-offs and tailored confidentiality..."
-  },
-  {
-   "id": "db22439620bb",
-   "title": "2027 Dataleaks claims pacificradiology.com (US)",
-   "url": "https://www.ransomware.live/id/cGFjaWZpY3JhZGlvbG9neS5jb21AMjAyNyBEYXRhbGVha3M=",
-   "source": "ransomware.live",
-   "published": "2026-12-21T17:50:28.325294+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "9,741 files expose patients’ identities and imaging pathways. Appointment and cancellation records contain names, birth dates, NHI identifiers, phone numbers, examination requirements and scheduling requests, including breast-imaging and injection procedures. A Healthlink workflow guide carries a..."
-  },
-  {
-   "id": "79c21c30ef57",
-   "title": "osiris claims Lon Smith Roofing (US)",
-   "url": "https://www.ransomware.live/id/TG9uIFNtaXRoIFJvb2ZpbmdAb3Npcmlz",
-   "source": "ransomware.live",
-   "published": "2026-12-21T17:30:56.881652+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Status: Countdown (publication 2026-12-28T15:21:16+00:00) | Country: United States | Revenue: $29,200,000 | Employees: 51-200"
-  },
-  {
-   "id": "db3041f91433",
-   "title": "Highlights from Git 2.98",
-   "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-   "source": "rss:github-security-blog",
-   "published": "2026-12-21T17:30:16+00:00",
-   "category": "other",
-   "score": 28.0,
-   "cves": [],
-   "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog ."
-  },
-  {
-   "id": "c14e402e5a70",
-   "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
-   "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
-   "source": "rss:securityweek",
-   "published": "2026-12-21T16:59:49+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline. The post AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration appeared first on SecurityWeek ."
-  },
-  {
-   "id": "f82017361591",
-   "title": "LastPass warns of new phishing attacks targeting master passwords",
-   "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-   "source": "rss:bleepingcomputer",
-   "published": "2026-12-21T16:01:21+00:00",
-   "category": "advisory",
-   "score": 40.0,
-   "cves": [],
-   "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]"
   }
  ]
 }
