@@ -1,64 +1,64 @@
 # Security news, last 24 hours
 
-Generated 2026-12-28 02:40 UTC. 20 top items by relevance. Machine-readable: [news.json](news.json).
+Generated 2026-12-28 10:24 UTC. 20 top items by relevance. Machine-readable: [news.json](news.json).
 
-1. **[Wasp claims Franklin County Municipal Court Clerk (US)](https://www.ransomware.live/id/RnJhbmtsaW4gQ291bnR5IE11bmljaXBhbCBDb3VydCBDbGVya0BXYXNw)**  
-   ransomware | score 41 | ransomware.live | 2026-12-27 21:10 UTC
+1. **[Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)**  
+   breach | score 58 | rss:thehackernews | 2026-12-28 04:34 UTC
+   An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud...
+2. **[0chain CI Incident: Secret Dumping Workflows Targeted Self Hosted Runners Across 13 Repositories](https://www.stepsecurity.io/blog/0chain-ci-incident-self-hosted-runner-secrets)**  
+   other | score 56 | rss:stepsecurity | 2026-12-28 05:36 UTC
+   17 GitHub Actions jobs in 13 0chain repositories wrote CI secrets to files on self hosted runners, followed by two attempts to plant SSH keys.
+3. **[Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups](https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html)**  
+   vulnerability | score 53 | rss:thehackernews | 2026-12-28 05:46 UTC
+   A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to...
+4. **[Wasp claims Franklin County Municipal Court Clerk (US)](https://www.ransomware.live/id/RnJhbmtsaW4gQ291bnR5IE11bmljaXBhbCBDb3VydCBDbGVya0BXYXNw)**  
+   ransomware | score 36 | ransomware.live | 2026-12-27 21:10 UTC
    [AI generated] The Franklin County Municipal Court Clerk is a government office serving Franklin County, Ohio, United States. It operates within the judicial/public administration sector, managing...
-2. **[Popular Torrent Site EZTV Hacked, TV Shows Replaced with Windows Malware](https://torrentfreak.com/popular-torrent-site-eztv-hacked-tv-shows-replaced-with-windows-malware/)**  
-   breach | score 28 | hn | 2026-12-27 07:51 UTC
-   Hacker News: 47 points, 1 comments.
-3. **[Rogers warns of data breach impacting internet and TV customers](https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/)**  
+5. **[Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026](https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/)**  
+   breach | score 33 | rss:securityweek | 2026-12-28 05:41 UTC
+   Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach...
+6. **[Blackboard Breach Triggers Global Learning Platform Outage](https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/)**  
+   breach | score 33 | rss:securityweek | 2026-12-28 09:04 UTC
+   The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning...
+7. **[UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack](https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/)**  
+   breach | score 33 | rss:securityweek | 2026-12-28 09:57 UTC
+   The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a...
+8. **[Rogers warns of data breach impacting internet and TV customers](https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/)**  
    breach | score 28 | rss:bleepingcomputer | 2026-12-27 15:37 UTC
    Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]
-4. **[Vodafone data breach exposes banking details of some UK customers](https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/)**  
+9. **[Vodafone data breach exposes banking details of some UK customers](https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/)**  
    breach | score 28 | rss:bleepingcomputer | 2026-12-27 16:40 UTC
    Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]
-5. **[Wireshark 5.0.1 Released, (Sun, Dec 27th)](https://isc.sans.edu/diary/rss/33656)**  
-   vulnerability | score 23 | rss:sans-isc | 2026-12-27 09:37 UTC
-   Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.
-6. **[Wasp claims Ville de Lausanne (CH)](https://www.ransomware.live/id/VmlsbGUgZGUgTGF1c2FubmVAV2FzcA==)**  
-   ransomware | score 16 | ransomware.live | 2026-12-27 21:05 UTC
-   [AI generated] Ville de Lausanne is the municipal government administration of Lausanne, the fifth-largest city in Switzerland, located in the canton of Vaud. It operates within the public sector,...
-7. **[Wasp claims Planned Parenthood of Indiana and Kentucky (US)](https://www.ransomware.live/id/UGxhbm5lZCBQYXJlbnRob29kIG9mIEluZGlhbmEgYW5kIEtlbnR1Y2t5QFdhc3A=)**  
-   ransomware | score 16 | ransomware.live | 2026-12-27 21:06 UTC
-   [AI generated] Planned Parenthood of Indiana and Kentucky (PPINK) is a nonprofit healthcare organization operating in the United States, specifically serving the states of Indiana and Kentucky. It...
-8. **[Wasp claims Workers Compensation Board of Manitoba (CA)](https://www.ransomware.live/id/V29ya2VycyBDb21wZW5zYXRpb24gQm9hcmQgb2YgTWFuaXRvYmFAV2FzcA==)**  
-   ransomware | score 16 | ransomware.live | 2026-12-27 21:06 UTC
-   [AI generated] The Workers Compensation Board of Manitoba (WCB Manitoba) is a statutory provincial agency providing no-fault workplace injury insurance for employers and workers. It administers...
-9. **[Wasp claims Tennessee Aquarium (US)](https://www.ransomware.live/id/VGVubmVzc2VlIEFxdWFyaXVtQFdhc3A=)**  
-   ransomware | score 16 | ransomware.live | 2026-12-27 21:07 UTC
-   [AI generated] The Tennessee Aquarium is a nonprofit public aquarium located in Chattanooga, Tennessee, United States. It operates within the tourism, entertainment, and conservation education...
-10. **[Wasp claims Il Sole 24 Ore (IT)](https://www.ransomware.live/id/SWwgU29sZSAyNCBPcmVAV2FzcA==)**  
-   ransomware | score 16 | ransomware.live | 2026-12-27 21:07 UTC
-   [AI generated] Il Sole 24 Ore is an Italian media company headquartered in Milan, Italy. It is best known for publishing Italy's leading financial and business newspaper of the same name, focused on...
-11. **[Wasp claims Circle Health Group (GB)](https://www.ransomware.live/id/Q2lyY2xlIEhlYWx0aCBHcm91cEBXYXNw)**  
-   ransomware | score 16 | ransomware.live | 2026-12-27 21:08 UTC
-   [AI generated] Circle Health Group is the largest independent provider of private hospitals and healthcare services in the United Kingdom. It operates a network of private hospitals and clinics...
-12. **[Wasp claims Montgomery County (US)](https://www.ransomware.live/id/TW9udGdvbWVyeSBDb3VudHlAV2FzcA==)**  
-   ransomware | score 16 | ransomware.live | 2026-12-27 21:09 UTC
-   [AI generated] Montgomery County is a government jurisdiction (a county-level administrative division), not a company, so I cannot provide the requested business/industry profile. There are multiple...
-13. **[Wasp claims XEFI Grand Lyon SAS (FR)](https://www.ransomware.live/id/WEVGSSBHcmFuZCBMeW9uIFNBU0BXYXNw)**  
-   ransomware | score 16 | ransomware.live | 2026-12-27 21:09 UTC
-   [AI generated] N/A
-14. **[Wasp claims Washoe County (US)](https://www.ransomware.live/id/V2FzaG9lIENvdW50eUBXYXNw)**  
-   ransomware | score 16 | ransomware.live | 2026-12-27 21:09 UTC
-   [AI generated] Washoe County is a local government entity located in the state of Nevada, United States. It operates in the public sector/government administration industry, providing municipal...
-15. **[Wasp claims City of Waterloo (CA)](https://www.ransomware.live/id/Q2l0eSBvZiBXYXRlcmxvb0BXYXNw)**  
-   ransomware | score 16 | ransomware.live | 2026-12-27 21:10 UTC
-   [AI generated] The City of Waterloo is a municipal government entity located in Ontario, Canada. It operates within the public sector/government administration industry, providing local governance...
-16. **[Wasp claims Care New England Health System (US)](https://www.ransomware.live/id/Q2FyZSBOZXcgRW5nbGFuZCBIZWFsdGggU3lzdGVtQFdhc3A=)**  
-   ransomware | score 16 | ransomware.live | 2026-12-27 21:11 UTC
-   [AI generated] Care New England Health System is a nonprofit healthcare network based in Providence, Rhode Island, United States. It operates hospitals and medical facilities including Women &...
-17. **[Wasp claims Spectrum Insurance Group (US)](https://www.ransomware.live/id/U3BlY3RydW0gSW5zdXJhbmNlIEdyb3VwQFdhc3A=)**  
-   ransomware | score 16 | ransomware.live | 2026-12-27 21:11 UTC
-   [AI generated] N/A I don't have verified information about a company called "Spectrum Insurance Group" in my knowledge base. There may be multiple small or regional companies using this name, and I...
-18. **[Wasp claims Craig Hospital (US)](https://www.ransomware.live/id/Q3JhaWcgSG9zcGl0YWxAV2FzcA==)**  
-   ransomware | score 16 | ransomware.live | 2026-12-27 21:11 UTC
-   [AI generated] Craig Hospital is a nonprofit, private hospital located in Englewood, Colorado, United States, specializing in rehabilitative care for patients with spinal cord injuries and traumatic...
-19. **[Paradox claims T** G****](https://www.ransomware.live/id/VCoqIEcqKioqQFBhcmFkb3g=)**  
-   ransomware | score 11 | ransomware.live | 2026-12-27 04:56 UTC
-   Final strike.
-20. **[anubis claims Darrois Villey Maillot Brochier (FR)](https://www.ransomware.live/id/RGFycm9pcyBWaWxsZXkgTWFpbGxvdCBCcm9jaGllckBhbnViaXM=)**  
-   ransomware | score 11 | ransomware.live | 2026-12-27 09:39 UTC
-   France's legal elite has a data breach.
+10. **[Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks](https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html)** (CVE-2026-160591)  
+   vulnerability | score 28 | rss:thehackernews | 2026-12-28 03:04 UTC
+   Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The...
+11. **[CISOs on when to trust AI, which flaws need fixing first and where money should go](https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/)**  
+   vulnerability | score 28 | rss:helpnetsecurity | 2026-12-28 05:30 UTC
+   In this series of Help Net Security interviews, CISOs from various industries share their insights into the security issues they encounter and how they are addressing them. They discuss the expanding...
+12. **[PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks](https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/)**  
+   vulnerability | score 28 | rss:securityweek | 2026-12-28 07:27 UTC
+   PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on...
+13. **[Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public](https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html)**  
+   vulnerability | score 23 | rss:thehackernews | 2026-12-28 03:49 UTC
+   Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it...
+14. **[Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled](https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html)**  
+   vulnerability | score 23 | rss:thehackernews | 2026-12-28 04:16 UTC
+   A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The...
+15. **[Free open-source scanner finds AWS roles that can make themselves admin](https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/)**  
+   other | score 23 | rss:helpnetsecurity | 2026-12-28 06:30 UTC
+   Pathbreak has published pathbreak-audit, a free and open-source tool that finds the AWS IAM roles and users holding permissions an attacker could use to escalate privileges. The tool reads an...
+16. **[Whitearmor claims LyondellBasell (NL)](https://www.ransomware.live/id/THlvbmRlbGxCYXNlbGxAV2hpdGVhcm1vcg==)**  
+   ransomware | score 11 | ransomware.live | 2026-12-27 10:38 UTC
+   LyondellBasell is a global chemical company that produces polymers like polyethylene and polypropylene, plus olefins and chemical intermediates. It's one of the world's largest polyolefin producers...
+17. **[rhysida claims St Cecelia Interparochial Catholic School (US)](https://www.ransomware.live/id/U3QgQ2VjZWxpYSBJbnRlcnBhcm9jaGlhbCBDYXRob2xpYyBTY2hvb2xAcmh5c2lkYQ==)**  
+   ransomware | score 11 | ransomware.live | 2026-12-27 10:41 UTC
+   St Cecelia Interparochial Catholic School St. Cecelia Interparochial Catholic School, located in Clearwater, Florida, provides an academically rigorous and globally focused education for children...
+18. **[gunra claims Blokland Coldstores (NL)](https://www.ransomware.live/id/Qmxva2xhbmQgQ29sZHN0b3Jlc0BndW5yYQ==)**  
+   ransomware | score 11 | ransomware.live | 2026-12-27 10:56 UTC
+   Sector: Cold Chain Logistics and Warehousing | Revenue: US$ 6,000,000
+19. **[gunra claims W&B Technology Ltd. (TW)](https://www.ransomware.live/id/VyZCIFRlY2hub2xvZ3kgTHRkLkBndW5yYQ==)**  
+   ransomware | score 11 | ransomware.live | 2026-12-27 10:56 UTC
+   Sector: Manufacturing / EMS supply chain | Revenue: US$ 80,000,000
+20. **[gunra claims AMBASSADOR TOURS & TRAVELS (IN)](https://www.ransomware.live/id/QU1CQVNTQURPUiBUT1VSUyAmIFRSQVZFTFNAZ3VucmE=)**  
+   ransomware | score 11 | ransomware.live | 2026-12-27 10:56 UTC
+   Sector: vehicle rental service provider | Revenue: US$ 50,000,000
