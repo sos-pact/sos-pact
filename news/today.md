@@ -1,64 +1,64 @@
 # Security news, last 24 hours
 
-Generated 2026-12-29 11:41 UTC. 20 top items by relevance. Machine-readable: [news.json](news.json).
+Generated 2026-12-29 19:11 UTC. 20 top items by relevance. Machine-readable: [news.json](news.json).
 
-1. **[CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo](https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html)**  
-   supply-chain | score 88 | rss:thehackernews | 2026-12-28 16:04 UTC
-   Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan...
-2. **[Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html)** (CVE-2026-81735)  
-   vulnerability | score 78 | rss:thehackernews | 2026-12-29 07:50 UTC
+1. **[Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html)** (CVE-2026-81735)  
+   vulnerability | score 73 | rss:thehackernews | 2026-12-29 07:50 UTC
    A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as...
-3. **[Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens](https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html)**  
+2. **[CISA KEV: Validator Nu.Validator: Validator Nu.Validator Improper Control of Generation of Code Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-161211)** (CVE-2026-161211)  
+   vulnerability | score 58 | kev | 2026-12-29 00:00 UTC
+   Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web...
+3. **[CISA KEV: pluginsGLPI GenericObject: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-52728)** (CVE-2026-52728)  
+   vulnerability | score 58 | kev | 2026-12-29 00:00 UTC
+   pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can...
+4. **[CISA KEV: GLPI Project / Teclib GLPI: Teclib GLPI Files or Directories Accessible to External Parties Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2020-15175)** (CVE-2020-15175)  
+   vulnerability | score 58 | kev | 2026-12-29 00:00 UTC
+   Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that...
+5. **[CISA KEV: CAREL boss Supervisors: CAREL boss Supervisors Use of Weak Credentials Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-149358)** (CVE-2026-149358)  
+   vulnerability | score 58 | kev | 2026-12-29 00:00 UTC
+   CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in...
+6. **[Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens](https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html)**  
    breach | score 53 | rss:thehackernews | 2026-12-29 03:17 UTC
    Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security...
-4. **[Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation](https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html)**  
-   other | score 51 | rss:thehackernews | 2026-12-28 16:09 UTC
-   Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The...
-5. **[Mistral AI discloses breach, asks users to rotate credentials](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)**  
-   breach | score 33 | rss:bleepingcomputer | 2026-12-28 15:45 UTC
-   Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]
-6. **[Citrix discloses breach, urges customers to rotate credentials](https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/)**  
-   breach | score 33 | rss:bleepingcomputer | 2026-12-29 08:14 UTC
-   Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]
-7. **[Industrial Automation Giant Phoenix Contact Hit by Cyberattack](https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/)**  
-   breach | score 33 | rss:securityweek | 2026-12-29 08:22 UTC
-   The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by...
-8. **[Citrix Cloud Service Hacked via Known Apache Vulnerability](https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/)**  
-   breach | score 33 | rss:securityweek | 2026-12-29 10:50 UTC
-   An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on...
-9. **[Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic](https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html)**  
-   other | score 31 | rss:thehackernews | 2026-12-28 15:47 UTC
-   Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes,...
-10. **[Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/)**  
-   other | score 31 | rss:github-security-blog | 2026-12-28 16:00 UTC
-   When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could...
-11. **[Ansible Galaxy Compromise: What We Verified Across 1,026 Collection Versions, and How to Check Your Exposure](https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure)**  
+7. **[Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html)**  
+   vulnerability | score 48 | rss:thehackernews | 2026-12-29 12:31 UTC
+   Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does...
+8. **[Red Hat Investigating Ansible Galaxy Hack](https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/)**  
+   vulnerability | score 48 | rss:securityweek | 2026-12-29 13:00 UTC
+   A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack...
+9. **[Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/)**  
+   other | score 36 | rss:github-security-blog | 2026-12-29 16:00 UTC
+   The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels...
+10. **[Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code](https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html)**  
+   other | score 36 | rss:thehackernews | 2026-12-29 16:11 UTC
+   Anthropic on Tuesday said it has removed an "intrusive module" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a...
+11. **[Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach](https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach)**  
+   breach | score 33 | rss:therecord | 2026-12-29 13:27 UTC
+   The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall...
+12. **[Citrix says breach exposed customers’ device management credentials](https://therecord.media/citrix-cyberattack-breach-cloud)**  
+   breach | score 33 | rss:therecord | 2026-12-29 13:30 UTC
+   Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones...
+13. **[Google confirms hackers stole Gemini 4 AI model code in breach](https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/)**  
+   breach | score 33 | rss:bleepingcomputer | 2026-12-29 15:00 UTC
+   Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]
+14. **[Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html)**  
+   breach | score 33 | rss:thehackernews | 2026-12-29 16:11 UTC
+   Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber...
+15. **[Ansible Galaxy Compromise: What We Verified Across 1,026 Collection Versions, and How to Check Your Exposure](https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure)**  
    other | score 31 | rss:stepsecurity | 2026-12-28 21:39 UTC
    We recovered the Ansible Galaxy attacker's uploads, found they targeted Galaxy credentials and users' GitHub OAuth tokens, and verified 1,026 collection versions. How to check your exposure.
-12. **[Anthropic under fire for hoovering up metadata on Claude users](https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502)**  
+16. **[Anthropic under fire for hoovering up metadata on Claude users](https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502)**  
    other | score 31 | rss:theregister-security | 2026-12-28 22:03 UTC
    The Claudefather is watching
-13. **[Mistral AI Discloses Security Breach Affecting Vibe Users](https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/)**  
-   breach | score 28 | rss:securityweek | 2026-12-28 12:15 UTC
-   An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users...
-14. **[Mouvement Réformateur data breach: 57,678 accounts on Have I Been Pwned](https://haveibeenpwned.com/PwnedWebsites#MR)**  
-   breach | score 28 | hibp | 2026-12-28 12:28 UTC
-   On Christmas Day 2026, Belgian political party Mouvement Réformateur (MR) suffered a data breach . A group calling itself GoonSec subsequently set up a dedicated website to widely disseminate the...
-15. **[Hollywood-style cyberattacks became a reality in 2026, thanks to AI](https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335)**  
-   breach | score 28 | rss:theregister-security | 2026-12-28 14:01 UTC
-   'Patching becomes an overnight emergency,' former FBI cyber official tells El Reg
-16. **[French law firm whose clients include Telegram’s Durov confirms cyberattack](https://therecord.media/france-cyberattack-ransomware-anubis)**  
-   breach | score 28 | rss:therecord | 2026-12-28 14:45 UTC
-   A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a...
-17. **[⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More](https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html)**  
-   breach | score 28 | rss:thehackernews | 2026-12-28 17:00 UTC
-   Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the...
-18. **[Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees](https://therecord.media/cyberattack-targets-hamburg-hacker-conference)**  
-   breach | score 28 | rss:therecord | 2026-12-28 17:15 UTC
-   The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.
-19. **[Cyberattack disrupts access to hundreds of scientific journals](https://therecord.media/cyberattack-disrupts-access-to-science-journals)**  
-   breach | score 28 | rss:therecord | 2026-12-28 18:59 UTC
-   Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the...
-20. **[CVE-2026-126983 – Windows SMB 3.1.1 AES-128-GMAC signing nonce reuse PoC](https://github.com/dinosn/CVE-2026-126983)** (CVE-2026-126983)  
+17. **[CVE-2026-126983 – Windows SMB 3.1.1 AES-128-GMAC signing nonce reuse PoC](https://github.com/dinosn/CVE-2026-126983)** (CVE-2026-126983)  
    vulnerability | score 28 | hn | 2026-12-28 19:57 UTC
    Hacker News: 16 points, 1 comments.
+18. **[Blackboard confirms security breach behind global LMS outage](https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/)**  
+   breach | score 28 | rss:bleepingcomputer | 2026-12-28 21:37 UTC
+   Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]
+19. **[Japan suspends some online services after My Number Portal breach](https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/)**  
+   breach | score 28 | rss:bleepingcomputer | 2026-12-28 22:51 UTC
+   Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]
+20. **[Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation](https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html)**  
+   breach | score 28 | rss:thehackernews | 2026-12-29 03:48 UTC
+   An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft...
