@@ -1,64 +1,64 @@
 # Security news, last 24 hours
 
-Generated 2026-12-30 07:19 UTC. 20 top items by relevance. Machine-readable: [news.json](news.json).
+Generated 2026-12-30 15:25 UTC. 20 top items by relevance. Machine-readable: [news.json](news.json).
 
-1. **[Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html)** (CVE-2026-81735)  
-   vulnerability | score 78 | rss:thehackernews | 2026-12-29 07:50 UTC
-   A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as...
-2. **[Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html)**  
-   vulnerability | score 48 | rss:thehackernews | 2026-12-29 12:31 UTC
-   Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does...
-3. **[Red Hat Investigating Ansible Galaxy Hack](https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/)**  
-   vulnerability | score 48 | rss:securityweek | 2026-12-29 13:00 UTC
-   A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack...
-4. **[Phishers favor free services provided by Google and Cloudflare](https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/)**  
-   other | score 48 | rss:helpnetsecurity | 2026-12-30 06:00 UTC
+1. **[Critical ByteDance AI Agent Vulnerability Exploited in Attacks](https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/)**  
+   vulnerability | score 68 | rss:securityweek | 2026-12-30 08:22 UTC
+   The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .
+2. **[Phishers favor free services provided by Google and Cloudflare](https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/)**  
+   other | score 43 | rss:helpnetsecurity | 2026-12-30 06:00 UTC
    PhishEye analyzed 29,300 phishing indicators collected between July 15 and October 20, 2026, identifying 9,169 on free online platforms, including website builders, hosting, development and storage...
-5. **[Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)**  
-   breach | score 33 | rss:thehackernews | 2026-12-30 02:38 UTC
-   An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way...
-6. **[Security teams rate human threat hunters above LLMs for catching new attacks](https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/)**  
-   breach | score 33 | rss:helpnetsecurity | 2026-12-30 05:00 UTC
-   Large language models, the technology behind ChatGPT, have missed new kinds of cyberattacks at most of the companies that use them to look for those attacks. Ponemon Institute asked IT and security...
-7. **[Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/)**  
+3. **[AI agents breached dozens of systems in Uzbekistan hacking campaign](https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan)**  
+   breach | score 33 | rss:therecord | 2026-12-30 13:00 UTC
+   A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.
+4. **[Apache Software Foundation discloses breach, resets credentials](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/)**  
+   breach | score 33 | rss:bleepingcomputer | 2026-12-30 13:58 UTC
+   The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]
+5. **[Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/)**  
    other | score 31 | rss:github-security-blog | 2026-12-29 16:00 UTC
    The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels...
-8. **[Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code](https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html)**  
+6. **[Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code](https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html)**  
    other | score 31 | rss:thehackernews | 2026-12-29 16:11 UTC
    Anthropic on Tuesday said it has removed an "intrusive module" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a...
-9. **[AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic](https://news.ycombinator.com/item?id=51109643)**  
+7. **[AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic](https://news.ycombinator.com/item?id=51109643)**  
    other | score 31 | hn | 2026-12-29 20:40 UTC
    Hacker News: 55 points, 36 comments.
-10. **[An Italian Hacker News by the creator of Redis](https://macchinazero.com/)**  
+8. **[An Italian Hacker News by the creator of Redis](https://macchinazero.com/)**  
    other | score 31 | hn | 2026-12-29 22:07 UTC
    Hacker News: 10 points, 1 comments.
-11. **[Citrix discloses breach, urges customers to rotate credentials](https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/)**  
-   breach | score 28 | rss:bleepingcomputer | 2026-12-29 08:14 UTC
-   Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]
-12. **[Industrial Automation Giant Phoenix Contact Hit by Cyberattack](https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/)**  
-   breach | score 28 | rss:securityweek | 2026-12-29 08:22 UTC
-   The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by...
-13. **[Citrix Cloud Service Hacked via Known Apache Vulnerability](https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/)**  
-   breach | score 28 | rss:securityweek | 2026-12-29 10:50 UTC
-   An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on...
-14. **[Red Hat takes Ansible Galaxy offline following security breach](https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/)**  
-   breach | score 28 | rss:bleepingcomputer | 2026-12-29 12:28 UTC
-   Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]
-15. **[New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules](https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html)** (CVE-2026-157642)  
-   vulnerability | score 28 | rss:thehackernews | 2026-12-29 12:46 UTC
-   A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated...
-16. **[Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach](https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach)**  
-   breach | score 28 | rss:therecord | 2026-12-29 13:27 UTC
-   The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall...
-17. **[Citrix says breach exposed customers’ device management credentials](https://therecord.media/citrix-cyberattack-breach-cloud)**  
-   breach | score 28 | rss:therecord | 2026-12-29 13:30 UTC
-   Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees’ phones...
-18. **[Google confirms hackers stole Gemini 4 AI model code in breach](https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/)**  
-   breach | score 28 | rss:bleepingcomputer | 2026-12-29 15:00 UTC
-   Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]
-19. **[Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html)**  
+9. **[Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html)**  
    breach | score 28 | rss:thehackernews | 2026-12-29 16:11 UTC
    Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber...
-20. **[France's property registry hacked, 81M records stolen](https://www.straitstimes.com/world/europe/data-of-millions-of-france-property-owners-stolen-in-cyberattack-monitor)**  
+10. **[France's property registry hacked, 81M records stolen](https://www.straitstimes.com/world/europe/data-of-millions-of-france-property-owners-stolen-in-cyberattack-monitor)**  
    breach | score 28 | hn | 2026-12-29 22:27 UTC
    Hacker News: 10 points, 5 comments.
+11. **[Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)**  
+   breach | score 28 | rss:thehackernews | 2026-12-30 02:38 UTC
+   An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way...
+12. **[Security teams rate human threat hunters above LLMs for catching new attacks](https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/)**  
+   breach | score 28 | rss:helpnetsecurity | 2026-12-30 05:00 UTC
+   Large language models, the technology behind ChatGPT, have missed new kinds of cyberattacks at most of the companies that use them to look for those attacks. Ponemon Institute asked IT and security...
+13. **[ezTaxReturn Data Breach Impacts 2.6 Million People](https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/)**  
+   breach | score 28 | rss:securityweek | 2026-12-30 07:23 UTC
+   ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .
+14. **[Wyoming Becomes Fourth State to Declare Cyber Emergency in December](https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/)**  
+   breach | score 28 | rss:securityweek | 2026-12-30 09:03 UTC
+   Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in...
+15. **[Oscar Health Data Breaches Impact 8.1 Million People](https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/)**  
+   breach | score 28 | rss:securityweek | 2026-12-30 09:06 UTC
+   Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on...
+16. **[Testing environment for two AI models penetrated by attacker, Google says](https://therecord.media/google-gemini-cyberattack-ai)**  
+   vulnerability | score 23 | rss:therecord | 2026-12-29 15:45 UTC
+   A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the...
+17. **[QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough](https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html)**  
+   vulnerability | score 23 | rss:thehackernews | 2026-12-29 16:07 UTC
+   Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them....
+18. **[PaperCut patches seven flaws exploited in zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/)**  
+   vulnerability | score 23 | rss:bleepingcomputer | 2026-12-29 20:36 UTC
+   PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]
+19. **[New BunkerBuster Linux kernel flaw lets attackers bypass firewalls](https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/)**  
+   vulnerability | score 23 | rss:bleepingcomputer | 2026-12-30 08:14 UTC
+   A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the...
+20. **[Google Working to Identify Hacker Who Stole Gemini AI Code](https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/)**  
+   other | score 18 | rss:securityweek | 2026-12-29 17:58 UTC
+   A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on...
