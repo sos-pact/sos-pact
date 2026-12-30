@@ -1,37 +1,37 @@
 # Security news, last 24 hours
 
-Generated 2026-12-30 00:39 UTC. 20 top items by relevance. Machine-readable: [news.json](news.json).
+Generated 2026-12-30 07:19 UTC. 20 top items by relevance. Machine-readable: [news.json](news.json).
 
 1. **[Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html)** (CVE-2026-81735)  
    vulnerability | score 78 | rss:thehackernews | 2026-12-29 07:50 UTC
    A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as...
-2. **[Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens](https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html)**  
-   breach | score 53 | rss:thehackernews | 2026-12-29 03:17 UTC
-   Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security...
-3. **[Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html)**  
+2. **[Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code](https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html)**  
    vulnerability | score 48 | rss:thehackernews | 2026-12-29 12:31 UTC
    Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does...
-4. **[Red Hat Investigating Ansible Galaxy Hack](https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/)**  
+3. **[Red Hat Investigating Ansible Galaxy Hack](https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/)**  
    vulnerability | score 48 | rss:securityweek | 2026-12-29 13:00 UTC
    A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack...
-5. **[AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic](https://news.ycombinator.com/item?id=51109643)**  
-   other | score 36 | hn | 2026-12-29 20:40 UTC
-   Hacker News: 55 points, 36 comments.
-6. **[France's property registry hacked, 81M records stolen](https://www.straitstimes.com/world/europe/data-of-millions-of-france-property-owners-stolen-in-cyberattack-monitor)**  
-   breach | score 33 | hn | 2026-12-29 22:27 UTC
-   Hacker News: 10 points, 5 comments.
+4. **[Phishers favor free services provided by Google and Cloudflare](https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/)**  
+   other | score 48 | rss:helpnetsecurity | 2026-12-30 06:00 UTC
+   PhishEye analyzed 29,300 phishing indicators collected between July 15 and October 20, 2026, identifying 9,169 on free online platforms, including website builders, hosting, development and storage...
+5. **[Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html)**  
+   breach | score 33 | rss:thehackernews | 2026-12-30 02:38 UTC
+   An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way...
+6. **[Security teams rate human threat hunters above LLMs for catching new attacks](https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/)**  
+   breach | score 33 | rss:helpnetsecurity | 2026-12-30 05:00 UTC
+   Large language models, the technology behind ChatGPT, have missed new kinds of cyberattacks at most of the companies that use them to look for those attacks. Ponemon Institute asked IT and security...
 7. **[Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/)**  
    other | score 31 | rss:github-security-blog | 2026-12-29 16:00 UTC
    The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels...
 8. **[Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code](https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html)**  
    other | score 31 | rss:thehackernews | 2026-12-29 16:11 UTC
    Anthropic on Tuesday said it has removed an "intrusive module" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a...
-9. **[Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation](https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html)**  
-   breach | score 28 | rss:thehackernews | 2026-12-29 03:48 UTC
-   An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft...
-10. **[Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One](https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html)**  
-   breach | score 28 | rss:thehackernews | 2026-12-29 04:07 UTC
-   Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday...
+9. **[AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic](https://news.ycombinator.com/item?id=51109643)**  
+   other | score 31 | hn | 2026-12-29 20:40 UTC
+   Hacker News: 55 points, 36 comments.
+10. **[An Italian Hacker News by the creator of Redis](https://macchinazero.com/)**  
+   other | score 31 | hn | 2026-12-29 22:07 UTC
+   Hacker News: 10 points, 1 comments.
 11. **[Citrix discloses breach, urges customers to rotate credentials](https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/)**  
    breach | score 28 | rss:bleepingcomputer | 2026-12-29 08:14 UTC
    Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]
@@ -59,6 +59,6 @@ Generated 2026-12-30 00:39 UTC. 20 top items by relevance. Machine-readable: [ne
 19. **[Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html)**  
    breach | score 28 | rss:thehackernews | 2026-12-29 16:11 UTC
    Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber...
-20. **[PaperCut patches seven flaws exploited in zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/)**  
-   vulnerability | score 28 | rss:bleepingcomputer | 2026-12-29 20:36 UTC
-   PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]
+20. **[France's property registry hacked, 81M records stolen](https://www.straitstimes.com/world/europe/data-of-millions-of-france-property-owners-stolen-in-cyberattack-monitor)**  
+   breach | score 28 | hn | 2026-12-29 22:27 UTC
+   Hacker News: 10 points, 5 comments.

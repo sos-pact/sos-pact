@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T00:39:10.958089+00:00",
+ "generated": "2026-12-30T07:19:33.270182+00:00",
  "count": 500,
  "items": [
   {
@@ -14,13 +14,200 @@
    "summary": "Know_Your_Attack_EL.jpg"
   },
   {
+   "id": "e6fdd0287099",
+   "title": "Companies gave AI agents power they’re struggling to take back",
+   "url": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-30T06:30:40+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "AI agents write and modify code, access company data, and manage cloud infrastructure, leaving security teams struggling to track their actions, revoke access, and intervene when something goes wrong. Studies show that agents can bypass security controls, misuse permissions, and carry out..."
+  },
+  {
+   "id": "99a75fbbdece",
+   "title": "Phishers favor free services provided by Google and Cloudflare",
+   "url": "https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-30T06:00:33+00:00",
+   "category": "other",
+   "score": 48.0,
+   "cves": [],
+   "summary": "PhishEye analyzed 29,300 phishing indicators collected between July 15 and October 20, 2026, identifying 9,169 on free online platforms, including website builders, hosting, development and storage services. Almost a third of phishing sits on free platforms (Source: PhishEye) Domains registered by..."
+  },
+  {
+   "id": "6ba979c5340a",
+   "title": "Hottest cybersecurity open-source tools of the month: December 2026",
+   "url": "https://www.helpnetsecurity.com/2026/12/30/hottest-cybersecurity-open-source-tools-of-the-month-december-2026/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-30T05:30:31+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Presented here is a curated selection of noteworthy open-source cybersecurity solutions that have drawn recognition for their ability to enhance security postures across diverse settings. Issuerd: An open-source, OpenID-certified alternative to Keycloak Issuerd, an open-source identity and login..."
+  },
+  {
+   "id": "108bfb616cfc",
+   "title": "Security teams rate human threat hunters above LLMs for catching new attacks",
+   "url": "https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/",
+   "source": "rss:helpnetsecurity",
+   "published": "2026-12-30T05:00:04+00:00",
+   "category": "breach",
+   "score": 33.0,
+   "cves": [],
+   "summary": "Large language models, the technology behind ChatGPT, have missed new kinds of cyberattacks at most of the companies that use them to look for those attacks. Ponemon Institute asked IT and security staff whether an LLM had failed to spot one, and 73% of those using the models this way said yes. Yet..."
+  },
+  {
+   "id": "5d15ba3af120",
+   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+   "source": "hn",
+   "published": "2026-12-30T04:39:27+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 194 points, 82 comments."
+  },
+  {
+   "id": "a8cb6b6e91f8",
+   "title": "X sends cease and desist to open-source project XActions",
+   "url": "https://github.com/nirholas/XActions",
+   "source": "hn",
+   "published": "2026-12-30T02:53:44+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 11 points, 2 comments."
+  },
+  {
+   "id": "333c30fca5a8",
+   "title": "Sub-Rosa claims S___ L__",
+   "url": "https://www.ransomware.live/id/U19fXyBMX19AU3ViLVJvc2E=",
+   "source": "ransomware.live",
+   "published": "2026-12-30T02:45:58.942328+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] N/A I don't have reliable, verifiable information about a specific company referred to only as \"S___ L__\" since this appears to be a redacted or placeholder name. To provide an accurate factual description covering its business activities, industry, and country of operation, I..."
+  },
+  {
+   "id": "00f96adf4335",
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "source": "rss:thehackernews",
+   "published": "2026-12-30T02:38:42+00:00",
+   "category": "breach",
+   "score": 33.0,
+   "cves": [],
+   "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the..."
+  },
+  {
+   "id": "2d719d7a17cc",
+   "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+   "url": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+   "source": "rss:darkreading",
+   "published": "2026-12-30T02:00:00+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach."
+  },
+  {
+   "id": "89d356dced50",
+   "title": "N0n claims Blue Cross Blue Shield of Arizona (US)",
+   "url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBBcml6b25hQE4wbg==",
+   "source": "ransomware.live",
+   "published": "2026-12-30T00:25:51.131584+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "health insurance · United States | Member records of a health insurer including full names, dates of birth, home addresses, phone numbers, subscriber IDs and member numbers; Claim records with claim numbers, provider names and provider IDs, service dates, billed, allowed and paid amounts; Full..."
+  },
+  {
+   "id": "930a497732c7",
+   "title": "N0n claims Blue Cross and Blue Shield of Texas (US)",
+   "url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgVGV4YXNATjBu",
+   "source": "ransomware.live",
+   "published": "2026-12-30T00:25:11.722135+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "health insurance · United States | A member record of a health insurer including full name, date of birth, member ID, subscriber ID, group and plan; A preferred contact record with email address, mobile phone and full street address; A medical claim with provider, NPI, CPT-coded service lines and..."
+  },
+  {
+   "id": "e758db5ec778",
+   "title": "N0n claims Blue Cross Blue Shield of Oklahoma (US)",
+   "url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBPa2xhaG9tYUBOMG4=",
+   "source": "ransomware.live",
+   "published": "2026-12-30T00:24:36.025944+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "health insurance · United States | A member record of a health insurer including full name, date of birth, member ID, subscriber ID and plan details; 40 claim records with claim type, providers, NPIs, service dates and billed and paid amounts; A health history summary and document with 28..."
+  },
+  {
+   "id": "dff7c108ec08",
+   "title": "N0n claims Blue Cross and Blue Shield of Montana (US)",
+   "url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgTW9udGFuYUBOMG4=",
+   "source": "ransomware.live",
+   "published": "2026-12-30T00:24:00.073717+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "health insurance · United States | Member records of a health insurer including full names, dates of birth, member ID numbers, group numbers and postal addresses; Medical claim records with provider names and NPIs, service dates and amounts; Explanation of Benefits and health history documents..."
+  },
+  {
+   "id": "4b022729f951",
+   "title": "lockbit5 claims studiodechiara.eu (IT)",
+   "url": "https://www.ransomware.live/id/c3R1ZGlvZGVjaGlhcmEuZXVAbG9ja2JpdDU=",
+   "source": "ransomware.live",
+   "published": "2026-12-29T23:52:02.802289+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Studio di consulenza fiscale,del lavoro , finanza agevolata e startup. I servizi sono rivolti a soci..."
+  },
+  {
+   "id": "b5611f0b5ef4",
+   "title": "Wasp claims Co-op Kyushu (JP)",
+   "url": "https://www.ransomware.live/id/Q28tb3AgS3l1c2h1QFdhc3A=",
+   "source": "ransomware.live",
+   "published": "2026-12-29T23:29:36.568844+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "[AI generated] N/A I don't have verified, reliable information about a specific company called \"Co-op Kyushu.\" While \"Co-op\" entities are common in Japan's consumer cooperative sector (retail, groceries, insurance, and services), often organized regionally, and Kyushu is a major island/region of..."
+  },
+  {
+   "id": "c434ebadb5e3",
+   "title": "2027 Dataleaks claims mccabes.com (US)",
+   "url": "https://www.ransomware.live/id/bWNjYWJlcy5jb21AMjAyNyBEYXRhbGVha3M=",
+   "source": "ransomware.live",
+   "published": "2026-12-29T23:20:58.863110+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "More info soon It seems like leadership decided not to continue discussions after holidays... Status: Published"
+  },
+  {
+   "id": "90a8652fad86",
+   "title": "2027 Dataleaks claims gpdgroup.com (US)",
+   "url": "https://www.ransomware.live/id/Z3BkZ3JvdXAuY29tQDIwMjcgRGF0YWxlYWtz",
+   "source": "ransomware.live",
+   "published": "2026-12-29T23:20:22.780303+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "1392 files. Disclosure would expose client project information, receivables, contractual arrangements, vendor relationships and employee access information. That could damage client confidence and attract scrutiny from clients, contractors, employees and competitors. Status: Published"
+  },
+  {
    "id": "1c432229f396",
    "title": "Happy 17th Birthday to KrebsOnSecurity.com",
    "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
    "source": "rss:krebsonsecurity",
    "published": "2026-12-29T23:17:21+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of..."
   },
@@ -31,7 +218,7 @@
    "source": "hn",
    "published": "2026-12-29T22:27:09+00:00",
    "category": "breach",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Hacker News: 10 points, 5 comments."
   },
@@ -42,9 +229,42 @@
    "source": "hn",
    "published": "2026-12-29T22:09:08+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 215 points, 134 comments."
+  },
+  {
+   "id": "dd06aa1cb877",
+   "title": "An Italian Hacker News by the creator of Redis",
+   "url": "https://macchinazero.com/",
+   "source": "hn",
+   "published": "2026-12-29T22:07:14+00:00",
+   "category": "other",
+   "score": 31.0,
+   "cves": [],
+   "summary": "Hacker News: 10 points, 1 comments."
+  },
+  {
+   "id": "0af9e6b304c3",
+   "title": "m3rx claims blendresorts.com (EG)",
+   "url": "https://www.ransomware.live/id/YmxlbmRyZXNvcnRzLmNvbUBtM3J4",
+   "source": "ransomware.live",
+   "published": "2026-12-29T22:05:54.985540+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "+20 221812828 , Blend Hotels and Resorts offers a diverse range of vacation experiences across multiple resorts, catering to families, couples, and wellness seekers. Their properties feature exceptional services, delightful cuisine, and a variety of activities, including water sports and spa..."
+  },
+  {
+   "id": "121904850b63",
+   "title": "Dark Project claims Dorsey Trailer (US)",
+   "url": "https://www.ransomware.live/id/RG9yc2V5IFRyYWlsZXJARGFyayBQcm9qZWN0",
+   "source": "ransomware.live",
+   "published": "2026-12-29T21:21:37.680531+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "About Dorsey Trailer Dorsey Trailer has been dedicated to manufacturing durable trailers for over 100 years, making it the fastest growing platform trailer manufacturer in the United States. The company offers a wide range of products including steel trailers, combo trailers, chip vans, and..."
   },
   {
    "id": "123f8b6c96a2",
@@ -53,7 +273,7 @@
    "source": "hn",
    "published": "2026-12-29T20:40:52+00:00",
    "category": "other",
-   "score": 36.0,
+   "score": 31.0,
    "cves": [],
    "summary": "Hacker News: 55 points, 36 comments."
   },
@@ -64,7 +284,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-29T20:36:45+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]"
   },
@@ -75,7 +295,7 @@
    "source": "ransomware.live",
    "published": "2026-12-29T20:22:31.162995+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "About Howard McCray Howard McCray is a manufacturer of commercial refrigeration products that specializes in product display solutions for various market segments including supermarkets, convenience stores, foodservice, education, and retail markets. With over 136 years of experience, the company..."
   },
@@ -86,7 +306,7 @@
    "source": "ransomware.live",
    "published": "2026-12-29T19:56:31.002506+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Greater Miami Convention & Visitors Bureau 8 Exchange OST files, more than 17,000 messagesextracted from five mailboxes (Dec 2025 - Dec 2026)2 live SQL databases, 5 Sage system databasesSage 300 ERP, 466 tables, 594,230 general ledger lines,147,647 supplier invoices, 58,465 customer..."
   },
@@ -97,7 +317,7 @@
    "source": "ransomware.live",
    "published": "2026-12-29T19:55:34.156673+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -108,7 +328,7 @@
    "source": "ransomware.live",
    "published": "2026-12-29T19:23:49.616661+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "Status: Pending U.S. Behavioral health insurance organization 1,856,831 Members with PII 478,374 Members with PHI 312 Mental health types 70,732 Mental health records 130,228 Substance addiction treatment 23,639 Substance addiction readmissions Deadline: 2027-01-02T18:00:00.000Z"
   },
@@ -871,7 +1091,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-29T07:00:55+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "In this interview with Help Net Security, Simo Kohonen, CEO at Defused, explains what his company has learned from watching AI agents attack its decoys. He covers the tells that give agents away, from repeated user-agent formats to unusual timing, and why one artefact alone can mislead defenders...."
   },
@@ -882,7 +1102,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-29T06:30:18+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "AI has found its way into everything from software development and penetration testing to vulnerability research and IT operations. In 2026, companies reported increased spending on AI security, concerns about employee use of AI tools, and challenges in determining how much autonomy to give these..."
   },
@@ -893,7 +1113,7 @@
    "source": "ransomware.live",
    "published": "2026-12-29T06:05:06.957714+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] N/A"
   },
@@ -904,7 +1124,7 @@
    "source": "ransomware.live",
    "published": "2026-12-29T06:04:36.063705+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] TriHealth is a nonprofit healthcare system based in Cincinnati, Ohio, United States. It operates hospitals, outpatient facilities, physician practices, and other medical services across the greater Cincinnati region. Formed as a joint operating agreement between Bethesda Inc. and..."
   },
@@ -915,7 +1135,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-29T06:00:41+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Straja is a security app designed to detect phishing attempts and online fraud. It is available for iOS, iPadOS, and Android. The company also offers a Chrome extension and web-based scanning tools. I tested the iPhone app. Getting started The Home screen presents a checklist for running a first..."
   },
@@ -926,7 +1146,7 @@
    "source": "hn",
    "published": "2026-12-29T05:58:34+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 10 points, 2 comments."
   },
@@ -937,7 +1157,7 @@
    "source": "hn",
    "published": "2026-12-29T05:47:47+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 134 points, 72 comments."
   },
@@ -948,7 +1168,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-29T05:30:17+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "The share of organizations where systems act automatically under human oversight during high-impact security incidents grew from 9% to 40% in a year, a survey of 302 U.S. cybersecurity leaders by threat intelligence company Anomali shows. Over the same period, humans went from holding primary..."
   },
@@ -959,7 +1179,7 @@
    "source": "rss:helpnetsecurity",
    "published": "2026-12-29T05:00:33+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Police, fire, EMS and 911 staff were more likely to name insider misuse than ransomware as their field’s biggest cybersecurity risk. Mark43 surveyed 472 of them across the United States. About one in five picked deliberate misuse by people who already have access. About one in ten picked..."
   },
@@ -970,7 +1190,7 @@
    "source": "ransomware.live",
    "published": "2026-12-29T04:54:57.997482+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "healthcare technology and clinical care platform · India | [PENDING EXPOSURE]"
   },
@@ -981,7 +1201,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-29T04:18:04+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted..."
   },
@@ -992,7 +1212,7 @@
    "source": "hn",
    "published": "2026-12-29T04:13:21+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 364 points, 186 comments."
   },
@@ -1003,7 +1223,7 @@
    "source": "hn",
    "published": "2026-12-29T04:10:38+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 14 points, 3 comments."
   },
@@ -1014,9 +1234,9 @@
    "source": "rss:thehackernews",
    "published": "2026-12-29T04:07:44+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
-   "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence..."
+   "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public..."
   },
   {
    "id": "94b0dd7a8d64",
@@ -1025,9 +1245,9 @@
    "source": "rss:thehackernews",
    "published": "2026-12-29T03:48:40+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
-   "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the..."
+   "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through..."
   },
   {
    "id": "fe77d07c53a1",
@@ -1036,9 +1256,9 @@
    "source": "rss:thehackernews",
    "published": "2026-12-29T03:36:54+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
-   "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of..."
+   "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two..."
   },
   {
    "id": "a5a3292bb060",
@@ -1047,7 +1267,7 @@
    "source": "hn",
    "published": "2026-12-29T03:28:32+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 69 points, 56 comments."
   },
@@ -1058,7 +1278,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-29T03:18:00+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too,..."
   },
@@ -1069,7 +1289,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-29T03:17:05+00:00",
    "category": "breach",
-   "score": 53.0,
+   "score": 50.0,
    "cves": [],
    "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users'..."
   },
@@ -1080,9 +1300,9 @@
    "source": "rss:thehackernews",
    "published": "2026-12-29T03:01:25+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
-   "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the..."
+   "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says..."
   },
   {
    "id": "3c00b8971fc8",
@@ -1091,7 +1311,7 @@
    "source": "ransomware.live",
    "published": "2026-12-29T01:02:34.582101+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] Standard Insurance, commonly known as Standard Insurance Company or \"The Standard,\" is a financial services provider based in the United States, headquartered in Portland, Oregon. It operates in the insurance and financial services industry, offering group and individual disability..."
   },
@@ -1139,11 +1359,11 @@
    "source": "kev",
    "published": "2026-12-29T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 55.0,
+   "score": 60.0,
    "cves": [
     "CVE-2020-15175"
    ],
-   "summary": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files..."
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are..."
   },
   {
    "id": "0b1415a13111",
@@ -5311,226 +5531,6 @@
    "score": 25.0,
    "cves": [],
    "summary": "Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem\" affecting two of its services."
-  },
-  {
-   "id": "d5c63fa59e9f",
-   "title": "Game marketplace itch.io discloses data breach affecting early users",
-   "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-   "source": "rss:bleepingcomputer",
-   "published": "2026-12-23T13:54:39+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]"
-  },
-  {
-   "id": "f820af7b4d9c",
-   "title": "Critical JSON.parse Vulnerability in Node.js",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
-   "source": "hn",
-   "published": "2026-12-23T13:52:40+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "Hacker News: 11 points, 0 comments."
-  },
-  {
-   "id": "52951a35796a",
-   "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
-   "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
-   "source": "rss:securityweek",
-   "published": "2026-12-23T13:49:52+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek ."
-  },
-  {
-   "id": "d42adcb803fc",
-   "title": "Undocumented Hacker News Features",
-   "url": "https://github.com/minimaxir/hacker-news-undocumented",
-   "source": "hn",
-   "published": "2026-12-23T13:18:34+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 460 points, 142 comments."
-  },
-  {
-   "id": "09d44830e466",
-   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-   "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-   "source": "rss:thehackernews",
-   "published": "2026-12-23T12:56:04+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve..."
-  },
-  {
-   "id": "56c3806de4bc",
-   "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-   "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-   "source": "rss:thehackernews",
-   "published": "2026-12-23T12:16:48+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces..."
-  },
-  {
-   "id": "f8548b41fbc0",
-   "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-   "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-   "source": "rss:thehackernews",
-   "published": "2026-12-23T12:09:21+00:00",
-   "category": "breach",
-   "score": 50.0,
-   "cves": [],
-   "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers...."
-  },
-  {
-   "id": "954ac1a8472d",
-   "title": "qilin claims OMS GROUP (DE)",
-   "url": "https://www.ransomware.live/id/T01TIEdST1VQQHFpbGlu",
-   "source": "ransomware.live",
-   "published": "2026-12-23T11:58:47.395420+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "N/A"
-  },
-  {
-   "id": "f10ed9344a11",
-   "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-   "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-   "source": "rss:securityweek",
-   "published": "2026-12-23T11:49:58+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek ."
-  },
-  {
-   "id": "08dce0da6b43",
-   "title": "Why Helpdesk Verification Has to Work Both Ways",
-   "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-   "source": "rss:thehackernews",
-   "published": "2026-12-23T11:43:04+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send? Add the time..."
-  },
-  {
-   "id": "519f96845a14",
-   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-   "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-   "source": "rss:thehackernews",
-   "published": "2026-12-23T11:41:17+00:00",
-   "category": "supply-chain",
-   "score": 40.0,
-   "cves": [],
-   "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital..."
-  },
-  {
-   "id": "153121eda8d6",
-   "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
-   "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
-   "source": "hn",
-   "published": "2026-12-23T11:41:05+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "Hacker News: 35 points, 45 comments."
-  },
-  {
-   "id": "9d0636cf7109",
-   "title": "rhysida claims Chesterfield Township Police Department (US)",
-   "url": "https://www.ransomware.live/id/Q2hlc3RlcmZpZWxkIFRvd25zaGlwIFBvbGljZSBEZXBhcnRtZW50QHJoeXNpZGE=",
-   "source": "ransomware.live",
-   "published": "2026-12-23T11:04:03.829571+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Chesterfield Township Police Department 114,142 files, 1.84 TB.Full Social Security Numbers: 52,290 in the CAD call database and13,248 in the master person index - 65,538 records in total, plus SSNs inhiring forms and college transcripts (some unmasked).Dates of birth: 802,241. Driver licences:..."
-  },
-  {
-   "id": "c9f8d6204f9d",
-   "title": "aurora claims DVA International GmbH (DE)",
-   "url": "https://www.ransomware.live/id/RFZBIEludGVybmF0aW9uYWwgR21iSEBhdXJvcmE=",
-   "source": "ransomware.live",
-   "published": "2026-12-23T10:52:53.128103+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[manufacturer] DVA Group — legally DVA International GmbH, commercial register HRB 100926 of the Hamburg District Court, VAT ID DE814886292 — is a family-owned global chemical company founded in 1968 by Detlef von Appen and headquartered at Valentinskamp 70 / EMPORIO, 20355 Hamburg, Germany,..."
-  },
-  {
-   "id": "7522d83c641e",
-   "title": "Financial services giant Voya discloses data breach affecting advisors",
-   "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-   "source": "rss:bleepingcomputer",
-   "published": "2026-12-23T10:40:05+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]"
-  },
-  {
-   "id": "a6a7ee3ff325",
-   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-   "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-   "source": "rss:thehackernews",
-   "published": "2026-12-23T10:00:46+00:00",
-   "category": "other",
-   "score": 28.0,
-   "cves": [],
-   "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those..."
-  },
-  {
-   "id": "71c5120d350a",
-   "title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
-   "url": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
-   "source": "rss:helpnetsecurity",
-   "published": "2026-12-23T09:58:27+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Two Frenchmen accused of hacking companies under the ShinyHunters name and founding BreachForums have been charged in the US. Adel Zohair El Mainy, 23, of Bolbec, and Rafael Lenoir, 27, of Valdalliere, were indicted by a grand jury in December 2025, and the indictment was unsealed on Monday...."
-  },
-  {
-   "id": "d3a3e5ab2840",
-   "title": "aurora claims BI Management GmbH (DE)",
-   "url": "https://www.ransomware.live/id/QkkgTWFuYWdlbWVudCBHbWJIQGF1cm9yYQ==",
-   "source": "ransomware.live",
-   "published": "2026-12-23T09:44:22.276462+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[it] BA – Gebäude-, Bau- und Immobilienmanagement GmbH (\"GBI\") — a Nürnberg-based property, construction and facility-management company founded in January 2001 as a 100 % subsidiary of the Bundesagentur für Arbeit (German Federal Employment Agency), with its registered office at..."
-  },
-  {
-   "id": "e7dcba7f02f4",
-   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-   "source": "rss:bleepingcomputer",
-   "published": "2026-12-23T09:34:17+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]"
-  },
-  {
-   "id": "acfc40fa1b64",
-   "title": "Falcon claims Adecco Group AG (CH)",
-   "url": "https://www.ransomware.live/id/QWRlY2NvIEdyb3VwIEFHQEZhbGNvbg==",
-   "source": "ransomware.live",
-   "published": "2026-12-23T09:22:33.538527+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Industrials - (SIX: ADEN) - You have now been given a final deadline to reach out to our Tox. Failure to respond will result in the publication of your data.Consider this your final warning."
   }
  ]
 }
