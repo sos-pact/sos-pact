@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T21:34:17.171420+00:00",
+ "generated": "2026-12-31T01:57:32.019342+00:00",
  "count": 500,
  "items": [
   {
@@ -12,6 +12,28 @@
    "score": 11.0,
    "cves": [],
    "summary": "Know_Your_Attack_EL.jpg"
+  },
+  {
+   "id": "928245ecb2eb",
+   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "source": "rss:thehackernews",
+   "published": "2026-12-31T01:14:13+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites...."
+  },
+  {
+   "id": "baa8130d8f5e",
+   "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+   "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+   "source": "rss:therecord",
+   "published": "2026-12-30T22:00:00+00:00",
+   "category": "vulnerability",
+   "score": 28.0,
+   "cves": [],
+   "summary": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption."
   },
   {
    "id": "2452f088b6f0",
@@ -51,6 +73,28 @@
    "summary": "Bulletin ID: 2026-241-AWS Publication Date: 12/30/2026 12:30 PM PST Description: The OpenSearch Security Plugin is the open-source plugin that provides fine-grained access control, including Document-Level Security (DLS), for OpenSearch and Amazon OpenSearch Service. We identified CVE-2026-156607,..."
   },
   {
+   "id": "020dfb0e4797",
+   "title": "BrainCipher claims arnamarketing.com (BR)",
+   "url": "https://www.ransomware.live/id/YXJuYW1hcmtldGluZy5jb21AQnJhaW5DaXBoZXI=",
+   "source": "ransomware.live",
+   "published": "2026-12-30T20:51:20.641543+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] N/A I don't have reliable, verified information about a company at \"arnamarketing.com.\" Rather than speculate about a specific business entity—including details like its operations, industry positioning, or country—I'd be providing fabricated information, which isn't appropriate..."
+  },
+  {
+   "id": "3c9772895b98",
+   "title": "rhysida claims US Conec (US)",
+   "url": "https://www.ransomware.live/id/VVMgQ29uZWNAcmh5c2lkYQ==",
+   "source": "ransomware.live",
+   "published": "2026-12-30T20:39:46.160241+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "US Conec 3,787,887, 4.3 TB1. Employee PII.Full names, Social Security numbers, dates of birth, home addresses, salaries, gender, and bonus targets.2. Identity documents.I-9 forms, W-4 forms, copies of driver licenses and Social Security cards, passports, marriage licenses.3. Medical and HR..."
+  },
+  {
    "id": "1571de6fbb80",
    "title": "Zoho breached, leaking customer data",
    "url": "https://www.zoho.com/blog/general/security-notice.html",
@@ -81,7 +125,7 @@
    "source": "rss:therecord",
    "published": "2026-12-30T19:55:00+00:00",
    "category": "breach",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [],
    "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6."
   },
@@ -92,7 +136,7 @@
    "source": "rss:aws-security-bulletins",
    "published": "2026-12-30T19:43:52+00:00",
    "category": "vulnerability",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [
     "CVE-2026-151871"
    ],
@@ -105,9 +149,42 @@
    "source": "rss:therecord",
    "published": "2026-12-30T18:30:00+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country."
+  },
+  {
+   "id": "73a08389f7b6",
+   "title": "qilin claims Berger Logistik (DE)",
+   "url": "https://www.ransomware.live/id/QmVyZ2VyIExvZ2lzdGlrQHFpbGlu",
+   "source": "ransomware.live",
+   "published": "2026-12-30T18:23:43.948822+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "N/A"
+  },
+  {
+   "id": "972a9804d41d",
+   "title": "qilin claims Amerilodge Group (US)",
+   "url": "https://www.ransomware.live/id/QW1lcmlsb2RnZSBHcm91cEBxaWxpbg==",
+   "source": "ransomware.live",
+   "published": "2026-12-30T18:23:06.926892+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "N/A"
+  },
+  {
+   "id": "5fee14d66ed4",
+   "title": "qilin claims National Beverage (US)",
+   "url": "https://www.ransomware.live/id/TmF0aW9uYWwgQmV2ZXJhZ2VAcWlsaW4=",
+   "source": "ransomware.live",
+   "published": "2026-12-30T18:22:27.298594+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "N/A"
   },
   {
    "id": "b9c9d8f8d616",
@@ -116,9 +193,20 @@
    "source": "hn",
    "published": "2026-12-30T18:16:55+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 14 points, 11 comments."
+  },
+  {
+   "id": "0c4e958c7352",
+   "title": "Red John claims Exodus",
+   "url": "https://www.ransomware.live/id/RXhvZHVzQFJlZCBKb2hu",
+   "source": "ransomware.live",
+   "published": "2026-12-30T18:07:35.710745+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "[RJ-016] We did not reach out to Exodus because we do not think this data is worth much to people other than researchers and blockchain analysts. 855,855 orders, 2017-09-27 to 2026-12-26 751,223 complete, 83,605 expired, 18,261 failed, 2,399 in progress, 182 refunded, 169 delayed, 16 without..."
   },
   {
    "id": "a506c2f9d32f",
@@ -127,7 +215,7 @@
    "source": "rss:securityweek",
    "published": "2026-12-30T17:34:33+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek ."
   },
@@ -138,9 +226,9 @@
    "source": "hn",
    "published": "2026-12-30T16:38:42+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 47 points, 7 comments."
+   "summary": "Hacker News: 123 points, 41 comments."
   },
   {
    "id": "1022437d4f4f",
@@ -149,7 +237,7 @@
    "source": "hn",
    "published": "2026-12-30T16:32:34+00:00",
    "category": "other",
-   "score": 36.0,
+   "score": 31.0,
    "cves": [],
    "summary": "Hacker News: 18 points, 4 comments."
   },
@@ -160,7 +248,7 @@
    "source": "rss:github-security-blog",
    "published": "2026-12-30T16:00:00+00:00",
    "category": "other",
-   "score": 36.0,
+   "score": 31.0,
    "cves": [],
    "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog ."
   },
@@ -171,7 +259,7 @@
    "source": "rss:sans-isc",
    "published": "2026-12-30T15:45:03+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J!"
   },
@@ -255,6 +343,17 @@
    "score": 28.0,
    "cves": [],
    "summary": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research."
+  },
+  {
+   "id": "f7f9a7d50682",
+   "title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+   "url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+   "source": "rss:ncsc-uk",
+   "published": "2026-12-30T12:00:00+00:00",
+   "category": "advisory",
+   "score": 18.0,
+   "cves": [],
+   "summary": "NCSC CEO Richard Horne reinforces the importance of urgent action on post-quantum cryptography migration following an update from US advisory."
   },
   {
    "id": "1f9dbd873b93",
@@ -615,7 +714,7 @@
    "source": "ransomware.live",
    "published": "2026-12-30T00:25:51.131584+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "health insurance · United States | Member records of a health insurer including full names, dates of birth, home addresses, phone numbers, subscriber IDs and member numbers; Claim records with claim numbers, provider names and provider IDs, service dates, billed, allowed and paid amounts; Full..."
   },
@@ -626,7 +725,7 @@
    "source": "ransomware.live",
    "published": "2026-12-30T00:25:11.722135+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "health insurance · United States | A member record of a health insurer including full name, date of birth, member ID, subscriber ID, group and plan; A preferred contact record with email address, mobile phone and full street address; A medical claim with provider, NPI, CPT-coded service lines and..."
   },
@@ -637,7 +736,7 @@
    "source": "ransomware.live",
    "published": "2026-12-30T00:24:36.025944+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "health insurance · United States | A member record of a health insurer including full name, date of birth, member ID, subscriber ID and plan details; 40 claim records with claim type, providers, NPIs, service dates and billed and paid amounts; A health history summary and document with 28..."
   },
@@ -648,7 +747,7 @@
    "source": "ransomware.live",
    "published": "2026-12-30T00:24:00.073717+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "health insurance · United States | Member records of a health insurer including full names, dates of birth, member ID numbers, group numbers and postal addresses; Medical claim records with provider names and NPIs, service dates and amounts; Explanation of Benefits and health history documents..."
   },
@@ -659,7 +758,7 @@
    "source": "kev",
    "published": "2026-12-30T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2026-107101",
     "CVE-2026-107105",
@@ -674,7 +773,7 @@
    "source": "kev",
    "published": "2026-12-30T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2026-149566"
    ],
@@ -687,7 +786,7 @@
    "source": "kev",
    "published": "2026-12-30T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2026-107101",
     "CVE-2026-107105",
@@ -702,7 +801,7 @@
    "source": "kev",
    "published": "2026-12-30T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2026-107101",
     "CVE-2026-107105",
@@ -717,7 +816,7 @@
    "source": "kev",
    "published": "2026-12-30T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2026-94182"
    ],
@@ -730,7 +829,7 @@
    "source": "kev",
    "published": "2026-12-30T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2026-160616"
    ],
@@ -743,7 +842,7 @@
    "source": "kev",
    "published": "2026-12-30T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2026-160618"
    ],
@@ -756,7 +855,7 @@
    "source": "kev",
    "published": "2026-12-30T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2026-160619"
    ],
@@ -769,7 +868,7 @@
    "source": "ransomware.live",
    "published": "2026-12-29T23:52:02.802289+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Studio di consulenza fiscale,del lavoro , finanza agevolata e startup. I servizi sono rivolti a soci..."
   },
@@ -780,7 +879,7 @@
    "source": "ransomware.live",
    "published": "2026-12-29T23:29:36.568844+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] N/A I don't have verified, reliable information about a specific company called \"Co-op Kyushu.\" While \"Co-op\" entities are common in Japan's consumer cooperative sector (retail, groceries, insurance, and services), often organized regionally, and Kyushu is a major island/region of..."
   },
@@ -791,7 +890,7 @@
    "source": "ransomware.live",
    "published": "2026-12-29T23:20:58.863110+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "More info soon It seems like leadership decided not to continue discussions after holidays... Status: Published"
   },
@@ -802,7 +901,7 @@
    "source": "ransomware.live",
    "published": "2026-12-29T23:20:22.780303+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "1392 files. Disclosure would expose client project information, receivables, contractual arrangements, vendor relationships and employee access information. That could damage client confidence and attract scrutiny from clients, contractors, employees and competitors. Status: Published"
   },
@@ -813,7 +912,7 @@
    "source": "rss:krebsonsecurity",
    "published": "2026-12-29T23:17:21+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of..."
   },
@@ -824,7 +923,7 @@
    "source": "hn",
    "published": "2026-12-29T22:27:09+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "Hacker News: 10 points, 5 comments."
   },
@@ -835,7 +934,7 @@
    "source": "hn",
    "published": "2026-12-29T22:09:08+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 215 points, 134 comments."
   },
@@ -846,7 +945,7 @@
    "source": "hn",
    "published": "2026-12-29T22:07:14+00:00",
    "category": "other",
-   "score": 31.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Hacker News: 10 points, 1 comments."
   },
@@ -857,7 +956,7 @@
    "source": "ransomware.live",
    "published": "2026-12-29T22:05:54.985540+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "+20 221812828 , Blend Hotels and Resorts offers a diverse range of vacation experiences across multiple resorts, catering to families, couples, and wellness seekers. Their properties feature exceptional services, delightful cuisine, and a variety of activities, including water sports and spa..."
   },
@@ -1943,7 +2042,7 @@
    "cves": [
     "CVE-2026-161211"
    ],
-   "summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker..."
+   "summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the..."
   },
   {
    "id": "c04dea6c3f9c",
@@ -1956,7 +2055,7 @@
    "cves": [
     "CVE-2026-52728"
    ],
-   "summary": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server..."
+   "summary": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the..."
   },
   {
    "id": "958ed86e7908",
@@ -1982,7 +2081,7 @@
    "cves": [
     "CVE-2026-149358"
    ],
-   "summary": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and..."
+   "summary": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data,..."
   },
   {
    "id": "a9ee84360139",
@@ -5464,105 +5563,6 @@
    "score": 8.0,
    "cves": [],
    "summary": "[AI generated] Lancer Insurance Company is a U.S.-based specialty insurance provider headquartered in Long Beach, New York. It operates within the insurance industry, focusing primarily on commercial transportation coverage, including limousine, livery, bus, and motorcoach operators. The company..."
-  },
-  {
-   "id": "e455d2de8ef7",
-   "title": "everest claims Department of Environmental Protection",
-   "url": "https://www.ransomware.live/id/RGVwYXJ0bWVudCBvZiBFbnZpcm9ubWVudGFsIFByb3RlY3Rpb25AZXZlcmVzdA==",
-   "source": "ransomware.live",
-   "published": "2026-12-24T03:34:52.842617+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A"
-  },
-  {
-   "id": "97be6caa0788",
-   "title": "everest claims CNC Catastrophe & National Claims",
-   "url": "https://www.ransomware.live/id/Q05DIENhdGFzdHJvcGhlICYgTmF0aW9uYWwgQ2xhaW1zQGV2ZXJlc3Q=",
-   "source": "ransomware.live",
-   "published": "2026-12-24T01:47:42.909345+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A I don't have reliable, verified information about a company specifically named \"CNC Catastrophe & National Claims.\" I don't want to fabricate details about its operations, industry specifics, or country of operation, as this could provide inaccurate threat intelligence. If you..."
-  },
-  {
-   "id": "2d896735c080",
-   "title": "everest claims COMPEX",
-   "url": "https://www.ransomware.live/id/Q09NUEVYQGV2ZXJlc3Q=",
-   "source": "ransomware.live",
-   "published": "2026-12-24T01:47:06.174309+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A I don't have reliable, verifiable information about a specific company named \"COMPEX\" that would allow me to confidently identify which organization you're referring to, as this name could correspond to multiple distinct companies across different countries and industries (such..."
-  },
-  {
-   "id": "9311a106d3dc",
-   "title": "everest claims MCMC (MY)",
-   "url": "https://www.ransomware.live/id/TUNNQ0BldmVyZXN0",
-   "source": "ransomware.live",
-   "published": "2026-12-24T01:46:29.118586+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A \"MCMC\" is an ambiguous identifier that could refer to multiple distinct entities, such as the Malaysian Communications and Multimedia Commission (a government regulatory body), or various smaller private companies using this acronym. Without additional context (such as a..."
-  },
-  {
-   "id": "2b682e796b3a",
-   "title": "everest claims Bordas & Bordas",
-   "url": "https://www.ransomware.live/id/Qm9yZGFzICYgQm9yZGFzQGV2ZXJlc3Q=",
-   "source": "ransomware.live",
-   "published": "2026-12-24T01:45:52.656483+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A"
-  },
-  {
-   "id": "d5d557a83253",
-   "title": "everest claims Reddy Neumann Brown PC",
-   "url": "https://www.ransomware.live/id/UmVkZHkgTmV1bWFubiBCcm93biBQQ0BldmVyZXN0",
-   "source": "ransomware.live",
-   "published": "2026-12-24T01:45:16.803561+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] Reddy Neumann Brown PC is a U.S.-based law firm specializing in business immigration law. Headquartered in Houston, Texas, the firm assists companies and individuals with employment-based visas, including H-1B, L-1, PERM labor certification, and green card processes. It primarily..."
-  },
-  {
-   "id": "74754a25cbd2",
-   "title": "everest claims Pacific Coast Title Company",
-   "url": "https://www.ransomware.live/id/UGFjaWZpYyBDb2FzdCBUaXRsZSBDb21wYW55QGV2ZXJlc3Q=",
-   "source": "ransomware.live",
-   "published": "2026-12-24T01:44:39.447539+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] Pacific Coast Title Company is a title insurance and escrow services provider operating in the United States, primarily serving California and surrounding western states. It belongs to the real estate and financial services industry, offering title searches, title insurance..."
-  },
-  {
-   "id": "18289ef364b5",
-   "title": "everest claims Southern Oak Insurance",
-   "url": "https://www.ransomware.live/id/U291dGhlcm4gT2FrIEluc3VyYW5jZUBldmVyZXN0",
-   "source": "ransomware.live",
-   "published": "2026-12-24T01:44:02.407920+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] Southern Oak Insurance is a property and casualty insurance company based in the United States, specifically headquartered in Florida. It primarily provides homeowners insurance coverage to residential customers, focusing on property insurance within the Florida market. The company..."
-  },
-  {
-   "id": "66f4436b2074",
-   "title": "everest claims Column Case Management",
-   "url": "https://www.ransomware.live/id/Q29sdW1uIENhc2UgTWFuYWdlbWVudEBldmVyZXN0",
-   "source": "ransomware.live",
-   "published": "2026-12-24T01:43:24.796033+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "[AI generated] N/A"
   }
  ]
 }
