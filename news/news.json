@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T17:11:09.064604+00:00",
+ "generated": "2026-12-31T22:40:10.090980+00:00",
  "count": 500,
  "items": [
   {
@@ -14,13 +14,57 @@
    "summary": "Know_Your_Attack_EL.jpg"
   },
   {
+   "id": "d4ba8511066d",
+   "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+   "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+   "source": "hn",
+   "published": "2026-12-31T19:00:34+00:00",
+   "category": "other",
+   "score": 36.0,
+   "cves": [],
+   "summary": "Hacker News: 289 points, 168 comments."
+  },
+  {
+   "id": "1c63bb2026f3",
+   "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
+   "url": "https://packages.ubuntu.com/",
+   "source": "hn",
+   "published": "2026-12-31T18:04:40+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 113 points, 51 comments."
+  },
+  {
+   "id": "d239e8d99d07",
+   "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+   "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+   "source": "rss:theregister-security",
+   "published": "2026-12-31T17:17:01+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Sorry, security teams: You've got a lot of work to do"
+  },
+  {
+   "id": "30187ccd16f8",
+   "title": "Kodot claims medsimple.com (BR)",
+   "url": "https://www.ransomware.live/id/bWVkc2ltcGxlLmNvbUBLb2RvdA==",
+   "source": "ransomware.live",
+   "published": "2026-12-31T16:53:41.490085+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "MedSimple.com is a Brazilian medical education platform that provides study resources for medical students, including question banks, flashcards, recorded lectures, and exam preparation materials. It focuses on helping students learn medical subjects and prepare for residency exams. This database..."
+  },
+  {
    "id": "2e9aca048868",
    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
    "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
    "source": "rss:bleepingcomputer",
    "published": "2026-12-31T16:14:11+00:00",
    "category": "breach",
-   "score": 58.0,
+   "score": 53.0,
    "cves": [],
    "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]"
   },
@@ -31,7 +75,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-31T15:49:47+00:00",
    "category": "breach",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]"
   },
@@ -42,7 +86,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-31T15:17:26+00:00",
    "category": "breach",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [],
    "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted..."
   },
@@ -53,7 +97,7 @@
    "source": "hn",
    "published": "2026-12-31T15:09:57+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 13 points, 0 comments."
   },
@@ -64,7 +108,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-31T14:45:30+00:00",
    "category": "breach",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]"
   },
@@ -75,7 +119,7 @@
    "source": "rss:therecord",
    "published": "2026-12-31T14:37:00+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Italian luxury brands."
   },
@@ -86,9 +130,20 @@
    "source": "rss:darkreading",
    "published": "2026-12-31T14:30:54+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "analytics-andreypopov-getty-2264719422.jpg"
+  },
+  {
+   "id": "8340b9d30995",
+   "title": "Large Indian ad network may have exposed users to iPhone malware",
+   "url": "https://www.infohawk.com/news/2026-12-30-adgebra-iphone-malware",
+   "source": "hn",
+   "published": "2026-12-31T14:15:16+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 10 points, 0 comments."
   },
   {
    "id": "47994833469a",
@@ -97,7 +152,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-31T14:00:00+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year."
   },
@@ -108,7 +163,7 @@
    "source": "ransomware.live",
    "published": "2026-12-31T13:03:16.513362+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "WorkWell provides comprehensive occupational medicine solutions."
   },
@@ -119,7 +174,7 @@
    "source": "rss:sans-isc",
    "published": "2026-12-31T12:39:55+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the SANS.edu college will end at the end of the year. I would like to take a moment to explain why and how the Internet Storm Center will move forward."
   },
@@ -130,7 +185,7 @@
    "source": "ransomware.live",
    "published": "2026-12-31T12:39:01.645962+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "+61 294764568 , Profile Australia is the leading online destination for photo frames, albums, and wall art in Australia, established in 1977. The company specializes in high-quality timber photo frames and offers a wide range of products including various styles of frames, photo albums, and..."
   },
@@ -141,7 +196,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-31T11:54:01+00:00",
    "category": "vulnerability",
-   "score": 53.0,
+   "score": 48.0,
    "cves": [],
    "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions..."
   },
@@ -420,7 +475,7 @@
    "source": "ransomware.live",
    "published": "2026-12-30T22:31:21.027244+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Openly is a Boston-based home insurance company founded in 2017 that offers homeowners policies through independent insurance agents. It is privately held and partners with unaffiliated insurers that underwrite its policies."
   },
@@ -431,7 +486,7 @@
    "source": "hn",
    "published": "2026-12-30T22:16:10+00:00",
    "category": "other",
-   "score": 31.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Hacker News: 10 points, 7 comments."
   },
@@ -442,7 +497,7 @@
    "source": "rss:therecord",
    "published": "2026-12-30T22:00:00+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption."
   },
@@ -453,7 +508,7 @@
    "source": "rss:stepsecurity",
    "published": "2026-12-30T21:31:39+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "ByteDance patched UI-TARS on December 30. We broke out of the patched MCP filesystem server the same day, using a Git repo to read an SSH key and overwrite .zshrc."
   },
@@ -464,7 +519,7 @@
    "source": "rss:stepsecurity",
    "published": "2026-12-30T21:14:41+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [
     "CVE-2026-157312"
    ],
@@ -477,11 +532,11 @@
    "source": "rss:aws-security-bulletins",
    "published": "2026-12-30T20:57:17+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [
     "CVE-2026-156607"
    ],
-   "summary": "Bulletin ID: 2026-241-AWS Publication Date: 12/30/2026 12:30 PM PST Description: The OpenSearch Security Plugin is the open-source plugin that provides fine-grained access control, including Document-Level Security (DLS), for OpenSearch and Amazon OpenSearch Service. We identified CVE-2026-156607,..."
+   "summary": "Bulletin ID: 2026-241-AWS Publication Date: 12/30/2026 12:30 PM PST Description: The OpenSearch Security Plugin is the open-source plugin that provides fine-grained access control, including Document-Level Security (DLS), for OpenSearch and Amazon OpenSearch Service. We identified..."
   },
   {
    "id": "020dfb0e4797",
@@ -490,7 +545,7 @@
    "source": "ransomware.live",
    "published": "2026-12-30T20:51:20.641543+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] N/A I don't have reliable, verified information about a company at \"arnamarketing.com.\" Rather than speculate about a specific business entity—including details like its operations, industry positioning, or country—I'd be providing fabricated information, which isn't appropriate..."
   },
@@ -501,7 +556,7 @@
    "source": "ransomware.live",
    "published": "2026-12-30T20:39:46.160241+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "US Conec 3,787,887, 4.3 TB1. Employee PII.Full names, Social Security numbers, dates of birth, home addresses, salaries, gender, and bonus targets.2. Identity documents.I-9 forms, W-4 forms, copies of driver licenses and Social Security cards, passports, marriage licenses.3. Medical and HR..."
   },
@@ -512,7 +567,7 @@
    "source": "hn",
    "published": "2026-12-30T20:27:09+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "Hacker News: 11 points, 0 comments."
   },
@@ -523,11 +578,11 @@
    "source": "rss:aws-security-bulletins",
    "published": "2026-12-30T20:05:33+00:00",
    "category": "vulnerability",
-   "score": 40.0,
+   "score": 25.0,
    "cves": [
     "CVE-2026-156608"
    ],
-   "summary": "Bulletin ID: 2026-240-AWS Publication Date: 12/30/2026 12:00 PM PST Description: The Amazon Q Business browser extension is a browser add-on for Chrome and Firefox that lets enterprise users interact with their organization's Amazon Q Business web experience from the browser sidebar. We identified..."
+   "summary": "Bulletin ID: 2026-240-AWS Publication Date: 12/30/2026 12:00 PM PST Description: The Amazon Q Business browser extension is a browser add-on for Chrome and Firefox that lets enterprise users interact with their organization's Amazon Q Business web experience from the browser sidebar. We..."
   },
   {
    "id": "a0d692c8718f",
@@ -536,7 +591,7 @@
    "source": "rss:therecord",
    "published": "2026-12-30T19:55:00+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6."
   },
@@ -547,7 +602,7 @@
    "source": "rss:aws-security-bulletins",
    "published": "2026-12-30T19:43:52+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [
     "CVE-2026-151871"
    ],
@@ -560,7 +615,7 @@
    "source": "rss:therecord",
    "published": "2026-12-30T18:30:00+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country."
   },
@@ -571,7 +626,7 @@
    "source": "ransomware.live",
    "published": "2026-12-30T18:23:43.948822+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -582,7 +637,7 @@
    "source": "ransomware.live",
    "published": "2026-12-30T18:23:06.926892+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -593,7 +648,7 @@
    "source": "ransomware.live",
    "published": "2026-12-30T18:22:27.298594+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "N/A"
   },
@@ -604,7 +659,7 @@
    "source": "hn",
    "published": "2026-12-30T18:16:55+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 14 points, 11 comments."
   },
@@ -615,7 +670,7 @@
    "source": "ransomware.live",
    "published": "2026-12-30T18:07:35.710745+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[RJ-016] We did not reach out to Exodus because we do not think this data is worth much to people other than researchers and blockchain analysts. 855,855 orders, 2017-09-27 to 2026-12-26 751,223 complete, 83,605 expired, 18,261 failed, 2,399 in progress, 182 refunded, 169 delayed, 16 without..."
   },
@@ -626,7 +681,7 @@
    "source": "rss:securityweek",
    "published": "2026-12-30T17:34:33+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek ."
   },
@@ -5510,61 +5565,6 @@
    "score": 60.0,
    "cves": [],
    "summary": "Two Adoptium bot accounts pushed workflows that exposed release secrets in public GitHub Actions logs, reached Azure, and re-signed a Temurin marketplace listing. Who is exposed and what to do."
-  },
-  {
-   "id": "40b889210cae",
-   "title": "Falcon claims Conduent Incorporated (US)",
-   "url": "https://www.ransomware.live/id/Q29uZHVlbnQgSW5jb3Jwb3JhdGVkQEZhbGNvbg==",
-   "source": "ransomware.live",
-   "published": "2026-12-24T17:22:03.341524+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Technology - (NASDAQ: CNDT) - You have now been given a final deadline to reach out to our Tox. Failure to respond will result in the publication of your data.Consider this your final warning."
-  },
-  {
-   "id": "7c332bec9a91",
-   "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
-   "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
-   "source": "hn",
-   "published": "2026-12-24T17:17:48+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 59 points, 17 comments."
-  },
-  {
-   "id": "166a737e5ca3",
-   "title": "Apply mitigations now for this unpatched Windows SMB bug",
-   "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
-   "source": "rss:theregister-security",
-   "published": "2026-12-24T16:48:25+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "Publicly disclosed, but no known exploitation - yet"
-  },
-  {
-   "id": "140ca5540cdf",
-   "title": "SilentRansomGroup claims R...",
-   "url": "https://www.ransomware.live/id/Ui4uLkBTaWxlbnRSYW5zb21Hcm91cA==",
-   "source": "ransomware.live",
-   "published": "2026-12-24T16:48:21.280991+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Redacted entry - full company name pending disclosure (FULL DATA TIMER active)."
-  },
-  {
-   "id": "680558a82457",
-   "title": "Redwire claims Premier Inc (US)",
-   "url": "https://www.ransomware.live/id/UHJlbWllciBJbmNAUmVkd2lyZQ==",
-   "source": "ransomware.live",
-   "published": "2026-12-24T16:32:57.643770+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Status: Pending | Leak date: 2026-12-26 15:49 UTC Premier Inc is one of the largest healthcare group purchasing organizations in the United States (premierinc.com, $1.3B revenue) We hold a substantial portion of their continuing-education database: approximately 345,000 healthcare professional..."
   }
  ]
 }
