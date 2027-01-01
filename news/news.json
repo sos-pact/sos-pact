@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T22:40:10.090980+00:00",
+ "generated": "2027-01-01T03:16:14.732624+00:00",
  "count": 500,
  "items": [
   {
@@ -14,13 +14,90 @@
    "summary": "Know_Your_Attack_EL.jpg"
   },
   {
+   "id": "888326b900ea",
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "source": "rss:thehackernews",
+   "published": "2027-01-01T02:03:26+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI..."
+  },
+  {
+   "id": "148a50ec16e5",
+   "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+   "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+   "source": "hn",
+   "published": "2027-01-01T01:24:45+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 11 points, 0 comments."
+  },
+  {
+   "id": "fa35ced1d3e0",
+   "title": "AI isn't out of control. Its CEOs are",
+   "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+   "source": "hn",
+   "published": "2027-01-01T01:20:18+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 86 points, 18 comments."
+  },
+  {
+   "id": "f43e0f06f9a0",
+   "title": "40k ChatGPT credits vanished eight hours before the end of 2026",
+   "url": "https://news.ycombinator.com/item?id=51140704",
+   "source": "hn",
+   "published": "2027-01-01T00:19:34+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 11 points, 8 comments."
+  },
+  {
+   "id": "acba748c5fa1",
+   "title": "Hackers race to exploit newly found iPhone flaws",
+   "url": "https://www.rnz.co.nz/news/business/3397220/hackers-race-to-exploit-newly-found-iphone-flaws",
+   "source": "hn",
+   "published": "2026-12-31T23:50:27+00:00",
+   "category": "vulnerability",
+   "score": 28.0,
+   "cves": [],
+   "summary": "Hacker News: 17 points, 3 comments."
+  },
+  {
+   "id": "4c6ab9431c9c",
+   "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+   "url": "https://news.ycombinator.com/item?id=51139671",
+   "source": "hn",
+   "published": "2026-12-31T22:33:02+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 325 points, 243 comments."
+  },
+  {
+   "id": "dc22ac8da0e4",
+   "title": "iah6477 claims freshedgefood (US)",
+   "url": "https://www.ransomware.live/id/ZnJlc2hlZGdlZm9vZEBpYWg2NDc3",
+   "source": "ransomware.live",
+   "published": "2026-12-31T20:57:26.989197+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Size: 349.6 GiB"
+  },
+  {
    "id": "d4ba8511066d",
    "title": "Every new Democrat in the House has campaign money from people at Anthropic",
    "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
    "source": "hn",
    "published": "2026-12-31T19:00:34+00:00",
    "category": "other",
-   "score": 36.0,
+   "score": 31.0,
    "cves": [],
    "summary": "Hacker News: 289 points, 168 comments."
   },
@@ -31,7 +108,7 @@
    "source": "hn",
    "published": "2026-12-31T18:04:40+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 113 points, 51 comments."
   },
@@ -42,7 +119,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-31T17:17:01+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Sorry, security teams: You've got a lot of work to do"
   },
@@ -53,7 +130,7 @@
    "source": "ransomware.live",
    "published": "2026-12-31T16:53:41.490085+00:00",
    "category": "ransomware",
-   "score": 16.0,
+   "score": 11.0,
    "cves": [],
    "summary": "MedSimple.com is a Brazilian medical education platform that provides study resources for medical students, including question banks, flashcards, recorded lectures, and exam preparation materials. It focuses on helping students learn medical subjects and prepare for residency exams. This database..."
   },
@@ -363,7 +440,7 @@
    "source": "ransomware.live",
    "published": "2026-12-31T03:10:59.829424+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] N/A I don't have verified, reliable information about a specific company called \"health and life AG.\" There may be a company with this or a similar name, but I cannot confirm factual details about its operations, industry specifics, or country without risking providing inaccurate..."
   },
@@ -374,7 +451,7 @@
    "source": "ransomware.live",
    "published": "2026-12-31T03:02:18.996866+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] Palm Beach County is a county government located in southeastern Florida, United States, with its county seat in West Palm Beach. It is a public sector governmental entity responsible for providing local administrative services, including law enforcement, public health,..."
   },
@@ -385,7 +462,7 @@
    "source": "hn",
    "published": "2026-12-31T02:36:19+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 43 points, 3 comments."
   },
@@ -396,7 +473,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-31T02:17:50+00:00",
    "category": "advisory",
-   "score": 18.0,
+   "score": 15.0,
    "cves": [],
    "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the..."
   },
@@ -407,9 +484,9 @@
    "source": "rss:thehackernews",
    "published": "2026-12-31T01:18:44+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
-   "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment..."
+   "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no..."
   },
   {
    "id": "928245ecb2eb",
@@ -418,9 +495,9 @@
    "source": "rss:thehackernews",
    "published": "2026-12-31T01:14:13+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
-   "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites...."
+   "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into..."
   },
   {
    "id": "beb42e7d06fc",
@@ -429,7 +506,7 @@
    "source": "hn",
    "published": "2026-12-31T00:30:30+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 10 points, 0 comments."
   },
@@ -440,7 +517,7 @@
    "source": "kev",
    "published": "2026-12-31T00:00:00+00:00",
    "category": "vulnerability",
-   "score": 58.0,
+   "score": 55.0,
    "cves": [
     "CVE-2026-160777"
    ],
@@ -453,7 +530,7 @@
    "source": "ransomware.live",
    "published": "2026-12-30T22:52:19.866179+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Dieckhoff Textilsysteme is a German family-owned company founded in 1931, specializing in professional textiles for hospitals, clinics, nursing homes, hotels, and restaurants. Its product range includes medical clothing, bed linen, towels, and other textile products, complemented by custom..."
   },
@@ -464,7 +541,7 @@
    "source": "ransomware.live",
    "published": "2026-12-30T22:50:38.566530+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Süße Schachtel Manufaktur is a German company specializing in the production of high-quality cardboard packaging and boxes for chocolates, sweets, and confectionery products. It offers both standard and customized packaging solutions, including personalized printing, embossing, and laser..."
   },
@@ -1258,7 +1335,7 @@
     "CVE-2026-107105",
     "CVE-2026-13403"
    ],
-   "summary": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be..."
+   "summary": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can..."
   },
   {
    "id": "24467697970e",
@@ -5488,83 +5565,6 @@
    "score": 8.0,
    "cves": [],
    "summary": "Adient plc is an Irish-domiciled, US-headquartered Tier-1 automotive seating supplier — the world's largest automotive seating manufacturer, spun off from Johnson Controls in 2016. ~65,000 employees, ~200 manufacturing/assembly plants in 29 countries. FY2025 revenue US$14.5B, net loss US$281M...."
-  },
-  {
-   "id": "fa0fe9ddf493",
-   "title": "Eclipse claims Shanghai Yutian Guanjia Technology (\"Mobitech\") (CN)",
-   "url": "https://www.ransomware.live/id/U2hhbmdoYWkgWXV0aWFuIEd1YW5qaWEgVGVjaG5vbG9neSAoIk1vYml0ZWNoIilARWNsaXBzZQ==",
-   "source": "ransomware.live",
-   "published": "2026-12-24T18:23:18.001248+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "SZSE ChiNext 301173, listed 2025, founded 2004. R&D + manufacturing across Shanghai, Changchun, Xiangtan, Tianjin, Guangzhou, Wuhu, Chongqing. ~2,417 AD users, 1,556 computers, 100 servers, 3 DCs, 6 plants"
-  },
-  {
-   "id": "14af3ef795d5",
-   "title": "Eclipse claims Carolina Warehousing LLC (US)",
-   "url": "https://www.ransomware.live/id/Q2Fyb2xpbmEgV2FyZWhvdXNpbmcgTExDQEVjbGlwc2U=",
-   "source": "ransomware.live",
-   "published": "2026-12-24T18:22:44.248623+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Small family-owned third-party logistics and distribution centre near Columbia Metropolitan Airport, in SC's \"Logistics Triangle\". 20+ years serving the telecom industry; climate-controlled storage, restricted access, video surveillance, fire protection; runs a TotalRecall warehouse-management..."
-  },
-  {
-   "id": "a9254fba42b4",
-   "title": "Eclipse claims ALANOD GmbH & Co. KG (DE)",
-   "url": "https://www.ransomware.live/id/QUxBTk9EIEdtYkggJiBDby4gS0dARWNsaXBzZQ==",
-   "source": "ransomware.live",
-   "published": "2026-12-24T18:22:10.286823+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "German mid-market industrial manufacturer specialising in surface finishing of aluminium. Runs a single AD domain alanod.intra with two DCs (10.16.90.30/.31), an SAP backend, IF6040 time & attendance / payroll (Oracle), ~10 terminal servers, and a DATEV wage-export chain. ~318 people on the..."
-  },
-  {
-   "id": "e3eb69919325",
-   "title": "Eclipse claims Podt Alplain Group (NL)",
-   "url": "https://www.ransomware.live/id/UG9kdCBBbHBsYWluIEdyb3VwQEVjbGlwc2U=",
-   "source": "ransomware.live",
-   "published": "2026-12-24T18:21:36.370691+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Four brands, each with their own vision, together form the Podt Alplain Group (PAG): Podt Alplain, Plastirol, Hagedorn Plastirol and Redisol. An international collaboration of specialist, independently operating brands in the plastics industry. All your ideal partners for production, trade,..."
-  },
-  {
-   "id": "608f466605d5",
-   "title": "interlock claims DeQueen Public School (US)",
-   "url": "https://www.ransomware.live/id/RGVRdWVlbiBQdWJsaWMgU2Nob29sQGludGVybG9jaw==",
-   "source": "ransomware.live",
-   "published": "2026-12-24T18:10:58.272548+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "DeQueen Public Schools claims to serve the interests of its students. But in reality, it serves only itself. The DeQueen School District was compromised, and student and teacher data was stolen. Those responsible had a peaceful solution that would have preserved student privacy and the district's..."
-  },
-  {
-   "id": "72c75104e610",
-   "title": "The Dead Internet Is Worse Than We Could Have Ever Imagined",
-   "url": "https://www.404media.co/the-dead-internet-is-worse-than-we-could-have-ever-imagined/",
-   "source": "hn",
-   "published": "2026-12-24T17:57:38+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Hacker News: 13 points, 4 comments."
-  },
-  {
-   "id": "e68d9ab9043b",
-   "title": "Adoptium CI Incident: Two Bot Accounts Exposed Release Secrets, Reached Azure, and Re-Signed a Temurin Marketplace Listing",
-   "url": "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin",
-   "source": "rss:stepsecurity",
-   "published": "2026-12-24T17:33:41+00:00",
-   "category": "other",
-   "score": 60.0,
-   "cves": [],
-   "summary": "Two Adoptium bot accounts pushed workflows that exposed release secrets in public GitHub Actions logs, reached Azure, and re-signed a Temurin marketplace listing. Who is exposed and what to do."
   }
  ]
 }
