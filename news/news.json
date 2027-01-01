@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T11:38:58.393194+00:00",
+ "generated": "2027-01-01T19:02:55.110507+00:00",
  "count": 500,
  "items": [
   {
@@ -14,13 +14,79 @@
    "summary": "Know_Your_Attack_EL.jpg"
   },
   {
+   "id": "a8eab702b7ef",
+   "title": "New center for light-based artificial intelligence",
+   "url": "https://mpl.mpg.de/news/article/new-center-for-light-based-artificial-intelligence",
+   "source": "hn",
+   "published": "2027-01-01T17:22:34+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 11 points, 0 comments."
+  },
+  {
+   "id": "676a9f069fc4",
+   "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+   "source": "rss:bleepingcomputer",
+   "published": "2027-01-01T13:31:39+00:00",
+   "category": "vulnerability",
+   "score": 28.0,
+   "cves": [],
+   "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]"
+  },
+  {
+   "id": "24307db3be0a",
+   "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+   "url": "https://isc.sans.edu/diary/rss/33666",
+   "source": "rss:sans-isc",
+   "published": "2027-01-01T13:20:57+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Introduction"
+  },
+  {
+   "id": "dcb013b54933",
+   "title": "Eclipse claims Rishabh Instruments Pvt (IN)",
+   "url": "https://www.ransomware.live/id/UmlzaGFiaCBJbnN0cnVtZW50cyBQdnRARWNsaXBzZQ==",
+   "source": "ransomware.live",
+   "published": "2027-01-01T12:23:02.510031+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Rishabh Instruments Limited is a global leader in energy efficiency solutions, specializing in electrical automation, metering, and instrumentation devices. The company is renowned for its analog panel meters and is a top manufacturer of low-voltage current transformers. With a strong global..."
+  },
+  {
+   "id": "01fe5143e708",
+   "title": "Eclipse claims YTI (US)",
+   "url": "https://www.ransomware.live/id/WVRJQEVjbGlwc2U=",
+   "source": "ransomware.live",
+   "published": "2027-01-01T12:22:29.074206+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Yusen Terminals LLC (YTI) operates a marine cargo container terminal at the Port of Los Angeles, handling the loading, unloading, storage, and landside transfer of international shipping containers."
+  },
+  {
+   "id": "21f74f94fecf",
+   "title": "Tell HN: You can't ever change your Anthropic email",
+   "url": "https://news.ycombinator.com/item?id=51145835",
+   "source": "hn",
+   "published": "2027-01-01T12:02:37+00:00",
+   "category": "other",
+   "score": 31.0,
+   "cves": [],
+   "summary": "Hacker News: 382 points, 243 comments."
+  },
+  {
    "id": "7eb745acd846",
    "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
    "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
    "source": "rss:thehackernews",
    "published": "2027-01-01T11:30:00+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no..."
   },
@@ -31,9 +97,31 @@
    "source": "rss:thehackernews",
    "published": "2027-01-01T11:20:28+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into..."
+  },
+  {
+   "id": "9c1aacbc76e2",
+   "title": "Paradox claims T***",
+   "url": "https://www.ransomware.live/id/VCoqKkBQYXJhZG94",
+   "source": "ransomware.live",
+   "published": "2027-01-01T10:56:49.189524+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Meet our demands or the data gets published."
+  },
+  {
+   "id": "139d1d3ff7d6",
+   "title": "Whitearmor claims Thrustmaster (US)",
+   "url": "https://www.ransomware.live/id/VGhydXN0bWFzdGVyQFdoaXRlYXJtb3I=",
+   "source": "ransomware.live",
+   "published": "2027-01-01T10:47:26.695881+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Thrustmaster is an American designer, developer and manufacturer of joysticks, game controllers, and steering wheels for PCs and video gaming consoles. It has licensing agreements with third party brands including Airbus, Boeing, Ferrari, Gran Turismo, and the U.S. Air Force and it licenses some..."
   },
   {
    "id": "0897eed15c39",
@@ -42,7 +130,7 @@
    "source": "rss:thehackernews",
    "published": "2027-01-01T10:32:44+00:00",
    "category": "other",
-   "score": 36.0,
+   "score": 31.0,
    "cves": [],
    "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and..."
   },
@@ -53,9 +141,20 @@
    "source": "rss:stepsecurity",
    "published": "2027-01-01T09:44:49+00:00",
    "category": "other",
-   "score": 56.0,
+   "score": 51.0,
    "cves": [],
    "summary": "23 malicious MCP packages on PyPI and npm steal crypto wallets and developer secrets. Package list, IOCs, and how to respond."
+  },
+  {
+   "id": "d04035b7b269",
+   "title": "incransom claims DFD Russell Medical (US)",
+   "url": "https://www.ransomware.live/id/REZEIFJ1c3NlbGwgTWVkaWNhbEBpbmNyYW5zb20=",
+   "source": "ransomware.live",
+   "published": "2027-01-01T09:31:16.469755+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "DFD Russell Medical Centers provides comprehensive, patient-centered healthcare services including adult and pediatric primary care, women's and men's health, integrated behavioral health, and diabetes management. They aim to serve individuals and families in their community, welcoming new..."
   },
   {
    "id": "0f2f80145cdd",
@@ -64,9 +163,20 @@
    "source": "rss:stepsecurity",
    "published": "2027-01-01T09:23:14+00:00",
    "category": "supply-chain",
-   "score": 93.0,
+   "score": 88.0,
    "cves": [],
    "summary": "ProjectDiscovery CI compromise: timeline, affected GitHub Actions and nuclei templates, and which secrets to rotate."
+  },
+  {
+   "id": "520f0b011ec2",
+   "title": "Wasp claims API Healthcare (Symplr) (US)",
+   "url": "https://www.ransomware.live/id/QVBJIEhlYWx0aGNhcmUgKFN5bXBscilAV2FzcA==",
+   "source": "ransomware.live",
+   "published": "2027-01-01T09:20:57.722576+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "[AI generated] API Healthcare, now part of symplr, is a healthcare workforce management software provider based in the United States. It offers solutions for staffing, scheduling, time and attendance, and talent management tailored to hospitals and healthcare systems. Operating in the healthcare..."
   },
   {
    "id": "5149b68ba3af",
@@ -75,9 +185,9 @@
    "source": "hn",
    "published": "2027-01-01T08:13:18+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 79 points, 18 comments."
+   "summary": "Hacker News: 282 points, 97 comments."
   },
   {
    "id": "e11e4fb4ad53",
@@ -86,7 +196,7 @@
    "source": "rss:thehackernews",
    "published": "2027-01-01T07:02:29+00:00",
    "category": "breach",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and..."
   },
@@ -97,9 +207,20 @@
    "source": "rss:thehackernews",
    "published": "2027-01-01T06:54:38+00:00",
    "category": "breach",
-   "score": 33.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to..."
+  },
+  {
+   "id": "879338a97ad2",
+   "title": "Claude Fable refused deep research on Peptides, Cell engineering and mRNA",
+   "url": "https://news.ycombinator.com/item?id=51143507",
+   "source": "hn",
+   "published": "2027-01-01T06:10:30+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 11 points, 1 comments."
   },
   {
    "id": "47733c17ef7a",
@@ -295,7 +416,7 @@
    "source": "hn",
    "published": "2026-12-31T19:00:34+00:00",
    "category": "other",
-   "score": 31.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Hacker News: 289 points, 168 comments."
   },
@@ -306,7 +427,7 @@
    "source": "hn",
    "published": "2026-12-31T18:04:40+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 113 points, 51 comments."
   },
@@ -317,7 +438,7 @@
    "source": "rss:theregister-security",
    "published": "2026-12-31T17:17:01+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Sorry, security teams: You've got a lot of work to do"
   },
@@ -328,7 +449,7 @@
    "source": "ransomware.live",
    "published": "2026-12-31T16:53:41.490085+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "MedSimple.com is a Brazilian medical education platform that provides study resources for medical students, including question banks, flashcards, recorded lectures, and exam preparation materials. It focuses on helping students learn medical subjects and prepare for residency exams. This database..."
   },
@@ -339,7 +460,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-31T16:14:11+00:00",
    "category": "breach",
-   "score": 53.0,
+   "score": 50.0,
    "cves": [],
    "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]"
   },
@@ -350,7 +471,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-31T15:49:47+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]"
   },
@@ -361,7 +482,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-31T15:17:26+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted..."
   },
@@ -372,7 +493,7 @@
    "source": "hn",
    "published": "2026-12-31T15:09:57+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 41 points, 13 comments."
   },
@@ -383,7 +504,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2026-12-31T14:45:30+00:00",
    "category": "breach",
-   "score": 28.0,
+   "score": 25.0,
    "cves": [],
    "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]"
   },
@@ -394,7 +515,7 @@
    "source": "rss:therecord",
    "published": "2026-12-31T14:37:00+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Italian luxury brands."
   },
@@ -405,7 +526,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-31T14:30:54+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "analytics-andreypopov-getty-2264719422.jpg"
   },
@@ -416,7 +537,7 @@
    "source": "hn",
    "published": "2026-12-31T14:15:16+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 10 points, 0 comments."
   },
@@ -427,7 +548,7 @@
    "source": "rss:darkreading",
    "published": "2026-12-31T14:00:00+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year."
   },
@@ -438,7 +559,7 @@
    "source": "ransomware.live",
    "published": "2026-12-31T13:03:16.513362+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "WorkWell provides comprehensive occupational medicine solutions."
   },
@@ -449,7 +570,7 @@
    "source": "rss:sans-isc",
    "published": "2026-12-31T12:39:55+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the SANS.edu college will end at the end of the year. I would like to take a moment to explain why and how the Internet Storm Center will move forward."
   },
@@ -460,7 +581,7 @@
    "source": "ransomware.live",
    "published": "2026-12-31T12:39:01.645962+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "+61 294764568 , Profile Australia is the leading online destination for photo frames, albums, and wall art in Australia, established in 1977. The company specializes in high-quality timber photo frames and offers a wide range of products including various styles of frames, photo albums, and..."
   },
@@ -471,7 +592,7 @@
    "source": "rss:thehackernews",
    "published": "2026-12-31T11:54:01+00:00",
    "category": "vulnerability",
-   "score": 48.0,
+   "score": 45.0,
    "cves": [],
    "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions..."
   },
@@ -5442,127 +5563,6 @@
    "score": 8.0,
    "cves": [],
    "summary": "rexelusa.com Rexel USA, the Dallas-based US arm of Paris-listed Rexel, runs about 460 branches and eight regions under the Rexel, Gexpro, Mayer, Platt, Talley, Capitol Light and Parts Super Center banners, with roughly 7,500 employees serving some 160,000 customers. CEO Roger Little, in post..."
-  },
-  {
-   "id": "01d9a85ac933",
-   "title": "thegentlemen claims Carient (US)",
-   "url": "https://www.ransomware.live/id/Q2FyaWVudEB0aGVnZW50bGVtZW4=",
-   "source": "ransomware.live",
-   "published": "2026-12-25T14:01:34.375689+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "carient.com Carient Heart & Vascular, a Manassas, Virginia cardiology group wholly owned by US Health Virginia, was formed in 2013 when Virginia Cardiovascular Care (1997) and Virginia Cardiovascular Associates (1999) merged. President Merdod Ghafouri leads 19 physicians and roughly 19 advanced..."
-  },
-  {
-   "id": "61145aa03232",
-   "title": "thegentlemen claims Sante Health System (US)",
-   "url": "https://www.ransomware.live/id/U2FudGUgSGVhbHRoIFN5c3RlbUB0aGVnZW50bGVtZW4=",
-   "source": "ransomware.live",
-   "published": "2026-12-25T14:01:13.680340+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "santehealth.net Santé Health System, a Fresno management services organization incorporated in 1994, runs Santé Physicians IPA, Santé Foundation Medical Group, Advantek Benefit Administrators and Santé Health Foundation. Psychiatrist Mateo De Soto, founder of Bio-Behavioral Medical Clinics, is..."
-  },
-  {
-   "id": "cb31007bfdb1",
-   "title": "thegentlemen claims Oakwood Communities (US)",
-   "url": "https://www.ransomware.live/id/T2Frd29vZCBDb21tdW5pdGllc0B0aGVnZW50bGVtZW4=",
-   "source": "ransomware.live",
-   "published": "2026-12-25T14:00:53.000668+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "oakwoodcommunitiesinc.com Oakwood Communities, Inc. builds and manages housing in Southern California from Irvine, where owner-president Carl Renezeder started his own homebuilding company in 1996 and incorporated the current entity in 2012. The flagship, Wagon Wheel, covers 62 acres in Oxnard..."
-  },
-  {
-   "id": "ea32e068b242",
-   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-   "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-   "source": "rss:securityweek",
-   "published": "2026-12-25T12:33:46+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on..."
-  },
-  {
-   "id": "cde9df20e81e",
-   "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
-   "url": "https://isc.sans.edu/diary/rss/33654",
-   "source": "rss:sans-isc",
-   "published": "2026-12-25T10:15:10+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Wireshark has a new, nifty feature: distribution statistics."
-  },
-  {
-   "id": "ae09608f5ff7",
-   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-   "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-   "source": "rss:thehackernews",
-   "published": "2026-12-25T10:01:01+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its..."
-  },
-  {
-   "id": "97f72a19083b",
-   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-   "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-   "source": "rss:thehackernews",
-   "published": "2026-12-25T09:15:38+00:00",
-   "category": "vulnerability",
-   "score": 20.0,
-   "cves": [],
-   "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get..."
-  },
-  {
-   "id": "7d544f1cbb77",
-   "title": "TheCabal claims Comcast (US)",
-   "url": "https://www.ransomware.live/id/Q29tY2FzdEBUaGVDYWJhbA==",
-   "source": "ransomware.live",
-   "published": "2026-12-25T08:29:21.532874+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Sample data published | Status: Pending | Data size: 422.1 MB"
-  },
-  {
-   "id": "11bb0f758bd8",
-   "title": "Doommageddon claims L** T**** L**************",
-   "url": "https://www.ransomware.live/id/TCoqIFQqKioqIEwqKioqKioqKioqKioqKkBEb29tbWFnZWRkb24=",
-   "source": "ransomware.live",
-   "published": "2026-12-25T08:21:55.394067+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Status: upcoming | Deadline: 2027-01-01T00:00:00Z"
-  },
-  {
-   "id": "39ed27c1f7de",
-   "title": "incransom claims Mantina Quarries and Mantina Concrete (AU)",
-   "url": "https://www.ransomware.live/id/TWFudGluYSBRdWFycmllcyBhbmQgTWFudGluYSBDb25jcmV0ZUBpbmNyYW5zb20=",
-   "source": "ransomware.live",
-   "published": "2026-12-25T08:10:05.929163+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Mantina Earthmovers & Constructions Pty Ltd / Mantina Quarries & Concrete WE HAS COLLECTED SUCH DATA AS: - Confidential documents - Clients Data - NDA - Financial data - Operations - Corporate data - Business Agreements - Development"
-  },
-  {
-   "id": "62ccc068040d",
-   "title": "emperador claims Instacart (US)",
-   "url": "https://www.ransomware.live/id/SW5zdGFjYXJ0QGVtcGVyYWRvcg==",
-   "source": "ransomware.live",
-   "published": "2026-12-25T07:22:10.174301+00:00",
-   "category": "ransomware",
-   "score": 33.0,
-   "cves": [],
-   "summary": "Instacart is the US grocery delivery marketplace - 10.6k corporate staff and a shopper network across the US and Canada. We hold an internal data pack pulled from Instacart's corporate estate: 63 files, 74 MB zipped (~255 MB unpacked), spanning Slack, Salesforce, retail partner exports, catalog..."
   }
  ]
 }
