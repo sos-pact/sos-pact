@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T19:02:55.110507+00:00",
+ "generated": "2027-01-02T00:42:36.855960+00:00",
  "count": 500,
  "items": [
   {
@@ -14,15 +14,202 @@
    "summary": "Know_Your_Attack_EL.jpg"
   },
   {
+   "id": "8428bf66b160",
+   "title": "Kodot claims rupp.edu.kh (KH)",
+   "url": "https://www.ransomware.live/id/cnVwcC5lZHUua2hAS29kb3Q=",
+   "source": "ransomware.live",
+   "published": "2027-01-01T19:52:55.543911+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Royal University of Phnom Penh (RUPP), Cambodia's oldest and largest public university, established in 1960. It provides information about academic programs, admissions, scholarships, research, university news, and student services. The university offers undergraduate and postgraduate programs in..."
+  },
+  {
+   "id": "c3032bd745f7",
+   "title": "Kodot claims *****.gouv.fr (FR)",
+   "url": "https://www.ransomware.live/id/KioqKiouZ291di5mckBLb2RvdA==",
+   "source": "ransomware.live",
+   "published": "2027-01-01T19:52:41.059933+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "French Ministry..."
+  },
+  {
+   "id": "b4fecdcba4f9",
+   "title": "All watched over by algorithms of loving grace",
+   "url": "https://ethanmarcotte.com/wrote/all-watched-over-by-algorithms-of-loving-grace/",
+   "source": "hn",
+   "published": "2027-01-01T19:39:03+00:00",
+   "category": "other",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Hacker News: 10 points, 1 comments."
+  },
+  {
+   "id": "82a327b1eb42",
+   "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+   "url": "https://news.ycombinator.com/item?id=51150910",
+   "source": "hn",
+   "published": "2027-01-01T19:22:16+00:00",
+   "category": "other",
+   "score": 48.0,
+   "cves": [],
+   "summary": "Hacker News: 94 points, 64 comments."
+  },
+  {
+   "id": "eb63a2ca70de",
+   "title": "payload claims RUMP STRAHLANLAGEN GmbH & Co. KG (DE)",
+   "url": "https://www.ransomware.live/id/UlVNUCBTVFJBSExBTkxBR0VOIEdtYkggJiBDby4gS0dAcGF5bG9hZA==",
+   "source": "ransomware.live",
+   "published": "2027-01-01T19:13:22.032089+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "RUMP STRAHLANLAGEN GmbH & Co. KG is a German family-owned engineering company founded in 1969 and based in Salzkotten, Germany. The company specializes in the design and manufacture of industrial shot blasting equipment and systems for surface cleaning, finishing, and strengthening of metal..."
+  },
+  {
+   "id": "599ab097a750",
+   "title": "payload claims Springer GmbH (DE)",
+   "url": "https://www.ransomware.live/id/U3ByaW5nZXIgR21iSEBwYXlsb2Fk",
+   "source": "ransomware.live",
+   "published": "2027-01-01T19:12:31.312247+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "Springer GmbH is a German manufacturing and trading company specializing in the production and supply of stainless steel pipe fittings, flanges, bends, valves, and other industrial components. The company serves industrial clients and wholesale distributors across Europe, with production and..."
+  },
+  {
+   "id": "390a914e1133",
+   "title": "Wasp claims AXA Sigorta (TR)",
+   "url": "https://www.ransomware.live/id/QVhBIFNpZ29ydGFAV2FzcA==",
+   "source": "ransomware.live",
+   "published": "2027-01-01T18:53:54.759395+00:00",
+   "category": "ransomware",
+   "score": 16.0,
+   "cves": [],
+   "summary": "[AI generated] AXA Sigorta is a Turkish insurance company operating as a subsidiary of the global AXA Group. Based in Turkey, it provides a range of insurance products including health, life, automobile, home, travel, and corporate insurance services. The company operates within the financial..."
+  },
+  {
+   "id": "59cd4b4cb880",
+   "title": "Redpipe claims B9822EE71B488F56 (RU)",
+   "url": "https://www.ransomware.live/id/Qjk4MjJFRTcxQjQ4OEY1NkBSZWRwaXBl",
+   "source": "ransomware.live",
+   "published": "2027-01-01T17:39:55.419175+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Settlement Completed. This target has cooperated with our terms. The acquired data archive no longer exists in any form. We confirm no publication has occurred and none will follow. This case is concluded."
+  },
+  {
+   "id": "3672f3db103f",
+   "title": "Redpipe claims wa***nl",
+   "url": "https://www.ransomware.live/id/d2EqKipubEBSZWRwaXBl",
+   "source": "ransomware.live",
+   "published": "2027-01-01T17:35:11.277862+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "This case operates under a no-leak protocol. No data will be published. However, once the countdown expires, the corresponding decryption keys will be permanently destroyed and cannot be recovered under any circumstances."
+  },
+  {
+   "id": "f1fcbbf6f84b",
+   "title": "Pink Ranger hacker strikes again, takes down nonconsensual voyeurism website",
+   "url": "https://gizmodo.com/pink-ranger-hacker-strikes-again-seizing-site-that-sold-secretly-filmed-videos-of-women-2000858911",
+   "source": "hn",
+   "published": "2027-01-01T17:34:38+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 11 points, 1 comments."
+  },
+  {
+   "id": "0d47fc91e41a",
+   "title": "Redpipe claims TD***RU",
+   "url": "https://www.ransomware.live/id/VEQqKipSVUBSZWRwaXBl",
+   "source": "ransomware.live",
+   "published": "2027-01-01T17:32:36.460241+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "This case operates under a no-leak protocol. No data will be published. However, once the countdown expires, the corresponding decryption keys will be permanently destroyed and cannot be recovered under any circumstances."
+  },
+  {
+   "id": "95a3c7ecf896",
+   "title": "Redpipe claims hy***al",
+   "url": "https://www.ransomware.live/id/aHkqKiphbEBSZWRwaXBl",
+   "source": "ransomware.live",
+   "published": "2027-01-01T17:32:05.235301+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "This case operates under a no-leak protocol. No data will be published. However, once the countdown expires, the corresponding decryption keys will be permanently destroyed and cannot be recovered under any circumstances."
+  },
+  {
    "id": "a8eab702b7ef",
    "title": "New center for light-based artificial intelligence",
    "url": "https://mpl.mpg.de/news/article/new-center-for-light-based-artificial-intelligence",
    "source": "hn",
    "published": "2027-01-01T17:22:34+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Hacker News: 11 points, 0 comments."
+  },
+  {
+   "id": "81e63edaaf15",
+   "title": "Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes",
+   "url": "https://github.com/calebj0seph/yonder",
+   "source": "hn",
+   "published": "2027-01-01T17:07:50+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 16 points, 3 comments."
+  },
+  {
+   "id": "75b38d5a295f",
+   "title": "lockbit5 claims islandsmilesdental.com (US)",
+   "url": "https://www.ransomware.live/id/aXNsYW5kc21pbGVzZGVudGFsLmNvbUBsb2NrYml0NQ==",
+   "source": "ransomware.live",
+   "published": "2027-01-01T16:20:16.809358+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Island Smiles Dental Care Where Your Smile Becomes Our Passion! At Island Smiles Dental Care, we d..."
+  },
+  {
+   "id": "84ee512879fb",
+   "title": "lockbit5 claims tokengroup.com (CN)",
+   "url": "https://www.ransomware.live/id/dG9rZW5ncm91cC5jb21AbG9ja2JpdDU=",
+   "source": "ransomware.live",
+   "published": "2027-01-01T16:18:17.188670+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Wuhu Token Sciences Co. Ltd, founded in 2000 and headquartered in Wuhu, Anhui, China, is a publicly..."
+  },
+  {
+   "id": "dfe91eb08571",
+   "title": "lockbit5 claims posteitaliane.it (IT)",
+   "url": "https://www.ransomware.live/id/cG9zdGVpdGFsaWFuZS5pdEBsb2NrYml0NQ==",
+   "source": "ransomware.live",
+   "published": "2027-01-01T16:16:21.043981+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Poste Italiane is an integrated omni-channel services platform headquartered in Rome. Listed on the..."
+  },
+  {
+   "id": "3dc05a7fc7b3",
+   "title": "lockbit5 claims elmobadara.com (EG)",
+   "url": "https://www.ransomware.live/id/ZWxtb2JhZGFyYS5jb21AbG9ja2JpdDU=",
+   "source": "ransomware.live",
+   "published": "2027-01-01T16:14:22.090117+00:00",
+   "category": "ransomware",
+   "score": 11.0,
+   "cves": [],
+   "summary": "Elmobadara is a friendly nonprofit organization that helps small business owners in Egypt turn their..."
   },
   {
    "id": "676a9f069fc4",
@@ -31,7 +218,7 @@
    "source": "rss:bleepingcomputer",
    "published": "2027-01-01T13:31:39+00:00",
    "category": "vulnerability",
-   "score": 28.0,
+   "score": 23.0,
    "cves": [],
    "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]"
   },
@@ -42,7 +229,7 @@
    "source": "rss:sans-isc",
    "published": "2027-01-01T13:20:57+00:00",
    "category": "other",
-   "score": 11.0,
+   "score": 6.0,
    "cves": [],
    "summary": "Introduction"
   },
@@ -187,7 +374,7 @@
    "category": "other",
    "score": 6.0,
    "cves": [],
-   "summary": "Hacker News: 282 points, 97 comments."
+   "summary": "Hacker News: 333 points, 113 comments."
   },
   {
    "id": "e11e4fb4ad53",
@@ -278,6 +465,17 @@
    "summary": "Hacker News: 10 points, 0 comments."
   },
   {
+   "id": "7c89a9b28ab5",
+   "title": "Show HN: Creating lean proofs for more minor theories with public agents",
+   "url": "https://github.com/rubberduckmaths/octonary-cubic",
+   "source": "hn",
+   "published": "2027-01-01T01:32:26+00:00",
+   "category": "other",
+   "score": 6.0,
+   "cves": [],
+   "summary": "Hacker News: 13 points, 1 comments."
+  },
+  {
    "id": "df4093fbf0c0",
    "title": "Paradox claims Carter Ledyard & Milburn (US)",
    "url": "https://www.ransomware.live/id/Q2FydGVyIExlZHlhcmQgJiBNaWxidXJuQFBhcmFkb3g=",
@@ -328,7 +526,7 @@
    "source": "hn",
    "published": "2027-01-01T00:39:26+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 12 points, 1 comments."
   },
@@ -339,7 +537,7 @@
    "source": "ransomware.live",
    "published": "2027-01-01T00:31:36.837402+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] N/A I don't have verified, reliable information specifically on an entity named \"Volvo Car Retail Solutions (TACDIS).\" While Volvo Car Group is a well-known Swedish automotive manufacturer, I cannot confirm details about this specific subsidiary, division, or system name, including..."
   },
@@ -350,7 +548,7 @@
    "source": "ransomware.live",
    "published": "2027-01-01T00:31:02.690576+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "[AI generated] Cabrini Health is an Australian not-for-profit private healthcare organization based in Melbourne, Victoria. Operating within the healthcare and hospital industry, it runs multiple hospital campuses providing acute care, surgical, oncology, rehabilitation, palliative care, and..."
   },
@@ -361,7 +559,7 @@
    "source": "hn",
    "published": "2027-01-01T00:19:34+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 14 points, 11 comments."
   },
@@ -372,7 +570,7 @@
    "source": "hn",
    "published": "2026-12-31T23:50:27+00:00",
    "category": "vulnerability",
-   "score": 23.0,
+   "score": 20.0,
    "cves": [],
    "summary": "Hacker News: 17 points, 3 comments."
   },
@@ -383,7 +581,7 @@
    "source": "hn",
    "published": "2026-12-31T22:43:36+00:00",
    "category": "other",
-   "score": 31.0,
+   "score": 28.0,
    "cves": [],
    "summary": "Hacker News: 13 points, 0 comments."
   },
@@ -394,7 +592,7 @@
    "source": "hn",
    "published": "2026-12-31T22:33:02+00:00",
    "category": "other",
-   "score": 6.0,
+   "score": 3.0,
    "cves": [],
    "summary": "Hacker News: 325 points, 243 comments."
   },
@@ -405,7 +603,7 @@
    "source": "ransomware.live",
    "published": "2026-12-31T20:57:26.989197+00:00",
    "category": "ransomware",
-   "score": 11.0,
+   "score": 8.0,
    "cves": [],
    "summary": "Size: 349.6 GiB"
   },
@@ -840,7 +1038,7 @@
    "cves": [
     "CVE-2026-160777"
    ],
-   "summary": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database..."
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited..."
   },
   {
    "id": "93a8d87f716e",
@@ -5365,204 +5563,6 @@
    "score": 8.0,
    "cves": [],
    "summary": "Ventec Life Systems 1,267 files. 161 GB.Ventec Life Systems makes portable ventilators, including the VOCSN and Trilogy, and now trades as React Health.In November 2026 a complete copy of the company's systems was taken: 1,267 files, 161 GB. Folder structure, file names and dates are..."
-  },
-  {
-   "id": "20d06a1cbe4c",
-   "title": "qilin claims PSALM Corporation (PH)",
-   "url": "https://www.ransomware.live/id/UFNBTE0gQ29ycG9yYXRpb25AcWlsaW4=",
-   "source": "ransomware.live",
-   "published": "2026-12-25T15:49:51.139842+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "N/A"
-  },
-  {
-   "id": "ad4322e85381",
-   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-   "source": "rss:bleepingcomputer",
-   "published": "2026-12-25T15:21:32+00:00",
-   "category": "other",
-   "score": 3.0,
-   "cves": [],
-   "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]"
-  },
-  {
-   "id": "5b7690be3abe",
-   "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
-   "url": "https://news.ycombinator.com/item?id=51050386",
-   "source": "hn",
-   "published": "2026-12-25T15:19:36+00:00",
-   "category": "breach",
-   "score": 25.0,
-   "cves": [],
-   "summary": "Hacker News: 114 points, 85 comments."
-  },
-  {
-   "id": "d070bc6da9aa",
-   "title": "incransom claims Greenfield Industries, Inc. (US)",
-   "url": "https://www.ransomware.live/id/R3JlZW5maWVsZCBJbmR1c3RyaWVzLCBJbmMuQGluY3JhbnNvbQ==",
-   "source": "ransomware.live",
-   "published": "2026-12-25T14:48:28.648441+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "Founded in 1874 and headquartered in Seneca, South Carolina, Greenfield Industries Inc manufactures and sells drills, taps, end mills, and other cutting tools for a variety of industrial, maintenance, commercial, and construction applications"
-  },
-  {
-   "id": "d291aa4a104d",
-   "title": "qilin claims Centrum Usług Logistycznych (PL)",
-   "url": "https://www.ransomware.live/id/Q2VudHJ1bSBVc8WCdWcgTG9naXN0eWN6bnljaEBxaWxpbg==",
-   "source": "ransomware.live",
-   "published": "2026-12-25T14:11:53.212570+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "N/A"
-  },
-  {
-   "id": "23df17fe7de9",
-   "title": "qilin claims Aluminum Blanking Company (US)",
-   "url": "https://www.ransomware.live/id/QWx1bWludW0gQmxhbmtpbmcgQ29tcGFueUBxaWxpbg==",
-   "source": "ransomware.live",
-   "published": "2026-12-25T14:11:04.618523+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "N/A"
-  },
-  {
-   "id": "5a16294fb3fa",
-   "title": "qilin claims Avantia Labs, Inc. (US)",
-   "url": "https://www.ransomware.live/id/QXZhbnRpYSBMYWJzLCBJbmMuQHFpbGlu",
-   "source": "ransomware.live",
-   "published": "2026-12-25T14:10:14.727580+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "N/A"
-  },
-  {
-   "id": "406ba96a2272",
-   "title": "qilin claims GSK InTek Co., Ltd (TW)",
-   "url": "https://www.ransomware.live/id/R1NLIEluVGVrIENvLiwgTHRkQHFpbGlu",
-   "source": "ransomware.live",
-   "published": "2026-12-25T14:09:19.020147+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "N/A"
-  },
-  {
-   "id": "17ec5a9d682d",
-   "title": "thegentlemen claims DA Services (US)",
-   "url": "https://www.ransomware.live/id/REEgU2VydmljZXNAdGhlZ2VudGxlbWVu",
-   "source": "ransomware.live",
-   "published": "2026-12-25T14:04:54.773279+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "dnasllc.com D&A Services, LLC, an Illinois collection agency registered in 2006 and renamed in 2015, works from Des Plaines with offices in Houston and Clearwater. Anthony Crews, president and managing member, and Michael Prowicz, SVP of operations, lead it; Jeff Hasenmiller became CEO in July..."
-  },
-  {
-   "id": "d9b61a07a0fd",
-   "title": "thegentlemen claims MAG Mannheimer (DE)",
-   "url": "https://www.ransomware.live/id/TUFHIE1hbm5oZWltZXJAdGhlZ2VudGxlbWVu",
-   "source": "ransomware.live",
-   "published": "2026-12-25T14:04:34.154423+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "maimarkt.de MAG Mannheimer Ausstellungs-GmbH, registered in 1966 as Mannheimer Ausstellungsgesellschaft mbH in Mannheim (HRB 892, share capital €62,000), has run the Mannheimer Maimarkt since 1962 as its commercial operator. Jan Goschmann, managing director since 2009, owns the company through..."
-  },
-  {
-   "id": "59435245c5ab",
-   "title": "thegentlemen claims Sunay Yildirim (TR)",
-   "url": "https://www.ransomware.live/id/U3VuYXkgWWlsZGlyaW1AdGhlZ2VudGxlbWVu",
-   "source": "ransomware.live",
-   "published": "2026-12-25T14:04:23.517402+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "sunayyildirim.com.tr Sunay Yildirim Sigorta Aracilik Hizmetleri Ltd. Şti. operates from Erzurum, where founder and general manager Sunay Yıldırım started the agency in 2001, and runs a second, company-owned office in Nurol Park, Bağcılar, Istanbul since 2018. TOBB registry T08519-EATC dates from..."
-  },
-  {
-   "id": "0bdeac879824",
-   "title": "thegentlemen claims Miriam Minas Mercedes Benz (BR)",
-   "url": "https://www.ransomware.live/id/TWlyaWFtIE1pbmFzIE1lcmNlZGVzIEJlbnpAdGhlZ2VudGxlbWVu",
-   "source": "ransomware.live",
-   "published": "2026-12-25T14:04:02.981039+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "miriam.com.br Miriam Minas Rio Automóveis e Máquinas S/A, an acronym for Minas Rio Automóveis e Máquinas, has sold and serviced Mercedes-Benz trucks and buses in Rio de Janeiro since 1959 and operates from Avenida Brasil 7600 in Ramos. The Lavouras family controls the closed corporation: Armando..."
-  },
-  {
-   "id": "09ea6ca99d6d",
-   "title": "thegentlemen claims IML Group (GB)",
-   "url": "https://www.ransomware.live/id/SU1MIEdyb3VwQHRoZWdlbnRsZW1lbg==",
-   "source": "ransomware.live",
-   "published": "2026-12-25T14:03:42.462036+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "imlgroup.co.uk 250GB. 157 365 of your most sensitive files. IML Group Ltd, a family-owned B2B publisher based at Blair House in Tonbridge, Kent, has produced trade magazines and events since 1978 through its operating arm Industrial Media Ltd. Peter Norman Jago, born in 1947, controls 75–100% of..."
-  },
-  {
-   "id": "f5ee84bd8f27",
-   "title": "thegentlemen claims New Tech Global (SG)",
-   "url": "https://www.ransomware.live/id/TmV3IFRlY2ggR2xvYmFsQHRoZWdlbnRsZW1lbg==",
-   "source": "ransomware.live",
-   "published": "2026-12-25T14:03:21.470467+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "airswift.com ntglobal.com New Tech Global, founded in Houston by Larry Cress in 1998, grew from New Tech Engineering into a five-unit energy services group: Ventures, Rig Personnel, Auburn Energy Management, Environmental and Staffing. In September 2026 Airswift, backed by Gemspring Capital,..."
-  },
-  {
-   "id": "7bd52894f075",
-   "title": "thegentlemen claims BInfinite (MY)",
-   "url": "https://www.ransomware.live/id/QkluZmluaXRlQHRoZWdlbnRsZW1lbg==",
-   "source": "ransomware.live",
-   "published": "2026-12-25T14:03:00.704174+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "biz.binfinite.com.my BInfinite (formerly BCard), launched in 2010 by Vincent Tan's Berjaya group and run by BLoyalty Sdn Bhd from Menara Cosway in Kuala Lumpur, operates Malaysia's multi-partner loyalty programme. A consortium led by 7-Eleven Malaysia bought 85% in May 2025 for RM2.55m: 7-Eleven..."
-  },
-  {
-   "id": "46f53a368128",
-   "title": "thegentlemen claims Neurologie Psychiatrie (DE)",
-   "url": "https://www.ransomware.live/id/TmV1cm9sb2dpZSBQc3ljaGlhdHJpZUB0aGVnZW50bGVtZW4=",
-   "source": "ransomware.live",
-   "published": "2026-12-25T14:02:39.970824+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "neurologie-psychiatrie-velbert.de Neurologie & Psychiatrie Gemeinschaftspraxis, the Velbert Berufsausübungsgemeinschaft of Siquet, Vocke and Huhn-Doll at Blumenstraße 3, treats neurological and psychiatric patients under KV Nordrhein. The team comprises Dominik Siquet, who holds the..."
-  },
-  {
-   "id": "7eac90ec6a24",
-   "title": "thegentlemen claims Ostdeutsche Psychotherapeutenkammer (DE)",
-   "url": "https://www.ransomware.live/id/T3N0ZGV1dHNjaGUgUHN5Y2hvdGhlcmFwZXV0ZW5rYW1tZXJAdGhlZ2VudGxlbWVu",
-   "source": "ransomware.live",
-   "published": "2026-12-25T14:02:19.186139+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "opk-info.de The Ostdeutsche Psychotherapeutenkammer, a public-law body seated at Goyastraße 2d in Leipzig, represents and supervises about 7,500 psychotherapists across Brandenburg, Mecklenburg-Western Pomerania, Saxony, Saxony-Anhalt and Thuringia, the only cross-state chamber among Germany's..."
-  },
-  {
-   "id": "b8572ee628a3",
-   "title": "thegentlemen claims Rexel USA (US)",
-   "url": "https://www.ransomware.live/id/UmV4ZWwgVVNBQHRoZWdlbnRsZW1lbg==",
-   "source": "ransomware.live",
-   "published": "2026-12-25T14:01:58.236868+00:00",
-   "category": "ransomware",
-   "score": 8.0,
-   "cves": [],
-   "summary": "rexelusa.com Rexel USA, the Dallas-based US arm of Paris-listed Rexel, runs about 460 branches and eight regions under the Rexel, Gexpro, Mayer, Platt, Talley, Capitol Light and Parts Super Center banners, with roughly 7,500 employees serving some 160,000 customers. CEO Roger Little, in post..."
   }
  ]
 }
